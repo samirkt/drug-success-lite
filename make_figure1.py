@@ -38,7 +38,7 @@ CRIM = "#8B1A1A"
 WHITE = "#FFFFFF"
 
 # ── cohort headline numbers ───────────────────────────────────────────────────
-PAIRS, DRUGS, INDS, POS, NTEST = "14,134", "2,313", "4,190", "17.5%", "2,637"
+PAIRS, DRUGS, INDS, POS, NTEST = "14,134", "3,238", "4,190", "17.5%", "2,637"
 
 plt.rcParams.update({
     "font.family": "sans-serif",
@@ -106,7 +106,7 @@ def panel_timeline(ax):
     ax.text(
         0.038,
         0.963,
-        "Where the model is applied",
+        "Prediction task",
         fontsize=10,
         fontweight="bold",
         color=INK,
@@ -160,7 +160,7 @@ def panel_timeline(ax):
     ax.text(
         (px + 0.85) / 2,
         ty - th / 2 - 0.13,
-        "forecasts eventual FDA approval   ·   no trial outcomes used",
+        "forecasts eventual FDA approval   ·   no trial criteria used",
         fontsize=8.0,
         color=NAVY,
         ha="center",
@@ -168,21 +168,21 @@ def panel_timeline(ax):
         style="italic",
     )
 
-    # ── navy timeline arrow ───────────────────────────────────────────────────
-    fy = 0.13
-    arrow(ax, (px, fy), (0.85, fy), color=NAVY, lw=1.4, ms=12)
+    ## ── navy timeline arrow ───────────────────────────────────────────────────
+    #fy = 0.13
+    #arrow(ax, (px, fy), (0.85, fy), color=NAVY, lw=1.4, ms=12)
 
-    # ── footnote ──────────────────────────────────────────────────────────────
-    ax.text(
-        0.0,
-        0.045,
-        "available at scoring time:  molecule (SMILES) + indication (ICD-10)          "
-        "not used:  trial readouts / endpoints",
-        fontsize=7.3,
-        color=MID,
-        ha="left",
-        va="center",
-    )
+    ## ── footnote ──────────────────────────────────────────────────────────────
+    #ax.text(
+    #    0.0,
+    #    0.045,
+    #    "available at scoring time:  molecule (SMILES) + indication (ICD-10)          "
+    #    "not used:  trial readouts / endpoints",
+    #    fontsize=7.3,
+    #    color=MID,
+    #    ha="left",
+    #    va="center",
+    #)
 
 
 def panel_dataset(ax):
@@ -202,19 +202,14 @@ def panel_dataset(ax):
         ax.text(x + 0.028, 1.001, label, fontsize=7.2, color=MID, va="center")
 
     leg(0.42, GREY_FC, GREY_EC, "third-party source")
-    leg(0.64, WHITE, NAVY, "our step")
-    leg(0.79, AMBER_FC, AMBER_EC, "Qwen LLM")
+    leg(0.64, WHITE, NAVY, "our pipeline")
 
     sy, sw, sh = 0.45, 0.165, 0.15
     xs = [0.10, 0.295, 0.49, 0.685, 0.88]
 
     n1 = box(ax, xs[0], sy, sw, sh, "ClinicalTrials.gov\n/ AACT", fc=GREY_FC, ec=GREY_EC, tc=MID, fs=7.8)
     n2 = box(ax, xs[1], sy, sw, sh, "Drug–indication\npairs", fc=WHITE, ec=NAVY, fs=8.0)
-    n3 = box(
-        ax, xs[2], sy, sw, sh,
-        "Qwen LLM\napproval-label\nextraction",
-        fc=AMBER_FC, ec=AMBER_EC, tc=AMBER_TX, fw="bold", fs=7.6, lw=1.4
-    )
+    n3 = box(ax, xs[2], sy, sw, sh, "Qwen LLM\napproval-label\nextraction", fc=WHITE, ec=NAVY, fs=7.6)
     n4 = box(ax, xs[3], sy, sw, sh, "Require\nSMILES + ICD-10", fc=WHITE, ec=NAVY, fs=8.0)
     n5 = box(
         ax, xs[4], sy, sw, sh,
@@ -228,7 +223,7 @@ def panel_dataset(ax):
     uy, uh = 0.80, 0.135
     sfda = box(
         ax, xs[2], uy, 0.175, uh,
-        "FDA approvals\n+ trial outcomes",
+        "FDA Label documents\n+ trial outcomes",
         fc=GREY_FC, ec=GREY_EC, tc=MID, fs=7.3
     )
     sstr = box(
@@ -271,7 +266,7 @@ def panel_model(ax):
     ax.text(
         0.032,
         0.992,
-        "Approval-forecast model",
+        "Approval-forecast pipeline",
         fontsize=10,
         fontweight="bold",
         color=INK,
@@ -303,21 +298,10 @@ def panel_model(ax):
     i_mol = box(ax, 0.075, 0.575, 0.125, 0.115, "Drug\n(SMILES)", fc=WHITE, ec=NAVY, fs=7.8)
     i_dis = box(ax, 0.075, 0.425, 0.125, 0.115, "Disease\n(ICD-10)", fc=WHITE, ec=NAVY, fs=7.8)
 
-    feat = box(
-        ax,
-        0.305,
-        my,
-        0.185,
-        0.155,
-        "Featurization\nbase: fingerprints\n+ ICD multi-hot\nfull: + enrichment",
-        fc=WHITE,
-        ec=NAVY,
-        fs=7.2,
-    )
-
-    pca = box(ax, 0.510, my, 0.135, 0.155, "PCA-50 / block\n(50 + 50)", fc=WHITE, ec=NAVY, fs=7.6)
-    xgb = box(ax, 0.660, my, 0.100, 0.155, "XGBoost", fc=WHITE, ec=NAVY, fs=8.0)
-    cal = box(ax, 0.800, my, 0.135, 0.155, "Platt\ncalibration\n(5-fold OOF)", fc=WHITE, ec=NAVY, fs=7.4)
+    feat = box(ax, 0.305, my, 0.135, 0.155, "Featurization", fc=WHITE, ec=NAVY, fs=7.2,)
+    pca = box(ax, 0.490, my, 0.185, 0.155, "Dimensionality Reduction", fc=WHITE, ec=NAVY, fs=7.6)
+    xgb = box(ax, 0.655, my, 0.100, 0.155, "XGBoost", fc=WHITE, ec=NAVY, fs=8.0)
+    cal = box(ax, 0.795, my, 0.135, 0.155, "Platt\ncalibration\n", fc=WHITE, ec=NAVY, fs=7.4)
     out = box(ax, 0.935, my, 0.110, 0.155, "Calibrated\nP(approval)", fc=NAVY, ec=NAVY, tc=WHITE, fw="bold", fs=7.6)
 
     arrow(ax, anc(i_mol, "R"), (feat[0] - feat[2] / 2, my + 0.03))
@@ -338,46 +322,46 @@ def panel_model(ax):
     )
 
     src_y, src_h = 0.685, 0.085
-    s1 = box(ax, 0.190, src_y, 0.125, src_h, "DrugBank\n(targets)", fc=GREY_FC, ec=GREY_EC, tc=MID, fs=6.9)
+    s1 = box(ax, 0.150, src_y, 0.155, src_h, "DrugBank / Open Targets\n(targets)", fc=GREY_FC, ec=GREY_EC, tc=MID, fs=6.9)
     s2 = box(ax, 0.325, src_y, 0.135, src_h, "Open Targets /\nReactome (pathways)", fc=GREY_FC, ec=GREY_EC, tc=MID, fs=6.7)
-    s3 = box(ax, 0.460, src_y, 0.125, src_h, "ADMET-AI\n(pred. ADMET)", fc=GREY_FC, ec=GREY_EC, tc=MID, fs=6.9)
+    s3 = box(ax, 0.460, src_y, 0.125, src_h, "ADMET-AI\n(ADMET)", fc=GREY_FC, ec=GREY_EC, tc=MID, fs=6.9)
 
     feat_top = feat[1] + feat[3] / 2
     arrow(ax, anc(s1, "B"), (0.270, feat_top))
     arrow(ax, anc(s2, "B"), (0.305, feat_top))
     arrow(ax, anc(s3, "B"), (0.340, feat_top))
 
-    # ── individualized example ────────────────────────────────────────────────
-    ax.plot([0.0, 1.0], [0.285, 0.285], color=GREY_EC, lw=0.6, zorder=0)
-    ax.text(
-        0.0,
-        0.235,
-        "Individualized output — same molecule, different indications:",
-        fontsize=8.2,
-        fontweight="bold",
-        color=INK,
-        va="center",
-    )
-
-    def exrow(y, fill, drug, ind, p, ok):
-        ax.add_patch(
-            Rectangle(
-                (0.0, y - 0.018),
-                0.024,
-                0.036,
-                facecolor=(NAVY if fill else WHITE),
-                edgecolor=NAVY,
-                lw=1.2,
-            )
-        )
-        ax.text(0.04, y, drug, fontsize=8.0, color=INK, va="center")
-        arrow(ax, (0.185, y), (0.225, y), color=MID, lw=1.0, ms=8)
-        ax.text(0.235, y, ind, fontsize=8.0, color=INK, va="center")
-        ax.text(0.99, y, p, fontsize=8.0, color=(NAVY if ok else CRIM), va="center", ha="right")
-
-    exrow(0.130, True, "Cannabidiol", "Lennox–Gastaut syndrome", "p = 0.51   approved", True)
-    exrow(0.040, False, "Cannabidiol", "schizophrenia", "p = 0.25   not approved", False)
-
+#    # ── individualized example ────────────────────────────────────────────────
+#    ax.plot([0.0, 1.0], [0.285, 0.285], color=GREY_EC, lw=0.6, zorder=0)
+#    ax.text(
+#        0.0,
+#        0.235,
+#        "Individualized output — same molecule, different indications:",
+#        fontsize=8.2,
+#        fontweight="bold",
+#        color=INK,
+#        va="center",
+#    )
+#
+#    def exrow(y, fill, drug, ind, p, ok):
+#        ax.add_patch(
+#            Rectangle(
+#                (0.0, y - 0.018),
+#                0.024,
+#                0.036,
+#                facecolor=(NAVY if fill else WHITE),
+#                edgecolor=NAVY,
+#                lw=1.2,
+#            )
+#        )
+#        ax.text(0.04, y, drug, fontsize=8.0, color=INK, va="center")
+#        arrow(ax, (0.185, y), (0.225, y), color=MID, lw=1.0, ms=8)
+#        ax.text(0.235, y, ind, fontsize=8.0, color=INK, va="center")
+#        ax.text(0.99, y, p, fontsize=8.0, color=(NAVY if ok else CRIM), va="center", ha="right")
+#
+#    exrow(0.130, True, "Cannabidiol", "Lennox–Gastaut syndrome", "p = 0.51   approved", True)
+#    exrow(0.040, False, "Cannabidiol", "schizophrenia", "p = 0.25   not approved", False)
+#
 
 def main() -> None:
     fig = plt.figure(figsize=(7.5, 9.8))
