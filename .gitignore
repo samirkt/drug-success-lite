@@ -20,9 +20,16 @@ chemap/results/
 runs/
 runs_old/
 runs_final/
+runs_final_old/
 
-# Generated Hugging Face Space (built by deploy/build_space.sh; bundles model + data artifacts).
-deploy/space/
+# Deployment: built/pushed separately, never committed.
+deploy/
+
+# Large, regenerable per-drug prediction dumps from drug_disease_scan.py.
+figures/*_predictions.csv.gz
+
+# macOS.
+.DS_Store
 
 # Python / uv.
 .venv/
