@@ -1,0 +1,53 @@
+category,drug,indication,outcome,prob,note
+within_drug_clean,meropenem 1000 mg,(multiple),mixed,1.0,AUC=1.00; appr>0.32 vs fail<0.14
+within_drug_clean,glyceryl trinitrate,(multiple),mixed,1.0,AUC=1.00; appr>0.36 vs fail<0.14
+within_drug_clean,tacrolimus,(multiple),mixed,1.0,AUC=1.00; appr>0.30 vs fail<0.07
+within_drug_clean,sugammadex 100 mg/ml [bridion],(multiple),mixed,1.0,AUC=1.00; appr>0.30 vs fail<0.13
+within_drug_clean,salbutamol,(multiple),mixed,1.0,AUC=1.00; appr>0.46 vs fail<0.28
+within_drug_inverted,treprostinil,(multiple),mixed,0.0,"AUC=0.00 (< 0.5, ranked backwards)"
+within_drug_inverted,dabigatran 150 mg tab,(multiple),mixed,0.0,"AUC=0.00 (< 0.5, ranked backwards)"
+within_disease,finerenone,heart failure,approved,0.6612,beat sirolimus (0.08) for same indication; gap 0.58
+within_disease,cyclophosphamide,acute lymphoblastic leukemia,approved,0.6195,beat tacrolimus (0.06) for same indication; gap 0.56
+within_disease,pomalidomide,multiple myeloma,approved,0.6492,beat diphenhydramine (0.11) for same indication; gap 0.54
+within_disease,aripiprazole 30 mg,schizophrenia,approved,0.5705,beat metformin 500 mg tid oral tablet (0.05) for same indication; gap 0.52
+within_disease,deutivacaftor,cystic fibrosis,approved,0.5667,beat fusidate (0.08) for same indication; gap 0.49
+confident_tp,cyclophosphamide,malignant pleural mesotheliomas,approved,0.5772,prob 0.58 vs base 0.11 (lift 5.04x)
+confident_tp,cyclophosphamide,diffuse large b-cell lymphoma,approved,0.5622,prob 0.56 vs base 0.16 (lift 3.45x)
+confident_tp,aripiprazole 30 mg,schizophrenia,approved,0.5705,prob 0.57 vs base 0.17 (lift 3.35x)
+confident_tp,midazolam,anesthesia,approved,0.5347,prob 0.53 vs base 0.15 (lift 3.57x)
+confident_tp,cyclophosphamide,t-cell leukemia,approved,0.6304,prob 0.63 vs base 0.21 (lift 2.98x)
+confident_tn,ketamine plus usual care,dyskinesias,failed,0.048,prob 0.05 vs base 0.37
+confident_tn,pioglitazone,type2 diabetes,failed,0.053,prob 0.05 vs base 0.38
+confident_tn,vitamin d,heart failure,failed,0.0487,prob 0.05 vs base 0.32
+confident_tn,vitamin d3,vitamin d,failed,0.0424,prob 0.04 vs base 0.28
+confident_tn,lupron,hematopoietic stem cell transplantation,failed,0.0572,prob 0.06 vs base 0.34
+false_positive,venetoclax,"leukemia, myeloid, acute",failed,0.6588,prob 0.66 but failed (base 0.20)
+false_positive,methotrexate,non-melanoma skin cancers,failed,0.6004,prob 0.60 but failed (base 0.16)
+false_positive,cyclophosphamide,siod,failed,0.5492,prob 0.55 but failed (base 0.13)
+false_positive,ceftriaxone/ clarithromycin,meniscus tear,failed,0.5443,prob 0.54 but failed (base 0.15)
+false_positive,ticagrelor,liver transplant; complications,failed,0.5419,prob 0.54 but failed (base 0.12)
+false_negative,fentanyl,opioid,approved,0.0477,prob 0.05 but approved
+false_negative,morphine,chronic diarrhea,approved,0.0505,prob 0.05 but approved
+false_negative,imetelstat,myelodysplastic syndromes,approved,0.053,prob 0.05 but approved
+false_negative,nelarabine,stage ii t lymphoblastic leukemia/lymphoma,approved,0.0533,prob 0.05 but approved
+false_negative,isoflurane,anesthesia,approved,0.0542,prob 0.05 but approved
+signal_up,cyclophosphamide,malignant pleural mesotheliomas,approved,0.5772,base 0.11 -> prob 0.58 (+0.46)
+signal_up,cyclophosphamide,t-cell leukemia,approved,0.6304,base 0.21 -> prob 0.63 (+0.42)
+signal_up,finerenone,heart failure,approved,0.6612,base 0.26 -> prob 0.66 (+0.40)
+signal_up,aripiprazole 30 mg,schizophrenia,approved,0.5705,base 0.17 -> prob 0.57 (+0.40)
+signal_up,cyclophosphamide,diffuse large b-cell lymphoma,approved,0.5622,base 0.16 -> prob 0.56 (+0.40)
+signal_down,zinc,traumatic olfactory nerve injury with anosmia (diagnosis),failed,0.0779,base 0.41 -> prob 0.08 (-0.33)
+signal_down,chloride 0.9% inhl 3ml,wrist disease,failed,0.0937,base 0.41 -> prob 0.09 (-0.32)
+signal_down,enalapril,hypertension in pregnancy,failed,0.2054,base 0.46 -> prob 0.21 (-0.26)
+signal_down,eprenetapopt,recurrent mantle cell lymphoma,failed,0.1971,base 0.41 -> prob 0.20 (-0.22)
+signal_down,iloperidone,bipolar i disorder,failed,0.2452,base 0.43 -> prob 0.25 (-0.19)
+uncertain_band,abemaciclib,breast neoplasms,approved,0.4995,in 0.4-0.6 band
+uncertain_band,difamilast,atopic dermatitis,approved,0.4968,in 0.4-0.6 band
+uncertain_band,oseltamivir,influenza infection,approved,0.4965,in 0.4-0.6 band
+uncertain_band,zanubrutinib,"lymphoma, mantle-cell",approved,0.5047,in 0.4-0.6 band
+uncertain_band,"ivosidenib, venetoclax, azacitidine",treatment,approved,0.5072,in 0.4-0.6 band
+uncertain_band,rabeprazole,chronic gastritis,failed,0.4941,in 0.4-0.6 band
+uncertain_band,pomalidomide,primary central nervous system lymphoma,failed,0.5087,in 0.4-0.6 band
+uncertain_band,empagliflozin 10 mg,acromegaly,failed,0.4901,in 0.4-0.6 band
+uncertain_band,empagliflozin 10 mg,type2 diabetes,failed,0.489,in 0.4-0.6 band
+uncertain_band,vebicorvir (vbr),chronic hepatitis b,failed,0.5132,in 0.4-0.6 band

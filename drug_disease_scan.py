@@ -13,6 +13,11 @@ Ranking modes (--rank):
 Default run scans the top-50 unseen test-set drugs (molecule never trained on), ranked by #approvals,
 and draws a compact "fingerprint wall". Small runs (<=12 molecules) get a detailed two-panel view.
 
+Alongside every figure it also writes the raw numbers behind it: <fig>_predictions.csv.gz (every
+scanned drug x every disease — prob, score, rank, within-drug percentile, and the real label where
+known) and <fig>_actuals.csv (only the ground-truth outcomes, with a `hit` flag — the file to mine
+for paper case studies).
+
 Standalone — reuses the served abl_md model + the ours_di dataset; changes nothing else.
 
     uv run python drug_disease_scan.py                          # top-50 unseen test drugs
@@ -190,11 +195,242 @@ def _aggregate(mols, grid):
     return np.array(appr), np.array(fail)
 
 
+def _hinge_acc(pcts, positive):
+    """Given each outcome's percentile within its reference distribution, return
+    (directional accuracy, mean wrong-side percentile-hinge cost). Approvals should sit above the
+    median (pct>0.5), failures below. Cost penalizes only wrong-side outcomes, by distance past 0.5."""
+    pcts = np.asarray(pcts, dtype=float)
+    if len(pcts) == 0:
+        return float("nan"), float("nan")
+    if positive:
+        return float((pcts > 0.5).mean()), float(np.maximum(0.0, 0.5 - pcts).mean())
+    return float((pcts < 0.5).mean()), float(np.maximum(0.0, pcts - 0.5).mean())
+
+
+def directional_metrics(mols, grid):
+    """For each real outcome, its percentile vs (a) the drug's own disease distribution [per-drug
+    median] and (b) the disease's distribution across the scanned drugs [per-disease median]."""
+    key2idx = {k: i for i, k in enumerate(grid["key"])}
+    smat = np.vstack([m["score"] for m in mols])              # (n_mols, n_grid)
+    multi = len(mols) >= 5                                     # per-disease needs several drugs
+    out = {"per_drug": {"appr": [], "fail": []}, "per_disease": {"appr": [], "fail": []}}
+    for m in mols:
+        if m["actuals"] is None or m["actuals"].empty:
+            continue
+        sc = m["score"]
+        for _, a in m["actuals"].iterrows():
+            j = key2idx.get(a["key"])
+            if j is None:
+                continue
+            s = sc[j]
+            cls = "appr" if a["label"] == 1 else "fail"
+            out["per_drug"][cls].append(float((sc <= s).mean()))
+            if multi:
+                out["per_disease"][cls].append(float((smat[:, j] <= s).mean()))
+    return out
+
+
+def report_directional(metrics) -> str:
+    """Print per-drug & per-disease directional accuracy + wrong-side cost; return a compact note
+    for the figure (the figure shows exactly these headline numbers)."""
+    print("\n=== directional metric: real outcomes vs disease-probability median ===")
+    print("  (approval should be ABOVE the median, failure BELOW; accuracy chance=50%, cost 0=clean)")
+    refs = [("per_drug", "per-drug median (vs the drug's own diseases)"),
+            ("per_disease", "per-disease median (vs other scanned drugs)")]
+    fig_lines = ["directional (approve>median, fail<median)"]
+    for ref, label in refs:
+        d = metrics[ref]
+        if not d["appr"] and not d["fail"]:
+            continue
+        aa, ac = _hinge_acc(d["appr"], True)
+        fa, fc = _hinge_acc(d["fail"], False)
+        bal_acc, bal_cost = np.nanmean([aa, fa]), np.nanmean([ac, fc])
+        print(f"  {label}:")
+        print(f"    approvals (n={len(d['appr']):>3d}): acc={aa*100:4.0f}%  wrong-side cost={ac:.3f}")
+        print(f"    failures  (n={len(d['fail']):>3d}): acc={fa*100:4.0f}%  wrong-side cost={fc:.3f}")
+        print(f"    balanced              : acc={bal_acc*100:4.0f}%  wrong-side cost={bal_cost:.3f}")
+        fig_lines.append(f"{ref.replace('_', '-'):11s} bal acc {bal_acc*100:3.0f}%  cost {bal_cost:.2f}"
+                         f"  (appr {aa*100:.0f}% / fail {fa*100:.0f}%)")
+    return "\n".join(fig_lines)
+
+
+def paired_metrics(mols, grid):
+    """Matched approval-vs-failure comparison, restricted to groups that contain BOTH outcomes —
+    so we compare raw predicted probabilities directly (no median, no normalization needed):
+      - within DRUG:    drugs with >=1 approved AND >=1 failed indication.
+      - within DISEASE: indications with >=1 approved AND >=1 failed drug.
+    Pooled concordance AUC = P(approval prob > failure prob) over all same-group appr-vs-fail pairs."""
+    from collections import defaultdict
+    by_drug, by_dis = defaultdict(list), defaultdict(list)
+    for di, m in enumerate(mols):
+        if m["actuals"] is None or m["actuals"].empty:
+            continue
+        k2s = dict(zip(grid["key"], m["score"]))
+        for _, a in m["actuals"].iterrows():
+            s = k2s.get(a["key"])
+            if s is None:
+                continue
+            by_drug[di].append((int(a["label"]), float(s)))
+            by_dis[a["key"]].append((int(a["label"]), float(s)))
+
+    def pooled_auc(groups):
+        conc = disc = tie = ng = 0
+        for vals in groups.values():
+            ap = [s for l, s in vals if l == 1]
+            fl = [s for l, s in vals if l == 0]
+            if not ap or not fl:
+                continue
+            ng += 1
+            for a in ap:
+                for f in fl:
+                    conc += a > f
+                    disc += a < f
+                    tie += a == f
+        pairs = conc + disc + tie
+        return ((conc + 0.5 * tie) / pairs if pairs else float("nan")), ng, pairs
+
+    return {"drug": pooled_auc(by_drug), "disease": pooled_auc(by_dis)}
+
+
+def report_paired(pm) -> str:
+    print("\n=== matched approval-vs-failure (only groups containing BOTH) ===")
+    print("  AUC = P(approval prob > failure prob) over same-group pairs; 0.5 = no signal")
+    out = ["matched appr>fail AUC (both present):"]
+    for ref, label in [("drug", "within drug (drugs with both an approval & a failure)"),
+                       ("disease", "within disease (indications with an approved & a failed drug)")]:
+        auc, ng, pairs = pm[ref]
+        if pairs:
+            print(f"  {label}: AUC={auc:.3f}  ({ng} groups, {pairs} appr-vs-fail pairs)")
+            out.append(f"  within-{ref}: {auc:.3f}  ({ng} grp, {pairs} pairs)")
+        else:
+            print(f"  {label}: none")
+            out.append(f"  within-{ref}: n/a")
+    return "\n".join(out)
+
+
+def _rank_pct(score):
+    """Return (1-based rank by descending score, fraction of grid with score<=each) — the exact
+    percentile the plots/report use, computed vectorised so it scales to whole cohorts."""
+    order = np.argsort(-score, kind="stable")
+    rank = np.empty(len(score), dtype=int)
+    rank[order] = np.arange(1, len(score) + 1)
+    srt = np.sort(score)
+    pct = np.searchsorted(srt, score, side="right") / len(score)
+    return rank, pct
+
+
+def write_predictions(mols, grid, mode, out_png) -> None:
+    """Dump the raw numbers behind the figure to two CSVs alongside it:
+
+      <base>_predictions.csv.gz — every scanned drug x every grid disease: calibrated prob, ranking
+                               score (prob or lift), disease base/history, rank & within-drug
+                               percentile, and — for diseases with a known outcome — the real label.
+      <base>_actuals.csv     — only the drug-disease pairs with a REAL outcome (the ground truth),
+                               with within-drug and across-drug percentiles and a `hit` flag
+                               (approval above / failure below the drug's median). This is the file
+                               to mine for paper case studies.
+
+    Percentiles/ranks match exactly what the plots and console report show."""
+    base = out_png[:-4] if out_png.lower().endswith(".png") else out_png
+    # full dump is gzipped (can be 100s of MB at cohort scale); pandas reads .csv.gz transparently.
+    full_path, act_path = base + "_predictions.csv.gz", base + "_actuals.csv"
+    icd_of = dict(zip(grid["key"], grid["icd_codes"]))
+    ind = grid["indication"].astype(str).to_numpy()
+    hist_rate, hist_n = grid["hist_rate"].to_numpy(), grid["hist_n"].to_numpy()
+    base_rate = grid["base"].to_numpy()
+    keys = list(grid["key"])
+    smat = np.vstack([m["score"] for m in mols]) if len(mols) >= 5 else None  # per-disease ref
+
+    full_rows, act_rows = [], []
+    for m in mols:
+        score, pred = m["score"], m["pred"]
+        smiles = "|".join(map(str, m.get("smiles", [])))
+        rank, pct = _rank_pct(score)
+        actual_by_key = {}
+        if m["actuals"] is not None and not m["actuals"].empty:
+            actual_by_key = dict(zip(m["actuals"]["key"], m["actuals"]["label"]))
+        for i in range(len(grid)):
+            lab = actual_by_key.get(keys[i])
+            full_rows.append({
+                "drug": m["name"], "seen": "seen" if not m.get("unseen", False) else "unseen",
+                "indication": ind[i], "icd_codes": ";".join(map(str, icd_of[keys[i]])),
+                "prob": round(float(pred[i]), 6), "score": round(float(score[i]), 6),
+                "rank_metric": mode, "rank": int(rank[i]),
+                "pctile_within_drug": round(float(pct[i]), 6),
+                "disease_base_rate": round(float(base_rate[i]), 6),
+                "hist_rate": round(float(hist_rate[i]), 6), "hist_n": int(hist_n[i]),
+                "is_actual": lab is not None,
+                "actual_label": "" if lab is None else ("approved" if int(lab) == 1 else "failed"),
+                "smiles": smiles,
+            })
+        # ground-truth rows (mine these for case studies)
+        for _, a in (m["actuals"].iterrows() if actual_by_key else []):
+            j = next((k for k in range(len(keys)) if keys[k] == a["key"]), None)
+            if j is None:
+                continue
+            appr = int(a["label"]) == 1
+            pdis = (float((smat[:, j] <= score[j]).mean()) if smat is not None else float("nan"))
+            act_rows.append({
+                "drug": m["name"], "seen": "seen" if not m.get("unseen", False) else "unseen",
+                "indication": str(a["indication"]), "icd_codes": ";".join(map(str, icd_of[keys[j]])),
+                "outcome": "approved" if appr else "failed",
+                "prob": round(float(pred[j]), 6), "score": round(float(score[j]), 6),
+                "rank_metric": mode, "rank": int(rank[j]), "n_diseases": len(grid),
+                "pctile_within_drug": round(float(pct[j]), 6),
+                "pctile_within_disease": (round(pdis, 6) if pdis == pdis else ""),
+                "disease_base_rate": round(float(base_rate[j]), 6),
+                "hist_rate": round(float(hist_rate[j]), 6), "hist_n": int(hist_n[j]),
+                "hit": bool(pct[j] > 0.5) if appr else bool(pct[j] < 0.5),
+            })
+
+    os.makedirs(os.path.dirname(full_path) or ".", exist_ok=True)
+    pd.DataFrame(full_rows).to_csv(full_path, index=False, compression="gzip")
+    print(f"wrote {full_path}  ({len(full_rows)} drug-disease rows)")
+    if act_rows:
+        adf = pd.DataFrame(act_rows).sort_values(["outcome", "pctile_within_drug"],
+                                                 ascending=[True, False])
+        adf.to_csv(act_path, index=False)
+        n_hit = int(adf["hit"].sum())
+        print(f"wrote {act_path}  ({len(adf)} ground-truth outcomes, {n_hit} on correct side of median)")
+
+
+def _note(ax, note, loc=(0.99, 0.95), va="top"):
+    if note:
+        ax.text(loc[0], loc[1], note, transform=ax.transAxes, ha="right", va=va, fontsize=7,
+                family="monospace", bbox=dict(boxstyle="round", fc="white", ec="#ccc", alpha=0.9))
+
+
+def plot_eval(mols, grid, note, out):
+    """Compact directional summary over a whole cohort (e.g. all test drugs): histogram of where
+    real approvals vs failures fall within each drug's disease ranking, + the metric note."""
+    appr, fail = _aggregate(mols, grid)
+    fig, ax = plt.subplots(figsize=(8.5, 4.8))
+    bins = np.linspace(0, 1, 21)
+    if len(appr):
+        ax.hist(appr, bins=bins, color=C_APPR, alpha=0.6, label=f"approvals (n={len(appr)})")
+    if len(fail):
+        ax.hist(fail, bins=bins, color=C_FAIL, alpha=0.6, label=f"failures (n={len(fail)})")
+    ax.axvline(0.5, color="#444", ls="--", lw=1, label="median (0.5)")
+    ax.set_xlim(0, 1)
+    ax.set_xlabel("percentile of real outcome within the drug's disease ranking (1.0 = top)")
+    ax.set_ylabel("# outcomes")
+    ax.legend(fontsize=8, frameon=False)
+    ax.set_title("Directional check over all test drugs — approvals should sit right of 0.5",
+                 fontsize=11, fontweight="bold", loc="left")
+    _note(ax, note, loc=(0.99, 0.98))
+    ax.grid(axis="y", color="#eee", lw=0.8)
+    ax.set_axisbelow(True)
+    fig.tight_layout()
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    fig.savefig(out, dpi=200, bbox_inches="tight")
+    print(f"\nwrote {out}")
+
+
 def _xlabel(mode):
     return "predicted approval probability" if mode == "prob" else "lift over disease base rate (×)"
 
 
-def plot_detailed(mols, grid, mode, out, top=3):
+def plot_detailed(mols, grid, mode, out, note=None, top=3):
     """Two panels per molecule (strip + ranked curve) — for small runs."""
     n = len(mols)
     xmax = max(0.05, max(m["score"].max() for m in mols) * 1.05)
@@ -251,10 +487,13 @@ def plot_detailed(mols, grid, mode, out, top=3):
             axc.set_xlabel("disease rank (fraction)")
         axc.grid(color="#eee", lw=0.8)
         axc.set_axisbelow(True)
+    if note:
+        fig.text(0.5, 0.005, note.replace("\n", "    "), ha="center", va="bottom", fontsize=7,
+                 family="monospace", bbox=dict(boxstyle="round", fc="white", ec="#ccc", alpha=0.9))
     _finish(fig, mode, out)
 
 
-def plot_wall(mols, grid, mode, out):
+def plot_wall(mols, grid, mode, out, note=None):
     """Compact fingerprint wall — one thin row per molecule, for large runs. Each row: grey bar =
     the 5th-95th pct of the molecule's disease-score landscape, '|' = its median, green ●/red ✕ =
     real approvals/failures."""
@@ -279,6 +518,7 @@ def plot_wall(mols, grid, mode, out):
     axa.set_title("Aggregate: do real approvals rank above failures?", fontsize=10,
                   fontweight="bold", loc="left")
     axa.tick_params(labelsize=8)
+    _note(axa, note)
 
     for r, m in enumerate(mols):
         y = n - 1 - r
@@ -330,6 +570,8 @@ def main() -> None:
     ap.add_argument("--drug", action="append", default=[], help="drug name or drugbank_id (repeatable)")
     ap.add_argument("--smiles", action="append", default=[], help="raw SMILES, proposals only (repeatable)")
     ap.add_argument("--rank", choices=["prob", "lift"], default="prob", help="ranking score")
+    ap.add_argument("--eval-test", action="store_true",
+                    help="directional metric over EVERY test drug (held-out outcomes), no per-drug wall")
     ap.add_argument("--n", type=int, default=DEFAULT_N, help="# default drugs when none given")
     ap.add_argument("--top", type=int, default=8, help="# proposed diseases to print per drug")
     ap.add_argument("--out", default=OUT)
@@ -343,6 +585,33 @@ def main() -> None:
     train_drugs = set(df[df["split"].isin(["train", "valid"])]["drugbank_id"])
     print(f"model_roc={art.get('metrics', {}).get('roc_auc'):.3f}  grid={len(grid)} diseases  rank={args.rank}")
 
+    if args.eval_test:
+        test = df[df["split"] == "test"]
+        mols = []
+        for dbid, g in test.groupby("drugbank_id"):
+            sm = g.iloc[0]["smiles"]
+            if not len(sm):
+                continue
+            actuals = pd.DataFrame({
+                "indication": g["indication"].astype(str).values,
+                "key": g["icd_codes"].map(_key).values,
+                "label": g["label"].astype(int).values,
+            }).drop_duplicates("key")
+            mols.append({"name": str(g.iloc[0]["drug_name"]) or str(dbid),
+                         "smiles": list(sm), "actuals": actuals,
+                         "unseen": dbid not in train_drugs})
+        for m in mols:
+            m["pred"] = score_smiles(m["smiles"])
+            m["score"] = _score(m["pred"], base, args.rank)
+        n_out = sum(len(m["actuals"]) for m in mols)
+        print(f"eval-test: {len(mols)} test drugs, {n_out} held-out drug-indication outcomes")
+        note = report_directional(directional_metrics(mols, grid))
+        note += "\n" + report_paired(paired_metrics(mols, grid))
+        eval_out = "figures/drug_disease_scan_testeval.png"
+        plot_eval(mols, grid, note, eval_out)
+        write_predictions(mols, grid, args.rank, eval_out)
+        return
+
     queries = args.drug or ([] if args.smiles else select_default(df, args.n))
     mols = []
     for q in queries:
@@ -351,10 +620,11 @@ def main() -> None:
             continue
         name, smiles, unseen, actuals = res
         a, f = int((actuals["label"] == 1).sum()), int((actuals["label"] == 0).sum())
-        mols.append({"name": name, "smiles": smiles, "actuals": actuals,
+        mols.append({"name": name, "smiles": smiles, "actuals": actuals, "unseen": unseen,
                      "title": f"{name}  ({'unseen' if unseen else 'seen'}; {a} approved / {f} failed)"})
     for s in args.smiles:
-        mols.append({"name": s[:26], "smiles": [s], "actuals": None, "title": f"SMILES: {s[:40]}"})
+        mols.append({"name": s[:26], "smiles": [s], "actuals": None, "unseen": True,
+                     "title": f"SMILES: {s[:40]}"})
 
     if not mols:
         raise SystemExit("no molecules to scan")
@@ -370,7 +640,13 @@ def main() -> None:
             msg += f"  | failures: {np.median(fail_pct)*100:.0f}% (n={len(fail_pct)})"
         print(msg)
 
-    (plot_detailed if len(mols) <= DETAIL_MAX else plot_wall)(mols, grid, args.rank, args.out)
+    note = None
+    if len(appr_pct) or len(fail_pct):
+        note = report_directional(directional_metrics(mols, grid))
+        note += "\n" + report_paired(paired_metrics(mols, grid))
+    (plot_detailed if len(mols) <= DETAIL_MAX else plot_wall)(
+        mols, grid, args.rank, args.out, note=note)
+    write_predictions(mols, grid, args.rank, args.out)
 
 
 if __name__ == "__main__":
