@@ -8,6 +8,7 @@ xgb_di_2019        XGBoost on all 5 feature groups — the best/headline model o
 xgb_di_md          XGBoost on molecule+disease only — how much admet/target/pathway actually add.
 hint_di_2019       HINT (graph+text), feature-matched to mol+disease, class-weighted — does HINT's architecture beat XGB on the same inputs?
 chemap_di_2019     Pretrained SMILES-only ChemAP as a black box — how a structure-only transfer model does on the aligned approval target.
+oracle_drug_di     Perfect drug-level ORACLE — a drug ever approved (any indication) scores 1 for all its indications; the ceiling of a drug-level predictor on the indication task.
 
 === HINT phase-transition benchmark, canonical comparison (identical population & inputs) ===
 xgb_bench_p1/p2/p3   XGBoost mol+disease on the phase-1/2/3 benchmark — the XGB side of the matched comparison.
