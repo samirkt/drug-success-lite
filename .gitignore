@@ -16,6 +16,10 @@ chemap/model/**/*.pt
 chemap/candidate_detail.parquet
 chemap/results/
 
+# Pulled-in RepurposeDrugs subtree
+repurposedrugs/*
+repurposedrugs
+
 # Run outputs.
 runs/
 runs_old/

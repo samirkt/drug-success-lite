@@ -1,0 +1,86 @@
+# Post-hoc disease-selection analyses
+
+Read-only analyses over the saved per-example predictions in
+`runs/<exp>/predictions.parquet` (plus `data/datasets/ours_di.parquet` for the
+seen/unseen lookup). Nothing here trains models or writes outside `analysis/`.
+Each experiment directory holds its script and its raw `results.csv`; every
+`run.py` opens with a hard-coded config block (model run names) you can edit to
+re-run on different ablations — any run with a `predictions.parquet` on the
+same 2,637-row test set drops in.
+
+All confidence intervals are **drug-level (cluster) bootstrap** percentile CIs
+(resample eligible drugs with replacement, n_boot=1000, seed=0, 95%), computed
+from per-drug sufficient statistics in `common.py`. One resample serves every
+model column, so between-model deltas are paired.
+
+## Data basis (read before comparing to Table S7)
+
+These analyses recompute within-drug AUC directly from the run predictions,
+keying drugs by the `example_id` prefix (`db:<DrugBankID>`), which yields
+**212 eligible mixed-outcome drugs / 1,721 pairs**. Published Table S7
+(208 drugs / 1,644 pairs, pooled AUC 0.675) was computed from the served
+molecule+disease model's scan CSV with drug-*name* keying — a sibling basis,
+not the same numbers. Eligibility rule is identical: ≥1 approved AND ≥1 failed
+indication in the test set. Pooled AUC is pair-weighted:
+`(Σconc + 0.5·Σtie) / Σpairs` across eligible drugs.
+
+## A. `conditional_ablation/` — is disease selection more than molecule quality or disease propensity?
+
+    uv run python analysis/conditional_ablation/run.py
+
+Within-drug AUC for molecule-only / disease-only / molecule+disease / full
+model, with paired deltas vs the full model.
+
+Interpretive note: **molecule-only is 0.5 by construction** — a molecule-only
+model assigns the same score to every indication of a drug (verified: 0 of
+1,137 test drugs have >1 distinct score), so all within-drug pairs are ties.
+Its row is the floor, not a fitted result.
+
+## B. `novel_molecule_slice/` — does the signal generalize to unseen molecules?
+
+    uv run python analysis/novel_molecule_slice/run.py
+
+Full-model within-drug AUC for seen vs unseen drugs (membership via
+`dsm.stratify.seen_lookup`, reproducing the published 2,270/367 row split),
+plus the seen−unseen delta. Caveat: only **8 eligible unseen drugs / 38
+pairs** — the unseen estimate is severely underpowered; treat its CI, not its
+point estimate, as the result.
+
+## C. `selection_simulation/` — does the signal improve the actual decision?
+
+    uv run python analysis/selection_simulation/run.py
+
+Per eligible drug, each selector picks its top-scored indication; hit = that
+indication was approved. Selectors: full model, disease-only model, and an
+analytic random baseline (per-drug `n_approved / n_indications`, no sampling
+noise). The disease-only baseline deliberately uses the disease-only *model's*
+scores rather than historical per-disease base rates, which are computed over
+all splits and could leak test labels.
+
+## D. Cluster bootstrap
+
+Not a separate directory — `common.cluster_bootstrap`, used by A–C.
+
+## `outcome_maturity/` — is performance robust to outcome maturity / censoring?
+
+    uv run python analysis/outcome_maturity/run.py
+
+Reviewer response: test-set label counts and Ongoing-exclusions by
+program-start year (`counts_by_year.csv`), plus main ROC/PR recomputed on
+cumulatively mature test subsets (start year ≤ 2021…2024 vs full), with
+drug-cluster bootstrap CIs (`results.csv`). Outcomes observed through
+2026-05-07 (max registry update). Headline: ROC-AUC is stable-or-higher on
+mature subsets with ranking preserved; PR-AUC declines track the base rate
+(23.7% → 14.1%), not discrimination. Manuscript prose in
+`manuscript_notes.md`.
+
+## `cluster_ci/` — main-table CIs with drug-level clustering
+
+    uv run python analysis/cluster_ci/run.py
+
+Reviewer response: Table-2 ROC/PR CIs recomputed with a drug-cluster
+bootstrap (resample drugs, not rows; `common.cluster_bootstrap_rows`), side
+by side with the published row-iid CIs, plus **paired** cluster deltas vs the
+full model. Cluster CIs are 16–49% wider; all pairwise orderings still hold
+(full − molecule+disease ΔROC 0.019 [0.002, 0.034]). Replacement wording for
+the overlapping-CI sentence in `manuscript_notes.md`.
