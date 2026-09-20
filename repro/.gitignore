@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.DS_Store
+
+# Materialized from data/candidate_detail.parquet — regenerable, not source.
+data/datasets/
+
+# Experiment outputs.
+runs/
