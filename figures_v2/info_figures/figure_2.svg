@@ -9,9 +9,9 @@
    id="svg1"
    inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
    sodipodi:docname="figure_2.svg"
-   inkscape:export-filename="figure_2.png"
-   inkscape:export-xdpi="96"
-   inkscape:export-ydpi="96"
+   inkscape:export-filename="figure_2.pdf"
+   inkscape:export-xdpi="900"
+   inkscape:export-ydpi="900"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
@@ -27,9 +27,9 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="mm"
      showgrid="false"
-     inkscape:zoom="0.32321124"
-     inkscape:cx="1400.0132"
-     inkscape:cy="1101.4468"
+     inkscape:zoom="0.31823891"
+     inkscape:cx="1299.3383"
+     inkscape:cy="1030.6722"
      inkscape:window-width="1512"
      inkscape:window-height="921"
      inkscape:window-x="0"
@@ -1440,16 +1440,9 @@
            text-anchor="middle"
            id="outcome-title"
            style="font-weight:700;font-size:18px;font-family:Arial, Helvetica, sans-serif;fill:#111827">Outcome labeling</text>
-        <text
-           x="1213"
-           y="362"
-           class="tiny"
-           text-anchor="middle"
-           id="outcome-subtitle"
-           style="font-size:13.2px;font-family:Arial, Helvetica, sans-serif;fill:#111827">FDA documentation + drug–disease pair → approval label</text>
         <g
            id="outcome-pair-icon"
-           transform="matrix(0.64,0,0,0.64,1046.0775,375.39163)">
+           transform="matrix(0.64,0,0,0.64,1044.8126,356.15565)">
           <rect
              x="0"
              y="6"
@@ -1492,15 +1485,15 @@
              id="circle103" />
         </g>
         <text
-           x="1075.3793"
-           y="413.08051"
+           x="1074.1144"
+           y="393.84451"
            class="small"
            text-anchor="middle"
            id="outcome-pair-label"
            style="font-size:14.4px;font-family:Arial, Helvetica, sans-serif;fill:#111827">Drug–Disease Pair</text>
         <g
            id="fda-doc"
-           transform="matrix(0.7192,0,0,0.7192,1051.7676,442.71472)">
+           transform="matrix(0.7192,0,0,0.7192,1050.5027,423.47874)">
           <path
              d="M 0,0 H 30 L 45,15 V 53 H 0 Z"
              fill="#ffffff"
@@ -1539,25 +1532,26 @@
              id="line106" />
         </g>
         <text
-           x="1069.6052"
-           y="497.92728"
+           x="1068.3403"
+           y="478.69128"
            class="small"
            text-anchor="middle"
            id="fda-doc-label"
            style="font-size:14.4px;font-family:Arial, Helvetica, sans-serif;fill:#111827">FDA label docs</text>
         <path
-           d="m 1126,396 c 20,0 18,18 18,32 0,13 9,18 18,18 -9,0 -18,5 -18,18 0,13 2,22 -18,22"
+           d="m 1124.7351,376.76402 c 20,0 18,18 18,32 0,13 9,18 18,18 -9,0 -18,5 -18,18 0,13 2,22 -18,22"
            fill="none"
            stroke="#111827"
            stroke-width="1.7"
            id="outcome-brace" />
         <path
-           d="m 1162,446 h 26"
+           d="m 1160.7351,426.76402 h 26"
            class="arrow"
            id="outcome-to-llm"
            style="fill:none;stroke:#172033;stroke-width:2.4;marker-end:url(#arrow)" />
         <g
-           id="llm-box">
+           id="llm-box"
+           transform="translate(-1.2649316,-19.235983)">
           <rect
              x="1194"
              y="397"
@@ -1613,12 +1607,13 @@
           </g>
         </g>
         <path
-           d="m 1318,446 h 36"
+           d="m 1316.7351,426.76402 h 36"
            class="arrow"
            id="llm-to-label"
            style="fill:none;stroke:#172033;stroke-width:2.4;marker-end:url(#arrow)" />
         <g
-           id="outcome-result">
+           id="outcome-result"
+           transform="translate(-1.2649316,-19.235983)">
           <text
              x="1386"
              y="425"
@@ -1669,21 +1664,6 @@
            text-anchor="middle"
            id="feature-title"
            style="font-weight:700;font-size:18px;font-family:Arial, Helvetica, sans-serif;fill:#111827">Feature enrichment</text>
-        <text
-           x="1214.0708"
-           y="566.7876"
-           class="tiny"
-           text-anchor="middle"
-           id="feature-subtitle"
-           style="font-size:13.2px;font-family:Arial, Helvetica, sans-serif;fill:#111827"><tspan
-             sodipodi:role="line"
-             id="tspan64"
-             x="1214.0708"
-             y="566.7876">Enrich drug-disease entries with data</tspan><tspan
-             sodipodi:role="line"
-             id="tspan65"
-             x="1214.0708"
-             y="580.5376">from open source tools and databases</tspan></text>
         <g
            id="feature-pair-icon"
            transform="translate(1038,607)">
@@ -1796,7 +1776,7 @@
            style="fill:none;stroke:#172033;stroke-width:2.4;marker-end:url(#arrow)" />
         <g
            id="feature-vector"
-           transform="matrix(1.16,0,0,1.16,-218.56724,-101.35448)">
+           transform="matrix(1.16,0,0,1.16,-219.83217,-100.15223)">
           <rect
              x="1338"
              y="615"
@@ -2461,7 +2441,7 @@
          class="body"
          id="text25-9"
          style="font-size:6.1272px;font-family:Arial, Helvetica, sans-serif;fill:#111111;stroke-width:0.300351"
-         transform="scale(0.98216969,1.018154)">DrugBank</text>
+         transform="scale(0.98216969,1.018154)">ChEMBL</text>
       <text
          x="161.12047"
          y="434.09677"
@@ -4290,7 +4270,7 @@
        class="head"
        id="text194"
        style="font-weight:700;font-size:7.2084px;font-family:Arial, Helvetica, sans-serif;fill:#111111;stroke-width:0.300351"
-       transform="scale(0.98216968,1.018154)">of approval</text>
+       transform="scale(0.98216968,1.018154)">for deployment</text>
     <text
        x="630.21759"
        y="488.95389"

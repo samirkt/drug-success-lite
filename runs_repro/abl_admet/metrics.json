@@ -1,0 +1,28 @@
+{
+  "model": "admet",
+  "features": [
+    "admet"
+  ],
+  "seed": 0,
+  "calibrated": false,
+  "artifact": "admet.pkl",
+  "n": 2637,
+  "n_pos": 624,
+  "overall": {
+    "n": 2637,
+    "n_pos": 624,
+    "n_neg": 2013,
+    "roc_auc": 0.7140899856063789,
+    "pr_auc": 0.4021961968174904,
+    "f1": 0.4910820451843045,
+    "f1_threshold": 0.4998323321342468,
+    "brier": 0.2113975149105674,
+    "log_loss": 0.6109935679954058,
+    "balanced_accuracy": 0.669366664756009,
+    "threshold": 0.5,
+    "tp": 411,
+    "fp": 644,
+    "tn": 1369,
+    "fn": 213
+  }
+}

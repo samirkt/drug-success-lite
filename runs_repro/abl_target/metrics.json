@@ -1,0 +1,28 @@
+{
+  "model": "target",
+  "features": [
+    "target"
+  ],
+  "seed": 0,
+  "calibrated": false,
+  "artifact": "target.pkl",
+  "n": 2637,
+  "n_pos": 624,
+  "overall": {
+    "n": 2637,
+    "n_pos": 624,
+    "n_neg": 2013,
+    "roc_auc": 0.6255735953481856,
+    "pr_auc": 0.34818983715207247,
+    "f1": 0.40952380952380957,
+    "f1_threshold": 0.3315199613571167,
+    "brier": 0.2213269192311116,
+    "log_loss": 0.6326963401676023,
+    "balanced_accuracy": 0.5750363024953189,
+    "threshold": 0.5,
+    "tp": 204,
+    "fp": 356,
+    "tn": 1657,
+    "fn": 420
+  }
+}

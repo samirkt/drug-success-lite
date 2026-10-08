@@ -1,0 +1,28 @@
+{
+  "model": "pathway",
+  "features": [
+    "pathway"
+  ],
+  "seed": 0,
+  "calibrated": false,
+  "artifact": "pathway.pkl",
+  "n": 2637,
+  "n_pos": 624,
+  "overall": {
+    "n": 2637,
+    "n_pos": 624,
+    "n_neg": 2013,
+    "roc_auc": 0.5929109028494274,
+    "pr_auc": 0.32634387565976536,
+    "f1": 0.40430705105939563,
+    "f1_threshold": 0.4728865325450897,
+    "brier": 0.24432313665125005,
+    "log_loss": 0.6817529662544636,
+    "balanced_accuracy": 0.5591862031411212,
+    "threshold": 0.5,
+    "tp": 165,
+    "fp": 294,
+    "tn": 1719,
+    "fn": 459
+  }
+}

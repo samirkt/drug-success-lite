@@ -1,0 +1,28 @@
+{
+  "model": "disease",
+  "features": [
+    "disease"
+  ],
+  "seed": 0,
+  "calibrated": false,
+  "artifact": "disease.pkl",
+  "n": 2637,
+  "n_pos": 624,
+  "overall": {
+    "n": 2637,
+    "n_pos": 624,
+    "n_neg": 2013,
+    "roc_auc": 0.6560605264498708,
+    "pr_auc": 0.35919869547133804,
+    "f1": 0.46596858638743455,
+    "f1_threshold": 0.43355125188827515,
+    "brier": 0.21540524740925993,
+    "log_loss": 0.621496750490195,
+    "balanced_accuracy": 0.60012681990141,
+    "threshold": 0.5,
+    "tp": 297,
+    "fp": 555,
+    "tn": 1458,
+    "fn": 327
+  }
+}

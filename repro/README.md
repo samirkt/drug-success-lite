@@ -1,105 +1,83 @@
-# drug-success-repro
+# Disease-level drug approval forecasting
 
-Minimal reproduction of the drug-indication approval ablation: XGBoost on the
-`ours_di` cohort, twelve feature cells, seen/unseen stratification.
+Code, data and trained models for *Disease-level drug approval forecasting from trial-agnostic
+public data*.
+
+The question: can eventual FDA approval be forecast for a specific drug–disease program using
+only information available before human trials begin? We built a cohort of 14,134 drug–disease
+pairs from ClinicalTrials.gov programs and FDA label documentation, enriched each pair with
+molecular, disease, target, pathway and ADMET features, trained gradient-boosted models on
+programs starting through 2019, and evaluated on the 2,637 programs that started afterwards.
+The released models are the feature-set configurations reported in the paper; the
+molecule + disease configuration is the one served by the public web tool.
+
+## Usage
 
 ```bash
-uv sync
-uv run python -m dsm ablation      # trains all 12 cells -> runs/ + runs/ablation_summary.csv
+pip install -r requirements.txt
+
+# score one molecule against one indication with the served model
+python src/predict.py --smiles "CC(=O)Oc1ccccc1C(=O)O" --icd10 C50.9
+
+# verify a reported number: evaluate a released model on the held-out test set
+python src/evaluate.py --model models/full.pkl --test data/test.parquet
+
+# retrain any feature configuration (same pipeline and hyperparameters for every model)
+python src/train.py --features molecule,disease
+python src/train.py --features all
+
+# retrain all released models and rebuild the feature-ablation table
+python scripts/reproduce_main_results.py
+
+# rebuild the train / validation / test files from the source table
+python scripts/build_dataset.py
+
+pytest tests/
 ```
 
-Extracted from `drug-success-lite`. HINT, ChemAP, the drug-level oracle, the
-embedding-swap study, the serving/web layer, the figure code and the post-hoc
-analyses are **not** included — this repo does one thing: train the ablation
-family and report its metrics.
+`--features` accepts any comma-separated subset of `molecule, disease, admet, target, pathway`,
+or `all`.
 
-## How it fits together
+## Layout
 
 ```
 data/
-  candidate_detail.parquet     the one immutable input (84 columns; see below)
-  datasets/ours_di.parquet     materialized on demand — regenerable, gitignored
-
-dsm/
-  datasets.py    the SINGLE materializer: label + temporal split + row filter
-  adapter.py     features -> XGBoost -> runs/<exp>/predictions.parquet
-  features.py    the admet / target / pathway / target_genes composite groups
-  encoders.py    the generic column-driven sub-encoders
-  evaluate.py    predictions parquet -> metrics (overall + per-phase)
-  experiments.py the declarative registry (one line per cell)
-  run.py         resolve experiment -> materialize -> adapter -> evaluate
-  stratify.py    seen vs unseen drug breakdown of saved predictions
-  ablation.py    the ablation table (composes run + stratify; no modeling code)
-  cli.py         `python -m dsm ...`
+  candidate_detail.parquet    source table: every program, with outcome, features and context
+  train.parquet               programs starting ≤ 2019, used to fit everything
+  validation.parquet          10% of those, used for early stopping only
+  test.parquet                programs starting 2020 onward, held out
+models/                       one .pkl per released configuration (molecule_disease.pkl is served)
+src/
+  config.py                   paths, label policy, feature-set registry, fixed seed
+  data.py                     label policy, temporal split, row filter, validation carve
+  features.py  encoders.py    featurization
+  model.py  calibration.py    XGBoost wrapper; Platt calibration for the served model
+  train.py  evaluate.py  predict.py  stratify.py
+scripts/                      build_dataset.py, reproduce_main_results.py
+tests/                        cohort, determinism and artifact-fidelity checks
 ```
 
-Every modeling decision is made **once**, in `dsm/datasets.py`. Nothing
-downstream re-labels, re-splits, re-filters, or re-normalizes phases.
+## Data
 
-## The cohort
+One row is one drug–disease program. Each row carries an opaque drug key with the indication
+(`candidate_id`), the outcome (`label`), the ICD-10 codes the disease is encoded from
+(`icd_codes`), the program start date, the ClinicalTrials.gov intervention name and NCT numbers
+it was reconstructed from (`drug_name_raw`, `trial_ids`, `indication`), and the feature columns.
 
-`data/candidate_detail.parquet` -> `data/datasets/ours_di.parquet`:
+Molecules are released as their ECFP4 + MACCS fingerprint (`molecule_fp`, 2,215 packed bits),
+not as structures. The models consume only this fingerprint, so every released model reproduces
+exactly on the released data, and `predict.py` computes the same bits from any SMILES you supply.
+Drug identifiers are opaque; the drug behind each row is identifiable through its NCT numbers.
 
-| step | rule | rows |
-|---|---|---|
-| source | | 55,350 |
-| label | pos = {Approved, Commercialized}; neg = Failed Phase 1/2/3; `Unknown` and `Ongoing` dropped | 31,977 |
-| row filter | non-empty SMILES **and** non-empty ICD-10 list | 14,134 |
-| temporal split | `earliest_start_date` year <= 2019 train, > 2019 test | 11,497 / 2,637 |
+`candidate_detail.parquet` keeps all 55,350 source programs, including the unresolved ones the
+label policy excludes, so the cohort attrition reported in the paper can be reproduced.
 
-Test set is 23.7% positive; train is 16.0%. 3,238 unique drugs, 2,739 unique
-SMILES. Of the 2,637 test rows, 2,270 are "seen" drugs and 367 unseen.
+## Citation
 
-Dropping `Ongoing` removes 23,373 right-censored programs, and the ICD filter
-removes 17,837 labeled rows — 56% of everything that carries a label. Both are
-deliberate and both are selection decisions, not cleanup.
+[Pending]
 
-## The input columns
+## Licence
 
-The shipped parquet is the upstream table trimmed to the 84 columns some encoder
-actually reads — nothing else survives the trip:
-
-- **6 core** — `candidate_id` (id + drug identity for seen/unseen), `outcome`
-  (the only label source), `earliest_start_date` (the split), `smiles_canonical`,
-  `icd10_codes`, and `highest_phase` (per-phase reporting only, never a feature).
-- **52 ADMET** — only the `admet_*_drugbank_approved_percentile` family. The 52
-  raw ADMET predictions are not read.
-- **14 target**, **11 pathway**, **1 target_genes** (`drug_targets`).
-
-## Features
-
-`molecule` and `disease` are built from the canonical columns, identically on
-every row:
-
-- **molecule** — ECFP4(2048)+MACCS(167), computed from SMILES with rdkit at fit
-  time (bit-union across a row's SMILES list).
-- **disease** — multi-hot over each ICD-10 code *and* its ICD-10-CM hierarchy
-  ancestors (`E74.02` -> `ICD:E74.02`, `ICD3:E74`, `BLOCK:E70-E88`, `CHAPTER:IV`).
-  No top-K cap: 4.84 codes/row expand to 19.37 tokens/row over a 7,383-token
-  train vocabulary.
-
-`admet` / `target` / `pathway` / `target_genes` come from `features.py`.
-
-Every cell uses **PCA-50 per feature group** so the whole family shares one
-representation (the sparse disease block uses TruncatedSVD; dense blocks use
-PCA). Encoders, PCA, medians and vocabularies are all fit on the inner-train
-slice only — never on validation or test.
-
-## Determinism
-
-`encoders.rank_vocab` ranks each vocabulary by descending count with an explicit
-tie-break on the token. This matters: tokens are counted from a `set`, so
-ordering ties by `Counter.most_common` insertion order alone makes the fitted
-column order depend on `PYTHONHASHSEED`. That propagates through the PCA/SVD
-basis into the trained model and moves ROC-AUC by roughly +-0.01 between
-otherwise identical runs — the same magnitude as several of the ablation deltas
-being measured. `tests/test_repro.py` asserts two fresh interpreters agree
-exactly.
-
-This is the one behavioral difference from the source repo, and it means these
-numbers will not match `drug-success-lite/runs/*/metrics.json` exactly; those
-were produced under an arbitrary hash seed.
-
-```bash
-uv run pytest tests/ -q
-```
+Code is released under the MIT License (`LICENSE`). The dataset and trained models are released
+under CC BY 4.0 (`LICENSE-DATA`), which also lists the upstream sources (ClinicalTrials.gov/AACT,
+openFDA, ICD-10-CM, Open Targets, Reactome and ADMET-AI) whose attribution must be preserved.

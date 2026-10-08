@@ -48,6 +48,13 @@ def metrics_row(key: str, sub: pd.DataFrame, score_col: str) -> dict:
 
 
 def main() -> None:
+    import argparse
+
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--out", type=Path, default=OUT,
+                    help="where to write the CI table (default: the frozen figure_cis.csv)")
+    out = ap.parse_args().out
+
     df = load_preds(RUNS_NEEDED)
     rows = [metrics_row(e, df, e) for e in RUNS_NEEDED]
 
@@ -58,9 +65,10 @@ def main() -> None:
     rows.append(metrics_row("unseen", df[~seen], STRATA_RUN))
 
     res = pd.DataFrame(rows)
-    res.to_csv(OUT, index=False)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    res.to_csv(out, index=False)
     print(res.to_string(index=False, float_format=lambda x: f"{x:.4f}"))
-    print(f"\nwrote {OUT}")
+    print(f"\nwrote {out}")
 
 
 if __name__ == "__main__":

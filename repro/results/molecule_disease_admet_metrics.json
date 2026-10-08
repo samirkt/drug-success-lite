@@ -1,0 +1,30 @@
+{
+  "model": "molecule_disease_admet",
+  "features": [
+    "molecule",
+    "disease",
+    "admet"
+  ],
+  "seed": 0,
+  "calibrated": false,
+  "artifact": "molecule_disease_admet.pkl",
+  "n": 2637,
+  "n_pos": 624,
+  "overall": {
+    "n": 2637,
+    "n_pos": 624,
+    "n_neg": 2013,
+    "roc_auc": 0.7652179901155312,
+    "pr_auc": 0.549748841894237,
+    "f1": 0.5396825396825398,
+    "f1_threshold": 0.33173033595085144,
+    "brier": 0.15219813324455225,
+    "log_loss": 0.470113676873996,
+    "balanced_accuracy": 0.6630555237112614,
+    "threshold": 0.5,
+    "tp": 272,
+    "fp": 221,
+    "tn": 1792,
+    "fn": 352
+  }
+}

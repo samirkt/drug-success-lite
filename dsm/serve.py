@@ -32,9 +32,25 @@ _PREDICTOR: dict | None = None
 
 
 def load_predictor(path: Path = ARTIFACT_PATH) -> dict:
-    """Load (and cache) the saved experiment model. Raises if it hasn't been trained yet."""
+    """Load (and cache) the saved experiment model. Raises if it hasn't been trained yet.
+
+    `DSM_ARTIFACT=<path>` overrides the artifact. When it points into `repro/`, that package's
+    `src/` is put on `sys.path` first, because those pickles reference its top-level modules
+    (`features`, `encoders`, `model`, `calibration`). Default behaviour is unchanged.
+    """
     global _PREDICTOR
     if _PREDICTOR is None:
+        import os
+        override = os.environ.get("DSM_ARTIFACT")
+        if override:
+            path = Path(override)
+            if not path.is_absolute():
+                path = PROJECT_ROOT / path
+            if (PROJECT_ROOT / "repro") in path.resolve().parents:
+                import sys
+                repro_src = str(PROJECT_ROOT / "repro" / "src")
+                if repro_src not in sys.path:
+                    sys.path.insert(0, repro_src)
         if not path.exists():
             raise RuntimeError(
                 f"no saved model at {path} — train it first with "

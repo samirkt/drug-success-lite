@@ -1,0 +1,48 @@
+{
+  "model": "molecule_disease",
+  "features": [
+    "molecule",
+    "disease"
+  ],
+  "seed": 0,
+  "calibrated": true,
+  "artifact": "molecule_disease.pkl",
+  "n": 2637,
+  "n_pos": 624,
+  "overall": {
+    "n": 2637,
+    "n_pos": 624,
+    "n_neg": 2013,
+    "roc_auc": 0.7733661488784439,
+    "pr_auc": 0.5499567154754598,
+    "f1": 0.5384615384615385,
+    "f1_threshold": 0.35933995246887207,
+    "brier": 0.15103512175949893,
+    "log_loss": 0.4659742700588365,
+    "balanced_accuracy": 0.6654032442966868,
+    "threshold": 0.5,
+    "tp": 274,
+    "fp": 218,
+    "tn": 1795,
+    "fn": 350
+  },
+  "calibration": {
+    "maturity_cut_year": 2021,
+    "full_test": {
+      "n": 2637,
+      "base_rate": 0.2366325369738339,
+      "brier_raw": 0.15103512175949893,
+      "brier_calibrated": 0.15472932885300816,
+      "log_loss_raw": 0.4659742700588365,
+      "log_loss_calibrated": 0.4815029375747288
+    },
+    "mature": {
+      "n": 1486,
+      "base_rate": 0.14131897711978467,
+      "brier_raw": 0.12322916494979975,
+      "brier_calibrated": 0.0991666958708537,
+      "log_loss_raw": 0.39900038402872573,
+      "log_loss_calibrated": 0.3318990151466875
+    }
+  }
+}

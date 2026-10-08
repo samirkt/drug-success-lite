@@ -13,13 +13,16 @@ serves every model column, making between-model deltas paired for free.
 
 from __future__ import annotations
 
+import os
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
 
 REPO = Path(__file__).resolve().parent.parent
-RUNS = REPO / "runs"
+# DSM_RUNS=runs_repro re-points every analysis at a staged run tree (see
+# scripts/stage_repro_runs.py) without touching the published runs/.
+RUNS = REPO / os.environ.get("DSM_RUNS", "runs")
 DATASET = REPO / "data" / "datasets" / "ours_di.parquet"
 
 N_BOOT = 1000

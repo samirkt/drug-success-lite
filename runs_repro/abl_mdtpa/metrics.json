@@ -1,0 +1,32 @@
+{
+  "model": "full",
+  "features": [
+    "molecule",
+    "disease",
+    "target",
+    "pathway",
+    "admet"
+  ],
+  "seed": 0,
+  "calibrated": false,
+  "artifact": "full.pkl",
+  "n": 2637,
+  "n_pos": 624,
+  "overall": {
+    "n": 2637,
+    "n_pos": 624,
+    "n_neg": 2013,
+    "roc_auc": 0.771426831365356,
+    "pr_auc": 0.5588000727009199,
+    "f1": 0.539208364451083,
+    "f1_threshold": 0.34726855158805847,
+    "brier": 0.14796313623379873,
+    "log_loss": 0.46283317270772906,
+    "balanced_accuracy": 0.6556111238488288,
+    "threshold": 0.5,
+    "tp": 250,
+    "fp": 180,
+    "tn": 1833,
+    "fn": 374
+  }
+}

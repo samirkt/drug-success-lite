@@ -50,14 +50,37 @@ def reliability(y, p, n_bins=N_BINS):
 
 
 def main() -> None:
+    import argparse
+    from pathlib import Path
     from sklearn.metrics import brier_score_loss
 
-    art = joblib.load(ARTIFACT)
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--artifact", default=ARTIFACT,
+                    help="model artifact (default: the served runs/abl_md model; "
+                         "DSM_ARTIFACT env overrides both)")
+    ap.add_argument("--out", default=OUT, help="output figure path")
+    ap.add_argument("--max-start-year", type=int, default=None,
+                    help="score only test programs that started on or before this year. Later "
+                         "programs are right-censored (only fast-resolving ones appear, and those "
+                         "are almost all approvals), so their observed rate is an artifact and "
+                         "Brier against it is not meaningful. 2021 gives >=4.4y follow-up.")
+    args = ap.parse_args()
+
+    from dsm.serve import load_predictor  # honours DSM_ARTIFACT and repro/ pickles
+    art = load_predictor(Path(args.artifact))
     pipe, clf, cal = art["pipeline"], art["clf"], art.get("calibrator")
-    print(f"model: {ARTIFACT}  calibration={art.get('calibration')}  base_rate={art.get('base_rate'):.3f}")
+    src = os.environ.get("DSM_ARTIFACT", args.artifact)
+    print(f"model: {src}  calibration={art.get('calibration')}  base_rate={art.get('base_rate'):.3f}")
 
     df = pd.read_parquet(materialize(DATASETS["ours_di"]))
     test = df[df["split"] == "test"].reset_index(drop=True)
+    cohort = "held-out test set"
+    if args.max_start_year is not None:
+        year = test["earliest_start_date"].map(lambda d: d.year)
+        test = test[year <= args.max_start_year].reset_index(drop=True)
+        cohort = f"mature test programs (start \u2264 {args.max_start_year})"
+        print(f"cohort: start year <= {args.max_start_year}: {len(test)} of "
+              f"{int((df['split'] == 'test').sum())} test rows")
     y = test["label"].to_numpy(int)
     raw = clf.predict_proba(pipe.transform(test))[:, 1]
     cal_p = cal.predict(raw) if cal is not None else raw
@@ -93,7 +116,7 @@ def main() -> None:
             transform=ax.transAxes, ha="right", va="bottom", fontsize=8.5, style="italic",
             color="#777")
     ax.set_title("Are the served model's probabilities accurate?\n"
-                 f"held-out test set: n={len(y)}, {int(y.sum())} approved (base rate {base:.0%})",
+                 f"{cohort}: n={len(y)}, {int(y.sum())} approved (base rate {base:.0%})",
                  fontsize=12, fontweight="bold")
 
     # BOTTOM: where the predictions actually sit
@@ -105,8 +128,9 @@ def main() -> None:
     axh.set_axisbelow(True)
 
     os.makedirs("figures", exist_ok=True)
-    fig.savefig(OUT, dpi=200, bbox_inches="tight")
-    print(f"\nwrote {OUT}")
+    os.makedirs(os.path.dirname(args.out) or ".", exist_ok=True)
+    fig.savefig(args.out, dpi=200, bbox_inches="tight")
+    print(f"\nwrote {args.out}")
 
 
 if __name__ == "__main__":

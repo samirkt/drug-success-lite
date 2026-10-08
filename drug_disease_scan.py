@@ -83,7 +83,9 @@ def make_scorer(art: dict, grid: pd.DataFrame):
     recomputed. Falls back to full per-row transforms if the model isn't molecule+ICD-disease.
     Bypasses predict_one's exact-match override by construction."""
     pipe, clf, cal = art["pipeline"], art["clf"], art.get("calibrator")
-    encs, reds = pipe.encoders, pipe.pcas
+    encs = pipe.encoders
+    # dsm/ pipelines call the per-group reducers `pcas`; repro/ pipelines call them `reducers`
+    reds = pipe.reducers if hasattr(pipe, "reducers") else pipe.pcas
     n = len(grid)
     mol_i = next((i for i, e in enumerate(encs) if e.__class__.__name__ == "MoleculeFP"), None)
     others = [i for i in range(len(encs)) if i != mol_i]
@@ -583,7 +585,10 @@ def main() -> None:
     base = grid["base"].to_numpy()
     score_smiles = make_scorer(art, grid)
     train_drugs = set(df[df["split"].isin(["train", "valid"])]["drugbank_id"])
-    print(f"model_roc={art.get('metrics', {}).get('roc_auc'):.3f}  grid={len(grid)} diseases  rank={args.rank}")
+    # repro/ artifacts keep their metrics in results/<name>_metrics.json rather than in the pickle
+    roc = (art.get("metrics") or {}).get("roc_auc")
+    roc_txt = f"{roc:.3f}" if roc is not None else "n/a"
+    print(f"model_roc={roc_txt}  grid={len(grid)} diseases  rank={args.rank}")
 
     if args.eval_test:
         test = df[df["split"] == "test"]
@@ -607,7 +612,9 @@ def main() -> None:
         print(f"eval-test: {len(mols)} test drugs, {n_out} held-out drug-indication outcomes")
         note = report_directional(directional_metrics(mols, grid))
         note += "\n" + report_paired(paired_metrics(mols, grid))
-        eval_out = "figures/drug_disease_scan_testeval.png"
+        # default keeps the published path; --out relocates the whole eval-test output set
+        eval_out = (args.out if args.out != OUT
+                    else "figures/drug_disease_scan_testeval.png")
         plot_eval(mols, grid, note, eval_out)
         write_predictions(mols, grid, args.rank, eval_out)
         return

@@ -1,0 +1,28 @@
+{
+  "model": "molecule",
+  "features": [
+    "molecule"
+  ],
+  "seed": 0,
+  "calibrated": false,
+  "artifact": "molecule.pkl",
+  "n": 2637,
+  "n_pos": 624,
+  "overall": {
+    "n": 2637,
+    "n_pos": 624,
+    "n_neg": 2013,
+    "roc_auc": 0.7209946246831493,
+    "pr_auc": 0.41932478852433724,
+    "f1": 0.49316628701594534,
+    "f1_threshold": 0.4604182243347168,
+    "brier": 0.2004706449507186,
+    "log_loss": 0.5837244727475298,
+    "balanced_accuracy": 0.6619461481141808,
+    "threshold": 0.5,
+    "tp": 385,
+    "fp": 590,
+    "tn": 1423,
+    "fn": 239
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "model": "molecule_disease_target_pathway",
+  "features": [
+    "molecule",
+    "disease",
+    "target",
+    "pathway"
+  ],
+  "seed": 0,
+  "calibrated": false,
+  "artifact": "molecule_disease_target_pathway.pkl",
+  "n": 2637,
+  "n_pos": 624,
+  "overall": {
+    "n": 2637,
+    "n_pos": 624,
+    "n_neg": 2013,
+    "roc_auc": 0.7681926452418256,
+    "pr_auc": 0.5470777633350027,
+    "f1": 0.5274261603375526,
+    "f1_threshold": 0.3747599124908447,
+    "brier": 0.15087163544717852,
+    "log_loss": 0.46703735846247624,
+    "balanced_accuracy": 0.6721657782108601,
+    "threshold": 0.5,
+    "tp": 275,
+    "fp": 194,
+    "tn": 1819,
+    "fn": 349
+  }
+}
