@@ -72,6 +72,22 @@ Drug identifiers are opaque; the drug behind each row is identifiable through it
 `candidate_detail.parquet` keeps all 55,350 source programs, including the unresolved ones the
 label policy excludes, so the cohort attrition reported in the paper can be reproduced.
 
+## Supplementary analysis: ongoing programs
+
+`analysis/ongoing_overlap/` compares our model with ChemAP and two LLMs on ongoing programs whose
+outcome is unknown (a descriptive comparison, not an evaluation).
+
+```bash
+python analysis/ongoing_overlap/make_candidates.py   # eligible programs, our scores, LLM input
+# (LLM outputs are saved in llm_outputs/ as <model>_output.csv: candidate_id, prob, rationale)
+python analysis/ongoing_overlap/run_overlap.py       # figure, picks table and summary in results/
+```
+
+`external_scores.csv` (ChemAP scores and trial status, which are not in this release) is produced in the
+development repository by `scripts/chemap_ongoing.py`. `fda_status.csv` flags programs whose drug already has a
+US label for the disease (they are excluded as no longer ongoing); it comes from `scripts/fda_label_check.py`
+(openFDA label text) plus manual decisions in `fda_review.csv`, and the excluded programs are listed in `excluded_approved.csv`.
+
 ## Citation
 
 [Pending]

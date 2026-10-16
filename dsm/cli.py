@@ -196,13 +196,13 @@ def cmd_reeval(args) -> None:
 
 
 def cmd_ablation(args) -> None:
-    records = ablation_mod.run_ablation(force=args.force)
+    records = ablation_mod.run_ablation(force=args.force, model=args.model)
     if not records:
         print("no ablation results produced.")
         return
     df = ablation_mod.summary_frame(records)
     ablation_mod.print_ablation(df)
-    summary = stratify_mod.RUNS_DIR / "ablation_summary.csv"
+    summary = stratify_mod.RUNS_DIR / ablation_mod.summary_name(args.model)
     df.to_csv(summary, index=False)
     print(f"\nwrote {summary}")
 
@@ -227,6 +227,8 @@ def build_parser() -> argparse.ArgumentParser:
 
     a = sub.add_parser("ablation", help="single-group feature ablation (xgb/ours_di) on seen vs unseen")
     a.add_argument("--force", action="store_true", help="retrain variants even if predictions exist")
+    a.add_argument("--model", default="xgb", choices=["xgb", "rf", "logreg"],
+                   help="which model's ablation family (non-xgb writes ablation_summary_<model>.csv)")
     a.set_defaults(func=cmd_ablation)
 
     m = sub.add_parser("materialize", help="build a canonical example parquet")

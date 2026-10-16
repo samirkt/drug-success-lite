@@ -5,7 +5,7 @@ Every adapter has the same signature
     run(dataset_path, features, out_path, **opts) -> Path
 
 and writes `out_path` with columns example_id, label, phase, y_proba (test rows
-only). `sklearn` runs xgb/logreg in-process; `hint` shells into the hint/ venv.
+only). `sklearn` runs xgb/rf/logreg in-process; `hint` shells into the hint/ venv.
 """
 
 from __future__ import annotations
@@ -18,6 +18,7 @@ from . import chemap_adapter, hint_adapter, oracle_adapter, sklearn_adapter
 # model family -> runner
 ADAPTERS: dict[str, Callable[..., Path]] = {
     "xgb": sklearn_adapter.run,
+    "rf": sklearn_adapter.run,
     "logreg": sklearn_adapter.run,
     "hint": hint_adapter.run,
     "chemap": chemap_adapter.run,

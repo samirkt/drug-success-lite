@@ -1,4 +1,4 @@
-"""In-process xgb / logreg adapter over the canonical example parquet.
+"""In-process xgb / rf / logreg adapter over the canonical example parquet.
 
 Builds the requested feature groups from whatever the canonical frame carries:
   - molecule / mol : ECFP4(2048)+MACCS(167) from the canonical `smiles` column

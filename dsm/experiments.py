@@ -40,7 +40,7 @@ DATASETS: dict[str, DatasetSpec] = {
 @dataclass(frozen=True)
 class ExperimentSpec:
     name: str
-    model: str                                   # "xgb" | "logreg" | "hint"
+    model: str                                   # "xgb" | "rf" | "logreg" | "hint"
     features: tuple[str, ...]
     dataset: Optional[str] = None                # key into DATASETS (canonical path)
     native_benchmark: Optional[str] = None       # phase stem (HINT native repro path)
@@ -100,4 +100,24 @@ EXPERIMENTS: dict[str, ExperimentSpec] = {s.name: s for s in [
     _e("abl_mdtp", "xgb", ("molecule", "disease", "target", "pathway"), dataset="ours_di", pca=50),
     _e("abl_mdtpa", "xgb", ("molecule", "disease", "target", "pathway", "admet"),
        dataset="ours_di", pca=50),
+
+    # --- alternative learners (rf, logreg): each mirrors an xgb experiment, only `model` differs ---
+    *[s for m in ("rf", "logreg") for s in (
+        _e(f"{m}_di_2019", m, ALL_GROUPS, dataset="ours_di"),
+        _e(f"{m}_di_md", m, ("molecule", "disease"), dataset="ours_di"),
+        _e(f"{m}_abl_md", m, ("molecule", "disease"), dataset="ours_di", pca=50, calibration_folds=5),
+        *[_e(f"{m}_bench_p{p}", m, ("molecule", "disease"), dataset=f"hint_p{p}", pca=50)
+          for p in (1, 2, 3)],
+    )],
+    # the rest of the abl_* family (all uncalibrated, like their xgb counterparts); *_abl_md is above.
+    *[_e(f"{m}_abl_{n}", m, f, dataset="ours_di", pca=50)
+      for m in ("rf", "logreg") for n, f in (
+          *[(g, (g,)) for g in ALL_GROUPS],
+          ("target_genes", ("target_genes",)),
+          ("mdt", ("molecule", "disease", "target")),
+          ("mdp", ("molecule", "disease", "pathway")),
+          ("mda", ("molecule", "disease", "admet")),
+          ("mdtp", ("molecule", "disease", "target", "pathway")),
+          ("mdtpa", ("molecule", "disease", "target", "pathway", "admet")),
+      )],
 ]}

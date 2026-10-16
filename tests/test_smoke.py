@@ -37,10 +37,11 @@ def test_materialize_canonical_schema(tmp_path):
     assert (df["smiles"].map(len) > 0).all() and (df["icd_codes"].map(len) > 0).all()
 
 
-def test_sklearn_adapter_runs(tmp_path):
+@pytest.mark.parametrize("model", ["xgb", "rf", "logreg"])
+def test_sklearn_adapter_runs(tmp_path, model):
     materialize(DatasetSpec(name="hint_p1", kind="hint_benchmark", phase_stem="phase_I"))
     out = tmp_path / "predictions.parquet"
-    run_model("xgb", Path("data/datasets/hint_p1.parquet"), ["molecule", "disease"], out)
+    run_model(model, Path("data/datasets/hint_p1.parquet"), ["molecule", "disease"], out)
     preds = pd.read_parquet(out)
     assert list(preds.columns) == ["example_id", "label", "phase", "y_proba"]
     m = evaluate_predictions(preds)

@@ -1,0 +1,299 @@
+candidate_id,decision,note
+d00021__brain death,approved,tacrolimus label: prophylaxis of organ rejection (kidney transplant)
+d00025__chronic liver disease,not_approved,"rifaximin label covers hepatic encephalopathy, IBS-D, travelers diarrhea only"
+"d00087__osteoarthritis, hip",approved,"dexamethasone label lists osteoarthritis (adjunct, short-term)"
+d00093__chronic pain,not_approved,OTC capsaicin label is minor aches; neuropathic pain not labeled
+d00132__cardio-renal syndrome,approved,dapagliflozin label lists heart failure
+d00180__body weight,not_approved,"label covers type 2 diabetes, not pre-diabetes"
+d00270__low back pain,not_approved,antibacterial label; low back pain not labeled
+"d00290__pancreatitis, chronic",not_approved,"label covers diabetes, not pancreatitis"
+"d00405__lymphoma, b-cell",not_approved,acalabrutinib label covers MCL and CLL/SLL only (subtypes)
+"d00418__diabetes mellitus, type 1",not_approved,verapamil label does not cover type 1 diabetes
+d00481__effect of drug,not_approved,program indication is not a disease
+d00605__heart failure,not_approved,esmolol label: SVT and perioperative tachycardia/hypertension
+d00622__latent tuberculosis,approved,ethambutol label: pulmonary tuberculosis
+d00790__klinefelter syndrome,approved,testosterone label lists Klinefelter syndrome under primary hypogonadism
+"d00882__leukemia, myeloid, acute",not_approved,"revumenib label covers KMT2A and NPM1 leukemia, not FLT3/ITD AML"
+"d00927__lymphoma, b-cell",not_approved,sonrotoclax label covers relapsed/refractory MCL only
+d00928__bacterial infections,not_approved,cefiderocol label covers cUTI and HABP/VABP only
+d01032__burkitt lymphoma,not_approved,treosulfan label: conditioning before transplant in AML/MDS
+"d01469__hypertension, pulmonary",not_approved,selexipag label covers PAH (WHO group 1)
+d01616__acute heart failure,not_approved,"finerenone label covers CKD with T2D and heart failure with preserved EF, not acute HF"
+"d01878__diabetes mellitus, type 1",not_approved,fenofibrate label covers lipid disorders
+d01912__escherichia coli infections,not_approved,pivmecillinam label covers uncomplicated UTI only
+d02498__anxiety disorders,not_approved,"lofexidine label covers opioid withdrawal symptoms, not opioid use disorder treatment"
+d02592__agnosia,approved,suzetrigine label (2025): moderate-to-severe acute pain
+"d02701__anemia, hemolytic",not_approved,mitapivat label covers thalassemia anemia and PK deficiency
+d02725__acute kidney injury,approved,angiotensin II label: septic or other distributive shock
+d02773__acquired immunodeficiency syndrome,approved,fostemsavir label: HIV-1 infection
+d02944__hiv pre-exposure prophylaxis,approved,lenacapavir label: HIV-1 pre-exposure prophylaxis
+d00006__cell therapy,not_approved,letermovir label covers CMV prophylaxis after transplant
+"d00017__carcinoma, merkel cell",not_approved,fludarabine label covers CLL
+"d00017__carcinoma, squamous cell",not_approved,fludarabine label covers CLL
+"d00017__neoplasms, plasma cell",not_approved,fludarabine label covers CLL
+"d00024__lymphoma, b-cell",not_approved,"cisplatin label covers testicular, ovarian, bladder cancer"
+"d00024__lymphoma, follicular",not_approved,"cisplatin label covers testicular, ovarian, bladder cancer"
+d00025__obesity,not_approved,rifaximin label does not cover SIBO
+"d00028__brain injuries, traumatic",not_approved,corticosteroid label does not cover post-traumatic headache
+"d00039__arthritis, juvenile",not_approved,"baricitinib label covers RA, alopecia areata, COVID-19, not systemic JIA"
+d00039__frontal fibrosing alopecia,not_approved,"baricitinib label covers alopecia areata, not frontal fibrosing alopecia"
+d00040__coronary aneurysm,not_approved,rivaroxaban label does not cover Kawasaki disease
+"d00041__leukemia, myeloid, acute",not_approved,magnesium sulfate label does not cover AML
+d00041__neuralgia,not_approved,magnesium sulfate label does not cover neuralgia
+d00042__gallbladder neoplasms,not_approved,"afatinib label covers NSCLC, not gallbladder carcinoma"
+"d00046__arthritis, juvenile",not_approved,"apremilast label covers adult PsA, not juvenile PsA"
+d00047__migraine without aura,not_approved,"topiramate label covers epilepsy and migraine, not tinnitus"
+d00051__mesothelioma,not_approved,"osimertinib label covers NSCLC, not mesothelioma"
+d00054__resistant hypertension,not_approved,"bosentan label covers PAH, not resistant hypertension"
+d00063__multiple sclerosis,not_approved,"cannabidiol label covers seizure disorders, not MS"
+d00067__brain neoplasms,not_approved,lenvatinib label does not cover melanoma
+"d00067__carcinoma, squamous cell",not_approved,lenvatinib label does not cover cutaneous squamous cell carcinoma
+d00070__lacerations,not_approved,corticosteroid label does not cover ACL injury
+d00087__atrioventricular block,not_approved,corticosteroid label does not cover AV block
+"d00087__lung diseases, interstitial",not_approved,dexamethasone label does not list lung cancer
+d00093__agnosia,not_approved,OTC capsaicin label is minor aches and pains
+"d00094__leukemia, myeloid, acute",not_approved,"pemigatinib label covers cholangiocarcinoma and myeloid/lymphoid neoplasms with FGFR1, not AML"
+"d00094__lymphoma, b-cell",not_approved,pemigatinib label does not cover B-cell NHL
+d00100__pneumonia,approved,propofol label: sedation of intubated ICU patients
+"d00102__carcinoma, basal cell",not_approved,"sirolimus label covers transplant rejection, LAM"
+d00108__avoidant restrictive food intake disorder,not_approved,cyproheptadine label covers allergic conditions
+d00109__precursor cell lymphoblastic leukemia-lymphoma,not_approved,levocarnitine label covers carnitine deficiency
+d00122__dementia,not_approved,clopidogrel label does not cover covert brain infarction
+d00132__renal insufficiency,not_approved,dapagliflozin label does not cover heart transplant failure
+"d00134__pain, postoperative",not_approved,chlorhexidine rinse label covers gingivitis
+d00146__urinary tract infections,not_approved,first-aid antibiotic label
+d00158__placenta previa,not_approved,tranexamic acid label covers hemophilia dental extraction
+d00170__critical illness,not_approved,azithromycin label does not cover asthma
+d00170__idiopathic pulmonary fibrosis,not_approved,azithromycin label does not cover IPF
+d00178__congenital bone marrow failure syndromes,not_approved,decitabine label covers MDS
+d00181__agnosia,not_approved,corticosteroid label does not cover pain management
+d00181__hand osteoarthritis,approved,methylprednisolone acetate label: synovitis of osteoarthritis
+d00181__st elevation myocardial infarction,not_approved,corticosteroid label does not cover STEMI
+d00183__breast neoplasm female,approved,docetaxel label: breast cancer
+"d00183__carcinoma, merkel cell",not_approved,docetaxel label does not cover Merkel cell carcinoma/unspecified solid tumor
+"d00192__lymphoma, large-cell, anaplastic",not_approved,"vinblastine label covers Hodgkin, testicular cancer, others"
+d00193__prostatic hyperplasia,not_approved,raloxifene label covers osteoporosis and breast cancer risk
+d00196__bone density,not_approved,simvastatin label covers lipids and CV risk
+d00204__joint infection,not_approved,omadacycline label covers CABP and ABSSSI
+d00213__acute myeloid leukemia in remission,approved,venetoclax label: newly diagnosed AML (named; population restricted)
+"d00213__leukemia, hairy cell",not_approved,venetoclax label covers CLL/SLL and AML
+"d00213__leukemia, monocytic, acute",approved,venetoclax label: AML (named; subtype of AML)
+"d00213__leukemia, promyelocytic, acute",approved,venetoclax label: AML (named; APL is an AML subtype)
+d00213__precursor cell lymphoblastic leukemia-lymphoma,not_approved,venetoclax label does not cover ALL
+d00214__breast feeding,not_approved,estradiol label does not cover breastfeeding
+"d00214__infertility, female",not_approved,estradiol valerate label covers contraception and heavy menstrual bleeding
+"d00235__arthritis, juvenile",not_approved,deucravacitinib label covers plaque psoriasis
+d00235__autoimmune diseases,not_approved,deucravacitinib label covers plaque psoriasis
+d00239__brain death,approved,atorvastatin label: reduce risk of stroke
+"d00239__hypertension, pregnancy-induced",not_approved,atorvastatin label does not cover hypertensive disorders of pregnancy
+d00258__digestive system diseases,not_approved,"indocyanine green label is imaging, not a disease"
+d00261__cytokine release syndrome,not_approved,gemcitabine label does not cover B-cell NHL
+d00270__drug hypersensitivity,not_approved,amoxicillin label does not cover penicillin allergy
+d00271__drug effect,not_approved,meropenem label; program indication is not a disease
+d00277__dyspnea,not_approved,sildenafil label covers PAH and ED
+d00277__erectile dysfunction following radical prostatectomy,approved,sildenafil label: erectile dysfunction
+d00286__agnosia,approved,remimazolam label: procedural sedation
+"d00287__leukemia, myeloid, chronic, atypical, bcr-abl negative",not_approved,azacitidine label covers MDS/JMML/AML maintenance
+d00290__cystic fibrosis,not_approved,metformin label covers type 2 diabetes
+"d00291__depression, postpartum",not_approved,esketamine label covers treatment-resistant depression and MDD with suicidal ideation
+"d00301__leukemia, hairy cell",not_approved,"lenalidomide label covers MM, MDS, MCL, FL, MZL (narrower)"
+d00306__carcinoid tumor,not_approved,olaparib label does not cover GEP-NETs
+d00306__neuroendocrine tumors,not_approved,olaparib label does not cover neuroendocrine tumors
+"d00317__leukemia, myelomonocytic, chronic",not_approved,olutasidenib label covers IDH1 AML
+"d00319__cystitis, interstitial",not_approved,nitrofurantoin label covers uncomplicated UTI
+d00320__catheter infection,approved,gentamicin label: serious infections by susceptible bacteria (broad)
+d00331__st elevation myocardial infarction,approved,metoprolol label: myocardial infarction
+d00337__hypogonadism,not_approved,goserelin label does not cover musculoskeletal injury
+d00357__intervertebral disc degeneration,not_approved,bupivacaine label covers anesthesia
+d00366__menstrual migraine,approved,rimegepant label: migraine (acute and preventive)
+d00370__eosinophilia,not_approved,"omeprazole label covers GERD, ulcers; EoE not listed"
+d00405__central nervous system lymphoma,not_approved,"acalabrutinib label covers MCL, CLL/SLL"
+d00405__primary central nervous system lymphoma,not_approved,"acalabrutinib label covers MCL, CLL/SLL"
+"d00422__leukemia, myelomonocytic, juvenile",not_approved,methotrexate label does not cover AML
+d00422__synovitis,not_approved,methotrexate label does not cover osteoarthritis
+"d00426__leukemia, large granular lymphocytic",not_approved,duvelisib label covers CLL/SLL
+"d00426__lymphoma, large-cell, anaplastic",not_approved,duvelisib label covers CLL/SLL
+"d00426__lymphoma, non-hodgkin",not_approved,duvelisib label covers CLL/SLL
+d00427__delayed graft function,not_approved,terlipressin label covers hepatorenal syndrome
+"d00431__leukemia, b-cell",approved,prednisone label: palliative management of leukemias and lymphomas
+"d00434__dendritic cell sarcoma, interdigitating",not_approved,zanubrutinib label does not cover DLBCL
+d00434__large b-cell lymphoma,not_approved,zanubrutinib label does not cover large B-cell lymphoma
+d00434__neoplasms,not_approved,zanubrutinib label does not cover CNS lymphoma
+d00434__primary central nervous system lymphoma,not_approved,zanubrutinib label does not cover CNS lymphoma
+d00440__fatty liver,not_approved,niacin label does not cover MASLD
+d00442__lung transplant; complications,not_approved,"valganciclovir label covers CMV prevention in kidney/heart transplant, not lung"
+"d00450__lymphoma, large b-cell, diffuse",approved,tazemetostat label: relapsed/refractory follicular lymphoma (EZH2+ or no alternatives)
+d00495__effect of drug,not_approved,program indication is not a disease
+"d00507__myopathies, structural, congenital",not_approved,corticosteroid label does not cover myotubular myopathy
+d00533__tinea capitis,not_approved,itraconazole label does not cover tinea capitis
+d00546__dyspepsia,not_approved,minocycline label does not cover H. pylori
+d00550__orthopedic surgery,not_approved,opioid anesthesia adjunct label; program is a surgery not a disease
+d00577__microvascular angina,not_approved,losartan label does not cover COVID-19 cardiac involvement
+"d00586__acth syndrome, ectopic",not_approved,osilodrostat label covers Cushing's disease
+d00589__coronary disease,not_approved,thiamine label does not cover coronary disease
+"d00607__cholangitis, sclerosing",not_approved,"elafibranor label covers PBC, not PSC"
+d00652__carcinoma,not_approved,lovastatin label does not cover HPV carcinoma
+d00659__bronchiolitis obliterans syndrome,not_approved,fostamatinib label covers chronic ITP
+d00670__burkitt lymphoma,not_approved,"pirtobrutinib label covers MCL, CLL/SLL"
+"d00670__lymphoma, b-cell, marginal zone",not_approved,"pirtobrutinib label covers MCL, CLL/SLL"
+"d00670__lymphoma, follicular",not_approved,"pirtobrutinib label covers MCL, CLL/SLL"
+d00699__endometrial hyperplasia,not_approved,letrozole label covers breast cancer
+"d00719__leukemia, hairy cell",not_approved,binimetinib label does not cover hairy cell leukemia
+d00759__pituitary acth hypersecretion,not_approved,desmopressin label does not cover Cushing's
+"d00780__granuloma, plasma cell",not_approved,brigatinib label covers ALK+ NSCLC
+"d00786__genital diseases, male",not_approved,"darolutamide label covers nmCRPC and mCSPC, not mCRPC"
+"d00788__carcinoma, squamous cell",not_approved,niraparib label covers prostate cancer
+"d00797__carcinoma, lobular",approved,neratinib label: early-stage HER2+ breast cancer (HER2+ only)
+d00813__heart arrest,not_approved,sodium lactate label does not cover cardiac arrest
+d00840__low back pain,not_approved,"matched label is pentazocine/naloxone, not the trial drug"
+d00849__disease,not_approved,"bedaquiline label covers pulmonary MDR tuberculosis, not NTM"
+d00864__cystic fibrosis,not_approved,empagliflozin label does not cover CF-related diabetes
+d00912__adenoviridae infections,not_approved,cidofovir label covers CMV retinitis
+d00927__multiple myeloma,not_approved,sonrotoclax label covers MCL only
+d00928__burns,not_approved,cefiderocol label does not cover this program
+d00933__neuroendocrine tumors,not_approved,talazoparib label does not cover NETs
+d00964__fibrosis,approved,vericiguat label: symptomatic chronic heart failure with reduced EF
+d00975__medium chain acyl coa dehydrogenase deficiency,not_approved,sodium phenylbutyrate label covers urea cycle disorders
+d00979__bronchiolitis obliterans syndrome,approved,asciminib label: Ph+ CML
+"d00998__lymphoma, t-cell, peripheral",not_approved,thiotepa label does not cover PTCL
+"d01083__shock, septic",approved,dopamine label: shock syndromes including septicemic shock
+d01141__bronchiolitis obliterans syndrome,approved,tobramycin inhalation label: cystic fibrosis with P. aeruginosa
+"d01231__carcinoma, merkel cell",not_approved,lutetium dotatate label covers GEP-NETs and prostate cancer
+d01357__medium chain acyl coa dehydrogenase deficiency,not_approved,triheptanoin label covers LC-FAOD
+"d01415__leukemia, hairy cell",not_approved,encorafenib label does not cover hairy cell leukemia
+d01529__diarrhea,not_approved,paromomycin label covers intestinal amebiasis
+d01546__eosinophilic esophagitis,not_approved,vonoprazan label does not cover EoE
+d01614__tobacco use cessation,not_approved,matched label is not cytisinicline; verify (cytisinicline not known to be approved)
+d01625__coronary microvascular dysfunction,not_approved,bivalirudin label covers PCI anticoagulation
+d01669__acne vulgaris,approved,tetracycline label: severe acne (adjunct)
+d01722__heart arrest,not_approved,flecainide label does not cover mitral valve prolapse
+d01735__acute kidney injury,not_approved,irbesartan label does not cover COVID-19
+d01937__myocardial ischemia,approved,gadolinium agent label: cardiac MRI in suspected/known CAD (imaging indication)
+"d02105__malaria, vivax",not_approved,artemether-lumefantrine label covers P. falciparum
+d02189__respiration disorders,not_approved,remdesivir label covers COVID-19
+"d02315__leukemia, myeloid, acute",not_approved,avapritinib label does not cover AML
+d02388__bacterial infections,not_approved,ofloxacin label does not cover short bowel syndrome
+"d02701__anemia, sickle cell",not_approved,mitapivat label covers thalassemia and PK deficiency
+d03104__arthralgia,approved,zanamivir label: influenza A and B
+"d03267__microcephaly, primary autosomal recessive, 6",not_approved,eszopiclone label covers insomnia
+d03408__agnosia,not_approved,escin OTC label does not cover postoperative pain
+d03826__sleep initiation and maintenance disorders,not_approved,dietary supplement label
+d04041__stroke,not_approved,zuranolone label covers postpartum depression
+"d04177__anemia, sickle cell",not_approved,motixafortide label covers stem cell mobilization
+d04597__diabetes mellitus,not_approved,homeopathic product label
+d00008__endometriosis,approved,relugolix combination label: heavy menstrual bleeding with uterine fibroids
+d00013__common cold,not_approved,matched OTC label is a different product; ibuprofen+loratadine combination not known to be approved
+d00074__status epilepticus,approved,midazolam (Seizalam) label: status epilepticus
+d00078__hypoventilation,approved,morphine label: acute pain severe enough to require an opioid
+d00172__neuroendocrine tumors,approved,cabozantinib label: pancreatic and extra-pancreatic neuroendocrine tumors
+d00207__autism spectrum disorder,approved,lumateperone label: schizophrenia
+"d00207__depressive disorder, major",approved,lumateperone label: adjunctive MDD
+d00208__dementia,approved,lemborexant label: insomnia
+d00208__sleep,approved,"lemborexant label: insomnia (program indication ""sleep"" assumed to mean insomnia)"
+d00239__endometrial hyperplasia,not_approved,"medroxyprogesterone label covers prevention of endometrial hyperplasia, not atypical hyperplasia"
+d00261__adult,not_approved,program indication is not a disease
+d00273__stomach neoplasms,not_approved,OTC aspirin label covers minor pain
+d00286__delirium,not_approved,program indication is a drug class
+d00286__sedation,approved,remimazolam label: procedural sedation
+d00329__colorectal neoplasms,not_approved,program indication is unspecified
+d00367__epilepsy,approved,temozolomide label: glioblastoma
+d00418__tachycardia,approved,verapamil label: supraventricular tachycardia
+d00431__acute pain,approved,"prednisone label: post-traumatic osteoarthritis, synovitis of osteoarthritis"
+d00431__colitis,not_approved,prednisone label does not cover melanoma
+d00459__myelodysplastic syndromes,approved,ruxolitinib label: myelofibrosis
+d00459__neoplasm metastasis,approved,ruxolitinib label: myelofibrosis
+d00517__weight loss,not_approved,megestrol label covers palliative breast/endometrial cancer or cachexia
+d00579__cognitive dysfunction,approved,liraglutide label: type 2 diabetes
+d00670__leukemia,not_approved,"pirtobrutinib label names CLL/SLL (narrower than ""leukemia"")"
+d00683__respiratory distress syndrome,not_approved,diclofenac/misoprostol label covers arthritis
+d00684__heart failure,approved,bendroflumethiazide label: edema associated with congestive heart failure
+d00745__brain diseases,not_approved,elacestrant label covers ER+/HER2- ESR1-mutated breast cancer (narrower)
+"d00770__leukemia, myeloid, acute",not_approved,decitabine/cedazuridine label covers MDS/CMML; AML text is from venetoclax
+d00786__neoplasms,not_approved,program indication is unspecified
+d00813__intracranial hypertension,not_approved,matched label is not sodium lactate for this use
+d00821__leg injuries,not_approved,apixaban label covers AF stroke prevention and DVT/PE; leg injury not listed
+d00890__alopecia areata,approved,abrocitinib label: atopic dermatitis
+d00890__dermatitis,approved,abrocitinib label: atopic dermatitis (eczema)
+d00894__alopecia areata,approved,deuruxolitinib label: severe alopecia areata
+d00927__lymphoma,not_approved,sonrotoclax label covers MCL only
+d01000__neoplasms,not_approved,program indication is unspecified
+d01059__myelodysplastic syndromes,approved,ivosidenib label: relapsed/refractory IDH1 MDS (this program is HMA-naive MDS)
+d01110__substance-related disorders,approved,cabotegravir label: HIV-1 pre-exposure prophylaxis
+d01133__mucormycosis,approved,isavuconazole label: invasive aspergillosis
+d01180__sexually transmitted diseases,not_approved,"tinidazole label covers trichomoniasis, giardiasis, amebiasis, BV"
+d01231__disease progression,not_approved,"lutetium dotatate label names GEP-NETs (narrower than ""neuroendocrine tumors"")"
+d01352__neoplasms,not_approved,"apalutamide label names mCSPC and nmCRPC (narrower than ""prostatic neoplasms"")"
+d01456__neuralgia,not_approved,"calcitonin label covers Paget's disease, hypercalcemia, osteoporosis"
+d01616__proteinuria,not_approved,"finerenone label covers CKD with T2D (narrower than ""chronic kidney disease"")"
+d01648__migraine disorders,approved,zavegepant label: acute treatment of migraine
+d01658__constipation,not_approved,tenapanor label covers IBS-C
+d01792__obesity,not_approved,lisdexamfetamine label covers ADHD and binge eating disorder
+d01854__tuberculosis,approved,ethionamide label: tuberculosis resistant to first-line drugs
+d01951__liver cirrhosis,approved,resmetirom label: MASH with liver fibrosis
+d02592__pain,approved,suzetrigine label (2025): moderate-to-severe acute pain
+d02701__anemia,approved,mitapivat label: PK deficiency (adults; this program is pediatric)
+d02824__leukemia,not_approved,"midostaurin label names FLT3+ AML (narrower than ""AML"")"
+d02944__acquired immunodeficiency syndrome,approved,lenacapavir label: HIV-1 infection
+d03014__colitis,not_approved,etrasimod label covers ulcerative colitis
+d03267__hypertension,approved,eszopiclone label: insomnia
+d03291__dermatomyositis,approved,brepocitinib label: dermatomyositis
+d03750__delayed emergence from anesthesia,not_approved,neuromuscular blocker label; program is not a disease
+"d04689__pulmonary disease, chronic obstructive",approved,ensifentrine label: COPD
+d00021__lung transplant; complications,not_approved,"label does not cover this disease, or different product/molecule"
+d00028__common cold,not_approved,"label does not cover this disease, or different product/molecule"
+"d00040__obesity, morbid",not_approved,"label does not cover this disease, or different product/molecule"
+"d00067__carcinoma, merkel cell",not_approved,"label does not cover this disease, or different product/molecule"
+d00070__fibromyalgia,not_approved,multi-drug regimen: the combination as tested has no label
+"d00074__sleep apnea, obstructive",not_approved,multi-drug regimen: the combination as tested has no label
+d00087__anxiety disorders,not_approved,"label does not cover this disease, or different product/molecule"
+d00107__sepsis,not_approved,multi-drug regimen: the combination as tested has no label
+d00111__irritable bowel syndrome,not_approved,"label does not cover this disease, or different product/molecule"
+"d00130__anesthesia, local",not_approved,multi-drug regimen: the combination as tested has no label
+d00130__child behavior,not_approved,"label does not cover this disease, or different product/molecule"
+d00134__asymptomatic infections,not_approved,"label does not cover this disease, or different product/molecule"
+d00140__pulmonary hypertension due to left heart disease,not_approved,"label does not cover this disease, or different product/molecule"
+d00147__breast neoplasm female,not_approved,"label does not cover this disease, or different product/molecule"
+d00162__de quervain disease,approved,triamcinolone label: synovitis of osteoarthritis
+d00164__hypersensitivity,not_approved,multi-drug regimen: the combination as tested has no label
+d00165__dyspnea,approved,budesonide/glycopyrronium/formoterol (Breztri) label: COPD
+d00183__carcinoma in situ,not_approved,"label does not cover this disease, or different product/molecule"
+d00186__cleft palate,not_approved,multi-drug regimen: the combination as tested has no label
+d00223__connective tissue diseases,not_approved,"label does not cover this disease, or different product/molecule"
+d00229__labor and delivery,not_approved,multi-drug regimen: the combination as tested has no label
+d00259__abdominal neoplasms,not_approved,"label does not cover this disease, or different product/molecule"
+d00291__fibromyalgia,not_approved,multi-drug regimen: the combination as tested has no label
+d00366__hyperacusis,approved,rimegepant label: migraine (adults; this program is pediatric)
+d00389__hypotension,not_approved,multi-drug regimen: the combination as tested has no label
+d00405__lymphoma,not_approved,multi-drug regimen: the combination as tested has no label
+"d00486__lymphoma, follicular",not_approved,multi-drug regimen: the combination as tested has no label
+d00567__oligohydramnios,not_approved,"label does not cover this disease, or different product/molecule"
+d00603__sleep initiation and maintenance disorders,not_approved,"label does not cover this disease, or different product/molecule"
+"d00673__arthritis, infectious",not_approved,multi-drug regimen: the combination as tested has no label
+d00691__hidradenitis suppurativa,not_approved,multi-drug regimen: the combination as tested has no label
+d00741__burkitt lymphoma,not_approved,multi-drug regimen: the combination as tested has no label
+d00799__somatoform disorders,not_approved,multi-drug regimen: the combination as tested has no label
+"d00864__heart defects, congenital",not_approved,"label does not cover this disease, or different product/molecule"
+d00909__neuroendocrine tumors,approved,lutetium dotatate label: GEP-NETs incl. midgut
+d00942__lung diseases,not_approved,"label does not cover this disease, or different product/molecule"
+d01083__cholera,not_approved,multi-drug regimen: the combination as tested has no label
+d01110__breast feeding,approved,cabotegravir label: HIV-1 PrEP
+d01175__hypotension,not_approved,"label does not cover this disease, or different product/molecule"
+d01202__basal ganglia diseases,not_approved,"label does not cover this disease, or different product/molecule"
+d01240__sepsis,not_approved,multi-drug regimen: the combination as tested has no label
+d01278__tuberculosis,approved,aminosalicylic acid label: tuberculosis
+d01302__magnesium,not_approved,"label does not cover this disease, or different product/molecule"
+d01518__local anesthetic,approved,chloroprocaine label: local anesthesia
+"d01523__bronchitis, chronic",approved,umeclidinium/vilanterol label: COPD
+d01605__rheumatic heart disease,approved,penicillin V label: rheumatic fever prophylaxis
+d01691__lymphoma,not_approved,"label does not cover this disease, or different product/molecule"
+d01711__cardiovascular diseases,not_approved,multi-drug regimen: the combination as tested has no label
+d01831__neoplasms,not_approved,multi-drug regimen: the combination as tested has no label
+d01873__cognitive dysfunction,not_approved,"label does not cover this disease, or different product/molecule"
+"d01984__lupus erythematosus, systemic",not_approved,multi-drug regimen: the combination as tested has no label
+d02007__prostate ca,not_approved,multi-drug regimen: the combination as tested has no label
+d02996__essential tremor,approved,apomorphine label: advanced Parkinson disease
+d03338__breast carcinoma in situ,not_approved,"label does not cover this disease, or different product/molecule"
+d03424__pulmonary arterial hypertension,not_approved,"label does not cover this disease, or different product/molecule"
+"d03619__lung diseases, interstitial",not_approved,"label does not cover this disease, or different product/molecule"
+d01832__endometrial hyperplasia,not_approved,progesterone label covers prevention of hyperplasia with estrogen; program drug is unspecified progestin
+"d02882__diabetes mellitus, type 2",approved,ertugliflozin label: type 2 diabetes (trial data spells it ertugliflozine)

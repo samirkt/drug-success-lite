@@ -1,0 +1,79 @@
+14134 rows, 3238 drugs; fingerprinting...
+[A_temporal] training (41s)
+  additivity check (max |margin interaction|, should be ~0): 3.58e-07
+[A_temporal_permuted_null] training (49s)
+[B_drug_grouped_cv] rep 0 fold 0 (57s)
+[B_drug_grouped_cv] rep 0 fold 1 (60s)
+[B_drug_grouped_cv] rep 0 fold 2 (63s)
+[B_drug_grouped_cv] rep 0 fold 3 (66s)
+[B_drug_grouped_cv] rep 0 fold 4 (68s)
+[B_drug_grouped_cv] rep 1 fold 0 (71s)
+[B_drug_grouped_cv] rep 1 fold 1 (75s)
+[B_drug_grouped_cv] rep 1 fold 2 (79s)
+[B_drug_grouped_cv] rep 1 fold 3 (81s)
+[B_drug_grouped_cv] rep 1 fold 4 (84s)
+[B_drug_grouped_cv] rep 2 fold 0 (85s)
+[B_drug_grouped_cv] rep 2 fold 1 (88s)
+[B_drug_grouped_cv] rep 2 fold 2 (91s)
+[B_drug_grouped_cv] rep 2 fold 3 (94s)
+[B_drug_grouped_cv] rep 2 fold 4 (97s)
+                             scenario  n_rows  n_drugs_eligible  n_pairs   model  overall_auc  overall_pr  within_auc  within_lo  within_hi  within_macro
+                       A_temporal/all    2637               212     1721 xgb_add        0.718       0.445       0.635      0.583      0.684         0.614
+                       A_temporal/all    2637               212     1721 xgb_int        0.727       0.467       0.664      0.599      0.736         0.619
+                       A_temporal/all    2637               212     1721 xgb_dis        0.629       0.360       0.662      0.606      0.708         0.630
+                       A_temporal/all    2637               212     1721 xgb_mol        0.692       0.389       0.500      0.500      0.500         0.500
+                       A_temporal/all    2637               212     1721  lr_add        0.621       0.324       0.574      0.510      0.643         0.563
+                       A_temporal/all    2637               212     1721  lr_int        0.638       0.356       0.677      0.613      0.741         0.585
+                A_temporal/seen_drugs    2270               204     1683 xgb_add        0.731       0.451       0.634      0.583      0.682         0.615
+                A_temporal/seen_drugs    2270               204     1683 xgb_int        0.734       0.471       0.668      0.603      0.733         0.617
+                A_temporal/seen_drugs    2270               204     1683 xgb_dis        0.632       0.358       0.662      0.606      0.707         0.634
+                A_temporal/seen_drugs    2270               204     1683 xgb_mol        0.699       0.388       0.500      0.500      0.500         0.500
+                A_temporal/seen_drugs    2270               204     1683  lr_add        0.618       0.311       0.575      0.510      0.644         0.561
+                A_temporal/seen_drugs    2270               204     1683  lr_int        0.647       0.352       0.679      0.609      0.739         0.591
+              A_temporal/unseen_drugs     367                 8       38 xgb_add        0.634       0.428       0.684      0.429      0.905         0.583
+              A_temporal/unseen_drugs     367                 8       38 xgb_int        0.679       0.459       0.500      0.345      1.000         0.667
+              A_temporal/unseen_drugs     367                 8       38 xgb_dis        0.594       0.379       0.684      0.333      0.833         0.526
+              A_temporal/unseen_drugs     367                 8       38 xgb_mol        0.651       0.416       0.500      0.500      0.500         0.500
+              A_temporal/unseen_drugs     367                 8       38  lr_add        0.628       0.394       0.526      0.308      0.882         0.620
+              A_temporal/unseen_drugs     367                 8       38  lr_int        0.576       0.381       0.553      0.192      0.673         0.421
+         A_temporal_permuted_null/all    2637               212     1721 xgb_add        0.706       0.409       0.522      0.468      0.579         0.496
+         A_temporal_permuted_null/all    2637               212     1721 xgb_int        0.685       0.384       0.540      0.484      0.603         0.547
+         A_temporal_permuted_null/all    2637               212     1721 xgb_dis        0.582       0.303       0.561      0.498      0.618         0.511
+         A_temporal_permuted_null/all    2637               212     1721 xgb_mol        0.708       0.408       0.500      0.500      0.500         0.500
+         A_temporal_permuted_null/all    2637               212     1721  lr_add        0.596       0.305       0.481      0.384      0.570         0.490
+         A_temporal_permuted_null/all    2637               212     1721  lr_int        0.599       0.297       0.555      0.505      0.605         0.543
+  A_temporal_permuted_null/seen_drugs    2270               204     1683 xgb_add        0.715       0.411       0.526      0.472      0.587         0.502
+  A_temporal_permuted_null/seen_drugs    2270               204     1683 xgb_int        0.694       0.387       0.537      0.480      0.608         0.543
+  A_temporal_permuted_null/seen_drugs    2270               204     1683 xgb_dis        0.576       0.294       0.566      0.505      0.626         0.523
+  A_temporal_permuted_null/seen_drugs    2270               204     1683 xgb_mol        0.715       0.408       0.500      0.500      0.500         0.500
+  A_temporal_permuted_null/seen_drugs    2270               204     1683  lr_add        0.585       0.285       0.477      0.389      0.556         0.486
+  A_temporal_permuted_null/seen_drugs    2270               204     1683  lr_int        0.597       0.287       0.549      0.497      0.600         0.530
+A_temporal_permuted_null/unseen_drugs     367                 8       38 xgb_add        0.638       0.408       0.342      0.154      0.545         0.342
+A_temporal_permuted_null/unseen_drugs     367                 8       38 xgb_int        0.625       0.377       0.671      0.429      0.905         0.643
+A_temporal_permuted_null/unseen_drugs     367                 8       38 xgb_dis        0.599       0.352       0.342      0.125      0.462         0.222
+A_temporal_permuted_null/unseen_drugs     367                 8       38 xgb_mol        0.662       0.438       0.500      0.500      0.500         0.500
+A_temporal_permuted_null/unseen_drugs     367                 8       38  lr_add        0.640       0.402       0.658      0.286      0.875         0.583
+A_temporal_permuted_null/unseen_drugs     367                 8       38  lr_int        0.593       0.366       0.842      0.769      1.000         0.849
+                    B_drug_grouped_cv   14134               711    28705 xgb_add        0.647       0.284       0.630      0.609      0.651         0.631
+                    B_drug_grouped_cv   14134               711    28705 xgb_int        0.644       0.302       0.610      0.587      0.633         0.623
+                    B_drug_grouped_cv   14134               711    28705 xgb_dis        0.648       0.275       0.643      0.618      0.665         0.637
+                    B_drug_grouped_cv   14134               711    28705 xgb_mol        0.572       0.222       0.500      0.500      0.500         0.500
+                    B_drug_grouped_cv   14134               711    28705  lr_add        0.600       0.233       0.559      0.526      0.591         0.556
+                    B_drug_grouped_cv   14134               711    28705  lr_int        0.607       0.242       0.557      0.529      0.588         0.570
+
+                             scenario  n_rows  n_drugs_eligible  n_pairs family  d_within  d_within_lo  d_within_hi  d_overall  d_overall_lo  d_overall_hi  frac_drugs_int_gt_add
+                       A_temporal/all    2637               212     1721    xgb     0.029       -0.019        0.085      0.009        -0.009         0.026                  0.288
+                       A_temporal/all    2637               212     1721     lr     0.103        0.037        0.169      0.016        -0.012         0.041                  0.368
+                A_temporal/seen_drugs    2270               204     1683    xgb     0.034       -0.015        0.087      0.002        -0.015         0.020                  0.294
+                A_temporal/seen_drugs    2270               204     1683     lr     0.104        0.037        0.171      0.029        -0.007         0.058                  0.373
+              A_temporal/unseen_drugs     367                 8       38    xgb    -0.184       -0.291        0.200      0.045        -0.012         0.100                  0.125
+              A_temporal/unseen_drugs     367                 8       38     lr     0.026       -0.591        0.271     -0.052        -0.147         0.031                  0.250
+         A_temporal_permuted_null/all    2637               212     1721    xgb     0.017       -0.059        0.100     -0.021        -0.038        -0.007                  0.410
+         A_temporal_permuted_null/all    2637               212     1721     lr     0.074       -0.015        0.185      0.003        -0.025         0.030                  0.330
+  A_temporal_permuted_null/seen_drugs    2270               204     1683    xgb     0.010       -0.058        0.092     -0.021        -0.038        -0.004                  0.397
+  A_temporal_permuted_null/seen_drugs    2270               204     1683     lr     0.072       -0.018        0.180      0.012        -0.016         0.041                  0.324
+A_temporal_permuted_null/unseen_drugs     367                 8       38    xgb     0.329       -0.071        0.692     -0.013        -0.063         0.053                  0.750
+A_temporal_permuted_null/unseen_drugs     367                 8       38     lr     0.184        0.000        0.625     -0.047        -0.131         0.028                  0.500
+                    B_drug_grouped_cv   14134               711    28705    xgb    -0.020       -0.043        0.001     -0.003        -0.016         0.008                  0.324
+                    B_drug_grouped_cv   14134               711    28705     lr    -0.002       -0.035        0.032      0.007        -0.007         0.022                  0.386
+done in 113s

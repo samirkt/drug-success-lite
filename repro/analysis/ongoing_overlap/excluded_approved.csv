@@ -1,0 +1,74 @@
+candidate_id,drug_name_raw,indication,start_year,label_products,note
+d00008__endometriosis,Relugolix Combination Tablet,uterine fibroids,2023,"relugolix; relugolix, estradiol hemihydrate, and norethindrone acetate",relugolix combination label: heavy menstrual bleeding with uterine fibroids
+d00021__brain death,Tacrolimus,organ transplant failure or rejection,2022,tacrolimus; tacrolimus extended-release capsules,tacrolimus label: prophylaxis of organ rejection (kidney transplant)
+d00074__status epilepticus,Seizalam,status epilepticus,2021,,midazolam (Seizalam) label: status epilepticus
+d00078__hypoventilation,Morphine,pain,2021,morphine sulfate,morphine label: acute pain severe enough to require an opioid
+"d00087__osteoarthritis, hip",Dexamethasone,hip osteoarthritis,2024,dexamethasone; dexamethasone sodium phosphate,"dexamethasone label lists osteoarthritis (adjunct, short-term)"
+d00100__pneumonia,propofol (drug),the critically ill patient is requiring intubation,2026,propofol,propofol label: sedation of intubated ICU patients
+d00132__cardio-renal syndrome,Dapagliflozin 10mg,end-stage heart failure,2022,dapagliflozin,dapagliflozin label lists heart failure
+d00162__de quervain disease,"Triamcinolone injection to the shoulder, elbow, wrist, or hand",osteoarthritis,2023,triamcinolone acetonide,triamcinolone label: synovitis of osteoarthritis
+d00165__dyspnea,TRIXEO AEROSPHERE,copd,2023,; glycopyrrolate and formoterol fumarate,budesonide/glycopyrronium/formoterol (Breztri) label: COPD
+d00172__neuroendocrine tumors,Cabozantinib,metastatic well differentiated neuroendocrine neoplasm,2020,cabozantinib,cabozantinib label: pancreatic and extra-pancreatic neuroendocrine tumors
+d00181__hand osteoarthritis,120mg methylprednisolone acetate,hand osteoarthritis,2025,"methylprednisolone; methylprednisolone acetate; methylprednisolone acetate, lidocaine hydrochloride, bupivacaine hydrochloride, povidine iodine, isopr",methylprednisolone acetate label: synovitis of osteoarthritis
+d00183__breast neoplasm female,Docetaxel,breast neoplasm female,2021,docetaxel; docetaxel anhydrous,docetaxel label: breast cancer
+d00207__autism spectrum disorder,Lumateperone,schizophrenia,2024,lumateperone,lumateperone label: schizophrenia
+"d00207__depressive disorder, major",Lumateperone,major depressive disorder,2021,lumateperone,lumateperone label: adjunctive MDD
+d00208__dementia,Lemborexant 5 MG,insomnia,2023,lemborexant,lemborexant label: insomnia
+d00208__sleep,Lemborexant,sleep,2024,lemborexant,"lemborexant label: insomnia (program indication ""sleep"" assumed to mean insomnia)"
+d00213__acute myeloid leukemia in remission,Venetoclax,acute myeloid leukemia in remission,2024,venetoclax,venetoclax label: newly diagnosed AML (named; population restricted)
+"d00213__leukemia, monocytic, acute",Venetoclax,acute monocytic leukemia,2022,venetoclax,venetoclax label: AML (named; subtype of AML)
+"d00213__leukemia, promyelocytic, acute",venetoclax,acute promyelocytic leukemia,2023,venetoclax,venetoclax label: AML (named; APL is an AML subtype)
+d00239__brain death,Atorvastatin 20mg,cerebrovascular event,2024,amlodipine and atorvastatin; atorvastatin calcium,atorvastatin label: reduce risk of stroke
+d00277__erectile dysfunction following radical prostatectomy,Sildenafil,erectile dysfunction following radical prostatectomy,2024,sildenafil; sildenafil citrate,sildenafil label: erectile dysfunction
+d00286__agnosia,Remimazolam,sedation and analgesia,2022,remimazolam besylate,remimazolam label: procedural sedation
+d00286__sedation,Remimazolam,sedation,2021,remimazolam besylate,remimazolam label: procedural sedation
+d00320__catheter infection,Gentamicin,catheter infection,2023,gentamicin sulfate,gentamicin label: serious infections by susceptible bacteria (broad)
+d00331__st elevation myocardial infarction,Metoprolol (MET),st segment elevation myocardial infarction (stemi),2025,metoprolol; metoprolol succinate; metoprolol succinate er tablets; metoprolol tartrate,metoprolol label: myocardial infarction
+d00366__hyperacusis,Rimegepant/BHV3000,pediatric migraine,2021,rimegepant sulfate,rimegepant label: migraine (adults; this program is pediatric)
+d00366__menstrual migraine,Rimegepant,menstrual migraine,2025,rimegepant sulfate,rimegepant label: migraine (acute and preventive)
+d00367__epilepsy,Temozolomide,glioblastoma,2023,temozolomide,temozolomide label: glioblastoma
+d00418__tachycardia,Verapamil Injection,supraventricular tachycardia (svtach),2024,verapamil hydrochloride,verapamil label: supraventricular tachycardia
+d00431__acute pain,Prednisone,osteoarthritis,2025,prednisone,"prednisone label: post-traumatic osteoarthritis, synovitis of osteoarthritis"
+"d00431__leukemia, b-cell",Prednisone (or equivalent),chronic lymphocytic leukaemia,2025,prednisone,prednisone label: palliative management of leukemias and lymphomas
+"d00450__lymphoma, large b-cell, diffuse",Tazemetostat,grade 3b follicular lymphoma,2023,tazemetostat,tazemetostat label: relapsed/refractory follicular lymphoma (EZH2+ or no alternatives)
+d00459__myelodysplastic syndromes,Ruxolitinib,myelofibrosis,2021,ruxolitinib,ruxolitinib label: myelofibrosis
+d00459__neoplasm metastasis,Ruxolitinib,myelofibrosis,2024,ruxolitinib,ruxolitinib label: myelofibrosis
+d00579__cognitive dysfunction,Liraglutide,type 2 diabetes mellitus,2022,liraglutide,liraglutide label: type 2 diabetes
+d00622__latent tuberculosis,Ethambutol,"tuberculosis, pulmonary",2023,ethambutol hydrochloride,ethambutol label: pulmonary tuberculosis
+d00684__heart failure,Bendroflumethiazide,heart failure,2023,,bendroflumethiazide label: edema associated with congestive heart failure
+d00790__klinefelter syndrome,Testosterone gel,klinefelter syndrome,2024,"aconiticum acidum, cis-, apis venenum purum, aquilegia vulgaris, bovista, cypripedium pubescens, estradiol, faecalis (alkaligenes), folliculinum, funi",testosterone label lists Klinefelter syndrome under primary hypogonadism
+"d00797__carcinoma, lobular",Neratinib,anatomic stage i breast cancer,2024,neratinib,neratinib label: early-stage HER2+ breast cancer (HER2+ only)
+d00890__alopecia areata,Abrocitinib,atopic dermatitis,2026,abrocitinib,abrocitinib label: atopic dermatitis
+d00890__dermatitis,Abrocitinib,eczema,2025,abrocitinib,abrocitinib label: atopic dermatitis (eczema)
+d00894__alopecia areata,Deuruxolitinib,alopecia areata,2025,,deuruxolitinib label: severe alopecia areata
+d00909__neuroendocrine tumors,177Lu-Dotatate (7.4 Gigabecquerel/cycle) during 30 min intravenous infusion every 16 weeks (q8w) x 4 cycles; 2) and 3) as in the experimental arm.,grade1-2 advanced midgut neuroendocrine tumors (nets),2025,; 68ga-dotatate; copper cu 64 dotatate; lutetium lu 177 dotatate,lutetium dotatate label: GEP-NETs incl. midgut
+d00964__fibrosis,Vericiguat,heart failure with reduced ejection fraction (hfref),2025,vericiguat,vericiguat label: symptomatic chronic heart failure with reduced EF
+d00979__bronchiolitis obliterans syndrome,asciminib,"leukemia, chronic myelogenous",2021,,asciminib label: Ph+ CML
+d01059__myelodysplastic syndromes,Ivosidenib,hypomethylating agent (hma) naive myelodysplastic syndromes (mds),2024,ivosidenib,ivosidenib label: relapsed/refractory IDH1 MDS (this program is HMA-naive MDS)
+"d01083__shock, septic",Dopamine,fluid refractory septic shock,2025,"acetaldehyde, dopamine hydrochloride, dhea (dehydroepiandrosterone), 7-oxo- dehydroepiandrosterone 3-acetate, folliculinum, oophorinum (suis), cholest",dopamine label: shock syndromes including septicemic shock
+d01110__breast feeding,Cabotegravir Injection [Apretude],pre-exposure prophylaxis (prep),2023,cabotegravir; cabotegravir and rilpivirine; cabotegravir sodium,cabotegravir label: HIV-1 PrEP
+d01110__substance-related disorders,APRETUDE (cabotegravir),hiv,2026,cabotegravir,cabotegravir label: HIV-1 pre-exposure prophylaxis
+d01133__mucormycosis,Isavuconazole,aspergillosis invasive,2024,isavuconazonium sulfate,isavuconazole label: invasive aspergillosis
+d01141__bronchiolitis obliterans syndrome,Tobramycin inhalation solution,cystic fibrosis lung,2024,tobramycin inhalation; tobramycin inhalation solution,tobramycin inhalation label: cystic fibrosis with P. aeruginosa
+d01278__tuberculosis,Para-Aminosalicylic Acid,pulmonary tuberculosis,2023,,aminosalicylic acid label: tuberculosis
+d01518__local anesthetic,Chloroprocaine 3% eye gel,local anesthetic,2024,(chloroprocaine hci; chloroprocaine hci; chloroprocaine hydrochloride,chloroprocaine label: local anesthesia
+"d01523__bronchitis, chronic",Vilanterol / Umeclidinium (25/62.5 mcg),copd bronchitis,2023,"fluticasone furoate and vilanterol; fluticasone furoate and vilanterol trifenatate; fluticasone furoate, umeclidinium bromide and vilanterol trifenata",umeclidinium/vilanterol label: COPD
+d01605__rheumatic heart disease,phenoxymethyl penicillin,rheumatic heart disease,2023,penicillin g benzathine; penicillin g potassium; penicillin v potassium,penicillin V label: rheumatic fever prophylaxis
+d01648__migraine disorders,Zavegepant,migraine,2023,zavegepant,zavegepant label: acute treatment of migraine
+d01669__acne vulgaris,Tetracycline,acne vulgaris,2025,"adenosinum triphosphoricum dinatrum, l-asparagine (monohydrate), l-phenylalanine, quercetin, ileum (suis), jejunum (suis), stomach (suis), ascorbicum ",tetracycline label: severe acne (adjunct)
+d01854__tuberculosis,Ethionamide,pulmonary tuberculosis,2023,,ethionamide label: tuberculosis resistant to first-line drugs
+d01937__myocardial ischemia,Gadavist,ischemic heart disease (ihd),2025,; gadobutrol,gadolinium agent label: cardiac MRI in suspected/known CAD (imaging indication)
+d01951__liver cirrhosis,Resmetirom,nash,2022,resmetirom,resmetirom label: MASH with liver fibrosis
+d02592__agnosia,Suzetrigine (SUZ),pain control,2025,suzetrigine,suzetrigine label (2025): moderate-to-severe acute pain
+d02592__pain,Suzetrigine,pain,2023,suzetrigine,suzetrigine label (2025): moderate-to-severe acute pain
+d02701__anemia,Mitapivat,pediatric pyruvate kinase deficiency,2022,mitapivat,mitapivat label: PK deficiency (adults; this program is pediatric)
+d02725__acute kidney injury,Giapreza,septic shock,2024,angiotensin ii,angiotensin II label: septic or other distributive shock
+d02773__acquired immunodeficiency syndrome,Fostemsavir,human immunodeficiency virus (hiv),2025,fostemsavir tromethamine,fostemsavir label: HIV-1 infection
+"d02882__diabetes mellitus, type 2",ertugliflozine,type 2 diabetes,2023,ertugliflozin; ertugliflozin and metformin hydrochloride; ertugliflozin and sitagliptin,ertugliflozin label: type 2 diabetes (trial data spells it ertugliflozine)
+d02944__acquired immunodeficiency syndrome,Lenacapavir,human immunodeficiency virus,2026,bictegravir/lenacapavir; lenacapavir sodium,lenacapavir label: HIV-1 infection
+d02944__hiv pre-exposure prophylaxis,Lenacapavir Injection,hiv pre-exposure prophylaxis,2025,bictegravir/lenacapavir; lenacapavir sodium,lenacapavir label: HIV-1 pre-exposure prophylaxis
+d02996__essential tremor,Apomorphine Injectable Solution,parkinson disease,2022,activated charcoal - aethusa cynapium - apomorphine hydrochloride - bryonia alba root - colchicum autumnale bulb - ipecac - lycopodium clavatum spore ,apomorphine label: advanced Parkinson disease
+d03104__arthralgia,Zanamivir,"influenza, human",2022,zanamivir,zanamivir label: influenza A and B
+d03267__hypertension,Eszopiclone 3 mg,insomnia,2025,eszopiclone,eszopiclone label: insomnia
+d03291__dermatomyositis,Brepocitinib,dermatomyositis,2022,brepocitinib,brepocitinib label: dermatomyositis
+"d04689__pulmonary disease, chronic obstructive",Ensifentrine,chronic obstructive pulmonary disease,2020,ensifentrine,ensifentrine label: COPD

@@ -28,17 +28,30 @@ STRATA = ("all", "seen", "unseen")
 _METRICS = ("roc_auc", "pr_auc", "f1")
 
 
-def run_ablation(force: bool = False) -> list[dict]:
-    """Ensure the family is trained, stratify each, and tag the variant label."""
+def _prefix(model: str) -> str:
+    """Experiment-name prefix for a model's ablation family: abl_* (xgb), rf_abl_*, logreg_abl_*."""
+    return "abl_" if model == "xgb" else f"{model}_abl_"
+
+
+def summary_name(model: str = "xgb") -> str:
+    return "ablation_summary.csv" if model == "xgb" else f"ablation_summary_{model}.csv"
+
+
+def run_ablation(force: bool = False, model: str = "xgb") -> list[dict]:
+    """Ensure the family is trained, stratify each, and tag the variant label.
+
+    `model` selects the family: xgb -> abl_*, rf -> rf_abl_*, logreg -> logreg_abl_*."""
+    pre = _prefix(model)
+    full = pre + FULL.removeprefix("abl_")
     records = []
-    for name in [FULL] + FAMILY:
+    for name in [full] + [pre + n.removeprefix("abl_") for n in FAMILY]:
         preds = run_mod.RUNS_DIR / name / "predictions.parquet"
         if force or not preds.exists():
             run_mod.run_experiment(name)
         rec = strat.stratify_experiment(name)
         if rec is None:
             continue
-        rec["variant"] = "full" if name == FULL else name.removeprefix("abl_")
+        rec["variant"] = "full" if name == full else name.removeprefix(pre)
         records.append(rec)
     return records
 

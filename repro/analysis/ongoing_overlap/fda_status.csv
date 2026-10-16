@@ -1,0 +1,1770 @@
+candidate_id,drug_query,label_products,auto_match,decision,note,approved_for_indication
+"d00003__purpura, thrombocytopenic, idiopathic",teriflunomide,teriflunomide,no,,,False
+d00004__melanoma,crizotinib,crizotinib,no,,,False
+d00006__cell therapy,letermovir,letermovir,possible,not_approved,letermovir label covers CMV prophylaxis after transplant,False
+d00006__multiple myeloma,letermovir,letermovir,no,,,False
+d00008__endometriosis,relugolix,"relugolix; relugolix, estradiol hemihydrate, and norethindrone acetate",yes,approved,relugolix combination label: heavy menstrual bleeding with uterine fibroids,True
+d00010__cataract,ripasudil,,no_label,,,False
+"d00010__corneal dystrophy, posterior polymorphous, 1",ripasudil,,no_label,,,False
+d00010__fuchs' endothelial dystrophy,ripasudil,,no_label,,,False
+d00013__bipolar disorder,ibuprofen,ibuprofen,no,,,False
+d00013__common cold,ibuprofen loratadine,,yes,not_approved,matched OTC label is a different product; ibuprofen+loratadine combination not known to be approved,False
+d00013__myocarditis acute,ibuprofen,ibuprofen,no,,,False
+d00014__adrenoleukodystrophy,pramipexole,pramipexole dihydrochloride,no,,,False
+d00014__anxiety disorders,pramipexole,pramipexole dihydrochloride,no,,,False
+d00014__obsessive-compulsive disorder,pramipexole,pramipexole dihydrochloride,no,,,False
+d00015__multiple sclerosis,bendamustine,bendamustine hcl; bendamustine hydrochloride,no,,,False
+d00015__waldenstrom macroglobulinemia,bendamustine,bendamustine hcl; bendamustine hydrochloride,no,,,False
+d00016__cytopenia,danazol,danazol,no,,,False
+d00017__autoimmune,fludarabine,fludarabine phosphate,no,,,False
+d00017__carcinoma,fludarabine,fludarabine phosphate,no,,,False
+"d00017__carcinoma, merkel cell",fludarabine,fludarabine phosphate,possible,not_approved,fludarabine label covers CLL,False
+"d00017__carcinoma, squamous cell",fludarabine,fludarabine phosphate,possible,not_approved,fludarabine label covers CLL,False
+d00017__central nervous system lymphoma,fludarabine,fludarabine phosphate,no,,,False
+d00017__cystinosis,fludarabine,fludarabine phosphate,no,,,False
+"d00017__neoplasms, plasma cell",fludarabine; fludarabine phosphate,fludarabine phosphate,possible,not_approved,fludarabine label covers CLL,False
+d00017__renal insufficiency,fludarabine,fludarabine phosphate,no,,,False
+d00019__cannabis use disorder,hydrocortisone,"hydrocortisone; hydrocortisone acetate; ps-2896 hydrocortisone cream 1%, 0.9g",no,,,False
+d00019__cocaine use disorder,hydrocortisone,"hydrocortisone; hydrocortisone acetate; ps-2896 hydrocortisone cream 1%, 0.9g",no,,,False
+d00019__pancreatitis,hydrocortisone,"hydrocortisone; hydrocortisone acetate; ps-2896 hydrocortisone cream 1%, 0.9g",no,,,False
+"d00019__pulmonary disease, chronic obstructive",hydrocortisone,"hydrocortisone; hydrocortisone acetate; ps-2896 hydrocortisone cream 1%, 0.9g",no,,,False
+"d00020__lymphoma, large b-cell, diffuse",vitamin d,".alpha.-tocopherol acetate, dl-, ascorbic acid, cyanocobalamin, folic acid, niacin, pyridoxine, riboflavin, sodium fluoride, thiamine mononitrate, vit",no,,,False
+d00020__osteoarthritis,vitamin d,".alpha.-tocopherol acetate, dl-, ascorbic acid, cyanocobalamin, folic acid, niacin, pyridoxine, riboflavin, sodium fluoride, thiamine mononitrate, vit",no,,,False
+"d00020__urinary bladder, overactive",vitamin d,".alpha.-tocopherol acetate, dl-, ascorbic acid, cyanocobalamin, folic acid, niacin, pyridoxine, riboflavin, sodium fluoride, thiamine mononitrate, vit",no,,,False
+d00021__brain death,tacrolimus,tacrolimus; tacrolimus extended-release capsules,likely,approved,tacrolimus label: prophylaxis of organ rejection (kidney transplant),True
+d00021__disease,tacrolimus,tacrolimus; tacrolimus extended-release capsules,no,,,False
+d00021__disease progression,tacrolimus,tacrolimus; tacrolimus extended-release capsules,no,,,False
+d00021__lung transplant; complications,tacrolimus envarsus,; tacrolimus; tacrolimus extended-release capsules,possible,not_approved,"label does not cover this disease, or different product/molecule",False
+"d00021__lupus erythematosus, systemic",tacrolimus,tacrolimus; tacrolimus extended-release capsules,no,,,False
+"d00021__muscular dystrophy, duchenne",tacrolimus,tacrolimus; tacrolimus extended-release capsules,no,,,False
+d00021__neurotoxicity syndromes,envarsus,; tacrolimus,no,,,False
+d00021__primary membranous nephropathy,tacrolimus,tacrolimus; tacrolimus extended-release capsules,no,,,False
+d00022__growth disorders,vancomycin,vancomycin hydrochloride,no,,,False
+d00022__heart failure,vancomycin,vancomycin hydrochloride,no,,,False
+d00022__melanoma,vancomycin,vancomycin hydrochloride,no,,,False
+d00022__multiple sclerosis,vancomycin,vancomycin hydrochloride,no,,,False
+d00022__spinal diseases,vancomycin,vancomycin hydrochloride,no,,,False
+d00024__hearing loss,cisplatin,cisplatin,no,,,False
+"d00024__lymphoma, b-cell",cisplatin,cisplatin,possible,not_approved,"cisplatin label covers testicular, ovarian, bladder cancer",False
+"d00024__lymphoma, follicular",cisplatin,cisplatin,possible,not_approved,"cisplatin label covers testicular, ovarian, bladder cancer",False
+d00025__acute leukemia,rifaximin,rifaximin,no,,,False
+d00025__chronic liver disease,rifaximin,rifaximin,likely,not_approved,"rifaximin label covers hepatic encephalopathy, IBS-D, travelers diarrhea only",False
+d00025__obesity,rifaximin,rifaximin,possible,not_approved,rifaximin label does not cover SIBO,False
+d00025__pouchitis,rifaximin xifaxan,; rifaximin,no,,,False
+d00026__aneurysm,propranolol; propranolol hydrochloride,propranolol hydrochloride,no,,,False
+d00026__double outlet right ventricle,propranolol; propranolol hydrochloride,propranolol hydrochloride,no,,,False
+d00026__menopause,propranolol; propranolol hydrochloride,propranolol hydrochloride,no,,,False
+d00026__sarcoma,propranolol; propranolol hydrochloride,propranolol hydrochloride,no,,,False
+"d00027__lupus erythematosus, systemic",,,no_label,,,False
+d00028__back pain,trigger point,"flush toxins that trigger atopic skin, improve skin health",no,,,False
+"d00028__brain injuries, traumatic",bupivacaine,"bupivacaine hydrochloride; methylprednisolone acetate, lidocaine hydrochloride, bupivacaine hydrochloride, povidine iodine, isopropyl alcohol; methylp",possible,not_approved,corticosteroid label does not cover post-traumatic headache,False
+d00028__bronchiolitis obliterans syndrome,bupivacaine,"bupivacaine hydrochloride; methylprednisolone acetate, lidocaine hydrochloride, bupivacaine hydrochloride, povidine iodine, isopropyl alcohol; methylp",no,,,False
+d00028__cerebrovascular disorders,scalp nerve,,no_label,,,False
+d00028__cluster headache,exparel,bupivacaine,no,,,False
+d00028__common cold,liposomal bupivacaine,"; bupivacaine hydrochloride; doxorubicin hydrochloride; lidocaine , phenylephrine hcl; methylprednisolone acetate, lidocaine hydrochloride, bupivacain",likely,not_approved,"label does not cover this disease, or different product/molecule",False
+d00028__dysphonia,laryngeal sensory,,no_label,,,False
+d00028__endometriosis,bupivacaine; bupivacaine hydrochloride,"bupivacaine hydrochloride; methylprednisolone acetate, lidocaine hydrochloride, bupivacaine hydrochloride, povidine iodine, isopropyl alcohol; methylp",no,,,False
+d00028__intestinal diseases,liposomal bupivicaine,"; bupivicaine hydrochloride; doxorubicin hydrochloride; lidocaine , phenylephrine hcl",no,,,False
+d00028__klippel-feil syndrome,bupivacaine hcl; bupivacaine inj,bupivacaine hcl; bupivacaine hydrochloride,no,,,False
+d00028__opioid,erector spinae,,no_label,,,False
+d00028__pregnancy complications,spinal analgesia,"arnica montana, calcarea phosphorica, calendula officinalis, hypericum perforatum, medullosseinum, pulsatilla, ruta graveolens, symphytum officinale; ",no,,,False
+"d00028__stress disorders, post-traumatic",bupivacaine,"bupivacaine hydrochloride; methylprednisolone acetate, lidocaine hydrochloride, bupivacaine hydrochloride, povidine iodine, isopropyl alcohol; methylp",no,,,False
+"d00029__angina, unstable",colchicine,colchicine,no,,,False
+"d00029__aortic valve, calcification of",colchicine,colchicine,no,,,False
+d00029__cardiomyopathies,colchicine,colchicine,no,,,False
+d00029__cerebral amyloid angiopathy,colchicine,colchicine,no,,,False
+d00029__cerebral hemorrhage,colchicine only,colchicine,no,,,False
+d00029__community-acquired pneumonia,colchicine,colchicine,no,,,False
+d00029__coronary disease,colchicine,colchicine,no,,,False
+"d00029__diabetes mellitus, type 1",colchicine once-,colchicine,no,,,False
+d00029__graft failure,colchicine,colchicine,no,,,False
+d00029__heart failure,colchicine,colchicine,no,,,False
+"d00029__osteoarthritis, hip",colchicine,colchicine,no,,,False
+d00033__22q11 deletion syndrome,sertraline,sertraline; sertraline hydrochloride,no,,,False
+d00036__anorexia,olanzapine,olanzapine,no,,,False
+d00036__aortic valve disease,olanzapine,olanzapine,no,,,False
+d00036__multiple myeloma,olanzapine,olanzapine,no,,,False
+d00036__opioid-related disorders,olanzapine,olanzapine,no,,,False
+d00039__acquired immunodeficiency syndrome,baricitinib,baricitinib,no,,,False
+"d00039__arthritis, juvenile",baricitinib,baricitinib,possible,not_approved,"baricitinib label covers RA, alopecia areata, COVID-19, not systemic JIA",False
+"d00039__brain injuries, traumatic",baricitinib,baricitinib,no,,,False
+"d00039__depressive disorder, major",baricitinib,baricitinib,no,,,False
+d00039__dermatomyositis,baricitinib,baricitinib,no,,,False
+"d00039__diabetes mellitus, type 1",baricitinib,baricitinib,no,,,False
+d00039__frontal fibrosing alopecia,baricitinib,baricitinib,possible,not_approved,"baricitinib label covers alopecia areata, not frontal fibrosing alopecia",False
+d00039__graft vs host disease,baricitinib,baricitinib,no,,,False
+d00039__lichen planus,baricitinib,baricitinib,no,,,False
+d00039__neuromyelitis optica,baricitinib,baricitinib,no,,,False
+"d00039__scleroderma, systemic",baricitinib,baricitinib,no,,,False
+d00039__vitiligo,baricitinib,baricitinib,no,,,False
+d00040__breast feeding,rivaroxaban,rivaroxaban,no,,,False
+d00040__coronary aneurysm,rivaroxaban xarelto,rivaroxaban,possible,not_approved,rivaroxaban label does not cover Kawasaki disease,False
+d00040__hemostatic disorders,rivaroxaban,rivaroxaban,no,,,False
+"d00040__obesity, morbid",rivaroxaban once,rivaroxaban,possible,not_approved,"label does not cover this disease, or different product/molecule",False
+d00041__appendicitis,intravenous magnesium,"alfalfa, cadmium sulphuratum, calcarea carbonica, cuprum metallicum, ferrum metallicum, fucus vesiculosus, hypericum perforatum, kali phosphoricum, ma",no,,,False
+d00041__cerebral palsy,magnesium; magnesium sulfate,"alfalfa, cadmium sulphuratum, calcarea carbonica, cuprum metallicum, ferrum metallicum, fucus vesiculosus, hypericum perforatum, kali phosphoricum, ma",no,,,False
+d00041__critical illness,magnesium; magnesium sulfate,"alfalfa, cadmium sulphuratum, calcarea carbonica, cuprum metallicum, ferrum metallicum, fucus vesiculosus, hypericum perforatum, kali phosphoricum, ma",no,,,False
+d00041__heart arrest,magnesium; magnesium sulfate,"alfalfa, cadmium sulphuratum, calcarea carbonica, cuprum metallicum, ferrum metallicum, fucus vesiculosus, hypericum perforatum, kali phosphoricum, ma",no,,,False
+"d00041__leukemia, myeloid, acute",magnesium; magnesium sulfate,"alfalfa, cadmium sulphuratum, calcarea carbonica, cuprum metallicum, ferrum metallicum, fucus vesiculosus, hypericum perforatum, kali phosphoricum, ma",possible,not_approved,magnesium sulfate label does not cover AML,False
+d00041__mesothelioma,magnesium; magnesium sulfate,"alfalfa, cadmium sulphuratum, calcarea carbonica, cuprum metallicum, ferrum metallicum, fucus vesiculosus, hypericum perforatum, kali phosphoricum, ma",no,,,False
+d00041__neuralgia,magnesium; magnesium sulfate,"alfalfa, cadmium sulphuratum, calcarea carbonica, cuprum metallicum, ferrum metallicum, fucus vesiculosus, hypericum perforatum, kali phosphoricum, ma",possible,not_approved,magnesium sulfate label does not cover neuralgia,False
+d00041__tennis elbow,magnesium; magnesium sulfate,"alfalfa, cadmium sulphuratum, calcarea carbonica, cuprum metallicum, ferrum metallicum, fucus vesiculosus, hypericum perforatum, kali phosphoricum, ma",no,,,False
+d00042__fanconi anemia,afatinib,afatinib,no,,,False
+d00042__gallbladder neoplasms,afatinib,afatinib,possible,not_approved,"afatinib label covers NSCLC, not gallbladder carcinoma",False
+d00043__crohn disease,,,no_label,,,False
+"d00044__leukemia, myeloid, acute",entrectinib,entrectinib,no,,,False
+"d00045__diabetes, gestational",ursodeoxycholic acid,,no,,,False
+d00045__gastric intestinal metaplasia,ursodeoxycholic acid,,no,,,False
+"d00046__arthritis, juvenile",apremilast,apremilast,possible,not_approved,"apremilast label covers adult PsA, not juvenile PsA",False
+d00046__depression,apremilast,apremilast,no,,,False
+d00047__migraine without aura,topiramate,topiramate,possible,not_approved,"topiramate label covers epilepsy and migraine, not tinnitus",False
+d00048__diabetes insipidus,carboplatin,carboplatin,no,,,False
+"d00048__lymphoma, b-cell, marginal zone",carboplatin,carboplatin,no,,,False
+"d00050__depressive disorder, major",perampanel,perampanel,no,,,False
+d00051__mesothelioma,osimertinib,,possible,not_approved,"osimertinib label covers NSCLC, not mesothelioma",False
+d00053__alzheimer disease,dimethyl; dimethyl fumarate,"acetaldehyde, alfalfa, alpha-ketoglutaricum acidum, alpha-lipoicum acidum, ascorbyl palmitate, cobaltum metallicum, cysteinum, dimethyl glycine, ferru",no,,,False
+d00053__macular degeneration,dimethyl; dimethyl fumarate,"acetaldehyde, alfalfa, alpha-ketoglutaricum acidum, alpha-lipoicum acidum, ascorbyl palmitate, cobaltum metallicum, cysteinum, dimethyl glycine, ferru",no,,,False
+d00054__giant cell arteritis,bosentan dapagliflozin,bosentan; dapagliflozin,no,,,False
+d00054__resistant hypertension,bosentan,bosentan,possible,not_approved,"bosentan label covers PAH, not resistant hypertension",False
+d00059__leukemia,capivasertib,,no,,,False
+d00063__agnosia,cannabidiol,cannabidiol,no,,,False
+d00063__alzheimer disease,cannabidiol,cannabidiol,no,,,False
+"d00063__anemia, sickle cell",cannabidiol,cannabidiol,no,,,False
+d00063__anorexia nervosa,cannabidiol,cannabidiol,no,,,False
+d00063__back pain,,,no_label,,,False
+"d00063__brain injuries, traumatic",cannabidiol,cannabidiol,no,,,False
+d00063__breast neoplasms,cannabidiol,cannabidiol,no,,,False
+d00063__coitus,cannabidiol,cannabidiol,no,,,False
+d00063__endometriosis,cannabidiol extract,"cannabidiol; piperonyl butoxide, pyrethrum extract; sturgeon extract",no,,,False
+"d00063__fractures, bone",cannabidiol,cannabidiol,no,,,False
+d00063__knee arthritis,cannabidiol,cannabidiol,no,,,False
+d00063__multiple sclerosis,cannabidiol,cannabidiol,possible,not_approved,"cannabidiol label covers seizure disorders, not MS",False
+"d00063__osteoarthritis, hip",,,no_label,,,False
+"d00063__osteoarthritis, knee",cannabidiol,cannabidiol,no,,,False
+"d00063__phobia, social",cannabidiol,cannabidiol,no,,,False
+d00063__pruritus,urea lotion,"acne lotion; antiseptic lotion soap; avobenzone, homosalate, and octisalate lotion; kinfield daily dew sea kelp moisturizer sunscreen lotion broad spe",no,,,False
+d00063__rotator cuff injuries,epidiolex,cannabidiol,no,,,False
+d00063__sleep initiation and maintenance disorders,cannabidiol,cannabidiol,no,,,False
+d00063__smoking,cannabidiol,cannabidiol,no,,,False
+d00063__tobacco smoking,epidiolex,cannabidiol,no,,,False
+d00065__cardiac function,l-thyroxine,,no_label,,,False
+d00065__heart transplant infection,levothyroxine,"1,4-benzoquinone - arnica montana - oxytocin - barium carbonate - barium oxalosuccinate - corticotropin - lead - levothyroxine - lutrelin - malic acid",no,,,False
+d00065__liver cirrhosis,synthroid,,no,,,False
+d00067__brain neoplasms,lenvatinib,lenvatinib,possible,not_approved,lenvatinib label does not cover melanoma,False
+"d00067__carcinoma, merkel cell",lenvatinib product,"; dextromethorphan hbr, guaifenesin; dextromethorphan hbr, guaifenesin, diphenhydramine hcl; lenvatinib",possible,not_approved,"label does not cover this disease, or different product/molecule",False
+"d00067__carcinoma, squamous cell",lenvatinib,lenvatinib,possible,not_approved,lenvatinib label does not cover cutaneous squamous cell carcinoma,False
+"d00067__diabetes mellitus, insulin-dependent, 12",lenvatinib,lenvatinib,no,,,False
+d00067__lung diseases,lenvatinib,lenvatinib,no,,,False
+d00069__hypotension,paracetamol,,no,,,False
+d00070__cholecystitis,inj dexmedetomidine,dexmedetomidine; dexmedetomidine hydrochloride,no,,,False
+"d00070__dysautonomia, familial",dexmedetomidine sublingual,buprenorphine sublingual; buprenorphine sublingual c-iii; dexmedetomidine; dexmedetomidine hydrochloride; hyoscyamine sulfate sublingual; zolpidem tar,no,,,False
+d00070__fibromyalgia,pregabalin dexmedetomidine,dexmedetomidine; dexmedetomidine hydrochloride; pregabalin,yes,not_approved,multi-drug regimen: the combination as tested has no label,False
+d00070__foot diseases,dexmedetomidine,dexmedetomidine; dexmedetomidine hydrochloride,no,,,False
+d00070__lacerations,ropivacaine -,"dexamethasone sodium phosphate, ropivacaine hydrochloride, povidine iodine; ropivacaine hydrochloride",possible,not_approved,corticosteroid label does not cover ACL injury,False
+"d00070__osteoarthritis, hip",dexmedetomidine,dexmedetomidine; dexmedetomidine hydrochloride,no,,,False
+"d00070__osteoarthritis, knee",dexmedetomidine,dexmedetomidine; dexmedetomidine hydrochloride,no,,,False
+d00070__rib fractures,dexmedetomidine,dexmedetomidine; dexmedetomidine hydrochloride,no,,,False
+d00070__st elevation myocardial infarction,dexmedetomidine,dexmedetomidine; dexmedetomidine hydrochloride,no,,,False
+"d00070__tachycardia, ventricular",dexmedetomidine,dexmedetomidine; dexmedetomidine hydrochloride,no,,,False
+d00072__anxiety disorders,,,no_label,,,False
+d00072__cataract,taurine,"acetylcholine chloride, taurine, adenosinum cyclophosphoricum, cerebrum suis, diencephalon (suis), pineal gland (suis), thalamus opticus (suis), adren",no,,,False
+"d00072__depressive disorder, major",,,no_label,,,False
+"d00072__diabetes mellitus, type 2",taurine,"acetylcholine chloride, taurine, adenosinum cyclophosphoricum, cerebrum suis, diencephalon (suis), pineal gland (suis), thalamus opticus (suis), adren",no,,,False
+d00072__substance-related disorders,,,no_label,,,False
+d00073__cardiomyopathies,melatonin,"1,4-benzoquinone - arnica montana - oxytocin - barium carbonate - barium oxalosuccinate - corticotropin - lead - levothyroxine - lutrelin - malic acid",no,,,False
+d00073__critical illness,melatonin,"1,4-benzoquinone - arnica montana - oxytocin - barium carbonate - barium oxalosuccinate - corticotropin - lead - levothyroxine - lutrelin - malic acid",no,,,False
+d00073__hyperpigmentation,melatonin,"1,4-benzoquinone - arnica montana - oxytocin - barium carbonate - barium oxalosuccinate - corticotropin - lead - levothyroxine - lutrelin - malic acid",no,,,False
+d00073__pneumonia,melatonin,"1,4-benzoquinone - arnica montana - oxytocin - barium carbonate - barium oxalosuccinate - corticotropin - lead - levothyroxine - lutrelin - malic acid",no,,,False
+"d00073__sleep apnea, obstructive",melatonin,"1,4-benzoquinone - arnica montana - oxytocin - barium carbonate - barium oxalosuccinate - corticotropin - lead - levothyroxine - lutrelin - malic acid",no,,,False
+d00074__cystic fibrosis,midazolam,midazolam hydrochloride,no,,,False
+"d00074__sleep apnea, obstructive",midazolam propofol,midazolam hydrochloride; propofol,possible,not_approved,multi-drug regimen: the combination as tested has no label,False
+d00074__status epilepticus,seizalam,,yes,approved,midazolam (Seizalam) label: status epilepticus,True
+d00075__alzheimer disease,senicapoc,,no_label,,,False
+d00075__idiopathic pulmonary fibrosis,senicapoc,,no_label,,,False
+"d00076__leukemia, myeloid, acute",niclosamide,,no_label,,,False
+d00077__estrogen,ganirelix; ganirelix acetate,ganirelix acetate,no,,,False
+d00078__arachnophobia,morphine,morphine sulfate,no,,,False
+d00078__effect of drug,morphine,morphine sulfate,no,,,False
+d00078__emergence delirium,morphine,morphine sulfate,no,,,False
+d00078__hypoventilation,morphine,morphine sulfate,yes,approved,morphine label: acute pain severe enough to require an opioid,True
+d00078__idiopathic scoliosis,morphine,morphine sulfate,no,,,False
+"d00078__pulmonary disease, chronic obstructive",morphine; morphine hydrochloride,; morphine sulfate,no,,,False
+d00080__mucormycosis,posaconazole posaconazole,; posaconazole,no,,,False
+d00084__fibrosis,,,no_label,,,False
+d00086__aortic dissection,ketorolac,ketorolac tromethamine,no,,,False
+d00086__cleft lip,ketorolac,ketorolac tromethamine,no,,,False
+d00086__infertility,ketorolac,ketorolac tromethamine,no,,,False
+d00086__lung diseases,intravenous paracetamol,; immune globulin intravenous (human) 10%; vaccinia immune globulin intravenous (human),no,,,False
+d00087__anxiety disorders,dexamethasone injectable,dexamethasone; dexamethasone sodium phosphate; propofol injectable emulsion; triamcinolone acetonide extended-release injectable suspension,possible,not_approved,"label does not cover this disease, or different product/molecule",False
+d00087__arm,intravenous dexamethasone,dexamethasone; dexamethasone sodium phosphate; immune globulin intravenous (human) 10%; vaccinia immune globulin intravenous (human),no,,,False
+d00087__atrioventricular block,dexamethasone,dexamethasone; dexamethasone sodium phosphate,possible,not_approved,corticosteroid label does not cover AV block,False
+d00087__burns,dexamethasone,dexamethasone; dexamethasone sodium phosphate,no,,,False
+"d00087__communicable diseases, emerging",dexamethasone,dexamethasone; dexamethasone sodium phosphate,no,,,False
+d00087__cushing syndrome,dexamethasone,dexamethasone; dexamethasone sodium phosphate,no,,,False
+d00087__cytokine release syndrome,dexamethasone,dexamethasone; dexamethasone sodium phosphate,no,,,False
+d00087__deafness,dexamethasone,dexamethasone; dexamethasone sodium phosphate,no,,,False
+d00087__dysphonia,dexamethasone,dexamethasone; dexamethasone sodium phosphate,no,,,False
+d00087__endotoxemia,dexamethasone,dexamethasone; dexamethasone sodium phosphate,no,,,False
+d00087__fibrosis,dexamethasone,dexamethasone; dexamethasone sodium phosphate,no,,,False
+d00087__intervertebral disc degeneration,dexamethasone,dexamethasone; dexamethasone sodium phosphate,no,,,False
+d00087__labor induction,dexamethasone,dexamethasone; dexamethasone sodium phosphate,no,,,False
+"d00087__lung diseases, interstitial",dexamethasone,dexamethasone; dexamethasone sodium phosphate,possible,not_approved,dexamethasone label does not list lung cancer,False
+"d00087__osteoarthritis, hip",dexamethasone,dexamethasone; dexamethasone sodium phosphate,likely,approved,"dexamethasone label lists osteoarthritis (adjunct, short-term)",True
+d00087__rhabdomyolysis,dexamethasone,dexamethasone; dexamethasone sodium phosphate,no,,,False
+d00087__scoliosis,dexamethasone,dexamethasone; dexamethasone sodium phosphate,no,,,False
+d00087__sepsis,dexamethasone,dexamethasone; dexamethasone sodium phosphate,no,,,False
+"d00087__sleep apnea, obstructive",dexamethasone,dexamethasone; dexamethasone sodium phosphate,no,,,False
+d00087__steroids,dexamethasone,dexamethasone; dexamethasone sodium phosphate,no,,,False
+d00087__vitiligo,dexamethasone,dexamethasone; dexamethasone sodium phosphate,no,,,False
+d00088__intraabdominal infections,acetate ringer; ringer s,; calcium acetate; fludrocortisone acetate; hydrocortisone acetate; leuprolide acetate; mafenide acetate,no,,,False
+d00089__hematuria,furosemide,"furosemide; furosemide, benzalkonium chloride",no,,,False
+d00090__stem cell transplant complications,loratadine,"loratadine; loratadine, pseudoephedrine sulfate",no,,,False
+d00092__acute pain,oxytocin,"1,4-benzoquinone - arnica montana - oxytocin - barium carbonate - barium oxalosuccinate - corticotropin - lead - levothyroxine - lutrelin - malic acid",no,,,False
+d00092__placenta accreta,oxytocin,"1,4-benzoquinone - arnica montana - oxytocin - barium carbonate - barium oxalosuccinate - corticotropin - lead - levothyroxine - lutrelin - malic acid",no,,,False
+d00093__agnosia,capsaicin,capsaicin,possible,not_approved,OTC capsaicin label is minor aches and pains,False
+d00093__chronic pain,capsaicin,capsaicin,likely,not_approved,OTC capsaicin label is minor aches; neuropathic pain not labeled,False
+"d00094__leukemia, myeloid, acute",pemigatinib,pemigatinib,possible,not_approved,"pemigatinib label covers cholangiocarcinoma and myeloid/lymphoid neoplasms with FGFR1, not AML",False
+"d00094__lymphoma, b-cell",pemigatinib,pemigatinib,possible,not_approved,pemigatinib label does not cover B-cell NHL,False
+"d00098__anemia, hemolytic, autoimmune",ibrutinib,ibrutinib,no,,,False
+d00100__aortic valve stenosis,propofol sevoflurane,propofol; sevoflurane,no,,,False
+d00100__pneumonia,propofol,propofol,possible,approved,propofol label: sedation of intubated ICU patients,True
+d00100__spinal stenosis,propofol,propofol,no,,,False
+d00100__surgery-complications,propofol,propofol,no,,,False
+"d00101__depressive disorder, major",buprenorphine,buprenorphine; buprenorphine and naloxone; buprenorphine hydrochloride,no,,,False
+d00101__schizophrenia,buprenorphine belbuca,; buprenorphine; buprenorphine and naloxone; buprenorphine hydrochloride,no,,,False
+d00102__alzheimer disease,rapamune,; sirolimus,no,,,False
+d00102__anemia,sirolimus,sirolimus,no,,,False
+"d00102__carcinoma, basal cell",sirolimus,sirolimus,possible,not_approved,"sirolimus label covers transplant rejection, LAM",False
+"d00102__cardiomyopathy, dilated",sirolimus,sirolimus,no,,,False
+d00102__cerebral intraventricular hemorrhage,rapamycin,,no_label,,,False
+d00102__epilepsy,rapamycin,,no_label,,,False
+d00102__evans syndrome,sirolimus,sirolimus,no,,,False
+d00102__exophthalmos,sirolimus,sirolimus,no,,,False
+d00102__hematopoietic,sirolimus,sirolimus,no,,,False
+d00102__insulin resistance,rapamycin,,no_label,,,False
+d00102__intracranial aneurysm,sirolimus,sirolimus,no,,,False
+"d00102__leukemia, lymphocytic, chronic, b-cell",rapamycin,,no_label,,,False
+d00102__perimenopausal,rapamycin,,no_label,,,False
+d00102__post-acute covid-19 syndrome,sirolimus,sirolimus,no,,,False
+d00102__recurrence,rapamycin,,no_label,,,False
+d00102__thalassemia,sirolimus,sirolimus,no,,,False
+d00102__thrombocytopenia,sirolimus,sirolimus,no,,,False
+d00102__vitiligo,rapamycin,,no_label,,,False
+d00104__amyotrophic lateral sclerosis,trazodone; trazodone hydrochloride,trazodone hydrochloride,no,,,False
+d00104__cognitive dysfunction,trazodone,trazodone hydrochloride,no,,,False
+d00104__hypertension,trazodone,trazodone hydrochloride,no,,,False
+d00104__psychological well-being,trazodone,trazodone hydrochloride,no,,,False
+"d00106__colitis, ulcerative",hydroxychloroquine,hydroxychloroquine sulfate,no,,,False
+"d00106__diabetes, gestational",hydroxychloroquine,hydroxychloroquine sulfate,no,,,False
+d00106__glomerulonephritis,hydroxychloroquine soc,hydroxychloroquine sulfate,no,,,False
+d00106__myocarditis,hydroxychloroquine,hydroxychloroquine sulfate,no,,,False
+d00106__pre-eclampsia,hydroxychloroquine,hydroxychloroquine sulfate,no,,,False
+d00107__sepsis,ceftazidime-avibactam fosfomycin,"aztreonam and avibactam; ceftazidime; ceftazidime, avibactam; fosfomycin disodium; fosfomycin tromethamine",yes,not_approved,multi-drug regimen: the combination as tested has no label,False
+d00108__avoidant restrictive food intake disorder,cyproheptadine,cyproheptadine hydrochloride,possible,not_approved,cyproheptadine label covers allergic conditions,False
+d00108__myocardial infarction,cyproheptadine,cyproheptadine hydrochloride,no,,,False
+"d00109__arthritis, rheumatoid",l-carnitine,"cactus grandiflorus, l-carnitine, linum usitatissimum, strophanthus hispidus, borago officinalis, heart (suis), kali carbonicum, kali nitricum, thyroi",no,,,False
+"d00109__infertility, male",l-carnitine,"cactus grandiflorus, l-carnitine, linum usitatissimum, strophanthus hispidus, borago officinalis, heart (suis), kali carbonicum, kali nitricum, thyroi",no,,,False
+d00109__myocardial infarction,l-carnitine,"cactus grandiflorus, l-carnitine, linum usitatissimum, strophanthus hispidus, borago officinalis, heart (suis), kali carbonicum, kali nitricum, thyroi",no,,,False
+d00109__phenylketonurias,l-carnitine,"cactus grandiflorus, l-carnitine, linum usitatissimum, strophanthus hispidus, borago officinalis, heart (suis), kali carbonicum, kali nitricum, thyroi",no,,,False
+d00109__precursor cell lymphoblastic leukemia-lymphoma,levocarnitine,"cholinum, l-arginine, l-carnitine, l-ornithine, pantothenic acid; levocarnitine",possible,not_approved,levocarnitine label covers carnitine deficiency,False
+d00111__amyotrophic lateral sclerosis,acetylcysteine,acetylcysteine; multivitamin,no,,,False
+d00111__carpal tunnel syndrome,n-acetyl cysteine,".alpha.-ketoglutaric acid - aconitic acid, cis - adenosine triphosphate - alpha lipoic acid - ascorbic acid - asian ginseng - barium cation - beet - c",no,,,False
+d00111__covid-19,n-acetylcysteine,,no_label,,,False
+"d00111__hearing loss, sensorineural",acetyl cysteine,dimethicone; zinc oxide,no,,,False
+d00111__huntington disease,,,no_label,,,False
+d00111__hysterectomy,n-acetylcysteine,,no_label,,,False
+d00111__irritable bowel syndrome,rifaximin n-acetylcysteine,acetylcysteine; multivitamin; rifaximin,yes,not_approved,"label does not cover this disease, or different product/molecule",False
+"d00111__leukemia, myeloid, acute",n-acetyl-l-cysteine,,no_label,,,False
+"d00111__lupus erythematosus, systemic",n-acetylcysteine,,no_label,,,False
+d00111__lymphoma,n-acetylcysteine,,no_label,,,False
+d00111__multiple sclerosis,n-acetyl cysteine,".alpha.-ketoglutaric acid - aconitic acid, cis - adenosine triphosphate - alpha lipoic acid - ascorbic acid - asian ginseng - barium cation - beet - c",no,,,False
+d00111__stomatitis,n-acetylcysteine,,no_label,,,False
+d00111__thrombotic microangiopathies,n-acetylcysteine,,no_label,,,False
+d00111__tuberculosis,n-acetyl cysteine,".alpha.-ketoglutaric acid - aconitic acid, cis - adenosine triphosphate - alpha lipoic acid - ascorbic acid - asian ginseng - barium cation - beet - c",no,,,False
+d00114__asthma,duloxetine,duloxetine; duloxetine hydrochloride,no,,,False
+d00114__gallbladder diseases,duloxetine,duloxetine; duloxetine hydrochloride,no,,,False
+d00114__tha,duloxetine,duloxetine; duloxetine hydrochloride,no,,,False
+d00122__dementia,clopidogrel,clopidogrel; clopidogrel bisulfate,possible,not_approved,clopidogrel label does not cover covert brain infarction,False
+d00122__dry age-related macular degeneration,clopidogrel,clopidogrel; clopidogrel bisulfate,no,,,False
+d00125__obesity,drospirenone,drospirenone and ethinyl estradiol,no,,,False
+d00126__tobacco smoking,bupropion,bupropion hydrochloride,no,,,False
+d00127__hip joint,flumazenil,flumazenil,no,,,False
+d00129__acute coronary syndrome,doxycycline,doxycycline; doxycycline hyclate; doxycycline monohydrate,no,,,False
+d00129__meningitis,doxycycline,doxycycline; doxycycline hyclate; doxycycline monohydrate,no,,,False
+d00129__neurofibromatosis 2,doxycycline doxy,doxy 100(tm) doxycycline,no,,,False
+d00129__wet macular degeneration,doxycycline hyclate,doxycycline; doxycycline hyclate,no,,,False
+d00130__acute bronchiolitis due to respiratory syncytial virus,adrenaline,; alcohol,no,,,False
+"d00130__anesthesia, local",epinephrine ropivacaine,"adrenalinum, allium cepa, ambrosia artemisiaefolia, arsenicum iodatum, mugwort pollen (artemisia vulgaris), bellis perennis, brassica spp, chenopodium",likely,not_approved,multi-drug regimen: the combination as tested has no label,False
+d00130__child behavior,mepivacaine epinephrine,"adrenalinum, allium cepa, ambrosia artemisiaefolia, arsenicum iodatum, mugwort pollen (artemisia vulgaris), bellis perennis, brassica spp, chenopodium",possible,not_approved,"label does not cover this disease, or different product/molecule",False
+d00130__no-reflow phenomenon,epinephrine,"adrenalinum, allium cepa, ambrosia artemisiaefolia, arsenicum iodatum, mugwort pollen (artemisia vulgaris), bellis perennis, brassica spp, chenopodium",no,,,False
+d00130__obesity,epinephrine,"adrenalinum, allium cepa, ambrosia artemisiaefolia, arsenicum iodatum, mugwort pollen (artemisia vulgaris), bellis perennis, brassica spp, chenopodium",no,,,False
+d00130__shoulder pain,epinephrine,"adrenalinum, allium cepa, ambrosia artemisiaefolia, arsenicum iodatum, mugwort pollen (artemisia vulgaris), bellis perennis, brassica spp, chenopodium",no,,,False
+d00131__aortic coarctation,amlodipine,amlodipine and benazepril hydrochloride; amlodipine and olmesartan medoxomil; amlodipine besylate,no,,,False
+d00132__acute coronary syndrome,dapagliflozin,dapagliflozin,no,,,False
+d00132__anemia,dapagliflozin,dapagliflozin,no,,,False
+d00132__atrial fibrillation,dapagliflozin,dapagliflozin,no,,,False
+d00132__cardio-renal syndrome,dapagliflozin,dapagliflozin,likely,approved,dapagliflozin label lists heart failure,True
+d00132__depression,dapagliflozin,dapagliflozin,no,,,False
+d00132__diabetic macular edema,dapagliflozin,dapagliflozin,no,,,False
+d00132__eye diseases,dapagliflozin,dapagliflozin,no,,,False
+d00132__fontan circulation,dapagliflozin,dapagliflozin,no,,,False
+"d00132__hepatitis b, chronic",dapagliflozin,dapagliflozin,no,,,False
+"d00132__hypertension, pregnancy-induced",dapagliflozin,dapagliflozin,no,,,False
+d00132__lupus nephritis,dapagliflozin,dapagliflozin,no,,,False
+d00132__myocardial infarction,dapagliflozin,dapagliflozin,no,,,False
+d00132__myocardial ischemia,dapagliflozin,dapagliflozin,no,,,False
+d00132__nephrotic syndrome,dapagliflozin,dapagliflozin,no,,,False
+d00132__non-st elevated myocardial infarction,dapagliflozin propanediol,dapagliflozin,no,,,False
+d00132__renal insufficiency,dapagliflozin,dapagliflozin,possible,not_approved,dapagliflozin label does not cover heart transplant failure,False
+d00132__st elevation myocardial infarction,dapagliflozin,dapagliflozin,no,,,False
+"d00133__diabetes mellitus, type 2",dextrose,"anhydrous citric acid, trisodium citrate dihydrate, sodium phosphate, monobasic, monohydrate, dextrose monohydrate, and adenine; dextrose monohydrate;",no,,,False
+d00134__asymptomatic infections,mupirocin chlorhexidine,chlorhexidine gluconate; chlorhexidine gluconate 0.12% oral rinse; chlorhexidine gluconate and isopropyl alcohol; chlorhexidine gluconate solution 0.7,yes,not_approved,"label does not cover this disease, or different product/molecule",False
+d00134__cough,lidocaine chlorhexidine; lidocaine hydrochloride,"; burn ease, 3.5g; first aid burn cream; lidocaine hydrochloride; ps-3866 burn ease, 0.9g; ps-3885 burn ease, 3.5g",no,,,False
+d00134__erectile dysfunction,chlorhexidine,chlorhexidine gluconate; chlorhexidine gluconate 0.12% oral rinse; chlorhexidine gluconate and isopropyl alcohol; chlorhexidine gluconate solution 0.7,no,,,False
+"d00134__lupus erythematosus, systemic",,,no_label,,,False
+"d00134__pain, postoperative",chlorhexidine,chlorhexidine gluconate; chlorhexidine gluconate 0.12% oral rinse; chlorhexidine gluconate and isopropyl alcohol; chlorhexidine gluconate solution 0.7,possible,not_approved,chlorhexidine rinse label covers gingivitis,False
+"d00135__rhinitis, allergic",arbidol,,no_label,,,False
+"d00139__diabetes mellitus, type 1",phentolamine,phentolamine mesylate,no,,,False
+d00140__pulmonary hypertension due to left heart disease,milrinone inhalation,budesonide inhalation; ipratropium bromide inhalation; kit for the preparation of technetium tc 99m-labeled carbon inhalation aerosol; milrinone lacta,possible,not_approved,"label does not cover this disease, or different product/molecule",False
+d00140__shock,milrinone,milrinone lactate; milrinone lactate in 5% dextrose; milrinone lactate in dextrose,no,,,False
+d00142__abdominal pain,cyclophosphamide,cyclophosphamide,no,,,False
+d00142__aneurysm,cyclophosphamide,cyclophosphamide,no,,,False
+d00142__glomerulonephritis rapidly progressive,cyclophosphamid,cyclophosphamide,no,,,False
+d00142__renal insufficiency,rituximab fludarabine,fludarabine phosphate; rituximab; rituximab-abbs; rituximab-arrx; rituximab-pvvr,no,,,False
+d00146__appendicitis,antibiotic,"first aid antibiotic original strength; ps - 2895 triple antibiotic , 0.5g; ps-2261 triple antibiotic, 0.5g; triple antibiotic",no,,,False
+"d00146__pneumonia, ventilator-associated",antibiotic,"first aid antibiotic original strength; ps - 2895 triple antibiotic , 0.5g; ps-2261 triple antibiotic, 0.5g; triple antibiotic",no,,,False
+d00146__urinary tract infections,antibiotic,"first aid antibiotic original strength; ps - 2895 triple antibiotic , 0.5g; ps-2261 triple antibiotic, 0.5g; triple antibiotic",possible,not_approved,first-aid antibiotic label,False
+d00147__bile duct neoplasms,anlotinib,,no_label,,,False
+d00147__breast neoplasm female,anlotinib fulvestrant,fulvestrant,possible,not_approved,"label does not cover this disease, or different product/molecule",False
+"d00147__carcinoma, squamous cell",anlotinib; anlotinib hydrochloride,"polyethylene glycol 400, tetrahydrozoline hcl; ropinirole; sertraline hydrochloride; tamsulosin hydrochloride; tetrahydrozoline hcl",no,,,False
+d00147__idiopathic pulmonary fibrosis,anlotinib,,no_label,,,False
+"d00148__ichthyosis, x-linked",ifosfamide,ifosfamide; ifosfamide for injection,no,,,False
+d00150__cataract,metoclopramide,metoclopramide,no,,,False
+d00152__cognitive dysfunction,nicorandil,,no_label,,,False
+"d00152__diabetes mellitus, type 2",nicorandil,,no_label,,,False
+d00152__type2 diabetes mellitus,nicorandil,,no_label,,,False
+d00157__alcohol drinking,spironolactone,spironolactone; spironolactone and hydrochlorothiazide,no,,,False
+"d00157__arthritis, rheumatoid",spironolactone,spironolactone; spironolactone and hydrochlorothiazide,no,,,False
+d00157__cerebral hemorrhage,spironolactone,spironolactone; spironolactone and hydrochlorothiazide,no,,,False
+d00158__anorexia nervosa,chloride; sodium chloride,"apis mellifica, echinacea, hydrastis canadensis, taraxacum officinale, aconitum napellus, aethusa cynapium, agaricus muscarius, aletris farinosa, alfa",no,,,False
+d00158__ascites,chloride; sodium chloride,"apis mellifica, echinacea, hydrastis canadensis, taraxacum officinale, aconitum napellus, aethusa cynapium, agaricus muscarius, aletris farinosa, alfa",no,,,False
+d00158__coronary artery disease,chloride; sodium chloride,"apis mellifica, echinacea, hydrastis canadensis, taraxacum officinale, aconitum napellus, aethusa cynapium, agaricus muscarius, aletris farinosa, alfa",no,,,False
+d00158__coronavirus infections,chloride; sodium chloride,"apis mellifica, echinacea, hydrastis canadensis, taraxacum officinale, aconitum napellus, aethusa cynapium, agaricus muscarius, aletris farinosa, alfa",no,,,False
+d00158__covid-19,chloride; sodium chloride,"apis mellifica, echinacea, hydrastis canadensis, taraxacum officinale, aconitum napellus, aethusa cynapium, agaricus muscarius, aletris farinosa, alfa",no,,,False
+d00158__crohn disease,chloride; sodium chloride,"apis mellifica, echinacea, hydrastis canadensis, taraxacum officinale, aconitum napellus, aethusa cynapium, agaricus muscarius, aletris farinosa, alfa",no,,,False
+d00158__decompression sickness,chloride inj; sodium chloride,"apis mellifica, echinacea, hydrastis canadensis, taraxacum officinale, aconitum napellus, aethusa cynapium, agaricus muscarius, aletris farinosa, alfa",no,,,False
+"d00158__dermatitis, atopic",chloride; sodium chloride,"apis mellifica, echinacea, hydrastis canadensis, taraxacum officinale, aconitum napellus, aethusa cynapium, agaricus muscarius, aletris farinosa, alfa",no,,,False
+d00158__digestive system diseases,chloride inj; sodium chloride,"apis mellifica, echinacea, hydrastis canadensis, taraxacum officinale, aconitum napellus, aethusa cynapium, agaricus muscarius, aletris farinosa, alfa",no,,,False
+d00158__ehlers-danlos syndrome,chloride; sodium chloride,"apis mellifica, echinacea, hydrastis canadensis, taraxacum officinale, aconitum napellus, aethusa cynapium, agaricus muscarius, aletris farinosa, alfa",no,,,False
+"d00158__fractures, open",chloride; sodium chloride,"apis mellifica, echinacea, hydrastis canadensis, taraxacum officinale, aconitum napellus, aethusa cynapium, agaricus muscarius, aletris farinosa, alfa",no,,,False
+d00158__hyperlipidemias,chloride; sodium chloride,"apis mellifica, echinacea, hydrastis canadensis, taraxacum officinale, aconitum napellus, aethusa cynapium, agaricus muscarius, aletris farinosa, alfa",no,,,False
+d00158__hypersensitivity,chloride; sodium chloride,"apis mellifica, echinacea, hydrastis canadensis, taraxacum officinale, aconitum napellus, aethusa cynapium, agaricus muscarius, aletris farinosa, alfa",no,,,False
+"d00158__hypertension, pulmonary",chloride; sodium chloride,"apis mellifica, echinacea, hydrastis canadensis, taraxacum officinale, aconitum napellus, aethusa cynapium, agaricus muscarius, aletris farinosa, alfa",no,,,False
+d00158__idiopathic pulmonary fibrosis,chloride; sodium chloride,"apis mellifica, echinacea, hydrastis canadensis, taraxacum officinale, aconitum napellus, aethusa cynapium, agaricus muscarius, aletris farinosa, alfa",no,,,False
+"d00158__infertility, male",chloride; sodium chloride,"apis mellifica, echinacea, hydrastis canadensis, taraxacum officinale, aconitum napellus, aethusa cynapium, agaricus muscarius, aletris farinosa, alfa",no,,,False
+d00158__iron deficiencies,chloride inj; sodium chloride,"apis mellifica, echinacea, hydrastis canadensis, taraxacum officinale, aconitum napellus, aethusa cynapium, agaricus muscarius, aletris farinosa, alfa",no,,,False
+d00158__placenta previa,tranexamic acid,tranexamic acid,possible,not_approved,tranexamic acid label covers hemophilia dental extraction,False
+d00158__pneumonia,saline chloride; saline sodium,; (saline); sodium chloride,no,,,False
+d00158__surgical complication,chloride; sodium chloride,"apis mellifica, echinacea, hydrastis canadensis, taraxacum officinale, aconitum napellus, aethusa cynapium, agaricus muscarius, aletris farinosa, alfa",no,,,False
+d00158__trigeminal neuralgia,chloride for; sodium chloride,"apis mellifica, echinacea, hydrastis canadensis, taraxacum officinale, aconitum napellus, aethusa cynapium, agaricus muscarius, aletris farinosa, alfa",no,,,False
+d00160__obesity,moxifloxacin,"moxifloxacin; moxifloxacin hydrochloride; moxifloxacin hydrochloride tablets, 400 mg; moxifloxacin ophthalmic solution",no,,,False
+d00162__anorexia nervosa,naltrexone; naltrexone hydrochloride,naltrexone hydrochloride,no,,,False
+d00162__chronic cough,triamcinolone acetonide,triamcinolone acetonide,no,,,False
+d00162__de quervain disease,triamcinolone to,triamcinolone acetonide,yes,approved,triamcinolone label: synovitis of osteoarthritis,True
+d00162__gingival recession,triamcinolone acetonide,triamcinolone acetonide,no,,,False
+d00162__keloid,triamcinolone,triamcinolone acetonide,no,,,False
+d00164__hypersensitivity,desloratadine betamethasone,betamethasone dipropionate; betamethasone sodium phosphate and betamethasone acetate; betamethasone valerate; desloratadine; desloratadine and pseudoe,yes,not_approved,multi-drug regimen: the combination as tested has no label,False
+d00165__dyspnea,trixeo aerosphere,; glycopyrrolate and formoterol fumarate,yes,approved,budesonide/glycopyrronium/formoterol (Breztri) label: COPD,True
+d00165__thoracic surgery,formoterol; formoterol fumarate,budesonide and formoterol fumarate dihydrate; formoterol fumarate,no,,,False
+"d00168__dilatation, pathologic",tranexamic acid,tranexamic acid,no,,,False
+d00168__inflammatory response,tranexamic acid,tranexamic acid,no,,,False
+"d00168__leukemia, myeloid, acute",tranexamic acid,tranexamic acid,no,,,False
+d00168__melanoma,tranexamic acid,tranexamic acid,no,,,False
+d00168__musculoskeletal diseases,tranexamic acid,tranexamic acid,no,,,False
+d00170__chorioamnionitis,azithromycin,azithromycin; azithromycin dihydrate; azithromycin monohydrate,no,,,False
+d00170__critical illness,azithromycin,azithromycin; azithromycin dihydrate; azithromycin monohydrate,possible,not_approved,azithromycin label does not cover asthma,False
+d00170__idiopathic pulmonary fibrosis,azithromycin,azithromycin; azithromycin dihydrate; azithromycin monohydrate,possible,not_approved,azithromycin label does not cover IPF,False
+d00170__mortality,azithromycin,azithromycin; azithromycin dihydrate; azithromycin monohydrate,no,,,False
+d00172__neuroendocrine tumors,cabozantinib,cabozantinib,yes,approved,cabozantinib label: pancreatic and extra-pancreatic neuroendocrine tumors,True
+"d00175__aortic aneurysm, abdominal",ropivacaine,"dexamethasone sodium phosphate, ropivacaine hydrochloride, povidine iodine; ropivacaine hydrochloride",no,,,False
+d00175__patella fracture,ropivacaine; ropivacaine hcl,"; dexamethasone sodium phosphate, ropivacaine hydrochloride, povidine iodine; ropivacaine hydrochloride",no,,,False
+d00175__renal colic,ropivacaine,"dexamethasone sodium phosphate, ropivacaine hydrochloride, povidine iodine; ropivacaine hydrochloride",no,,,False
+d00176__primary central nervous system lymphoma,tirabrutinib,,no_label,,,False
+d00178__congenital bone marrow failure syndromes,decitabine,decitabine,possible,not_approved,decitabine label covers MDS,False
+d00180__body weight,actos,,likely,not_approved,"label covers type 2 diabetes, not pre-diabetes",False
+d00181__acute myocarditis,methylprednisolone,"methylprednisolone; methylprednisolone acetate, lidocaine hydrochloride, bupivacaine hydrochloride, povidine iodine, isopropyl alcohol; methylpredniso",no,,,False
+d00181__agnosia,methylprednisolone,"methylprednisolone; methylprednisolone acetate, lidocaine hydrochloride, bupivacaine hydrochloride, povidine iodine, isopropyl alcohol; methylpredniso",possible,not_approved,corticosteroid label does not cover pain management,False
+d00181__dizziness,methylprednisolon,"methylprednisolone; methylprednisolone acetate, lidocaine hydrochloride, bupivacaine hydrochloride, povidine iodine, isopropyl alcohol; methylpredniso",no,,,False
+d00181__gaucher disease,methylprednisolone,"methylprednisolone; methylprednisolone acetate, lidocaine hydrochloride, bupivacaine hydrochloride, povidine iodine, isopropyl alcohol; methylpredniso",no,,,False
+d00181__hand osteoarthritis,methylprednisolone; methylprednisolone acetate,"methylprednisolone; methylprednisolone acetate; methylprednisolone acetate, lidocaine hydrochloride, bupivacaine hydrochloride, povidine iodine, isopr",possible,approved,methylprednisolone acetate label: synovitis of osteoarthritis,True
+d00181__ischemia,methylprednisolone,"methylprednisolone; methylprednisolone acetate, lidocaine hydrochloride, bupivacaine hydrochloride, povidine iodine, isopropyl alcohol; methylpredniso",no,,,False
+d00181__primary membranous nephropathy,methylprednisolone,"methylprednisolone; methylprednisolone acetate, lidocaine hydrochloride, bupivacaine hydrochloride, povidine iodine, isopropyl alcohol; methylpredniso",no,,,False
+d00181__st elevation myocardial infarction,methylprednisolone,"methylprednisolone; methylprednisolone acetate, lidocaine hydrochloride, bupivacaine hydrochloride, povidine iodine, isopropyl alcohol; methylpredniso",possible,not_approved,corticosteroid label does not cover STEMI,False
+d00183__breast neoplasm female,docetaxel,docetaxel; docetaxel anhydrous,possible,approved,docetaxel label: breast cancer,True
+d00183__carcinoma in situ,intravesical gemcitabine,gemcitabine; gemcitabine hydrochloride; gemcitabine intravesical; valrubicin intravesical solution,yes,not_approved,"label does not cover this disease, or different product/molecule",False
+"d00183__carcinoma, merkel cell",docetaxel,docetaxel; docetaxel anhydrous,possible,not_approved,docetaxel label does not cover Merkel cell carcinoma/unspecified solid tumor,False
+"d00186__aortic aneurysm, thoracoabdominal",ketamine,ketamine hydrochloride,no,,,False
+d00186__cholecystectomy,ketalar,; ketamine hydrochloride,no,,,False
+d00186__cleft palate,nebulization dexmedetomidine,dexmedetomidine; dexmedetomidine hydrochloride,yes,not_approved,multi-drug regimen: the combination as tested has no label,False
+d00186__endometriosis,ketamine,ketamine hydrochloride,no,,,False
+d00186__spasm,ketamine,ketamine hydrochloride,no,,,False
+d00186__spinal stenosis,ketamine,ketamine hydrochloride,no,,,False
+"d00189__hypertension, pregnancy-induced",acetylsalicylic acid,"; acetaminophen, aspirin, caffeine",no,,,False
+"d00192__lymphoma, large-cell, anaplastic",vinblastine,vinblastine sulfate,possible,not_approved,"vinblastine label covers Hodgkin, testicular cancer, others",False
+d00193__prostatic hyperplasia,raloxifene,raloxifene hydrochloride,possible,not_approved,raloxifene label covers osteoporosis and breast cancer risk,False
+"d00195__rhinitis, allergic",ganciclovir,ganciclovir sodium,no,,,False
+d00196__alcoholism,simvastatin,ezetimibe and simvastatin; simvastatin,no,,,False
+d00196__bone density,simvastatin,ezetimibe and simvastatin; simvastatin,possible,not_approved,simvastatin label covers lipids and CV risk,False
+d00196__cardiomyopathies,simvastatin,ezetimibe and simvastatin; simvastatin,no,,,False
+"d00196__cholangitis, sclerosing",simvastatin,ezetimibe and simvastatin; simvastatin,no,,,False
+d00196__endometriosis,simvastatin,ezetimibe and simvastatin; simvastatin,no,,,False
+d00196__lymphoma,simvastatin,ezetimibe and simvastatin; simvastatin,no,,,False
+d00202__lethargy,risperidone,risperidone,no,,,False
+d00204__joint infection,omadacycline,omadacycline,possible,not_approved,omadacycline label covers CABP and ABSSSI,False
+d00206__critical illness,noradrenaline,,no,,,False
+d00206__neoplasms,norepinephrine phenylephrine,"acetaminophen, dextromethorphan hbr, phenylephrine hcl; acetaminophen, dextromethorphan hydrobromide, guaifenesin, phenylephrine hydrochloride; acetam",no,,,False
+d00207__autism spectrum disorder,lumateperone,lumateperone,yes,approved,lumateperone label: schizophrenia,True
+"d00207__depressive disorder, major",lumateperone,lumateperone,yes,approved,lumateperone label: adjunctive MDD,True
+d00207__psychotic disorders,lumateperone,lumateperone,no,,,False
+d00208__alzheimer disease,lemborexant,lemborexant,no,,,False
+d00208__dementia,lemborexant,lemborexant,yes,approved,lemborexant label: insomnia,True
+"d00208__depressive disorder, major",lemborexant,lemborexant,no,,,False
+d00208__epilepsy,lemborexant,lemborexant,no,,,False
+d00208__motor disorders,lemborexant,lemborexant,no,,,False
+d00208__sleep,lemborexant,lemborexant,yes,approved,"lemborexant label: insomnia (program indication ""sleep"" assumed to mean insomnia)",True
+d00209__fallopian tube,paclitaxel bev,paclitaxel; paclitaxel protein-bound particles,no,,,False
+d00213__acute myeloid leukemia in remission,venetoclax,venetoclax,possible,approved,venetoclax label: newly diagnosed AML (named; population restricted),True
+"d00213__anemia, refractory, with excess of blasts",venetoclax,venetoclax,no,,,False
+"d00213__leukemia, hairy cell",venetoclax,venetoclax,possible,not_approved,venetoclax label covers CLL/SLL and AML,False
+"d00213__leukemia, monocytic, acute",venetoclax,venetoclax,possible,approved,venetoclax label: AML (named; subtype of AML),True
+"d00213__leukemia, promyelocytic, acute",venetoclax,venetoclax,possible,approved,venetoclax label: AML (named; APL is an AML subtype),True
+d00213__precursor cell lymphoblastic leukemia-lymphoma,venetoclax,venetoclax,possible,not_approved,venetoclax label does not cover ALL,False
+d00214__aneurysm,estradiol,estradiol; levonorgestrel and ethinyl estradiol; norgestimate and ethinyl estradiol,no,,,False
+d00214__breast feeding,estradiol,estradiol; levonorgestrel and ethinyl estradiol; norgestimate and ethinyl estradiol,possible,not_approved,estradiol label does not cover breastfeeding,False
+"d00214__infertility, female",estradiol valerate,estradiol valerate; estradiol valerate and estradiol valerate/dienogest,possible,not_approved,estradiol valerate label covers contraception and heavy menstrual bleeding,False
+d00214__urinary tract infections,estradiol,estradiol; levonorgestrel and ethinyl estradiol; norgestimate and ethinyl estradiol,no,,,False
+d00215__rem sleep behavior disorder,idebenone,,no,,,False
+d00218__acute kidney injury,rocuronium,rocuronium bromide,no,,,False
+"d00219__stress disorders, traumatic, acute",cyclobenzaprine; cyclobenzaprine hcl,cyclobenzaprine hcl; cyclobenzaprine hydrochloride,no,,,False
+d00223__connective tissue diseases,treprostinil sustained,; treprostinil; water,yes,not_approved,"label does not cover this disease, or different product/molecule",False
+d00227__adenosine,caffeine,"acetaminophen,caffeine; apis mellifica, echinacea, hydrastis canadensis, taraxacum officinale, aconitum napellus, aethusa cynapium, agaricus muscarius",no,,,False
+d00227__bronchopulmonary dysplasia,caffeine,"acetaminophen,caffeine; apis mellifica, echinacea, hydrastis canadensis, taraxacum officinale, aconitum napellus, aethusa cynapium, agaricus muscarius",no,,,False
+d00229__brain neoplasms,fentanyl,fentanyl; fentanyl citrate,no,,,False
+d00229__labor and delivery,ropivacaine fentanyl,"dexamethasone sodium phosphate, ropivacaine hydrochloride, povidine iodine; fentanyl; fentanyl citrate; ropivacaine hydrochloride",possible,not_approved,multi-drug regimen: the combination as tested has no label,False
+d00229__sarcoma,fentanyl,fentanyl; fentanyl citrate,no,,,False
+d00230__aneurysm,lidocaine,"burn ease, 3.5g; first aid burn cream; glycerin 14.4%, lidocaine 5%, petrolatum 15%, phenylephrine hcl 0.25%; ps-3866 burn ease, 0.9g; ps-3885 burn ea",no,,,False
+d00230__cad,lidocaine; lidocaine hydrochloride,"burn ease, 3.5g; first aid burn cream; glycerin 14.4%, lidocaine 5%, petrolatum 15%, phenylephrine hcl 0.25%; lidocaine hydrochloride; ps-3866 burn ea",no,,,False
+"d00230__carcinoma, squamous cell",lidocaine injectable,"burn ease, 3.5g; first aid burn cream; glycerin 14.4%, lidocaine 5%, petrolatum 15%, phenylephrine hcl 0.25%; propofol injectable emulsion; ps-3866 bu",no,,,False
+d00230__hearing loss,lidocaine,"burn ease, 3.5g; first aid burn cream; glycerin 14.4%, lidocaine 5%, petrolatum 15%, phenylephrine hcl 0.25%; ps-3866 burn ease, 0.9g; ps-3885 burn ea",no,,,False
+"d00230__hepatitis b, chronic",,,no_label,,,False
+d00230__hpv,lidocaine,"burn ease, 3.5g; first aid burn cream; glycerin 14.4%, lidocaine 5%, petrolatum 15%, phenylephrine hcl 0.25%; ps-3866 burn ease, 0.9g; ps-3885 burn ea",no,,,False
+d00230__syphilis,lidocaine,"burn ease, 3.5g; first aid burn cream; glycerin 14.4%, lidocaine 5%, petrolatum 15%, phenylephrine hcl 0.25%; ps-3866 burn ease, 0.9g; ps-3885 burn ea",no,,,False
+d00230__tachycardia,lidocaine,"burn ease, 3.5g; first aid burn cream; glycerin 14.4%, lidocaine 5%, petrolatum 15%, phenylephrine hcl 0.25%; ps-3866 burn ease, 0.9g; ps-3885 burn ea",no,,,False
+d00231__brain diseases,etoposide,etoposide,no,,,False
+"d00233__hypertension, portal",perflutren lipid,human albumin microspheres and perflutren; perflutren,no,,,False
+d00233__melanoma,definity,; perflutren,no,,,False
+d00233__sarcoma,definity,; perflutren,no,,,False
+"d00235__arthritis, juvenile",deucravacitinib,deucravacitinib,possible,not_approved,deucravacitinib label covers plaque psoriasis,False
+d00235__autoimmune diseases,deucravacitinib,deucravacitinib,possible,not_approved,deucravacitinib label covers plaque psoriasis,False
+d00235__epidermolysis bullosa simplex,deucravacitinib,deucravacitinib,no,,,False
+"d00235__lupus erythematosus, cutaneous",deucravacitinib,deucravacitinib,no,,,False
+d00235__pityriasis rubra pilaris,deucravacitinib,deucravacitinib,no,,,False
+d00235__sjogren's syndrome,deucravacitinib,deucravacitinib,no,,,False
+d00235__vitiligo,deucravacitinib,deucravacitinib,no,,,False
+d00236__delirium,valproate,valproate sodium,no,,,False
+d00236__inflammation,sodium valproate; valproate,; valproate sodium,no,,,False
+d00237__atrial fibrillation,mannitol,"dextrose monohydrate, trisodium citrate dihydrate, anhydrous citric acid, sodium phosphate, monobasic, unspecified form, sodium chloride, mannitol, an",no,,,False
+d00238__sleep initiation and maintenance disorders,ticagrelor,ticagrelor,no,,,False
+d00239__ascites,atorvastatin,amlodipine and atorvastatin; atorvastatin calcium,no,,,False
+d00239__brain death,atorvastatin,amlodipine and atorvastatin; atorvastatin calcium,possible,approved,atorvastatin label: reduce risk of stroke,True
+"d00239__carcinoma, squamous cell",atorvastatin,amlodipine and atorvastatin; atorvastatin calcium,no,,,False
+"d00239__colitis, ulcerative",atorvastatin calcium,amlodipine and atorvastatin; atorvastatin calcium,no,,,False
+d00239__covid-19,atorvastatin,amlodipine and atorvastatin; atorvastatin calcium,no,,,False
+d00239__endometrial hyperplasia,medroxyprogesterone acetate; medroxyprogesterone atorvastatin,medroxyprogesterone acetate,yes,not_approved,"medroxyprogesterone label covers prevention of endometrial hyperplasia, not atypical hyperplasia",False
+d00239__fibrosis,atorvastatin,amlodipine and atorvastatin; atorvastatin calcium,no,,,False
+"d00239__hypertension, pregnancy-induced",atorvastatin,amlodipine and atorvastatin; atorvastatin calcium,possible,not_approved,atorvastatin label does not cover hypertensive disorders of pregnancy,False
+d00239__macular degeneration,atorvastatin,amlodipine and atorvastatin; atorvastatin calcium,no,,,False
+d00239__obesity,atorvastatin,amlodipine and atorvastatin; atorvastatin calcium,no,,,False
+d00239__tuberculosis,atorvastatin anti,amlodipine and atorvastatin; atorvastatin calcium,no,,,False
+d00242__clonorchiasis,albendazole,albendazole,no,,,False
+"d00242__depression, postpartum",albendazole,albendazole,no,,,False
+"d00245__spastic paraplegia, hereditary",calcium folinate,calcium folinate,no,,,False
+"d00247__anemia, sickle cell",famotidine,famotidine; ibuprofen and famotidine,no,,,False
+d00247__carcinoma,famotidine,famotidine; ibuprofen and famotidine,no,,,False
+d00251__fibrosis,esomeprazole,esomeprazole magnesium,no,,,False
+d00251__obesity,esomeprazole,esomeprazole magnesium,no,,,False
+"d00252__leukemia, lymphocytic, chronic, b-cell",docirbrutinib,,no_label,,,False
+d00255__neurofibromatosis 1,vincristine; vincristine sulfate,vincristine sulfate,no,,,False
+d00257__lymphoma,golcadomide,,no_label,,,False
+"d00257__lymphoma, follicular",golcadomide,,no_label,,,False
+"d00257__lymphoma, large b-cell, diffuse",golcadomide,,no_label,,,False
+"d00257__lymphoma, non-hodgkin",golcadomide,,no_label,,,False
+"d00258__carcinoma, squamous cell",,,no_label,,,False
+d00258__digestive system diseases,indocyanine green,indocyanine green; indocyanine green and water,possible,not_approved,"indocyanine green label is imaging, not a disease",False
+d00258__esophageal atresia with or without tracheoesophageal fistula,indocyanine green,indocyanine green; indocyanine green and water,no,,,False
+d00258__hemophilia a,nuwiq,,no_label,,,False
+"d00258__obesity, morbid",indocyanine green,indocyanine green; indocyanine green and water,no,,,False
+d00258__sjogren's syndrome,saline water,"; acetaminophen, simethicone, zinc oxide; nebuclear md saline; saline",no,,,False
+d00258__urinary tract infections,sterile water,sterile water,no,,,False
+d00259__abdominal neoplasms,liposomal bupivacaine,"; bupivacaine hydrochloride; doxorubicin hydrochloride; lidocaine , phenylephrine hcl; methylprednisolone acetate, lidocaine hydrochloride, bupivacain",possible,not_approved,"label does not cover this disease, or different product/molecule",False
+d00261__adult,gemcitabine,gemcitabine; gemcitabine hydrochloride; gemcitabine intravesical,yes,not_approved,program indication is not a disease,False
+d00261__cytokine release syndrome,gemcitabine,gemcitabine; gemcitabine hydrochloride; gemcitabine intravesical,possible,not_approved,gemcitabine label does not cover B-cell NHL,False
+d00261__mycosis fungoides,gemcitabine,gemcitabine; gemcitabine hydrochloride; gemcitabine intravesical,no,,,False
+d00264__sepsis,ivabradine,ivabradine,no,,,False
+"d00264__shock, septic",ivabradine,ivabradine,no,,,False
+d00266__acute pain,valacyclovir,valacyclovir; valacyclovir hydrochloride,no,,,False
+d00266__esophageal achalasia,valacyclovir,valacyclovir; valacyclovir hydrochloride,no,,,False
+d00267__covid-19,lopinavir ritonavir,; lopinavir and ritonavir,no,,,False
+d00270__cachexia,amoxicillin,amoxicillin; amoxicillin and clavulanate potassium,no,,,False
+"d00270__cholangitis, sclerosing",vancomycin amoxicillin,amoxicillin; amoxicillin and clavulanate potassium; vancomycin hydrochloride,no,,,False
+d00270__drug hypersensitivity,amoxicillin,amoxicillin; amoxicillin and clavulanate potassium,possible,not_approved,amoxicillin label does not cover penicillin allergy,False
+d00270__erectile dysfunction,augmentin,; amoxicillin and clavulanate potassium,no,,,False
+d00270__low back pain,amoxicillin,amoxicillin; amoxicillin and clavulanate potassium,likely,not_approved,antibacterial label; low back pain not labeled,False
+d00271__burns,meropenem i,meropenem,no,,,False
+d00271__drug effect,meropenem,meropenem,possible,not_approved,meropenem label; program indication is not a disease,False
+d00272__shock,midodrine,midodrine hydrochloride,no,,,False
+d00273__endometriosis,aspirin,"acetaminophen, aspirin, and caffeine; aspirin",no,,,False
+d00273__heart transplant,aspirin,"acetaminophen, aspirin, and caffeine; aspirin",no,,,False
+d00273__pancreatitis,aspirin,"acetaminophen, aspirin, and caffeine; aspirin",no,,,False
+d00273__periodontitis,low- aspirin,,no,,,False
+"d00273__purpura, thrombocytopenic, idiopathic",aspirin,"acetaminophen, aspirin, and caffeine; aspirin",no,,,False
+d00273__stomach neoplasms,aspirin,"acetaminophen, aspirin, and caffeine; aspirin",yes,not_approved,OTC aspirin label covers minor pain,False
+"d00275__hearing loss, sensorineural",donepezil,donepezil hydrochloride,no,,,False
+d00275__osteoporosis,donepezil,donepezil hydrochloride,no,,,False
+d00275__tinnitus,donepezil,donepezil hydrochloride,no,,,False
+d00276__cerebral hemorrhage,vitamin d,".alpha.-tocopherol acetate, dl-, ascorbic acid, cyanocobalamin, folic acid, niacin, pyridoxine, riboflavin, sodium fluoride, thiamine mononitrate, vit",no,,,False
+d00276__hypocalcemia,vitamin d,".alpha.-tocopherol acetate, dl-, ascorbic acid, cyanocobalamin, folic acid, niacin, pyridoxine, riboflavin, sodium fluoride, thiamine mononitrate, vit",no,,,False
+d00276__pre-eclampsia,vitamin d,".alpha.-tocopherol acetate, dl-, ascorbic acid, cyanocobalamin, folic acid, niacin, pyridoxine, riboflavin, sodium fluoride, thiamine mononitrate, vit",no,,,False
+d00276__sarcopenia,vitamin d,".alpha.-tocopherol acetate, dl-, ascorbic acid, cyanocobalamin, folic acid, niacin, pyridoxine, riboflavin, sodium fluoride, thiamine mononitrate, vit",no,,,False
+d00277__dyspnea,sildenafil citrate,sildenafil; sildenafil citrate,possible,not_approved,sildenafil label covers PAH and ED,False
+d00277__erectile dysfunction following radical prostatectomy,sildenafil,sildenafil; sildenafil citrate,possible,approved,sildenafil label: erectile dysfunction,True
+"d00277__hernias, diaphragmatic, congenital",sildenafil suspension,aluminum and magnesium hydroxide suspension; bismuth subsalicylate suspension; cholestyramine powder for suspension; glycerin suspension; sildenafil; ,no,,,False
+d00277__vascular diseases,sildenafil,sildenafil; sildenafil citrate,no,,,False
+"d00281__histiocytosis, langerhans-cell",mirdametinib,,no,,,False
+"d00281__leukemia, lymphocytic, chronic, b-cell",mirdametinib,,no,,,False
+d00281__melanoma,mirdametinib,,no,,,False
+d00286__agnosia,remimazolam,remimazolam besylate,possible,approved,remimazolam label: procedural sedation,True
+d00286__constipation,remimazolam,remimazolam besylate,no,,,False
+d00286__delirium,remimazolam,remimazolam besylate,yes,not_approved,program indication is a drug class,False
+d00286__depression,remimazolam,remimazolam besylate,no,,,False
+d00286__effect of drug,remimazolam,remimazolam besylate,no,,,False
+d00286__hypoxia,remimazolam,remimazolam besylate,no,,,False
+d00286__pain,remimazolam,remimazolam besylate,no,,,False
+d00286__sedation,remimazolam,remimazolam besylate,yes,approved,remimazolam label: procedural sedation,True
+"d00287__leukemia, myeloid, chronic, atypical, bcr-abl negative",azacitidine,azacitidine; azacitidine for,possible,not_approved,azacitidine label covers MDS/JMML/AML maintenance,False
+"d00287__lymphoma, b-cell, marginal zone",azacitidine,azacitidine; azacitidine for,no,,,False
+"d00287__lymphoma, t-cell, peripheral",azacitidine,azacitidine; azacitidine for,no,,,False
+d00290__adenocarcinoma of esophagus,metformin,glipizide and metformin hydrochloride; metformin hydrochloride; sitagliptin and metformin hydrochloride,no,,,False
+d00290__amyotrophic lateral sclerosis,metformin,glipizide and metformin hydrochloride; metformin hydrochloride; sitagliptin and metformin hydrochloride,no,,,False
+"d00290__anemia, refractory, with excess of blasts",metformin,glipizide and metformin hydrochloride; metformin hydrochloride; sitagliptin and metformin hydrochloride,no,,,False
+d00290__anterior cruciate ligament injuries,metformin,glipizide and metformin hydrochloride; metformin hydrochloride; sitagliptin and metformin hydrochloride,no,,,False
+d00290__asthma,metformin extended-; metformin hydrochloride,glipizide and metformin hydrochloride; metformin hydrochloride; sitagliptin and metformin hydrochloride,no,,,False
+d00290__autoimmune diseases of the nervous system,metformin; metformin hydrochloride,glipizide and metformin hydrochloride; metformin hydrochloride; sitagliptin and metformin hydrochloride,no,,,False
+d00290__bronchopulmonary dysplasia,metformin,glipizide and metformin hydrochloride; metformin hydrochloride; sitagliptin and metformin hydrochloride,no,,,False
+d00290__chronic pain,metformin,glipizide and metformin hydrochloride; metformin hydrochloride; sitagliptin and metformin hydrochloride,no,,,False
+d00290__cystic fibrosis,metformin; metformin hydrochloride,glipizide and metformin hydrochloride; metformin hydrochloride; sitagliptin and metformin hydrochloride,possible,not_approved,metformin label covers type 2 diabetes,False
+d00290__defect,metformin hydrochloride; metformin sustained-,glipizide and metformin hydrochloride; metformin hydrochloride; sitagliptin and metformin hydrochloride,no,,,False
+d00290__developmental disabilities,metformin,glipizide and metformin hydrochloride; metformin hydrochloride; sitagliptin and metformin hydrochloride,no,,,False
+d00290__fibromyalgia,metformin,glipizide and metformin hydrochloride; metformin hydrochloride; sitagliptin and metformin hydrochloride,no,,,False
+d00290__fibrosis,metformin,glipizide and metformin hydrochloride; metformin hydrochloride; sitagliptin and metformin hydrochloride,no,,,False
+d00290__glaucoma,metformin,glipizide and metformin hydrochloride; metformin hydrochloride; sitagliptin and metformin hydrochloride,no,,,False
+d00290__gout,metformin,glipizide and metformin hydrochloride; metformin hydrochloride; sitagliptin and metformin hydrochloride,no,,,False
+d00290__hand osteoarthritis,metformin,glipizide and metformin hydrochloride; metformin hydrochloride; sitagliptin and metformin hydrochloride,no,,,False
+d00290__leprosy,metformin,glipizide and metformin hydrochloride; metformin hydrochloride; sitagliptin and metformin hydrochloride,no,,,False
+"d00290__leukemia, myeloid, acute",metformin,glipizide and metformin hydrochloride; metformin hydrochloride; sitagliptin and metformin hydrochloride,no,,,False
+"d00290__leukoplakia, oral",metformin; metformin hydrochloride,glipizide and metformin hydrochloride; metformin hydrochloride; sitagliptin and metformin hydrochloride,no,,,False
+d00290__liver cirrhosis,metformin,glipizide and metformin hydrochloride; metformin hydrochloride; sitagliptin and metformin hydrochloride,no,,,False
+d00290__marijuana abuse,metformin,glipizide and metformin hydrochloride; metformin hydrochloride; sitagliptin and metformin hydrochloride,no,,,False
+d00290__menopause,metformin,glipizide and metformin hydrochloride; metformin hydrochloride; sitagliptin and metformin hydrochloride,no,,,False
+d00290__multiple sclerosis,metformin,glipizide and metformin hydrochloride; metformin hydrochloride; sitagliptin and metformin hydrochloride,no,,,False
+"d00290__pancreatitis, chronic",metformin,glipizide and metformin hydrochloride; metformin hydrochloride; sitagliptin and metformin hydrochloride,likely,not_approved,"label covers diabetes, not pancreatitis",False
+d00290__parkinson disease,metformin,glipizide and metformin hydrochloride; metformin hydrochloride; sitagliptin and metformin hydrochloride,no,,,False
+d00290__retinal degeneration,metformin; metformin hydrochloride,glipizide and metformin hydrochloride; metformin hydrochloride; sitagliptin and metformin hydrochloride,no,,,False
+d00290__sarcoma,metformin; metformin hydrochloride,glipizide and metformin hydrochloride; metformin hydrochloride; sitagliptin and metformin hydrochloride,no,,,False
+d00291__agnosia,esketamine,,no,,,False
+d00291__anxiety disorders,esketamine,,no,,,False
+"d00291__depression, postpartum",esketamine,,possible,not_approved,esketamine label covers treatment-resistant depression and MDD with suicidal ideation,False
+d00291__endometriosis,esketamine; esketamine hydrochloride,,no,,,False
+d00291__fibromyalgia,esketamine pregabalin,; pregabalin,yes,not_approved,multi-drug regimen: the combination as tested has no label,False
+d00291__heart diseases,esketamine; esketamine hydrochloride,,no,,,False
+d00291__herpes simplex,esketamine,,no,,,False
+d00291__irritable bowel syndrome,esketamine,,no,,,False
+"d00291__neuralgia, postherpetic",esketamine,,no,,,False
+d00291__parkinson disease,esketamine,,no,,,False
+d00291__rett syndrome,esketamine; esketamine hydrochloride,,no,,,False
+d00291__sepsis,esketamine; esketamine hydrochloride,,no,,,False
+d00294__covid-19,fluoxetine,fluoxetine; fluoxetine hcl; fluoxetine hydrochloride,no,,,False
+d00295__insulin resistance,everolimus once,everolimus,no,,,False
+d00295__vascular malformations,everolimus,everolimus,no,,,False
+d00297__aortic valve disease,edoxaban,edoxaban tosylate,no,,,False
+d00299__autism spectrum disorder,zolpidem,zolpidem tartrate,no,,,False
+d00299__chronic pain,psilocybin zolpidem,zolpidem tartrate,no,,,False
+"d00299__pain, postoperative",zolpidem; zolpidem tartrate,zolpidem tartrate,no,,,False
+"d00301__leukemia, hairy cell",lenalidomide,lenalidomide,possible,not_approved,"lenalidomide label covers MM, MDS, MCL, FL, MZL (narrower)",False
+d00301__oral ulcer,lenalidomide,lenalidomide,no,,,False
+d00306__carcinoid tumor,olaparib,olaparib,possible,not_approved,olaparib label does not cover GEP-NETs,False
+"d00306__leukemia, myeloid, acute",olaparib,olaparib,no,,,False
+d00306__neuroendocrine tumors,olaparib,olaparib,possible,not_approved,olaparib label does not cover neuroendocrine tumors,False
+d00308__immunoblastic lymphadenopathy,fenretinide,,no_label,,,False
+d00309__neoplasms,fludrocortisone fludrocortisone,,no,,,False
+d00309__subarachnoid hemorrhage,fludrocortisone,fludrocortisone acetate,no,,,False
+d00312__immunoglobulin g4-related disease,mycophenolate mofetil,mycophenolate mofetil,no,,,False
+"d00312__leukemia, myelomonocytic, chronic",mycophenolate mofetil,mycophenolate mofetil,no,,,False
+d00315__neuritis,ketotifen,ketotifen fumarate,no,,,False
+d00315__vulvodynia,ketotifen; ketotifen fumarate,ketotifen fumarate,no,,,False
+"d00317__leukemia, myelomonocytic, chronic",olutasidenib,olutasidenib,possible,not_approved,olutasidenib label covers IDH1 AML,False
+"d00318__aging, premature",quercetin,"acetaldehyde, alfalfa, alpha-ketoglutaricum acidum, alpha-lipoicum acidum, ascorbyl palmitate, cobaltum metallicum, cysteinum, dimethyl glycine, ferru",no,,,False
+d00318__alzheimer disease,quercetin,"acetaldehyde, alfalfa, alpha-ketoglutaricum acidum, alpha-lipoicum acidum, ascorbyl palmitate, cobaltum metallicum, cysteinum, dimethyl glycine, ferru",no,,,False
+d00318__multiple myeloma,quercetin,"acetaldehyde, alfalfa, alpha-ketoglutaricum acidum, alpha-lipoicum acidum, ascorbyl palmitate, cobaltum metallicum, cysteinum, dimethyl glycine, ferru",no,,,False
+d00318__obesity,quercetin,"acetaldehyde, alfalfa, alpha-ketoglutaricum acidum, alpha-lipoicum acidum, ascorbyl palmitate, cobaltum metallicum, cysteinum, dimethyl glycine, ferru",no,,,False
+"d00319__cystitis, interstitial",nitrofurantoin,nitrofurantion; nitrofurantoin; nitrofurantoin (monohydrate/macrocrystals),possible,not_approved,nitrofurantoin label covers uncomplicated UTI,False
+d00320__catheter infection,gentamicin,gentamicin sulfate,possible,approved,gentamicin label: serious infections by susceptible bacteria (broad),True
+d00320__fracture open tibia,gentamicin,gentamicin sulfate,no,,,False
+d00322__endometriosis,metronidazole,metronidazole; metronidazole topical,no,,,False
+"d00322__leishmaniasis, cutaneous",metronidazole,metronidazole; metronidazole topical,no,,,False
+d00322__necrosis,metronidazole,metronidazole; metronidazole topical,no,,,False
+d00324__sleep initiation and maintenance disorders,varenicline,varenicline; varenicline tartrate,no,,,False
+d00329__colorectal neoplasms,enzalutamide,enzalutamide,yes,not_approved,program indication is unspecified,False
+d00330__dystocia,calcium carbonate,"alfalfa, cadmium sulphuratum, calcarea carbonica, cuprum metallicum, ferrum metallicum, fucus vesiculosus, hypericum perforatum, kali phosphoricum, ma",no,,,False
+d00331__inflammation,metoprolol,metoprolol; metoprolol succinate; metoprolol succinate er tablets; metoprolol tartrate,no,,,False
+"d00331__muscular dystrophy, duchenne",metoprolol succinate,metoprolol succinate; metoprolol succinate er tablets,no,,,False
+d00331__st elevation myocardial infarction,metoprolol,metoprolol; metoprolol succinate; metoprolol succinate er tablets; metoprolol tartrate,possible,approved,metoprolol label: myocardial infarction,True
+d00335__labor,ephedrine,ephedrine hydrochloride; ephedrine sulfate,no,,,False
+d00337__hypogonadism,goserelin,goserelin,possible,not_approved,goserelin label does not cover musculoskeletal injury,False
+"d00339__diabetes mellitus, type 2",fingolimod,fingolimod; fingolimod hydrochloride,no,,,False
+d00344__amyotrophic lateral sclerosis,cromolyn; cromolyn sodium,cromolyn sodium,no,,,False
+"d00345__anemia, refractory, with excess of blasts",levetiracetam,levetiracetam; levetiracetam er,no,,,False
+d00345__cognitive dysfunction,levetiracetam,levetiracetam; levetiracetam er,no,,,False
+d00345__stroke,levetiracetam,levetiracetam; levetiracetam er,no,,,False
+d00346__diabetes insipidus,estradiol valerate,estradiol valerate; estradiol valerate and estradiol valerate/dienogest,no,,,False
+d00348__parkinson disease,tenofovir disoproxil,emtricitabine and tenofovir disoproxil fumarate; tenofovir disoproxil fumarate,no,,,False
+d00348__weight gain,tenofovir disoproxil,emtricitabine and tenofovir disoproxil fumarate; tenofovir disoproxil fumarate,no,,,False
+d00353__cerebral hemorrhage,exforge hct,; amlodipine valsartan and hydrochlorothiazide,no,,,False
+d00353__chronic pain,hydrochlorothiazide,hydrochlorothiazide; lisinopril and hydrochlorothiazide; lisinopril and hydrochlorothiazide tablets; olmesartan medoxomil-hydrochlorothiazide,no,,,False
+"d00357__hernia, umbilical",rectus sheath,myelin sheath drops,no,,,False
+d00357__intervertebral disc degeneration,bupivacaine-epinephrine -,; bupivacaine hydrochloride and epinephrine bitartrate,possible,not_approved,bupivacaine label covers anesthesia,False
+d00361__cardiomegaly,trametinib,trametinib,no,,,False
+d00361__histiocytosis,trametinib,trametinib,no,,,False
+d00361__leukemia,trametinib,trametinib,no,,,False
+d00361__vascular malformations,trametinib,trametinib,no,,,False
+d00366__hyperacusis,rimegepant bhv,rimegepant sulfate,possible,approved,rimegepant label: migraine (adults; this program is pediatric),True
+d00366__menstrual migraine,rimegepant,rimegepant sulfate,possible,approved,rimegepant label: migraine (acute and preventive),True
+d00367__epilepsy,temozolomide,temozolomide,yes,approved,temozolomide label: glioblastoma,True
+d00367__frailty,temozolomide,temozolomide,no,,,False
+d00367__hepatoblastoma,temozolomide,temozolomide,no,,,False
+d00370__eosinophilia,omeprazole,omeprazole; omeprazole magnesium,possible,not_approved,"omeprazole label covers GERD, ulcers; EoE not listed",False
+d00374__inflammation,clobetasol propionate,"clobetasol propionate; clobetasol propionate ointment usp, 0.05%; clobetasol propionate ointment, 0.05%",no,,,False
+d00375__cocaine use disorder,d-amphetamine,"; dextroamphetamine saccharate, amphetamine aspartate monohydrate, dextroamphetamine sulfate, and amphetamine sulfate",no,,,False
+d00376__cystectomy,fluconazole,fluconazole,no,,,False
+d00376__sedentary behavior,fluconazole,fluconazole,no,,,False
+"d00377__histiocytosis, langerhans-cell",tovorafenib,tovorafenib,no,,,False
+"d00377__leukemia, hairy cell",tovorafenib,tovorafenib,no,,,False
+d00378__lung neoplasms,ciprofol,ciprofloxacin; ciprofloxacin hydrochloride; ciprofolxacin,no,,,False
+"d00382__leukemia, myeloid, acute",chidamide,,no_label,,,False
+d00383__excoriation disorder,memantine,memantine; memantine hydrochloride,no,,,False
+d00384__anxiety disorders,xenon,xenon; xenon xe 129 hyperpolarized; xenon xe-133,no,,,False
+d00388__sarcoma,,,no_label,,,False
+d00389__down syndrome,atomoxetine oxybutynin,atomoxetine; atomoxetine hydrochloride; oxybutynin chloride,no,,,False
+d00389__hypotension,midodrine atomoxetine,atomoxetine; atomoxetine hydrochloride; midodrine hydrochloride,yes,not_approved,multi-drug regimen: the combination as tested has no label,False
+d00390__prader-willi syndrome,pitolisant,pitolisant hydrochloride,no,,,False
+d00394__migraine disorders,desvenlafaxine,desvenlafaxine; desvenlafaxine er; desvenlafaxine succinate,no,,,False
+d00394__tension-type headache,desvenlafaxine,desvenlafaxine; desvenlafaxine er; desvenlafaxine succinate,no,,,False
+d00396__back pain,haloperidol,haloperidol; haloperidol decanoate,no,,,False
+d00396__cannabinoid hyperemesis syndrome,haloperidol,haloperidol; haloperidol decanoate,no,,,False
+d00398__epistaxis,nintedanib,nintedanib,no,,,False
+d00399__melanoma,roginolisib,,no_label,,,False
+d00402__binge-eating disorder,tnx-,,no_label,,,False
+"d00405__anemia, hemolytic, autoimmune",acalabrutinib,acalabrutinib,no,,,False
+d00405__central nervous system lymphoma,acalabrutinib,acalabrutinib,possible,not_approved,"acalabrutinib label covers MCL, CLL/SLL",False
+d00405__lymphoma,r-chop acalabrutinib,acalabrutinib,yes,not_approved,multi-drug regimen: the combination as tested has no label,False
+"d00405__lymphoma, b-cell",acalabrutinib,acalabrutinib,likely,not_approved,acalabrutinib label covers MCL and CLL/SLL only (subtypes),False
+d00405__neuritis,acalabrutinib,acalabrutinib,no,,,False
+d00405__primary central nervous system lymphoma,acalabrutinib,acalabrutinib,possible,not_approved,"acalabrutinib label covers MCL, CLL/SLL",False
+"d00406__dysentery, bacillary",ciprofloxacin,ciprofloxacin; ciprofloxacin hydrochloride; ciprofolxacin,no,,,False
+"d00406__leishmaniasis, cutaneous",ciprofloxacin,ciprofloxacin; ciprofloxacin hydrochloride; ciprofolxacin,no,,,False
+d00413__obsessive-compulsive disorder,venlafaxine,venlafaxine; venlafaxine hydrochloride,no,,,False
+"d00415__dermatitis, atopic",dabigatran etexilate,dabigatran etexilate,no,,,False
+"d00418__diabetes mellitus, type 1",verapamil,verapamil hydrochloride,likely,not_approved,verapamil label does not cover type 1 diabetes,False
+d00418__tachycardia,verapamil,verapamil hydrochloride,yes,approved,verapamil label: supraventricular tachycardia,True
+d00419__neoplasms,momelotinib,momelotinib,no,,,False
+d00420__genetic predisposition to disease,minoxidil,minoxidil,no,,,False
+d00422__acute graft versus host disease,methotrexate,methotrexate,no,,,False
+d00422__anxiety disorders,methotrexate,methotrexate,no,,,False
+d00422__hand osteoarthritis,methotrexate,methotrexate,no,,,False
+"d00422__leukemia, myelomonocytic, juvenile",methotrexate,methotrexate,possible,not_approved,methotrexate label does not cover AML,False
+d00422__polycythemia vera,methotrexate,methotrexate,no,,,False
+d00422__synovitis,methotrexate,methotrexate,possible,not_approved,methotrexate label does not cover osteoarthritis,False
+d00423__dengue,montelukast,montelukast sodium,no,,,False
+d00423__meniere disease,montelukast,montelukast sodium,no,,,False
+d00423__myocardial infarction,montelukast,montelukast sodium,no,,,False
+d00423__parkinson disease,montelukast,montelukast sodium,no,,,False
+"d00426__leukemia, large granular lymphocytic",duvelisib,duvelisib,possible,not_approved,duvelisib label covers CLL/SLL,False
+"d00426__lymphoma, large-cell, anaplastic",duvelisib,duvelisib,possible,not_approved,duvelisib label covers CLL/SLL,False
+"d00426__lymphoma, non-hodgkin",duvelisib,duvelisib,possible,not_approved,duvelisib label covers CLL/SLL,False
+d00426__mycosis fungoides,duvelisib,duvelisib,no,,,False
+d00427__delayed graft function,terlipressin,terlipressin,possible,not_approved,terlipressin label covers hepatorenal syndrome,False
+"d00427__hypertension, portal",terlipressin,terlipressin,no,,,False
+d00431__acute graft versus host disease,prednisone,prednisone,no,,,False
+d00431__acute pain,prednisone,prednisone,yes,approved,"prednisone label: post-traumatic osteoarthritis, synovitis of osteoarthritis",True
+d00431__ataxia,prednisone,prednisone,no,,,False
+d00431__colitis,prednisone,prednisone,yes,not_approved,prednisone label does not cover melanoma,False
+d00431__gaucher disease,prednisone,prednisone,no,,,False
+d00431__gout,prednisone,prednisone,no,,,False
+d00431__heart transplant,prednisone,prednisone,no,,,False
+"d00431__leukemia, b-cell",prednisone,prednisone,possible,approved,prednisone label: palliative management of leukemias and lymphomas,True
+d00431__pyoderma gangrenosum,prednisone,prednisone,no,,,False
+"d00432__cardiomyopathy, hypertrophic",bisoprolol,bisoprolol fumarate; bisoprolol fumarate and hydrochlorothiazide,no,,,False
+d00432__myocardial infarction,bisoprolol,bisoprolol fumarate; bisoprolol fumarate and hydrochlorothiazide,no,,,False
+d00434__antiphospholipid syndrome,zanubrutinib,,no,,,False
+"d00434__dendritic cell sarcoma, interdigitating",zanubrutinib,,possible,not_approved,zanubrutinib label does not cover DLBCL,False
+d00434__large b-cell lymphoma,zanubrutinib,,possible,not_approved,zanubrutinib label does not cover large B-cell lymphoma,False
+"d00434__lymphohistiocytosis, hemophagocytic",zanubrutinib,,no,,,False
+d00434__neoplasms,zanubrutinib,,possible,not_approved,zanubrutinib label does not cover CNS lymphoma,False
+d00434__primary central nervous system lymphoma,zanubrutinib,,possible,not_approved,zanubrutinib label does not cover CNS lymphoma,False
+d00434__primary membranous nephropathy,zanubrutinib,,no,,,False
+"d00434__purpura, thrombocytopenic, idiopathic",zanubrutinib,,no,,,False
+d00435__autism spectrum disorder,diphenhydramine,"acetaminophen 500mg/ diphenhydramine hcl 25mg; acetaminophen, diphenhydramine hydrochloride, and phenylephrine hydrochloride; diphenhydramine hcl; dip",no,,,False
+"d00435__dilatation, pathologic",diphenhydramine,"acetaminophen 500mg/ diphenhydramine hcl 25mg; acetaminophen, diphenhydramine hydrochloride, and phenylephrine hydrochloride; diphenhydramine hcl; dip",no,,,False
+d00435__hepatic encephalopathy,diphenhydramine,"acetaminophen 500mg/ diphenhydramine hcl 25mg; acetaminophen, diphenhydramine hydrochloride, and phenylephrine hydrochloride; diphenhydramine hcl; dip",no,,,False
+d00435__laceration of skin,diphenhydramine,"acetaminophen 500mg/ diphenhydramine hcl 25mg; acetaminophen, diphenhydramine hydrochloride, and phenylephrine hydrochloride; diphenhydramine hcl; dip",no,,,False
+"d00435__lymphoma, follicular",diphenhydramine,"acetaminophen 500mg/ diphenhydramine hcl 25mg; acetaminophen, diphenhydramine hydrochloride, and phenylephrine hydrochloride; diphenhydramine hcl; dip",no,,,False
+d00435__motor activity,diphenhydramine; diphenhydramine hydrochloride,"acetaminophen 500mg/ diphenhydramine hcl 25mg; acetaminophen, diphenhydramine; acetaminophen, diphenhydramine hydrochloride, and phenylephrine hydroch",no,,,False
+"d00437__aortic valve, calcification of",pcsk inhibitors,,no_label,,,False
+"d00437__diabetes mellitus, type 1",ezetimibe,ezetimibe; ezetimibe and simvastatin,no,,,False
+d00437__myocardial infarction,ezetimibe rosuvastatin,,no,,,False
+"d00438__lupus erythematosus, cutaneous",imiquimod,imiquimod,no,,,False
+d00438__mycosis fungoides,imiquimod,imiquimod,no,,,False
+d00439__crohn disease,xanthohumol,,no_label,,,False
+d00440__alcoholism,niacin,".alpha.-tocopherol acetate, dl-, ascorbic acid, cyanocobalamin, folic acid, niacin, pyridoxine, riboflavin, sodium fluoride, thiamine mononitrate, vit",no,,,False
+d00440__alzheimer disease,niacin,".alpha.-tocopherol acetate, dl-, ascorbic acid, cyanocobalamin, folic acid, niacin, pyridoxine, riboflavin, sodium fluoride, thiamine mononitrate, vit",no,,,False
+d00440__excessive weight gain,niacin,".alpha.-tocopherol acetate, dl-, ascorbic acid, cyanocobalamin, folic acid, niacin, pyridoxine, riboflavin, sodium fluoride, thiamine mononitrate, vit",no,,,False
+d00440__fatty liver,niacin,".alpha.-tocopherol acetate, dl-, ascorbic acid, cyanocobalamin, folic acid, niacin, pyridoxine, riboflavin, sodium fluoride, thiamine mononitrate, vit",possible,not_approved,niacin label does not cover MASLD,False
+d00442__lung transplant; complications,valganciclovir,valganciclovir hydrochloride,possible,not_approved,"valganciclovir label covers CMV prevention in kidney/heart transplant, not lung",False
+"d00444__fetal membranes, premature rupture",erythromycin,erythromycin; erythromycin ethylsuccinate,no,,,False
+d00446__autoimmune diseases,adalimumab,adalimumab-aacf; adalimumab-adaz; adalimumab-adbm; adalimumab-afzb; adalimumab-ryvk,no,,,False
+d00446__prostatic hyperplasia,adalimumab,adalimumab-aacf; adalimumab-adaz; adalimumab-adbm; adalimumab-afzb; adalimumab-ryvk,no,,,False
+"d00446__tuberculosis, meningeal",adalimumab,adalimumab-aacf; adalimumab-adaz; adalimumab-adbm; adalimumab-afzb; adalimumab-ryvk,no,,,False
+d00449__acute kidney injury,,,no_label,,,False
+d00449__brain diseases,,,no_label,,,False
+d00449__cardiac surgery,,,no_label,,,False
+d00449__fanconi anemia,alcohol,alcohol; ethyl alcohol; isopropyl alcohol,no,,,False
+"d00449__lymphoma, t-cell",da-epoch protocol,"; adeps suillus, adrenalinium, adrenocorticotrophin, agrimonia eupatoria flos, ammounium bromatum, anacardium orientale, antimonium crudum, castanea s",no,,,False
+d00449__respiratory distress syndrome,,,no_label,,,False
+d00449__stomatitis,basic,aconitum napellus - apis mellifera - arnica montana whole - atropa belladonna - basic cupric carbonate - bryonia alba root - matricaria chamomilla who,no,,,False
+"d00449__tachycardia, ventricular",venous ethanol,"; aesculus hippocastanum, arnica montana, calendula officinalis, echinacea purpurea, hamamelis virginiana, paeonia officinalis, ratanhia.; benzocaine ",no,,,False
+"d00450__leukemia, myeloid, acute",tazemetostat,tazemetostat,no,,,False
+"d00450__lymphoma, large b-cell, diffuse",tazemetostat,tazemetostat,possible,approved,tazemetostat label: relapsed/refractory follicular lymphoma (EZH2+ or no alternatives),True
+d00452__acute leukemia,bleximenib,,no_label,,,False
+"d00453__infertility, male",multivitamin,"folate, multivitamin; multivitamin; multivitamin, fluoride",no,,,False
+d00454__cyclopia sequence,celecoxib,celecoxib,no,,,False
+d00454__parkinson disease,celecoxib,celecoxib,no,,,False
+d00456__oral lesions,proflavine hemisulfate,,no,,,False
+"d00457__acth syndrome, ectopic",metyrapone,metyrapone,no,,,False
+d00458__depression,apimostinel intravenous,immune globulin intravenous (human) 10%; vaccinia immune globulin intravenous (human),no,,,False
+"d00459__anemia, aplastic",ruxolitinib,ruxolitinib,no,,,False
+"d00459__anemia, refractory, with excess of blasts",ruxolitinib,ruxolitinib,no,,,False
+"d00459__anemia, sickle cell",ruxolitinib,ruxolitinib,no,,,False
+d00459__castleman disease,ruxolitinib,ruxolitinib,no,,,False
+d00459__exanthema,ruxolitinib topical,"clotrimazole topical; diclofenac sodium topical gel, 1%; metronidazole topical; ruxolitinib; tavaborole topical solution, 5%",no,,,False
+"d00459__leukemia, biphenotypic, acute",ruxolitinib,ruxolitinib,no,,,False
+"d00459__leukemia, large granular lymphocytic",ruxolitinib,ruxolitinib,no,,,False
+"d00459__lupus erythematosus, discoid",ruxolitinib,ruxolitinib,no,,,False
+"d00459__lymphoma, non-hodgkin",ruxolitinib,ruxolitinib,no,,,False
+d00459__myelodysplastic syndromes,ruxolitinib,ruxolitinib,yes,approved,ruxolitinib label: myelofibrosis,True
+"d00459__myositis, inclusion body",ruxolitinib,ruxolitinib,no,,,False
+d00459__neoplasm metastasis,ruxolitinib,ruxolitinib,yes,approved,ruxolitinib label: myelofibrosis,True
+"d00460__anemia, hemolytic, autoimmune",,,no_label,,,False
+d00460__edema,,,no_label,,,False
+"d00460__hearing loss, sensorineural",,,no_label,,,False
+d00460__heart arrest,,,no_label,,,False
+"d00460__hepatitis b, chronic",,,no_label,,,False
+d00460__premature ejaculation,,,no_label,,,False
+"d00460__shock, septic",,,no_label,,,False
+"d00464__arthritis, rheumatoid",fexofenadine,fexofenadine hcl; fexofenadine hydrochloride; fexofenadine hydrochloride 180 mg; fexofenadine hydrochloride and pseudoephedrine hydrochloride,no,,,False
+d00464__myocardial infarction,fexofenadine,fexofenadine hcl; fexofenadine hydrochloride; fexofenadine hydrochloride 180 mg; fexofenadine hydrochloride and pseudoephedrine hydrochloride,no,,,False
+d00464__parkinson disease,fexofenadine,fexofenadine hcl; fexofenadine hydrochloride; fexofenadine hydrochloride 180 mg; fexofenadine hydrochloride and pseudoephedrine hydrochloride,no,,,False
+d00465__constipation,levo oxacin,,no_label,,,False
+d00466__st elevation myocardial infarction,dapt,,no_label,,,False
+d00470__torticollis,zinc citrate,"ascorbic acid, cholecalciferol, alpha-tocopherol, thiamine, riboflavin, niacinamide, pyridoxine, folic acid, cobalamin, biotin, pantothenic acid, zinc",no,,,False
+d00472__obesity,degarelix,degarelix,no,,,False
+d00474__hypoxia,injectafer,ferric carboxymaltose injection,no,,,False
+"d00475__anemia, sickle cell",nicotinamide,"nicotinamide; nmn (nicotinamide mononucleotide), ectoin (ectoine); vitamin c, vitamin d3, vitamin b1, vitamin b6, vitamin b12, folic acid, nadh, ubiqu",no,,,False
+d00475__fatty liver,nicotinamide,"nicotinamide; nmn (nicotinamide mononucleotide), ectoin (ectoine); vitamin c, vitamin d3, vitamin b1, vitamin b6, vitamin b12, folic acid, nadh, ubiqu",no,,,False
+"d00475__leukemia, lymphocytic, chronic, b-cell",nicotinamide,"nicotinamide; nmn (nicotinamide mononucleotide), ectoin (ectoine); vitamin c, vitamin d3, vitamin b1, vitamin b6, vitamin b12, folic acid, nadh, ubiqu",no,,,False
+d00481__effect of drug,captopril,captopril; captopril and hydrochlorothiazide,likely,not_approved,program indication is not a disease,False
+d00481__osteoarthritis,,,no_label,,,False
+d00486__extranodal marginal zone b-cell lymphoma,orelabrutinib,,no_label,,,False
+"d00486__lupus erythematosus, systemic",orelabrutinib,,no_label,,,False
+d00486__lymphoma,orelabrutinib,,no_label,,,False
+"d00486__lymphoma, b-cell, marginal zone",orelabrutinib,,no_label,,,False
+"d00486__lymphoma, follicular",orelabrutinib rituximab,rituximab; rituximab-abbs; rituximab-arrx; rituximab-pvvr,likely,not_approved,multi-drug regimen: the combination as tested has no label,False
+"d00486__lymphoma, large b-cell, diffuse",orelabrutinib r-chop,,no_label,,,False
+"d00486__lymphoma, mantle-cell",orelabrutinib high,,no_label,,,False
+d00486__primary central nervous system lymphoma,orelabrutinib,,no_label,,,False
+"d00486__purpura, thrombocytopenic, idiopathic",orelabrutinib,,no_label,,,False
+d00489__brain edema,desflurane,desflurane,no,,,False
+d00489__delirium,desflurane,desflurane,no,,,False
+d00489__intraoperative,desflurane,desflurane,no,,,False
+d00491__analgesic effect,levobupivacaine hydrochloride; levobupivacaine injectable,"polyethylene glycol 400, tetrahydrozoline hcl; propofol injectable emulsion; ropinirole; sertraline hydrochloride; tamsulosin hydrochloride; tetrahydr",no,,,False
+"d00491__fusion of spine, lumbar region",levobupivacaine,,no_label,,,False
+d00491__musculoskeletal diseases,levobupivacaine,,no_label,,,False
+"d00492__anemia, aplastic",pacritinib,pacritinib,no,,,False
+d00492__fibrosis,pacritinib,pacritinib,no,,,False
+"d00492__leukemia, monocytic, acute",pacritinib,pacritinib,no,,,False
+"d00492__leukemia, myelomonocytic, chronic",pacritinib,pacritinib,no,,,False
+d00492__lymphoma,pacritinib,pacritinib,no,,,False
+"d00492__lymphoma, mantle-cell",pacritinib,pacritinib,no,,,False
+d00495__back injuries,naproxen,naproxen; naproxen sodium; naproxen sodium 220mg,no,,,False
+d00495__colorectal neoplasms,naproxen,naproxen; naproxen sodium; naproxen sodium 220mg,no,,,False
+d00495__effect of drug,naproxen; naproxen sodium,naproxen; naproxen sodium; naproxen sodium 220mg,possible,not_approved,program indication is not a disease,False
+d00504__bronchiolitis obliterans syndrome,mesna,mesna,no,,,False
+d00504__neoplasms,mesna,mesna,no,,,False
+d00507__ear diseases,prednisolone,prednisolone; prednisolone acetate,no,,,False
+d00507__muscular dystrophies,prednisolone,prednisolone; prednisolone acetate,no,,,False
+"d00507__myopathies, structural, congenital",prednisolone,prednisolone; prednisolone acetate,possible,not_approved,corticosteroid label does not cover myotubular myopathy,False
+d00508__hematopoietic stem cell transplantation,zoledronate,,no_label,,,False
+d00512__chronic pain,methylphenidate,methylphenidate; methylphenidate hydrochloride,no,,,False
+d00512__coma,methylphenidate,methylphenidate; methylphenidate hydrochloride,no,,,False
+d00512__epilepsy,methylphenidate,methylphenidate; methylphenidate hydrochloride,no,,,False
+d00512__substance-related disorders,methylphenidate,methylphenidate; methylphenidate hydrochloride,no,,,False
+d00513__adjustment disorders,mdma,,no_label,,,False
+d00513__borderline personality disorder,mdma,,no_label,,,False
+d00513__fibromyalgia,mdma,,no_label,,,False
+d00515__communicable diseases,oxygen,air; nitrogen oxygen mix; oxygen,no,,,False
+d00515__coronary artery disease,oxygen,air; nitrogen oxygen mix; oxygen,no,,,False
+d00515__depression,medical air,air compressed (medical air usp); medical air,no,,,False
+d00515__down syndrome,oxygen,air; nitrogen oxygen mix; oxygen,no,,,False
+d00515__lung diseases,oxygen,air; nitrogen oxygen mix; oxygen,no,,,False
+d00515__pulmonary embolism,oxygen,air; nitrogen oxygen mix; oxygen,no,,,False
+d00516__intestinal diseases,sugammadex,sugammadex; sugammadex sodium,no,,,False
+d00517__weight loss,megestrol; megestrol acetate,megestrol acetate,yes,not_approved,megestrol label covers palliative breast/endometrial cancer or cachexia,False
+d00519__covid-19,molnupiravir,,no,,,False
+"d00520__leukemia, myeloid, acute",iadademstat,,no_label,,,False
+d00526__neuroendocrine tumors,somatostatin analog,,no_label,,,False
+d00530__amyotrophic lateral sclerosis,acamprosate calcium,acamprosate calcium; acamprosate calcium enteric-coated,no,,,False
+d00533__barrett esophagus,itraconazole in,itraconazole,no,,,False
+d00533__bronchiectasis,itraconazole,itraconazole,no,,,False
+d00533__sporotrichosis,itraconazole,itraconazole,no,,,False
+d00533__tinea capitis,itraconazole,itraconazole,possible,not_approved,itraconazole label does not cover tinea capitis,False
+"d00534__arthritis, juvenile",filgotinib,,no_label,,,False
+d00534__axial spondyloarthritis,filgotinib,,no_label,,,False
+d00534__behcet syndrome,filgotinib,,no_label,,,False
+d00535__atherosclerosis,berberine lifestyle,"aacg-a, aacg-b, adenosinum cyclophosphoricum, berberinum, calcarea carbonica, cinchona officinalis, cholinum, colibacillinum cum natrum muriaticum, cu",no,,,False
+d00538__alopecia areata,upadacitinib,upadacitinib,no,,,False
+d00538__hidradenitis suppurativa,upadacitinib,upadacitinib,no,,,False
+"d00538__polychondritis, relapsing",upadacitinib,upadacitinib,no,,,False
+d00538__prurigo nodularis,upadacitinib,upadacitinib,no,,,False
+d00538__vitiligo,upadacitinib,upadacitinib,no,,,False
+d00542__covid-19,citicoline,"arginine pyroglutamate, coleus forskohlii, glutamine, glycine, lysine, mucuna pruriens, ornithine alpha-ketoglutarate, tribulus terrestris, tyrosine, ",no,,,False
+d00546__dyspepsia,minocycline,minocycline hydrochloride; minocycline hydrochloride extended-release,possible,not_approved,minocycline label does not cover H. pylori,False
+"d00547__arrhythmias, cardiac",ondansetron,ondansetron; ondansetron hydrochloride,no,,,False
+d00547__syncope,ondansetron,ondansetron; ondansetron hydrochloride,no,,,False
+d00548__colorectal neoplasms,all trans,,no,,,False
+d00548__pancreatic neoplasms,all trans,,no,,,False
+"d00549__aortic aneurysm, thoracic",nicotinamide riboside,"nicotinamide; nmn (nicotinamide mononucleotide), ectoin (ectoine); vitamin c, vitamin d3, vitamin b1, vitamin b6, vitamin b12, folic acid, nadh, ubiqu",no,,,False
+d00549__cognitive dysfunction,nicotinamide riboside,"nicotinamide; nmn (nicotinamide mononucleotide), ectoin (ectoine); vitamin c, vitamin d3, vitamin b1, vitamin b6, vitamin b12, folic acid, nadh, ubiqu",no,,,False
+"d00549__heart failure, systolic",nicotinamide riboside,"nicotinamide; nmn (nicotinamide mononucleotide), ectoin (ectoine); vitamin c, vitamin d3, vitamin b1, vitamin b6, vitamin b12, folic acid, nadh, ubiqu",no,,,False
+d00550__orthopedic surgery,sufentanil citrate,sufentanil citrate,possible,not_approved,opioid anesthesia adjunct label; program is a surgery not a disease,False
+"d00553__arthritis, rheumatoid",diosmin hesperidin,"vitamin c, zinc, arnica montana extract, bromelain, diosmin, rutin, citrus bioflavonoids, hesperidin methyl chalcone",no,,,False
+d00553__fibromyalgia,diosmin hesperidin,"vitamin c, zinc, arnica montana extract, bromelain, diosmin, rutin, citrus bioflavonoids, hesperidin methyl chalcone",no,,,False
+d00554__central nervous system diseases,linezolid,linezolid,no,,,False
+d00554__syphilis,linezolid,linezolid,no,,,False
+"d00555__hepatitis, alcoholic",hyaluronate; sodium hyaluronate,"carbon, mirabilite, peppermint oil, borneol; carbon, panthenol, sodium hyaluronate; ethylhexyl methoxycinnamate; sodium hyaluronate",no,,,False
+"d00557__leukemia, myeloid, acute",gadolinium,"agaricus muscarius, coccus cacti, conium maculatum, lycopodium clavatum, phosphorus, aluminium metallicum, antimonium crudum, argentum metallicum, ars",no,,,False
+"d00559__diabetes, gestational",phenylephrine,"acetaminophen, dextromethorphan hbr, phenylephrine hcl; acetaminophen, dextromethorphan hydrobromide, guaifenesin, phenylephrine hydrochloride; acetam",no,,,False
+d00559__mitral valve insufficiency,mydfrin,,no,,,False
+d00561__sarcoma,fruquintinib,fruquintinib,no,,,False
+"d00563__anemia, dyserythropoietic, congenital",zoledronic acid,zoledronic acid,no,,,False
+"d00563__brain injuries, traumatic",zoledronic acid,zoledronic acid,no,,,False
+d00566__prostatic hyperplasia,low tranilast,,no_label,,,False
+d00567__oligohydramnios,tolvaptan suspension,aluminum and magnesium hydroxide suspension; bismuth subsalicylate suspension; cholestyramine powder for suspension; glycerin suspension; tolvaptan,possible,not_approved,"label does not cover this disease, or different product/molecule",False
+d00568__cystectomy,trimethoprim,sulfamethoxazole and trimethoprim,no,,,False
+d00569__fatigue,valine,calcitonin human - calcium carbonate - calcium fluoride - calcium phosphate - isoleucine - leucine - lysine - methionine - phenylalanine - sus scrofa ,no,,,False
+d00577__bursitis,losartan,losartan potassium; losartan potassium and hydrochlorothiazide,no,,,False
+d00577__knee dislocation,losartan,losartan potassium; losartan potassium and hydrochlorothiazide,no,,,False
+d00577__microvascular angina,losartan,losartan potassium; losartan potassium and hydrochlorothiazide,possible,not_approved,losartan label does not cover COVID-19 cardiac involvement,False
+d00577__mood,losartan ba,losartan potassium; losartan potassium and hydrochlorothiazide,no,,,False
+d00578__body dysmorphic disorders,dextromethorphan,"acetaminophen, dextromethorphan hbr, phenylephrine hcl; acetaminophen, dextromethorphan hydrobromide, guaifenesin, phenylephrine hydrochloride; dextro",no,,,False
+d00578__hodgkin disease,dextromethorphan,"acetaminophen, dextromethorphan hbr, phenylephrine hcl; acetaminophen, dextromethorphan hydrobromide, guaifenesin, phenylephrine hydrochloride; dextro",no,,,False
+d00579__cognitive dysfunction,liraglutide,liraglutide,yes,approved,liraglutide label: type 2 diabetes,True
+d00579__metabolic syndrome,liraglutide,liraglutide,no,,,False
+"d00582__cholangitis, sclerosing",rosuvastatin,rosuvastatin; rosuvastatin calcium,no,,,False
+d00582__crohn disease,rosuvastatin,rosuvastatin; rosuvastatin calcium,no,,,False
+d00582__inflammation,rosuvastatin,rosuvastatin; rosuvastatin calcium,no,,,False
+d00582__obesity,rosuvastatin,rosuvastatin; rosuvastatin calcium,no,,,False
+d00582__postthrombotic syndrome,rosuvastatin calcium,rosuvastatin; rosuvastatin calcium,no,,,False
+"d00586__acth syndrome, ectopic",osilodrostat,osilodrostat,possible,not_approved,osilodrostat label covers Cushing's disease,False
+d00587__anemia,pazopanib,pazopanib; pazopanib hydrochloride,no,,,False
+d00589__coronary disease,thiamine,".alpha.-tocopherol acetate, dl-, ascorbic acid, cyanocobalamin, folic acid, niacin, pyridoxine, riboflavin, sodium fluoride, thiamine mononitrate, vit",possible,not_approved,thiamine label does not cover coronary disease,False
+d00594__coronary aneurysm,warfarin,warfarin sodium,no,,,False
+"d00594__glomerulonephritis, membranous",warfarin; warfarin sodium,warfarin sodium,no,,,False
+d00594__obesity,warfarin,warfarin sodium,no,,,False
+d00597__chalazion,sevoflurane,sevoflurane,no,,,False
+d00597__communicable diseases,sevoflurane,sevoflurane,no,,,False
+d00597__respiratory distress syndrome,inhaled sedation,; fluticasone propionate and salmeterol,no,,,False
+d00602__agnosia,acetazolamide,acetazolamide,no,,,False
+"d00602__diabetes mellitus, type 1",acetazolamide,acetazolamide,no,,,False
+d00602__melanoma,acetazolamide,acetazolamide,no,,,False
+d00602__psychotic disorders,acetazolamide,acetazolamide,no,,,False
+d00603__sleep initiation and maintenance disorders,tasimelteon suspension,aluminum and magnesium hydroxide suspension; bismuth subsalicylate suspension; cholestyramine powder for suspension; glycerin suspension; tasimelteon,possible,not_approved,"label does not cover this disease, or different product/molecule",False
+d00604__ankle injuries,hydrocodone,hydrocodone bitartrate and acetaminophen,no,,,False
+d00605__diabetes mellitus,esmolol brevibloc,; esmolol hydrochloride; esmolol hydrochloride in sodium chloride,no,,,False
+d00605__heart failure,esmolol,esmolol hydrochloride; esmolol hydrochloride in sodium chloride,likely,not_approved,esmolol label: SVT and perioperative tachycardia/hypertension,False
+d00605__nociceptive pain,esmolol; esmolol hydrochloride,esmolol hydrochloride; esmolol hydrochloride in sodium chloride,no,,,False
+"d00607__cholangitis, sclerosing",elafibranor,elafibranor,possible,not_approved,"elafibranor label covers PBC, not PSC",False
+d00609__anemia,nelfinavir,nelfinavir mesylate,no,,,False
+"d00615__arrhythmias, cardiac",tideglusib,,no_label,,,False
+d00617__macular edema,mecobalamin,,no,,,False
+d00618__acquired immunodeficiency syndrome,cefixime,cefixime,no,,,False
+"d00621__lymphoma, non-hodgkin",tolinapant,,no_label,,,False
+d00622__latent tuberculosis,ethambutol,ethambutol hydrochloride,likely,approved,ethambutol label: pulmonary tuberculosis,True
+d00623__multiple myeloma,epirubicin,epirubicin hydrochloride,no,,,False
+d00628__pancreatic cyst,tamoxifen,tamoxifen citrate,no,,,False
+d00630__parkinson disease,etoricoxib,,no_label,,,False
+d00635__difficult or failed intubation,remimazolam combined,; desogestrel and ethinyl estradiol; levonorgestrel and ethinyl estradiol and ferrous fumarate; remimazolam besylate,no,,,False
+d00635__inflammation,remifentanil,remifentanil hydrochloride,no,,,False
+"d00641__leukemia, myelomonocytic, chronic",cobimetinib,cobimetinib,no,,,False
+d00643__adjustment disorders,psilocybin,,no_label,,,False
+d00643__agnosia,psilocybin,,no_label,,,False
+d00643__alzheimer disease,psilocybin,,no_label,,,False
+d00643__amyotrophic lateral sclerosis,psilocybin,,no_label,,,False
+d00643__anhedonia,psilocybin,,no_label,,,False
+d00643__bipolar disorder,psilocybin,,no_label,,,False
+"d00643__burnout, psychological",psilocybin -,,no_label,,,False
+d00643__cerebral hemorrhage,psilocybin,,no_label,,,False
+d00643__chronic pain,psilocybin,,no_label,,,False
+d00643__conversion disorder,psilocybin,,no_label,,,False
+d00643__demoralization,psilocybin,,no_label,,,False
+d00643__fibromyalgia,psilocybin,,no_label,,,False
+d00643__generalized anxiety disorder,psilocybin,,no_label,,,False
+d00643__inflammation,psilocybin,,no_label,,,False
+d00643__marijuana abuse,psilocybin,,no_label,,,False
+d00643__mental disorders,psilocybin,,no_label,,,False
+d00643__neoplasms,psilocybin,,no_label,,,False
+d00643__opioid-related disorders,psilocybin facilitated,,no_label,,,False
+d00643__prolonged grief disorder,psilocybin,,no_label,,,False
+d00643__psychological well-being,psilocybin mindfulness,,no_label,,,False
+d00643__self-injurious behavior,psilocybin cognitive,,no_label,,,False
+d00647__fatty liver,alpelisib,alpelisib,no,,,False
+d00647__lymphangioma,alpelisib,alpelisib,no,,,False
+d00648__thrombocytopenia,hetrombopag,,no_label,,,False
+d00651__central nervous system lymphoma,selinexor,selinexor,no,,,False
+d00651__myeloproliferative disorders,selinexor,selinexor,no,,,False
+d00652__carcinoma,lovastatin,lovastatin,possible,not_approved,lovastatin label does not cover HPV carcinoma,False
+d00652__periodontal diseases,subgingival application,; testosterone,no,,,False
+d00653__pulmonary arterial hypertension,artesunate,,no,,,False
+"d00655__leukemia, myeloid, acute",olverembatinib,,no_label,,,False
+d00656__corneal ulcer,cyclosporine a,,no,,,False
+d00656__inflammation,cyclosporine a,,no,,,False
+d00656__primary membranous nephropathy,cyclosporine,cyclosporine; cyclosporine ophthalmic solution,no,,,False
+"d00659__anemia, sickle cell",fostamatinib,fostamatinib,no,,,False
+d00659__bronchiolitis obliterans syndrome,fostamatinib,fostamatinib,possible,not_approved,fostamatinib label covers chronic ITP,False
+d00661__alcohol withdrawal,prazosin,prazosin hcl; prazosin hydrochloride,no,,,False
+d00665__dementia,deferiprone,deferiprone,no,,,False
+d00670__burkitt lymphoma,pirtobrutinib,pirtobrutinib,possible,not_approved,"pirtobrutinib label covers MCL, CLL/SLL",False
+d00670__leukemia,pirtobrutinib,pirtobrutinib,yes,not_approved,"pirtobrutinib label names CLL/SLL (narrower than ""leukemia"")",False
+"d00670__lymphoma, b-cell, marginal zone",pirtobrutinib,pirtobrutinib,possible,not_approved,"pirtobrutinib label covers MCL, CLL/SLL",False
+"d00670__lymphoma, follicular",pirtobrutinib,pirtobrutinib,possible,not_approved,"pirtobrutinib label covers MCL, CLL/SLL",False
+"d00673__arthritis, infectious",cefazolin flucloxacillin,; cefazolin,likely,not_approved,multi-drug regimen: the combination as tested has no label,False
+d00673__implant capsular contracture,gentamicin cefazolin,cefazolin; gentamicin sulfate,no,,,False
+d00675__alcoholism,diclofenac,"diclofenac sodium; diclofenac sodium topical gel, 1%",no,,,False
+d00675__macular edema,diclofenac ophthalmic,"apraclonidine hydrochloride ophthalmic solution; diclofenac sodium; diclofenac sodium topical gel, 1%; hypromellose ophthalmic solution; olopatadine h",no,,,False
+d00676__preterm labor with preterm delivery,ampicillin only,ampicillin; ampicillin sodium; ampicillin sodium and sulbactam sodium,no,,,False
+d00677__acute pain,nimodipine,nimodipine,no,,,False
+d00678__diabetes mellitus,mirabegron,mirabegron,no,,,False
+d00679__back injuries,dronabinol,dronabinol,no,,,False
+d00679__back pain,,,no_label,,,False
+d00679__coitus,dronabinol,dronabinol,no,,,False
+"d00679__diabetes mellitus, type 2",,,no_label,,,False
+d00679__dyspnea,dronabinol,dronabinol,no,,,False
+d00679__hiv,dronabinol,dronabinol,no,,,False
+d00679__knee injuries,dronabinol,dronabinol,no,,,False
+"d00679__osteoarthritis, knee",dronabinol,dronabinol,no,,,False
+"d00681__sarcoma, kaposi",ixazomib citrate,ixazomib,no,,,False
+d00683__fetal growth retardation,misoprostol,diclofenac sodium and misoprostol; diclofenac sodium/misoprostol; misoprostol,no,,,False
+"d00683__obesity, morbid",misoprostol,diclofenac sodium and misoprostol; diclofenac sodium/misoprostol; misoprostol,no,,,False
+d00683__respiratory distress syndrome,misoprostol,diclofenac sodium and misoprostol; diclofenac sodium/misoprostol; misoprostol,yes,not_approved,diclofenac/misoprostol label covers arthritis,False
+d00684__heart failure,bendroflumethiazide,,yes,approved,bendroflumethiazide label: edema associated with congestive heart failure,True
+d00690__cicatrix,bimatoprost,bimatoprost,no,,,False
+d00691__hidradenitis suppurativa,secukinumab tofacitinib,secukinumab; tofacitinib; tofacitinib citrate,yes,not_approved,multi-drug regimen: the combination as tested has no label,False
+d00691__inflammation,tofacitinib,tofacitinib; tofacitinib citrate,no,,,False
+"d00691__lymphoma, t-cell, cutaneous",tofacitinib,tofacitinib; tofacitinib citrate,no,,,False
+d00691__rosacea,tofacitinib,tofacitinib; tofacitinib citrate,no,,,False
+d00691__stevens-johnson syndrome,tofacitinib,tofacitinib; tofacitinib citrate,no,,,False
+"d00699__abortion, incomplete",letrozole,letrozole; letrozole tablets,no,,,False
+d00699__endometrial hyperplasia,letrozole,letrozole; letrozole tablets,possible,not_approved,letrozole label covers breast cancer,False
+"d00699__infertility, male",letrozole,letrozole; letrozole tablets,no,,,False
+"d00699__pregnancy, ectopic",letrozole,letrozole; letrozole tablets,no,,,False
+d00701__aortic dissection,sivelestat,,no_label,,,False
+d00701__respiratory distress syndrome,sivelestat; sivelestat sodium,"ascorbic acid, sodium fluoride, vitamin a and vitamin d; baptisia tinctoria, echinacea (angustifolia), adrenalinum, allium cepa, ambrosia artemisiaefo",no,,,False
+"d00703__anemia, iron-deficiency",vitamin c,"cough drops vitamin c; cough drops vitamin c sugar-free; vitamin a, vitamin c, vitamin d, vitamin e, thiamine, riboflavin, niacin, vitamin b6, folic a",no,,,False
+d00703__chronic pain,vitamin c,"cough drops vitamin c; cough drops vitamin c sugar-free; vitamin a, vitamin c, vitamin d, vitamin e, thiamine, riboflavin, niacin, vitamin b6, folic a",no,,,False
+d00703__fever,vitamin c,"cough drops vitamin c; cough drops vitamin c sugar-free; vitamin a, vitamin c, vitamin d, vitamin e, thiamine, riboflavin, niacin, vitamin b6, folic a",no,,,False
+d00703__hyperoxia,vitamin c,"cough drops vitamin c; cough drops vitamin c sugar-free; vitamin a, vitamin c, vitamin d, vitamin e, thiamine, riboflavin, niacin, vitamin b6, folic a",no,,,False
+d00703__pancreatitis,vitamin c,"cough drops vitamin c; cough drops vitamin c sugar-free; vitamin a, vitamin c, vitamin d, vitamin e, thiamine, riboflavin, niacin, vitamin b6, folic a",no,,,False
+d00710__obesity,pregabalin,pregabalin,no,,,False
+d00711__alzheimer disease,dasatinib quercetin,"acetaldehyde, alfalfa, alpha-ketoglutaricum acidum, alpha-lipoicum acidum, ascorbyl palmitate, cobaltum metallicum, cysteinum, dimethyl glycine, ferru",no,,,False
+d00712__aphasia,escitalopram,escitalopram; escitalopram oral; escitalopram oxalate,no,,,False
+d00712__constipation,lexapro,; escitalopram,no,,,False
+d00714__anosmia,isotretinoin,isotretinoin,no,,,False
+"d00719__leukemia, hairy cell",binimetinib,binimetinib,possible,not_approved,binimetinib label does not cover hairy cell leukemia,False
+d00722__opioid-related disorders,alprazolam,alprazolam,no,,,False
+"d00723__depressive disorder, major",seltorexant,,no_label,,,False
+"d00724__diabetes mellitus, type 2",,,no_label,,,False
+d00725__arm injuries,clindamycin,clindamycin hydrochloride; clindamycin palmitate hydrochloride; clindamycin phosphate,no,,,False
+d00731__multiple sclerosis,antihistamine,; loratadine,no,,,False
+d00734__ischemia,fondaparinux; fondaparinux sodium,fondaparinux sodium,no,,,False
+d00736__coronary artery disease,coq glutathione,"acetaldehyde, alfalfa, alpha-ketoglutaricum acidum, alpha-lipoicum acidum, ascorbyl palmitate, cobaltum metallicum, cysteinum, dimethyl glycine, ferru",no,,,False
+d00740__cytokine release syndrome,methylene blue,"hyoscyamine sulfate, methenamine, methylene blue, phenyl salicylate, and sodium phosphate, monobasic, monohydrate; methenamine, benzoic acid, phenyl s",no,,,False
+d00741__burkitt lymphoma,thiotepa cyclophosphamide,cyclophosphamide; thiotepa,likely,not_approved,multi-drug regimen: the combination as tested has no label,False
+d00741__myasthenia gravis,cladribine low,cladribine,no,,,False
+d00741__myelodysplastic syndromes,cladribine,cladribine,no,,,False
+d00744__acquired immunodeficiency syndrome,abemaciclib,abemaciclib,no,,,False
+d00744__neurofibromatosis 1,abemaciclib,abemaciclib,no,,,False
+d00745__brain diseases,elacestrant,elacestrant,yes,not_approved,elacestrant label covers ER+/HER2- ESR1-mutated breast cancer (narrower),False
+d00759__hyponatremia,ddavp,; desmopressin acetate,no,,,False
+d00759__pituitary acth hypersecretion,desmopressin; desmopressin acetate,desmopressin acetate,possible,not_approved,desmopressin label does not cover Cushing's,False
+d00762__idiopathic interstitial pneumonias,zinc,"pyrithione zinc; titanium dioxide, zinc oxide; zinc oxide",no,,,False
+d00762__jaundice,zinc; zinc sulfate,"pyrithione zinc; tetrahydrozoline hcl, polyethylene glycol 400, zinc sulfate; tetrahydrozoline hcl, zinc sulfate; titanium dioxide, zinc oxide; zinc o",no,,,False
+"d00769__arthritis, rheumatoid",pentoxifylline,pentoxifylline,no,,,False
+d00769__epilepsy,pentoxifylline,pentoxifylline,no,,,False
+d00769__infertility,pentoxifylline,pentoxifylline,no,,,False
+"d00770__leukemia, myeloid, acute",decitabine cedazuridine,cedazuridine and decitabine,yes,not_approved,decitabine/cedazuridine label covers MDS/CMML; AML text is from venetoclax,False
+d00775__anhedonia,carbidopa levodopa,"carbidopa levodopa; carbidopa, levodopa and entacapone; carbidopa, levodopa, and entacapone",no,,,False
+d00776__aneurysm,tadalafil,tadalafil,no,,,False
+d00776__cigarette smoking,tadalafil,tadalafil,no,,,False
+d00776__glucose intolerance,tadalafil,tadalafil,no,,,False
+d00777__colorectal neoplasms,canagliflozin,canagliflozin; canagliflozin and metformin hydrochloride,no,,,False
+"d00780__granuloma, plasma cell",brigatinib,brigatinib,possible,not_approved,brigatinib label covers ALK+ NSCLC,False
+d00784__parkinson disease,lenrispodun,,no_label,,,False
+"d00786__genital diseases, male",darolutamide,darolutamide,possible,not_approved,"darolutamide label covers nmCRPC and mCSPC, not mCRPC",False
+d00786__neoplasms,darolutamide,darolutamide,yes,not_approved,program indication is unspecified,False
+"d00788__carcinoma, squamous cell",niraparib,niraparib; niraparib tosylate monohydrate and abiraterone acetate,possible,not_approved,niraparib label covers prostate cancer,False
+d00788__sarcoma,niraparib,niraparib; niraparib tosylate monohydrate and abiraterone acetate,no,,,False
+d00790__klinefelter syndrome,testosterone,"aconiticum acidum, cis-, apis venenum purum, aquilegia vulgaris, bovista, cypripedium pubescens, estradiol, faecalis (alkaligenes), folliculinum, funi",likely,approved,testosterone label lists Klinefelter syndrome under primary hypogonadism,True
+d00794__bronchiolitis obliterans,itacitinib,,no_label,,,False
+d00794__leukemia,itacitinib,,no_label,,,False
+"d00794__leukemia, myeloid, acute",itacitinib,,no_label,,,False
+"d00794__lymphoma, large b-cell, diffuse",itacitinib,,no_label,,,False
+"d00794__lymphoma, non-hodgkin",parsaclisib itacitinib,,no_label,,,False
+"d00794__scleroderma, systemic",itacitinib,,no_label,,,False
+"d00797__carcinoma, lobular",neratinib,neratinib,possible,approved,neratinib label: early-stage HER2+ breast cancer (HER2+ only),True
+d00797__ependymoma,neratinib,neratinib,no,,,False
+d00799__somatoform disorders,pregabalin amantadine,amantadine hcl; amantadine hydrochloride; pregabalin,yes,not_approved,multi-drug regimen: the combination as tested has no label,False
+d00805__barotrauma,pseudoephedrine,"brompheniramine maleate, pseudoephedrine hydrochloride, and dextromethorphan hydrobromide; fexofenadine hydrochloride and pseudoephedrine hydrochlorid",no,,,False
+d00806__alzheimer disease,pramlintide,pramlintide acetate,no,,,False
+d00807__mental disorders,telmisartan only,telmisartan; telmisartan and amlodipine; telmisartan and hydrochlorothiazide,no,,,False
+d00809__neovascular age-related macular degeneration,diluent,insulin lispro,no,,,False
+"d00812__keratosis, actinic",imipramine,imipramine hydrochloride,no,,,False
+d00812__rosacea,imipramine,imipramine hydrochloride,no,,,False
+d00813__heart arrest,lactate; sodium lactate,"ammonium lactate; dextrose monohydrate, sodium chloride, sodium lactate, potassium chloride, calcium chloride; dextrose, sodium chloride, sodium lacta",possible,not_approved,sodium lactate label does not cover cardiac arrest,False
+d00813__intracranial hypertension,lactate; sodium lactate,"ammonium lactate; dextrose monohydrate, sodium chloride, sodium lactate, potassium chloride, calcium chloride; dextrose, sodium chloride, sodium lacta",yes,not_approved,matched label is not sodium lactate for this use,False
+"d00818__leukemia, biphenotypic, acute",vitamin a,".alpha.-tocopherol acetate, dl-, ascorbic acid, cyanocobalamin, folic acid, niacin, pyridoxine, riboflavin, sodium fluoride, thiamine mononitrate, vit",no,,,False
+"d00819__stress disorders, post-traumatic",brexanolone zulresso,,no,,,False
+d00820__colorectal neoplasms,coenzyme q,,no,,,False
+d00820__crohn disease,,,no_label,,,False
+d00820__jaw cysts,coenzyme q,,no,,,False
+d00820__proteinuria,co-enzyme q,,no,,,False
+d00821__anterior wall myocardial infarction,apixaban,apixaban,no,,,False
+d00821__arteriovenous fistula,apixaban,apixaban,no,,,False
+d00821__ascites,apixaban,apixaban,no,,,False
+"d00821__carcinoma, hepatocellular",enoxaparin warfarrin,enoxaparin sodium,no,,,False
+d00821__cardiovascular diseases,apixaban,apixaban,no,,,False
+d00821__fibrosis,apixaban,apixaban,no,,,False
+d00821__leg injuries,apixaban,apixaban,yes,not_approved,apixaban label covers AF stroke prevention and DVT/PE; leg injury not listed,False
+d00821__postthrombotic syndrome,commercially available,,no,,,False
+"d00824__glomerulonephritis, membranoproliferative",enalapril,enalapril maleate,no,,,False
+d00824__pain,enalapril,enalapril maleate,no,,,False
+d00833__pneumonia,increase frequency,"; alfalfa, antimonium crudum, avena sativa, cinchona officinalis, oleum morrhuae, vanadium metallicum; donepezil hydrochloride; tamsulosin hydrochlori",no,,,False
+d00834__periapical periodontitis,hypochlorite; sodium hypochlorite,"allium sativum, arsenicum album, benzoicum acidum, berberis vulgaris, betula verrucosa, calcarea carbonica, carbolicum acidum, chelidonium majus, chlo",no,,,False
+"d00837__polychondritis, relapsing",azathioprine,azathioprine,no,,,False
+d00837__vitiligo,azathioprine,azathioprine,no,,,False
+d00840__low back pain,naloxone,buprenorphine and naloxone; naloxone hydrochloride; narcan naloxone hcl; pentazocine hydrochloride and naloxone hydrochloride,possible,not_approved,"matched label is pentazocine/naloxone, not the trial drug",False
+d00841__sepsis,paroxetine,paroxetine; paroxetine hydrochloride; paroxetine hydrochloride hemihydrate,no,,,False
+"d00845__diabetes mellitus, type 2",trehalose,aavini double layer brightening spot correcting essence oil,no,,,False
+d00847__hypercapnia,carbon dioxide,air 90% carbon dioxide 10%; carbon dioxide; carbon dioxide oxygen; carbon dioxide/oxygen 5/95,no,,,False
+d00847__kidney diseases,,,no_label,,,False
+d00849__disease,bedaquiline,bedaquiline fumarate,possible,not_approved,"bedaquiline label covers pulmonary MDR tuberculosis, not NTM",False
+d00856__covid-19,pirfenidone,pirfenidone,no,,,False
+d00856__pancreatitis,pirfenidone,pirfenidone,no,,,False
+d00856__pneumoconiosis,pirfenidone,pirfenidone,no,,,False
+d00858__amnesia,nitrous oxide,"nitrous oxide; sulphuricum acidum, berberis vulgaris, arsenicum album, benzinum, cadmium sulphuratum, hydrofluoricum acidum, melatonin, nitrogenum oxy",no,,,False
+"d00858__disruptive, impulse control, and conduct disorders",nitrous oxide,"nitrous oxide; sulphuricum acidum, berberis vulgaris, arsenicum album, benzinum, cadmium sulphuratum, hydrofluoricum acidum, melatonin, nitrogenum oxy",no,,,False
+d00858__obsessive-compulsive disorder,nitrous oxide,"nitrous oxide; sulphuricum acidum, berberis vulgaris, arsenicum album, benzinum, cadmium sulphuratum, hydrofluoricum acidum, melatonin, nitrogenum oxy",no,,,False
+d00858__vasectomy,nitrous oxide,"nitrous oxide; sulphuricum acidum, berberis vulgaris, arsenicum album, benzinum, cadmium sulphuratum, hydrofluoricum acidum, melatonin, nitrogenum oxy",no,,,False
+d00864__acquired immunodeficiency syndrome,empagliflozin,empagliflozin; empagliflozin and metformin hydrochloride,no,,,False
+d00864__aortic valve stenosis,empagliflozin,empagliflozin; empagliflozin and metformin hydrochloride,no,,,False
+"d00864__cardiomyopathy, hypertrophic",empagliflozin,empagliflozin; empagliflozin and metformin hydrochloride,no,,,False
+"d00864__colitis, ulcerative",empagliflozin,empagliflozin; empagliflozin and metformin hydrochloride,no,,,False
+d00864__critical illness,empagliflozin,empagliflozin; empagliflozin and metformin hydrochloride,no,,,False
+d00864__cystic fibrosis,empagliflozin,empagliflozin; empagliflozin and metformin hydrochloride,possible,not_approved,empagliflozin label does not cover CF-related diabetes,False
+"d00864__depressive disorder, major",empagliflozin,empagliflozin; empagliflozin and metformin hydrochloride,no,,,False
+d00864__fibrosis,empagliflozin,empagliflozin; empagliflozin and metformin hydrochloride,no,,,False
+"d00864__heart defects, congenital",empagliflozin od,empagliflozin; empagliflozin and metformin hydrochloride,possible,not_approved,"label does not cover this disease, or different product/molecule",False
+d00864__metabolic syndrome,empagliflozin,empagliflozin; empagliflozin and metformin hydrochloride,no,,,False
+d00864__no-reflow phenomenon,empagliflozin milgrams,empagliflozin; empagliflozin and metformin hydrochloride,no,,,False
+d00864__obesity,empagliflozin,empagliflozin; empagliflozin and metformin hydrochloride,no,,,False
+d00864__pulmonary arterial hypertension,empagliflozin in,empagliflozin; empagliflozin and metformin hydrochloride,no,,,False
+d00867__gulf war illness,mifepristone,mifepristone,no,,,False
+"d00867__labor, induced",mifepristone,mifepristone,no,,,False
+"d00869__leukemia, myeloid, acute",sulfasalazine,sulfasalazine,no,,,False
+d00870__acute coronary syndrome,,,no_label,,,False
+d00870__gastrointestinal hemorrhage,,,no_label,,,False
+d00871__autism spectrum disorder,suvorexant,suvorexant,no,,,False
+"d00871__depressive disorder, major",suvorexant,suvorexant,no,,,False
+d00871__substance-related disorders,belsomra,suvorexant,no,,,False
+d00872__coronavirus infections,nitazoxanide,nitazoxanide,no,,,False
+d00880__bipolar disorder,anhydrous amiloride,,no,,,False
+d00880__epilepsy,amiloride,amiloride - apis mellifera - berberis vulgaris fruit - hieracium pilosella flowering top - hydrochlorothiazide - solidago virgaurea flowering top - sp,no,,,False
+"d00882__leukemia, myeloid, acute",revumenib,revumenib,likely,not_approved,"revumenib label covers KMT2A and NPM1 leukemia, not FLT3/ITD AML",False
+"d00883__communicable diseases, emerging",ribavirin,ribavirin; ribavirinum,no,,,False
+d00883__lassa fever,ribavirin,ribavirin; ribavirinum,no,,,False
+d00886__primary myelofibrosis,ulixertinib,,no_label,,,False
+d00889__anxiety disorders,ozone,"acetone, arsenicum album, benzinum, berberis vulgaris, cadmium sulphuratum, carbon dioxide, carboneum sulphuratum, chlorinum, hydrofluoricum acidum, m",no,,,False
+d00889__neuralgia,ozone,"acetone, arsenicum album, benzinum, berberis vulgaris, cadmium sulphuratum, carbon dioxide, carboneum sulphuratum, chlorinum, hydrofluoricum acidum, m",no,,,False
+d00890__alopecia areata,abrocitinib,abrocitinib,yes,approved,abrocitinib label: atopic dermatitis,True
+d00890__dermatitis,abrocitinib,abrocitinib,yes,approved,abrocitinib label: atopic dermatitis (eczema),True
+d00890__fatigue,abrocitinib,abrocitinib,no,,,False
+d00890__granuloma annulare,abrocitinib,abrocitinib,no,,,False
+d00894__alopecia areata,deuruxolitinib,,yes,approved,deuruxolitinib label: severe alopecia areata,True
+d00898__alopecia,clascoterone,clascoterone,no,,,False
+d00898__pilonidal sinus,clascoterone,clascoterone,no,,,False
+d00898__rosacea,clascoterone,clascoterone,no,,,False
+d00904__multiple myeloma,tropisetron,,no_label,,,False
+d00907__primary myelofibrosis,navtemadlin,,no_label,,,False
+d00908__friedreich ataxia,vatiquinone,,no_label,,,False
+d00909__anus neoplasms,prasterone,"acetaldehyde, dopamine hydrochloride, dhea (dehydroepiandrosterone), 7-oxo- dehydroepiandrosterone 3-acetate, folliculinum, oophorinum (suis), cholest",no,,,False
+d00909__neuroendocrine tumors,lu-dotatate during,; 68ga-dotatate; copper cu 64 dotatate; lutetium lu 177 dotatate,yes,approved,lutetium dotatate label: GEP-NETs incl. midgut,True
+d00910__hypertension,cosyntropin,cortrosyn; cosyntropin,no,,,False
+d00912__adenoviridae infections,cidofovir,cidofovir anhydrous; cidofovir dihydrate,possible,not_approved,cidofovir label covers CMV retinitis,False
+d00913__lipoma,kybella,,no,,,False
+d00915__cardiovascular diseases,roxadustat,,no_label,,,False
+d00916__chronic cough,amitriptyline,amitriptyline hydrochloride,no,,,False
+d00918__digestive system diseases,bezafibrate in,,no_label,,,False
+d00920__carcinoma,ipatasertib,,no_label,,,False
+d00924__heart arrest,hydrogen,"anacardium orientale, aurum muriaticum natronatum, camphora, dna (human), germanium metallicum, helleborus niger, hydrogen, lac caninum, lac materna h",no,,,False
+d00925__agnosia,vecuronium,vecuronium bromide,no,,,False
+d00927__hematologic neoplasms,sonrotoclax,,no,,,False
+"d00927__leukemia, myeloid, acute",sonrotoclax,,no,,,False
+d00927__lymphoma,sonrotoclax,,yes,not_approved,sonrotoclax label covers MCL only,False
+"d00927__lymphoma, b-cell",sonrotoclax,,likely,not_approved,sonrotoclax label covers relapsed/refractory MCL only,False
+d00927__multiple myeloma,sonrotoclax,,possible,not_approved,sonrotoclax label covers MCL only,False
+d00928__bacterial infections,cefiderocol,cefiderocol sulfate tosylate,likely,not_approved,cefiderocol label covers cUTI and HABP/VABP only,False
+d00928__burns,cefiderocol,cefiderocol sulfate tosylate,possible,not_approved,cefiderocol label does not cover this program,False
+"d00930__leukemia, myeloid, acute",tomivosertib,,no_label,,,False
+d00933__neuroendocrine tumors,talazoparib,talazoparib,possible,not_approved,talazoparib label does not cover NETs,False
+"d00937__brain injuries, traumatic",isoflurane,isoflurane,no,,,False
+"d00938__diabetes mellitus, type 2",bempedoic acid,bempedoic acid; bempedoic acid and ezetimibe,no,,,False
+d00942__bacterial infections,iohexol,iohexol,no,,,False
+d00942__lung diseases,iohexol kvp,iohexol,likely,not_approved,"label does not cover this disease, or different product/molecule",False
+d00942__pain,iohexol,iohexol,no,,,False
+d00943__anxiety disorders,pregnenolone,"dehydroepiandrosterone (dhea), estradiol, hypophysis suis, pregnenolone, progesterone, spleen (bovine), testosterone, thymus (suis), thyroidinum (suis",no,,,False
+"d00945__pancreatitis, chronic",paricalcitol,paricalcitol,no,,,False
+d00952__endometrial hyperplasia,,,no_label,,,False
+d00955__leukemia,tegavivint,,no_label,,,False
+d00960__osteoarthritis,mirogabalin,,no_label,,,False
+d00962__arthritis,,,no_label,,,False
+d00962__axial spondyloarthritis,,,no_label,,,False
+d00962__crohn disease,,,no_label,,,False
+d00964__brain diseases,vericiguat,vericiguat,no,,,False
+d00964__chest pain,vericiguat,vericiguat,no,,,False
+"d00964__fatigue syndrome, chronic",vericiguat,vericiguat,no,,,False
+d00964__fibrosis,vericiguat,vericiguat,possible,approved,vericiguat label: symptomatic chronic heart failure with reduced EF,True
+d00965__covid-19,mitoquinone mitoquinol,,no_label,,,False
+d00969__fetal growth retardation,pravastatin,pravastatin sodium,no,,,False
+d00969__fontan circulation,pravastatin,pravastatin sodium,no,,,False
+d00975__medium chain acyl coa dehydrogenase deficiency,phenylbutyrate; sodium phenylbutyrate,"glycerol phenylbutyrate; sodium phenylbutyrate; sodium phenylbutyrate tablets, 500 mg",possible,not_approved,sodium phenylbutyrate label covers urea cycle disorders,False
+"d00976__carcinoma, squamous cell",zanzalintinib,,no_label,,,False
+d00976__neuroendocrine tumors,zanzalintinib,,no_label,,,False
+d00976__sarcoma,zanzalintinib,,no_label,,,False
+d00979__bronchiolitis obliterans syndrome,asciminib,,possible,approved,asciminib label: Ph+ CML,True
+d00991__weight gain,tenofovir alafenamide,"bictegravir sodium, emtricitabine, and tenofovir alafenamide fumarate; darunavir, cobicistat, emtricitabine, and tenofovir alafenamide; elvitegravir, ",no,,,False
+"d00994__cholangitis, sclerosing",hymecromone,,no_label,,,False
+d00994__idiopathic pulmonary fibrosis,hymecromone,,no_label,,,False
+"d00998__leukemia, myeloid, acute",thiotepa,thiotepa,no,,,False
+"d00998__lymphoma, t-cell, peripheral",thiotepa,thiotepa,possible,not_approved,thiotepa label does not cover PTCL,False
+d01000__neoplasms,belzutifan,belzutifan,yes,not_approved,program indication is unspecified,False
+"d01012__epilepsies, myoclonic",fenfluramine,fenfluramine,no,,,False
+d01015__cardiovascular diseases,vicadrostat,,no_label,,,False
+d01017__meniere disease,nortriptyline topiramate,nortriptyline hcl; nortriptyline hydrochloride; topiramate,no,,,False
+d01018__confusion,tianeptine,,no_label,,,False
+d01021__brain injuries,methadone,methadone hydrochloride,no,,,False
+d01021__leiomyoma,methadone,methadone hydrochloride,no,,,False
+d01026__vitiligo,topical application,"; clotrimazole topical; diclofenac sodium topical gel, 1%; metronidazole topical; tavaborole topical solution, 5%; testosterone",no,,,False
+d01032__burkitt lymphoma,treosulfan,treosulfan,likely,not_approved,treosulfan label: conditioning before transplant in AML/MDS,False
+d01032__multiple myeloma,treosulfan,treosulfan,no,,,False
+"d01033__lymphoma, large b-cell, diffuse",rocbrutinib,,no_label,,,False
+d01034__hypertension,iloperidone,iloperidone,no,,,False
+"d01042__carcinoma, hepatocellular",epigallocatechin gallate,gynecological intimate care gel; pulmonary nodule,no,,,False
+"d01053__cardiac output, low",landiolol,landiolol,no,,,False
+"d01053__shock, septic",landiolol,landiolol,no,,,False
+d01059__myelodysplastic syndromes,ivosidenib,ivosidenib,yes,approved,ivosidenib label: relapsed/refractory IDH1 MDS (this program is HMA-naive MDS),True
+d01060__coronary microvascular angina,macitentan once,macitentan; macitentan and tadalafil,no,,,False
+d01063__alzheimer disease,bumetanide,bumetanide,no,,,False
+d01063__down syndrome,bumetanide,bumetanide,no,,,False
+d01064__connective tissue diseases,tetrandrine,,no_label,,,False
+d01065__obesity,bremelanotide,bremelanotide,no,,,False
+d01077__acute kidney injury,azeliragon,,no_label,,,False
+d01077__brain neoplasms,azeliragon,,no_label,,,False
+d01078__obsessive-compulsive disorder,-methyl enedioxy,"eucalyptol, menthol, methyl salicylate, thymol; menthol, methyl salicylate; methyl salicylate, menthol, capsaicin; methyl salicylate, menthol, unspeci",no,,,False
+d01082__rett syndrome,vorinostat,vorinostat,no,,,False
+d01083__cholera,blood dopamine,"acetaldehyde, dopamine hydrochloride, dhea (dehydroepiandrosterone), 7-oxo- dehydroepiandrosterone 3-acetate, folliculinum, oophorinum (suis), cholest",possible,not_approved,multi-drug regimen: the combination as tested has no label,False
+"d01083__shock, septic",dopamine,"acetaldehyde, dopamine hydrochloride, dhea (dehydroepiandrosterone), 7-oxo- dehydroepiandrosterone 3-acetate, folliculinum, oophorinum (suis), cholest",possible,approved,dopamine label: shock syndromes including septicemic shock,True
+d01085__acute graft versus host disease,leflunomide,leflunomide,no,,,False
+d01085__bronchiolitis obliterans syndrome,leflunomide,leflunomide,no,,,False
+"d01085__hemosiderosis, pulmonary",leflunomide,leflunomide,no,,,False
+d01085__multiple endocrine neoplasia,leflunomide,leflunomide,no,,,False
+d01085__myelodysplastic syndromes,leflunomide,leflunomide,no,,,False
+d01087__sarcoma,lurbinectedin,lurbinectedin,no,,,False
+"d01094__cardiomyopathy, dilated",bromocriptine gdmt; bromocriptine mesylate,bromocriptine mesylate,no,,,False
+d01095__pulmonary infection,iloprost,iloprost,no,,,False
+d01108__fatty liver,udca,,no_label,,,False
+d01108__retinal detachment,ursolvan,,no_label,,,False
+d01110__breast feeding,cabotegravir apretude,cabotegravir; cabotegravir and rilpivirine; cabotegravir sodium,yes,approved,cabotegravir label: HIV-1 PrEP,True
+d01110__substance-related disorders,apretude,cabotegravir,yes,approved,cabotegravir label: HIV-1 pre-exposure prophylaxis,True
+d01111__back pain,tizanidine,tizanidine; tizanidine hydrochloride; tizanidne hydrochloride,no,,,False
+d01111__migraine disorders,tizanidine; tizanidine hydrochloride,tizanidine; tizanidine hydrochloride; tizanidne hydrochloride,no,,,False
+d01122__hypophosphatemia,iron isomaltoside,,no_label,,,False
+d01123__alzheimer disease,emtriva,; emtricitabine,no,,,False
+d01126__ecmo,nafamostat,,no_label,,,False
+d01126__hemorrhage,nafamostat; nafamostat mesylate,benztropine mesylate; dihydroergotamine mesylate; doxazosin; imatinib mesylate,no,,,False
+d01129__bipolar disorder,lacosamide,lacosamide,no,,,False
+d01129__chronic pain,lacosamide,lacosamide,no,,,False
+d01129__herpes zoster,lacosamide,lacosamide,no,,,False
+d01133__mucormycosis,isavuconazole,isavuconazonium sulfate,yes,approved,isavuconazole label: invasive aspergillosis,True
+"d01134__fetal membranes, premature rupture",papaverine,papaverine hydrochloride,no,,,False
+"d01134__labor, induced",papaverine,papaverine hydrochloride,no,,,False
+d01141__bronchiolitis obliterans syndrome,tobramycin inhalation,tobramycin inhalation; tobramycin inhalation solution,possible,approved,tobramycin inhalation label: cystic fibrosis with P. aeruginosa,True
+"d01141__osteoarthritis, hip",vancomycin tobramycin,tobramycin; tobramycin and dexamethasone; vancomycin hydrochloride,no,,,False
+d01147__acquired immunodeficiency syndrome,plerixafor,plerixafor,no,,,False
+d01148__community-acquired pneumonia,acyclovir,acyclovir,no,,,False
+d01148__obesity,acyclovir,acyclovir,no,,,False
+d01150__pre-eclampsia,eplerenone,eplerenone,no,,,False
+d01151__asthma,l-citrulline,"melatonin, l-arginine, l-citrulline, ubidecarenonum, squalene, calcarea carbonica, cholesterinum, coumarinum, formalinum, gelsemium sempervirens, alph",no,,,False
+d01151__inflammation,l-citrulline,"melatonin, l-arginine, l-citrulline, ubidecarenonum, squalene, calcarea carbonica, cholesterinum, coumarinum, formalinum, gelsemium sempervirens, alph",no,,,False
+"d01153__leukemia, myeloid, acute",navitoclax,,no_label,,,False
+d01153__precursor cell lymphoblastic leukemia-lymphoma,navitoclax,,no_label,,,False
+d01154__fibrosis,saroglitazar magnesium,"alfalfa, cadmium sulphuratum, calcarea carbonica, cuprum metallicum, ferrum metallicum, fucus vesiculosus, hypericum perforatum, kali phosphoricum, ma",no,,,False
+d01158__autoimmune diseases,lorazepam,lorazepam,no,,,False
+d01162__chronic pain,probenecid,probenecid; probenecid and colchicine; sulopenem etzadroxil and probenecid,no,,,False
+d01164__polycythemia vera,bomedemstat,,no_label,,,False
+"d01164__thrombocythemia, essential",bomedemstat,,no_label,,,False
+d01174__atrial fibrillation,allisartan isoproxil,,no_label,,,False
+d01175__hypotension,atenolol succinate,atenolol; doxylamine succinate; metoprolol succinate er tablets; solifenacin succinate; sumatriptan,possible,not_approved,"label does not cover this disease, or different product/molecule",False
+d01180__sexually transmitted diseases,tinidazole,tinidazole,yes,not_approved,"tinidazole label covers trichomoniasis, giardiasis, amebiasis, BV",False
+d01184__depression,baclofen,baclofen; baclofen injection,no,,,False
+d01193__pressure ulcer,zinc oxide,"sunscreen; titanium dioxide, zinc oxide; zinc oxide",no,,,False
+d01199__sarcoma,palbociclib,palbociclib,no,,,False
+d01202__basal ganglia diseases,ambroxol; ambroxol hydrochloride,"polyethylene glycol 400, tetrahydrozoline hcl; ropinirole; sertraline hydrochloride; tamsulosin hydrochloride; tetrahydrozoline hcl",likely,not_approved,"label does not cover this disease, or different product/molecule",False
+d01203__sleep apnea syndromes,oxymetazoline; oxymetazoline hydrochloride,oxymetazoline; oxymetazoline hcl; oxymetazoline hydrochloride,no,,,False
+d01204__bipolar disorder,azetukalner,,no_label,,,False
+d01204__depression,azetukalner,,no_label,,,False
+d01208__breast feeding,cimetidine,cimetidine,no,,,False
+d01226__critical illness,vasopressin,vasopressin,no,,,False
+d01230__alopecia areata,vancomycin neomycin,"bacitracin zinc, neomycin sulfate , polymyxin b sulfate.; bacitracin zinc, neomycin sulfate, polymyxin b sulfate; ps - 2895 triple antibiotic , 0.5g; ",no,,,False
+"d01231__carcinoma, merkel cell",lutetium lu,lutetium lu 177 dotatate; lutetium lu 177 vipivotide tetraxetan,possible,not_approved,lutetium dotatate label covers GEP-NETs and prostate cancer,False
+d01231__disease progression,lutathera,lutetium lu 177 dotatate,yes,not_approved,"lutetium dotatate label names GEP-NETs (narrower than ""neuroendocrine tumors"")",False
+d01239__dental plaque,sucrose,"adrenalinum, agnus castus, aloe, ambra grisea, aurum muriaticum natronatum, baryta carbonica, calcarea iodata, candida albicans, cerebrum suis, cincho",no,,,False
+d01240__sepsis,colistin polymyxin,"bacitracin zinc, neomycin sulfate , polymyxin b sulfate.; bacitracin zinc, neomycin sulfate, polymyxin b sulfate; colistin sulfate, neomycin sulfate, ",possible,not_approved,multi-drug regimen: the combination as tested has no label,False
+d01245__digestive system diseases,budesonide,budesonide; budesonide and formoterol fumarate dihydrate,no,,,False
+d01245__laryngeal edema,budesonide,budesonide; budesonide and formoterol fumarate dihydrate,no,,,False
+"d01245__leukemia, plasma cell",budesonide ec,budesonide; budesonide and formoterol fumarate dihydrate,no,,,False
+d01257__acute lung injury,maraviroc,maraviroc,no,,,False
+d01257__motor activity,maraviroc,maraviroc,no,,,False
+"d01265__lymphoma, b-cell",,,no_label,,,False
+d01269__cognitive dysfunction,lamivudine,"abacavir and lamivudine; efavirenz, lamivudine and tenofovir disoproxil fumarate; lamivudine; lamivudine and zidovudine",no,,,False
+d01273__communicable diseases,favipiravir,,no_label,,,False
+d01273__covid-19,favipiravir combined,; desogestrel and ethinyl estradiol; levonorgestrel and ethinyl estradiol and ferrous fumarate,no,,,False
+d01274__stroke,levosimendan,,no_label,,,False
+d01276__abortion,cabergoline,cabergoline,no,,,False
+"d01276__genital diseases, female",cabergoline,cabergoline,no,,,False
+d01276__migraine disorders,cabergoline,cabergoline,no,,,False
+d01276__second trimester abortion,cabergoline,cabergoline,no,,,False
+d01278__tuberculosis,para-aminosalicylic acid,,yes,approved,aminosalicylic acid label: tuberculosis,True
+d01284__anemia,choline bitartrate,"multi-vitamin/mineral supplement with sodium ascorbate, cholecalciferol, di-alpha-tocopheryl acetate, thiamine mononitrate, riboflavin, niacinamide, p",no,,,False
+d01284__cannabis use,choline,"caffeine, choline salicylate; cholinum, l-arginine, l-carnitine, l-ornithine, pantothenic acid; diazoxide choline; multivitamin; nadidum, adenosinum c",no,,,False
+"d01286__lymphoma, large b-cell, diffuse",pomalidomide r-ice,pomalidomide,no,,,False
+d01287__acne vulgaris,dihydroartemisinin,,no,,,False
+d01301__critical illness,testosterone cypionate,testosterone cypionate,no,,,False
+d01302__magnesium,magnesium sulphate,"alfalfa, cadmium sulphuratum, calcarea carbonica, cuprum metallicum, ferrum metallicum, fucus vesiculosus, hypericum perforatum, kali phosphoricum, ma",yes,not_approved,"label does not cover this disease, or different product/molecule",False
+d01305__geographic atrophy,iptacopan,iptacopan,no,,,False
+"d01305__lupus erythematosus, systemic",iptacopan,iptacopan,no,,,False
+d01305__myasthenia gravis,iptacopan,iptacopan,no,,,False
+d01307__carcinoma,elimusertib,,no_label,,,False
+d01309__dizziness,ebselen,,no_label,,,False
+d01309__hearing loss,ebselen,,no_label,,,False
+d01314__amyotrophic lateral sclerosis,ranolazine,ranolazine,no,,,False
+d01314__st elevation myocardial infarction,ranolazine,ranolazine,no,,,False
+d01317__idiopathic pulmonary fibrosis,ifetroban; ifetroban sodium,"ascorbic acid, sodium fluoride, vitamin a and vitamin d; baptisia tinctoria, echinacea (angustifolia), adrenalinum, allium cepa, ambrosia artemisiaefo",no,,,False
+d01324__myeloproliferative disorders,imetelstat,imetelstat sodium,no,,,False
+d01328__alcoholism,,,no_label,,,False
+d01328__cluster headache,lsd tartrate,metoprolol; metoprolol tartrate; rivastigmine tartrate; varenicline; zolpidem tartrate,no,,,False
+d01328__depression,,,no_label,,,False
+d01328__lsd,,,no_label,,,False
+"d01330__charcot-marie-tooth disease, type 1f",remibrutinib,remibrutinib,no,,,False
+d01330__dermatitis,remibrutinib a,remibrutinib,no,,,False
+d01330__multiple sclerosis,remibrutinib,remibrutinib,no,,,False
+d01330__myasthenia gravis,remibrutinib,remibrutinib,no,,,False
+d01330__relapsing multiple sclerosis,remibrutinib,remibrutinib,no,,,False
+d01336__aortic valve stenosis,enavogliflozin,,no_label,,,False
+"d01336__cardiomyopathy, hypertrophic",enavogliflozin,,no_label,,,False
+d01336__diabetes mellitus,enavogliflozin,,no_label,,,False
+"d01336__diabetes mellitus, type 2",enavogliflozin,,no_label,,,False
+d01336__tricuspid valve insufficiency,enavogliflozin,,no_label,,,False
+d01340__neuroendocrine tumors,telotristat ethyl,telotristat ethyl,no,,,False
+d01342__leukemia,dalbavancin,dalbavancin; dalbavancin hydrochloride,no,,,False
+"d01351__lymphohistiocytosis, hemophagocytic",golidocitinib,,no_label,,,False
+d01352__neoplasms,apalutamide,apalutamide,yes,not_approved,"apalutamide label names mCSPC and nmCRPC (narrower than ""prostatic neoplasms"")",False
+d01355__melanoma,ceralasertib,,no_label,,,False
+d01357__medium chain acyl coa dehydrogenase deficiency,triheptanoin,triheptanoin,possible,not_approved,triheptanoin label covers LC-FAOD,False
+d01369__pulmonary arterial hypertension,,,no_label,,,False
+d01371__covid-19,atorvastatin l-arginine,"agnus castus, arnica montana, avena sativa, caulophyllum thalictroides, cinchona officinalis, damiana, hypophysis suis, l-arginine, natrum muriaticum,",no,,,False
+d01371__hepatic encephalopathy,arginine,"agnus castus, arnica montana, avena sativa, caulophyllum thalictroides, cinchona officinalis, damiana, hypophysis suis, l-arginine, natrum muriaticum,",no,,,False
+d01371__intermittent claudication,l-arginine,"agnus castus, arnica montana, avena sativa, caulophyllum thalictroides, cinchona officinalis, damiana, hypophysis suis, l-arginine, natrum muriaticum,",no,,,False
+d01371__oligohydramnios,l-arginine,"agnus castus, arnica montana, avena sativa, caulophyllum thalictroides, cinchona officinalis, damiana, hypophysis suis, l-arginine, natrum muriaticum,",no,,,False
+"d01378__acidosis, lactic",glycerol tributyrate,"glycerol phenylbutyrate; glycerol, phenylephine, pramoxine, petrolatum",no,,,False
+d01378__parkinson disease,tributyrin,,no_label,,,False
+d01380__hyperthermia,hydrogen peroxide,hydrogen peroxide; hydrogen peroxide and menthol,no,,,False
+"d01386__leukemia, myeloid, acute",eltanexor,,no_label,,,False
+d01388__anosmia,citrate; sodium citrate,"anhydrous citric acid, trisodium citrate dihydrate, sodium phosphate, monobasic, monohydrate, dextrose monohydrate, and adenine; anticoagulant citrate",no,,,False
+d01388__gout,citrate; potassium citrate,"anhydrous citric acid, trisodium citrate dihydrate, sodium phosphate, monobasic, monohydrate, dextrose monohydrate, and adenine; dextrose monohydrate,",no,,,False
+d01406__hypoglycemia,glibenclamide,,no_label,,,False
+d01408__endocarditis,tedizolid,tedizolid phosphate,no,,,False
+d01408__tuberculosis,tedizolid,tedizolid phosphate,no,,,False
+"d01415__leukemia, hairy cell",encorafenib,encorafenib,possible,not_approved,encorafenib label does not cover hairy cell leukemia,False
+d01417__fatty liver,cilostazol,cilostazol,no,,,False
+d01417__stroke,cilostazol,cilostazol,no,,,False
+d01424__autoimmune diseases,envudeucitinib,,no_label,,,False
+d01439__neoplasms,wst-,,no_label,,,False
+d01440__hematologic neoplasms,cfi-,,no_label,,,False
+d01444__beta-thalassemia,thalidomide,thalidomide,no,,,False
+"d01444__histiocytosis, langerhans-cell",thalidomide,thalidomide,no,,,False
+d01444__nausea,thalidomide,thalidomide,no,,,False
+d01444__syringomyelia,thalidomide,thalidomide,no,,,False
+d01445__celiac disease,l-tryptophan,"l-alanine, l-arginine, l-carnitine, cysteinum, l-glutamine, l-histidine, l-isoleucine, l-leucine, l-lysine, l-methionine, l-ornithine, l-proline, l-se",no,,,False
+"d01446__depressive disorder, major",nmra-,,no_label,,,False
+d01448__aggression,pimavanserin,pimavanserin; pimavanserin tartrate,no,,,False
+d01448__sleep initiation and maintenance disorders,pimavanserin,pimavanserin; pimavanserin tartrate,no,,,False
+d01452__extracorporeal membrane oxygenation,hydromorphone,hydromorphone hydrochloride,no,,,False
+d01456__neuralgia,calcitonin,calcitonin human - calcium carbonate - calcium fluoride - calcium phosphate - isoleucine - leucine - lysine - methionine - phenylalanine - sus scrofa ,yes,not_approved,"calcitonin label covers Paget's disease, hypercalcemia, osteoporosis",False
+d01465__carcinoid tumor,paltusotine,paltusotine,no,,,False
+"d01469__hypertension, pulmonary",selexipag,selexipag,likely,not_approved,selexipag label covers PAH (WHO group 1),False
+d01489__melanoma,darovasertib,,no_label,,,False
+d01491__bipolar disorder,valbenazine,valbenazine,no,,,False
+d01491__torticollis,valbenazine,valbenazine,no,,,False
+d01491__trichotillomania,valbenazine,valbenazine,no,,,False
+d01493__dyspnea,l-menthol,"dl-camphor, l-menthol, methyl salicylate; l-menthol; l-menthol, methyl salicylate, dl-camphor; methyl salicylate, dl-camphor, l-menthol",no,,,False
+d01501__dysuria,tamsulosin,tamsulosin hydrochloride,no,,,False
+d01512__covid-19,plitidepsin,,no_label,,,False
+d01518__local anesthetic,chloroprocaine eye,(chloroprocaine hci; chloroprocaine hci; chloroprocaine hydrochloride,possible,approved,chloroprocaine label: local anesthesia,True
+"d01523__bronchitis, chronic",vilanterol umeclidinium,"fluticasone furoate and vilanterol; fluticasone furoate and vilanterol trifenatate; fluticasone furoate, umeclidinium bromide and vilanterol trifenata",possible,approved,umeclidinium/vilanterol label: COPD,True
+d01529__diarrhea,paromomycin,paromomycin sulfate,possible,not_approved,paromomycin label covers intestinal amebiasis,False
+"d01539__diabetes mellitus, type 2",diazoxide kg,diazoxide; diazoxide choline,no,,,False
+d01540__ketosis,acipimox,,no_label,,,False
+d01546__eosinophilic esophagitis,vonoprazan,vonoprazan fumarate; vonoprazan fumarate and amoxicillin,possible,not_approved,vonoprazan label does not cover EoE,False
+d01546__gastrointestinal hemorrhage,vonoprazan,vonoprazan fumarate; vonoprazan fumarate and amoxicillin,no,,,False
+d01551__parkinson disease,febuxostat,febuxostat,no,,,False
+"d01553__carcinoma, squamous cell",tigilanol tiglate,,no_label,,,False
+d01553__neoplasm metastasis,tigilanol tiglate,,no_label,,,False
+d01554__body weight changes,ertugliflozin,ertugliflozin; ertugliflozin and metformin hydrochloride; ertugliflozin and sitagliptin,no,,,False
+d01554__heart failure,ertugliflozin,ertugliflozin; ertugliflozin and metformin hydrochloride; ertugliflozin and sitagliptin,no,,,False
+d01558__alcoholism,guanfacine,gaunfacine; guanfacine,no,,,False
+d01558__cannabis use disorder,guanfacine,gaunfacine; guanfacine,no,,,False
+d01558__depression,guanfacine,gaunfacine; guanfacine,no,,,False
+"d01567__hernia, abdominal",nalbuphine,nalbuphine hydrochloride,no,,,False
+d01567__neoplasms,nalbuphine,nalbuphine hydrochloride,no,,,False
+d01569__muscle weakness,depo-medrol,"depo-medrol, lidocaine, isopropyl alcohol",no,,,False
+d01570__primary myelofibrosis,bms-,; entecavir,no,,,False
+"d01577__hepatitis b, chronic",terbinafine,terbinafine hydrochloride,no,,,False
+"d01582__leukemia, myelogenous, chronic, bcr-abl positive",krt-,,no,,,False
+"d01590__arthritis, rheumatoid",roflumilast,roflumilast,no,,,False
+"d01590__depressive disorder, major",roflumilast,roflumilast,no,,,False
+"d01590__dermatitis, atopic",roflumilast,roflumilast,no,,,False
+d01590__hidradenitis suppurativa,topical roflumilast,"clotrimazole topical; diclofenac sodium topical gel, 1%; metronidazole topical; roflumilast; tavaborole topical solution, 5%",no,,,False
+"d01590__lymphoma, large b-cell, diffuse",roflumilast,roflumilast,no,,,False
+d01590__psoriasis,roflumilast,roflumilast,no,,,False
+"d01594__hernia, inguinal",intravenous cefuroxime,cefuroxime; cefuroxime and dextrose; cefuroxime axetil; cefuroxime sodium; immune globulin intravenous (human) 10%; vaccinia immune globulin intraveno,no,,,False
+d01594__pyelonephritis,cefuroxime,cefuroxime; cefuroxime and dextrose; cefuroxime axetil; cefuroxime sodium,no,,,False
+d01597__hyperthermia,dacarbazine,dacarbazine,no,,,False
+d01599__hereditary sensory and autonomic neuropathies,-ing-,"allium cepa whole, apis mellifica, aurum metallicum, borage, bromus ramosus, california wildrose whole, english elm ing twig, english hawthron, englis",no,,,False
+d01600__diarrhea,mirtazapine,mirtazapine,no,,,False
+d01600__stimulant use disorder,mirtazapine,mirtazapine,no,,,False
+d01603__asthma,povorcitinib,,no_label,,,False
+d01603__hidradenitis,povorcitinib,,no_label,,,False
+d01603__prurigo nodularis,povorcitinib,,no_label,,,False
+d01605__rheumatic heart disease,phenoxymethyl penicillin,penicillin g benzathine; penicillin g potassium; penicillin v potassium,yes,approved,penicillin V label: rheumatic fever prophylaxis,True
+d01612__burkitt lymphoma,sepantronium bromide,"ammonium bromatum; chlordiazepoxide hydrochloride and clidinium bromide; foeniculum vulgare, ammonium bromatum, fucus vesiculosus, lecithin (derived f",no,,,False
+d01614__tobacco use cessation,cytisine,,possible,not_approved,matched label is not cytisinicline; verify (cytisinicline not known to be approved),False
+d01616__acute heart failure,finerenone,,likely,not_approved,"finerenone label covers CKD with T2D and heart failure with preserved EF, not acute HF",False
+d01616__glomerulonephritis,finerenone,,no,,,False
+d01616__hypertension,product stabilized,"; dextromethorphan hbr, guaifenesin; dextromethorphan hbr, guaifenesin, diphenhydramine hcl; vaginal cream",no,,,False
+d01616__proteinuria,finerenone,,yes,not_approved,"finerenone label covers CKD with T2D (narrower than ""chronic kidney disease"")",False
+"d01620__constriction, pathologic",nepafenac lubricant,anal numbing lubricant; desensitizing lubricant; lubricant eye drops; nepafenac; numbing lubricant; personal lubricant lotion,no,,,False
+d01623__arthritis,orforglipron,orforglipron,no,,,False
+d01623__heart diseases,orforglipron,orforglipron,no,,,False
+d01623__hypertension,orforglipron,orforglipron,no,,,False
+d01625__cardiomyopathies,bivalirudin,bivalirudin,no,,,False
+d01625__coronary microvascular dysfunction,bivalirudin,bivalirudin,possible,not_approved,bivalirudin label covers PCI anticoagulation,False
+d01627__calcium metabolism disorders,encaleret,,no_label,,,False
+d01633__huntington disease,votoplam,,no_label,,,False
+d01642__liver cirrhosis,hydronidone,,no_label,,,False
+d01648__migraine disorders,zavegepant,zavegepant,yes,approved,zavegepant label: acute treatment of migraine,True
+d01649__carcinoma,peposertib,,no_label,,,False
+"d01649__leukemia, myeloid, acute",peposertib,,no_label,,,False
+d01655__apl,,,no_label,,,False
+d01658__constipation,tenapanor,tenapanor; tenapanor hydrochloride,yes,not_approved,tenapanor label covers IBS-C,False
+d01669__acne vulgaris,tetracycline,"adenosinum triphosphoricum dinatrum, l-asparagine (monohydrate), l-phenylalanine, quercetin, ileum (suis), jejunum (suis), stomach (suis), ascorbicum ",possible,approved,tetracycline label: severe acne (adjunct),True
+d01679__posterior urethral valve,trimethoprim sulfamethoxazole,,no,,,False
+d01680__anhedonia,raclopride c,,no_label,,,False
+d01681__weight loss,balance,body fluid balance; digestive balance; female balance liquescence; pancreas balance; uchoize s2 balance anti-dandruff shampoo,no,,,False
+"d01682__lung diseases, interstitial",dotarem,gadoterate meglumine,no,,,False
+d01682__pulmonary fibrosis,gadoterate meglumine,gadoterate meglumine,no,,,False
+d01684__breast neoplasms,fluzoparib,,no_label,,,False
+d01684__colorectal neoplasms,fluzoparib,,no_label,,,False
+d01684__sarcoma,fluzoparib,,no_label,,,False
+d01691__endometriosis,triptorelin embonate,triptorelin; triptorelin pamoate,no,,,False
+d01691__lymphoma,triptorelin embonate,triptorelin; triptorelin pamoate,possible,not_approved,"label does not cover this disease, or different product/molecule",False
+"d01693__leukemia, myeloid, chronic, atypical, bcr-abl negative",onvansertib,,no_label,,,False
+d01703__covid-19,ramatroban,,no_label,,,False
+"d01708__pregnancy, prolonged",isosorbide mononitrate,isosorbide mononitrate,no,,,False
+"d01709__glaucoma, open-angle",artificial tears,artificial tears,no,,,False
+d01711__cardiovascular diseases,sacubitril valsartan,sacubitril and valsartan; valsartan; valsartan and hydrochlorothiazide,yes,not_approved,multi-drug regimen: the combination as tested has no label,False
+d01722__heart arrest,flecainide,flecainide acetate,possible,not_approved,flecainide label does not cover mitral valve prolapse,False
+d01735__acute kidney injury,irbesartan,irbesartan,possible,not_approved,irbesartan label does not cover COVID-19,False
+d01740__melanoma,,,no_label,,,False
+d01759__alzheimer disease,,,no_label,,,False
+d01759__schizophrenia,,,no_label,,,False
+d01764__fabry disease,venglustat,,no_label,,,False
+"d01770__hepatitis b, chronic",azvudine,,no_label,,,False
+d01782__cachexia,sulfadoxine pyrimethamine,,no,,,False
+d01786__opioid-related disorders,f- fallypride,,no_label,,,False
+d01787__stroke,,,no_label,,,False
+d01792__obesity,lisdexamfetamine dimesylate,lisdexamfetamine; lisdexamfetamine dimesylate,yes,not_approved,lisdexamfetamine label covers ADHD and binge eating disorder,False
+d01798__diabetes mellitus,proglumide,,no_label,,,False
+d01801__vitiligo,beclomethasone,beclomethasone dipropionate; beclomethasone dipropionate hfa,no,,,False
+d01804__melanoma,rigosertib,,no_label,,,False
+d01806__pericarditis,cardiolrx,,no_label,,,False
+d01807__functional dyspepsia,acotiamide hydrate; acotiamide hydrochloride,"carbidopa and levodopa; carbidopa levodopa; polyethylene glycol 400, tetrahydrozoline hcl; ropinirole; sertraline hydrochloride; tamsulosin hydrochlor",no,,,False
+d01815__subarachnoid hemorrhage,telavancin,telavancin hydrochloride,no,,,False
+d01831__neoplasms,propranolol etodolac,etodolac; propranolol hydrochloride,yes,not_approved,multi-drug regimen: the combination as tested has no label,False
+d01832__endometrial hyperplasia,progestin,"aconiticum acidum, cis-, apis venenum purum, aquilegia vulgaris, bovista, cypripedium pubescens, estradiol, faecalis (alkaligenes), folliculinum, funi",yes,not_approved,progesterone label covers prevention of hyperplasia with estrogen; program drug is unspecified progestin,False
+d01833__hallucinations,scopolamine,"phenobarbital, hyoscyamine sulfate, atropine sulfate and scopolamine hydrobromide; phenobarbital, hyoscyamine sulfate, atropine sulfate, scopolamine h",no,,,False
+"d01839__depressive disorder, major",l-leucine,"aralia quinquefolia, avena sativa, damiana, epimedium grandiflorum, glutathione, l-arginine, l-leucine, l-ornithine, l-valine, testosterone, sabal ser",no,,,False
+d01854__tuberculosis,ethionamide,,yes,approved,ethionamide label: tuberculosis resistant to first-line drugs,True
+"d01860__muscular dystrophy, facioscapulohumeral",clenbuterol,,no_label,,,False
+d01863__hypercalciuria,indapamide,indapamide,no,,,False
+d01871__brain diseases,ecopipam,,no_label,,,False
+d01873__cognitive dysfunction,bupivacaine liposome,(daunorubicin and cytarabine) liposome; amphotericin b liposome; bupivacaine hydrochloride; doxorubicin hydrochloride liposome; methylprednisolone ace,yes,not_approved,"label does not cover this disease, or different product/molecule",False
+"d01878__diabetes mellitus, type 1",fenofibrate,fenofibrate,likely,not_approved,fenofibrate label covers lipid disorders,False
+d01879__axial spondyloarthritis,,,no_label,,,False
+"d01879__spondylitis, ankylosing",,,no_label,,,False
+d01886__autoimmune diseases,cenerimod,,no_label,,,False
+d01894__heart failure,genistein,"; benzoyl peroxide; titanium dioxide, zinc oxide",no,,,False
+d01901__aortic valve stenosis,icosapent ethyl,icosapent ethyl,no,,,False
+d01902__alzheimer disease,xanomeline trospium,xanomeline and trospium chloride,no,,,False
+d01902__bipolar disorder,xanomeline trospium,xanomeline and trospium chloride,no,,,False
+d01909__bruxism,orphenadrine citrate,orphenadrine citrate,no,,,False
+d01912__escherichia coli infections,pivmecillinam,pivmecillinam,likely,not_approved,pivmecillinam label covers uncomplicated UTI only,False
+d01913__dental caries,silver diamine,"; achillea millefolium; argentum metalicum; foeniculum vulgare, ammonium bromatum, fucus vesiculosus, lecithin (derived from egg), petroselinum sativu",no,,,False
+d01932__opioid-related disorders,tezampanel,,no_label,,,False
+d01937__myocardial ischemia,gadavist,; gadobutrol,possible,approved,gadolinium agent label: cardiac MRI in suspected/known CAD (imaging indication),True
+d01939__obesity,,,no_label,,,False
+"d01948__osteoarthritis, knee",vutiglabridin,,no_label,,,False
+d01948__parkinson disease,vutiglabridin,,no_label,,,False
+d01951__liver cirrhosis,resmetirom,resmetirom,yes,approved,resmetirom label: MASH with liver fibrosis,True
+d01952__aphasia,neflamapimod,,no_label,,,False
+d01963__attention deficit disorder with hyperactivity,reboxetine,,no_label,,,False
+d01963__fatigue,reboxetine,,no_label,,,False
+"d01963__sleep apnea, obstructive",reboxetine,,no_label,,,False
+d01979__postpartum hemorrhage,calcium chloride,"calcium chloride; dextrose monohydrate, sodium chloride, sodium lactate, potassium chloride, calcium chloride; sodium cation, sodium bicarbonate, anhy",no,,,False
+d01981__restless legs syndrome,dipyridamole,aspirin and extended - release dipyridamole; aspirin and extended-release dipyridamole; dipyridamole,no,,,False
+"d01984__lupus erythematosus, systemic",methylprednisolone paracetamol,"; methylprednisolone; methylprednisolone acetate, lidocaine hydrochloride, bupivacaine hydrochloride, povidine iodine, isopropyl alcohol; methylpredni",yes,not_approved,multi-drug regimen: the combination as tested has no label,False
+d01985__fatty liver,erdosteine,,no_label,,,False
+"d02000__lymphoma, t-cell",enasidenib,enasidenib mesylate,no,,,False
+d02000__myelodysplastic syndromes,enasidenib,enasidenib mesylate,no,,,False
+d02002__sarcopenia,nandrolone decanoate,,no,,,False
+d02003__fetal growth retardation,sonovue,,no_label,,,False
+"d02003__neonatal encephalopathy, unspecified",sulfur hexafluoride,sulfur hexafluoride,no,,,False
+d02007__alzheimer disease,fasudil,,no_label,,,False
+d02007__prostate ca,fasudil hydrochloride; fasudil pd,"polyethylene glycol 400, tetrahydrozoline hcl; ropinirole; sertraline hydrochloride; tamsulosin hydrochloride; tetrahydrozoline hcl",likely,not_approved,multi-drug regimen: the combination as tested has no label,False
+d02011__primary myelofibrosis,pelabresib,,no_label,,,False
+d02014__schizophrenia,brilaroxazine,,no_label,,,False
+"d02017__diabetes mellitus, type 1",ritlecitinib,ritlecitinib,no,,,False
+d02017__hidradenitis suppurativa,ritlecitinib,ritlecitinib,no,,,False
+d02017__keloid,ritlecitinib,ritlecitinib,no,,,False
+d02017__vitiligo,ritlecitinib,ritlecitinib,no,,,False
+d02018__brain neoplasms,fluorodopa f,fluorodopa f18,no,,,False
+d02022__skin diseases,diphenylcyclopropenone,,no_label,,,False
+"d02028__hernia, inguinal",methocarbamol,methocarbamol,no,,,False
+d02031__gastroesophageal reflux,tegoprazan,,no_label,,,False
+d02051__precursor cell lymphoblastic leukemia-lymphoma,homoharringtonine,,no_label,,,False
+"d02073__leukemia, lymphocytic, chronic, b-cell",nemtabrutinib,,no_label,,,False
+"d02073__lymphoma, mantle-cell",nemtabrutinib,,no_label,,,False
+d02074__hidradenitis suppurativa,brensocatib,brensocatib,no,,,False
+"d02076__heart failure, diastolic",sulforaphane,,no,,,False
+"d02076__renal insufficiency, chronic",sulforaphane,,no,,,False
+d02090__acute ischemia,cangrelor,cangrelor,no,,,False
+d02092__common variable immunodeficiency,leniolisib,,no,,,False
+d02098__multiple myeloma,plinabulin,,no_label,,,False
+d02099__diabetes insipidus,calcium gluconate,calcium gluconate,no,,,False
+"d02100__diabetes, gestational",acetylcholine,"acetylcholine chloride,; acetylcholine chloride, taurine, adenosinum cyclophosphoricum, cerebrum suis, diencephalon (suis), pineal gland (suis), thala",no,,,False
+d02100__pre-eclampsia,acetylcholine,"acetylcholine chloride,; acetylcholine chloride, taurine, adenosinum cyclophosphoricum, cerebrum suis, diencephalon (suis), pineal gland (suis), thala",no,,,False
+"d02105__malaria, vivax",artemether -lumefantrine,; artemether and lumefantrine,possible,not_approved,artemether-lumefantrine label covers P. falciparum,False
+d02120__dermatitis,vaseline,,no,,,False
+"d02121__anemia, sickle cell",alendronate; alendronate sodium,alendronate sodium; alendronate sodium and cholecalciferol,no,,,False
+d02121__fatty liver,alendronate; alendronate sodium,alendronate sodium; alendronate sodium and cholecalciferol,no,,,False
+d02121__legg-calve-perthes disease,alendronate,alendronate sodium; alendronate sodium and cholecalciferol,no,,,False
+"d02132__lymphoma, non-hodgkin",abexinostat,,no_label,,,False
+d02133__agnosia,anrikefon,,no_label,,,False
+d02134__inflammation,dobutamine,dobutamine; dobutamine hydrochloride; dobutamine in dextrose,no,,,False
+d02145__intermittent claudication,fisetin,anti aging powder,no,,,False
+d02157__dyspepsia,furazolidone,,no_label,,,False
+d02168__facial pain,granisetron,granisetron; granisetron hydrochloride,no,,,False
+d02169__skin ulcer,acetic acid,"acetic acid; acetic acid, araneus diadematus, asafetida, bryonia alba whole, tribasic calcium phosphate, activated charcoal, cinchona officinalis bark",no,,,False
+d02171__amyotrophic lateral sclerosis,verdiperstat,,no_label,,,False
+d02183__respiratory hypersensitivity,penehyclidine; penehyclidine hydrochloride,"polyethylene glycol 400, tetrahydrozoline hcl; ropinirole; sertraline hydrochloride; tamsulosin hydrochloride; tetrahydrozoline hcl",no,,,False
+d02189__dengue,remdesivir,remdesivir,no,,,False
+d02189__respiration disorders,remdesivir,remdesivir,possible,not_approved,remdesivir label covers COVID-19,False
+d02206__gata2 deficiency,cirtuvivint,,no_label,,,False
+d02206__sarcoma,cirtuvivint,,no_label,,,False
+d02223__motor activity,eldecalcitol,,no_label,,,False
+d02226__optic neuritis,edaravone,edaravone,no,,,False
+d02228__acute lung injury,belumosudil,belumosudil,no,,,False
+d02228__lung transplant rejection,belumosudil,belumosudil,no,,,False
+d02228__multiple myeloma,belumosudil; belumosudil mesylate,belumosudil,no,,,False
+"d02254__auditory diseases, central",clemastine combined; clemastine fumarate,clemastine fumarate,no,,,False
+d02254__multiple sclerosis,metformin clemastine,clemastine fumarate; glipizide and metformin hydrochloride; metformin hydrochloride; sitagliptin and metformin hydrochloride,no,,,False
+d02259__psoriasis,ivarmacitinib,,no_label,,,False
+"d02263__anemia, hemolytic, autoimmune",rilzabrutinib,rilzabrutinib,no,,,False
+"d02263__anemia, sickle cell",rilzabrutinib,rilzabrutinib,no,,,False
+d02264__atrial fibrillation,magnesium oxide,"anacardium orientale, aurum muriaticum natronatum, camphora, dna (human), germanium metallicum, helleborus niger, hydrogen, lac caninum, lac materna h",no,,,False
+"d02281__mpox, monkeypox",tecovirimat,tecovirimat monohydrate,no,,,False
+"d02282__leukoencephalopathy, progressive multifocal",brincidofovir,brincidofovir,no,,,False
+d02287__agnosia,,,no_label,,,False
+"d02307__carcinoma, squamous cell",,,no_label,,,False
+"d02315__leukemia, myeloid, acute",avapritinib,,possible,not_approved,avapritinib label does not cover AML,False
+d02320__melanoma,tunlametinib,,no_label,,,False
+"d02321__anemia, sickle cell",osivelotor,,no_label,,,False
+d02322__thrombocytopenia,etamsylate,,no_label,,,False
+"d02323__colitis, ulcerative",desloratadine,desloratadine; desloratadine and pseudoephedrine sulfate,no,,,False
+d02326__mycosis fungoides,tulmimetostat,,no_label,,,False
+d02328__sleep apnea syndromes,bexagliflozin,bexagliflozin,no,,,False
+d02329__sarcopenia,oxandrolone,,no,,,False
+d02345__acidosis,urea in,,no,,,False
+d02345__hyponatremia,urea,urea; urea 40.5 cream,no,,,False
+d02356__breast neoplasms,dfmo,,no_label,,,False
+d02369__binge-eating disorder,solriamfetol,solriamfetol,no,,,False
+"d02369__depressive disorder, major",solriamfetol,solriamfetol,no,,,False
+d02369__fatigue,solriamfetol,solriamfetol,no,,,False
+d02375__schizophrenia,emraclidine,,no_label,,,False
+d02379__colorectal neoplasms,eliglustat immune,bacterial immune stimulator; eliglustat; hepatitis nosode; immune system booster,no,,,False
+d02379__lymphoma,eliglustat cd,eliglustat,no,,,False
+d02388__bacterial infections,ofloxacin,ofloxacin; ofloxacin otic,possible,not_approved,ofloxacin label does not cover short bowel syndrome,False
+d02393__covid-19,aviptadil,,no_label,,,False
+"d02398__leukemia, myeloid, acute",rezatapopt,,no_label,,,False
+d02403__anemia,enarodustat,,no_label,,,False
+d02408__migraine disorders,tenoxicam injectable,propofol injectable emulsion; triamcinolone acetonide extended-release injectable suspension,no,,,False
+d02419__pituitary acth hypersecretion,fimepinostat,,no_label,,,False
+d02429__chronic pain,-methylenedioxymethamphetamine,,no_label,,,False
+d02436__bacterial infections,teicoplanin,,no_label,,,False
+d02447__alzheimer disease,daridorexant,daridorexant,no,,,False
+d02470__pruritus,tricalm hydrogel,; aluminum acetate,no,,,False
+d02489__biliary dyskinesia,trimedat,,no_label,,,False
+"d02496__dysentery, bacillary",tebipenem pivoxil,,no,,,False
+d02498__anxiety disorders,lofexidine,lofexidine; lofexidine hydrochloride,likely,not_approved,"lofexidine label covers opioid withdrawal symptoms, not opioid use disorder treatment",False
+"d02499__arthritis, psoriatic",zasocitinib,,no_label,,,False
+"d02499__colitis, ulcerative",zasocitinib,,no_label,,,False
+d02499__hidradenitis suppurativa,zasocitinib,,no_label,,,False
+"d02503__hepatitis b, chronic",,,no_label,,,False
+d02507__diabetic nephropathies,vinpocetine,,no,,,False
+d02507__parkinson disease,vinpocetine,,no,,,False
+d02522__covid-19,,,no_label,,,False
+d02522__parkinson disease,,,no_label,,,False
+d02544__diabetes mellitus,dorzagliatin,,no_label,,,False
+"d02544__diabetes mellitus, type 2",dorzagliatin,,no_label,,,False
+d02544__exocrine pancreatic insufficiency,dorzagliatin,,no_label,,,False
+d02564__cystic fibrosis,maralixibat livmarli,maralixibat chloride,no,,,False
+"d02566__carcinoma, basal cell",,,no_label,,,False
+d02573__filariasis,levamisole days,,no_label,,,False
+d02573__nephrotic syndrome,levamisole,,no_label,,,False
+d02582__amyotrophic lateral sclerosis,pridopidine,,no_label,,,False
+"d02588__anemia, sickle cell",pociredir,,no_label,,,False
+d02592__agnosia,suzetrigine,suzetrigine,likely,approved,suzetrigine label (2025): moderate-to-severe acute pain,True
+d02592__pain,suzetrigine,suzetrigine,yes,approved,suzetrigine label (2025): moderate-to-severe acute pain,True
+d02600__appendicitis,cefoxitin,cefoxitin; cefoxitin sodium,no,,,False
+d02631__alcohol drinking,f nos,,no_label,,,False
+d02631__alzheimer disease,f nos,,no_label,,,False
+d02631__cerebrovascular disorders,,,no_label,,,False
+d02632__obesity,enobosarm,,no_label,,,False
+"d02640__colitis, ulcerative",mebendazole,mebendazole,no,,,False
+d02644__trigeminal neuralgia,basimglurant,,no_label,,,False
+d02645__cardiomyopathies,ammonium chloride,"acetone, sodium tripolyphosphate, propylene glycol, benzinum, ammonium muriaticum, sodium lauryl sulfate, terebinthina, anacardium orientale, graphite",no,,,False
+d02663__cognitive dysfunction,butylphthalide,"; avobenzone, homosalate, octisalate, octocrylene",no,,,False
+d02673__tuberculosis,sudapyridine,,no_label,,,False
+d02693__neuroendocrine tumors,triapine,,no_label,,,False
+d02701__anemia,mitapivat,mitapivat,yes,approved,mitapivat label: PK deficiency (adults; this program is pediatric),True
+"d02701__anemia, hemolytic",mitapivat,mitapivat,likely,not_approved,mitapivat label covers thalassemia anemia and PK deficiency,False
+"d02701__anemia, sickle cell",mitapivat,mitapivat,possible,not_approved,mitapivat label covers thalassemia and PK deficiency,False
+d02705__heat stress disorders,elagolix,elagolix; elagolix and estradiol and norethisterone,no,,,False
+"d02715__colitis, ulcerative",tilpisertib fosmecarbil,,no_label,,,False
+"d02717__colitis, ulcerative",rupatadine,,no_label,,,False
+d02717__renal insufficiency,rupatadine,,no_label,,,False
+d02724__trigeminal neuralgia,oxcarbazepine,oxcarbazepine,no,,,False
+d02725__acute kidney injury,giapreza,angiotensin ii,likely,approved,angiotensin II label: septic or other distributive shock,True
+"d02725__brain injuries, traumatic",angiotensin,angiotensin ii; hypotonia drops,no,,,False
+"d02734__arthritis, psoriatic",icotrokinra,icotrokinra,no,,,False
+"d02734__colitis, ulcerative",icotrokinra,icotrokinra,no,,,False
+d02734__crohn disease,icotrokinra,icotrokinra,no,,,False
+"d02769__shock, cardiogenic",istaroxime,,no_label,,,False
+d02773__acquired immunodeficiency syndrome,fostemsavir,fostemsavir tromethamine,likely,approved,fostemsavir label: HIV-1 infection,True
+d02781__pulmonary arterial hypertension,seralutinib,,no_label,,,False
+"d02808__diabetes mellitus, type 1",dichloroacetate,,no,,,False
+d02809__sjogren syndrome with keratoconjunctivitis,tryptyr,acoltremon,no,,,False
+d02824__leukemia,midostaurin,rydapt,yes,not_approved,"midostaurin label names FLT3+ AML (narrower than ""AML"")",False
+d02830__hypoglycemia,avexitide,,no_label,,,False
+d02831__arthralgia,dapansutrile,,no_label,,,False
+"d02831__diabetes mellitus, type 2",dapansutrile,,no_label,,,False
+d02831__inflammation,dapansutrile,,no_label,,,False
+d02831__melanoma,dapansutrile,,no_label,,,False
+d02834__malaria,dhap,,no_label,,,False
+d02841__bipolar disorder,,,no_label,,,False
+d02841__depression,,,no_label,,,False
+d02863__st elevation myocardial infarction,zalunfiban,,no_label,,,False
+d02877__myelodysplastic syndromes,,,no_label,,,False
+d02881__infections,benzylpenicillin,,no,,,False
+"d02882__diabetes mellitus, type 2",ertugliflozine,ertugliflozin; ertugliflozin and metformin hydrochloride; ertugliflozin and sitagliptin,yes,approved,ertugliflozin label: type 2 diabetes (trial data spells it ertugliflozine),True
+"d02901__acth syndrome, ectopic",atumelnant,,no_label,,,False
+d02924__non-alcoholic fatty liver disease,miricorilant,,no_label,,,False
+d02931__amyotrophic lateral sclerosis,darifenacin,darifenacin; darifenacin hydrobromide,no,,,False
+d02944__acquired immunodeficiency syndrome,lenacapavir,bictegravir/lenacapavir; lenacapavir sodium,yes,approved,lenacapavir label: HIV-1 infection,True
+d02944__hiv pre-exposure prophylaxis,lenacapavir,bictegravir/lenacapavir; lenacapavir sodium,likely,approved,lenacapavir label: HIV-1 pre-exposure prophylaxis,True
+d02949__cholangitis,volixibat,,no_label,,,False
+"d02949__cholangitis, sclerosing",volixibat,,no_label,,,False
+d02966__adenomatous polyposis coli,rec-,,no,,,False
+d02996__essential tremor,apomorphine injectable,activated charcoal - aethusa cynapium - apomorphine hydrochloride - bryonia alba root - colchicum autumnale bulb - ipecac - lycopodium clavatum spore ,likely,approved,apomorphine label: advanced Parkinson disease,True
+d03014__colitis,etrasimod,etrasimod,yes,not_approved,etrasimod label covers ulcerative colitis,False
+d03028__diabetes mellitus,va anesthesia,,no,,,False
+"d03028__leukemia, myeloid, acute",,,no_label,,,False
+d03030__neoplasms,estazolam -,estazolam,no,,,False
+d03031__babesiosis,tafenoquine,tafenoquine; tafenoquine succinate,no,,,False
+"d03034__epilepsies, myoclonic",clemizole; clemizole hcl,,no_label,,,False
+d03034__lennox gastaut syndrome,clemizole; clemizole hcl,,no_label,,,False
+d03043__spinal stenosis,metaxalone,metaxalone,no,,,False
+"d03048__parkinson disease, secondary",terazosin,terazosin; terazosin hydrochloride,no,,,False
+d03052__tuberculosis,alpibectir,,no_label,,,False
+d03058__opioid-related disorders,carfentanil c-,,no_label,,,False
+d03075__autoimmune lymphoproliferative syndrome,soquelitinib,,no_label,,,False
+"d03075__dermatitis, atopic",soquelitinib,,no_label,,,False
+d03093__alzheimer disease,siponimod,siponimod,no,,,False
+"d03102__hypertension, pulmonary",frespaciguat,,no_label,,,False
+d03104__arthralgia,zanamivir,zanamivir,possible,approved,zanamivir label: influenza A and B,True
+d03104__dengue,zanamivir,zanamivir,no,,,False
+d03111__nausea,tradipitant,tradipitant,no,,,False
+d03114__carcinoma,,,no_label,,,False
+d03125__colorectal neoplasms,vorbipiprant,,no_label,,,False
+d03160__pemphigus,ono-,,no_label,,,False
+d03160__primary central nervous system lymphoma,ono-,,no_label,,,False
+d03166__attention deficit disorder with hyperactivity,cannabigerol,"; camphor, menthol, methyl salicylate; menthol",no,,,False
+"d03177__lymphoma, t-cell, cutaneous",hypericin,"alfalfa, cadmium sulphuratum, calcarea carbonica, cuprum metallicum, ferrum metallicum, fucus vesiculosus, hypericum perforatum, kali phosphoricum, ma",no,,,False
+d03196__primary central nervous system lymphoma,paxalisib,,no_label,,,False
+d03197__smoking,kava,,no_label,,,False
+"d03208__anemia, sickle cell",etavopivat,,no_label,,,False
+d03213__polycythemia vera,img-,; ketorolac tromethamine,no,,,False
+"d03213__thrombocythemia, essential",img-,; ketorolac tromethamine,no,,,False
+d03226__bradycardia,phosphocreatine,,no_label,,,False
+"d03253__mastocytosis, systemic",elenestinib,,no_label,,,False
+d03267__hypertension,eszopiclone,eszopiclone,yes,approved,eszopiclone label: insomnia,True
+"d03267__microcephaly, primary autosomal recessive, 6",eszopiclone,eszopiclone,possible,not_approved,eszopiclone label covers insomnia,False
+d03289__acute-graft-versus-host disease,uvadex,,no,,,False
+d03289__sarcoma,metyrosine-derivative low-,"hyoscyamus, tuberculinum, arsen lod, verta alb; metyrosine; tuberculin purified protein derivative",no,,,False
+d03291__dermatomyositis,brepocitinib,brepocitinib,yes,approved,brepocitinib label: dermatomyositis,True
+d03291__lichen planus,brepocitinib,brepocitinib,no,,,False
+d03291__sarcoidosis,brepocitinib,brepocitinib,no,,,False
+d03305__hypertension,tudca,,no_label,,,False
+d03318__hyperaldosteronism,baxdrostat,,no,,,False
+d03322__astigmatism,systane complete,propylene glycol; propylene glycol emulsion,no,,,False
+d03331__nash,,,no_label,,,False
+d03338__breast carcinoma in situ,acolbifene; acolbifene hydrochloride,"polyethylene glycol 400, tetrahydrozoline hcl; ropinirole; sertraline hydrochloride; tamsulosin hydrochloride; tetrahydrozoline hcl",possible,not_approved,"label does not cover this disease, or different product/molecule",False
+"d03352__multiple sclerosis, chronic progressive",fenebrutinib,,no_label,,,False
+d03352__relapsing multiple sclerosis,fenebrutinib,,no_label,,,False
+"d03354__lung diseases, interstitial",nerandomilast,nerandomilast,no,,,False
+d03355__diabetic macular edema,tonabersat,,no_label,,,False
+"d03391__lymphoma, t-cell, peripheral",bcl regimen,; aspirin,no,,,False
+d03408__agnosia,escin,"; arnica montana 1x hpus (7%); menthol, capsaicin",possible,not_approved,escin OTC label does not cover postoperative pain,False
+d03415__obesity,asiaticoside,10% azelaic acid acne cream; 15% azelaic acid acne cream; centella asiatica triterpenoids; dimethicone,no,,,False
+d03424__pulmonary arterial hypertension,treprostinil palmitil,treprostinil; water,yes,not_approved,"label does not cover this disease, or different product/molecule",False
+"d03450__lymphoma, non-hodgkin",cemsidomide,,no_label,,,False
+d03460__idiopathic pulmonary fibrosis,buloxibutid,,no_label,,,False
+d03472__depressive disorder,enoxolone,; salicylic acid; white petrolatum,no,,,False
+d03474__post-acute covid-19 syndrome,sonlicromanol,,no_label,,,False
+"d03482__lupus erythematosus, systemic",benazepril,amlodipine and benazepril hydrochloride; benazepril hydrochloride,no,,,False
+d03502__cerebral infarction,glycine,"10% azelaic acid acne cream; 15% azelaic acid acne cream; acetaldehyde, alfalfa, alpha-ketoglutaricum acidum, alpha-lipoicum acidum, ascorbyl palmitat",no,,,False
+d03515__cardiovascular diseases,mosliciguat,,no_label,,,False
+d03585__fibromyalgia,crisugabalin,,no_label,,,False
+d03585__restless legs syndrome,crisugabalin,,no_label,,,False
+d03619__cystic fibrosis,,,no_label,,,False
+"d03619__lung diseases, interstitial",hyperpolarized xe,xenon xe 129 hyperpolarized,possible,not_approved,"label does not cover this disease, or different product/molecule",False
+"d03638__leukemia, myeloid, acute",,,no_label,,,False
+d03644__alzheimer disease,mevidalen,,no_label,,,False
+"d03652__niemann-pick disease, type c",nizubaglustat,,no_label,,,False
+d03662__dyspnea,dodecafluoropentane,,no_label,,,False
+d03670__alcoholism,,,no_label,,,False
+d03690__leukoencephalopathies,fosigotifator,,no_label,,,False
+d03692__amyotrophic lateral sclerosis,dazucorilant,,no_label,,,False
+d03743__burkitt lymphoma,pidnarulex,,no_label,,,False
+d03750__delayed emergence from anesthesia,pipecuronium bromide,,yes,not_approved,neuromuscular blocker label; program is not a disease,False
+"d03787__lupus erythematosus, cutaneous",enpatoran,,no_label,,,False
+"d03802__histiocytosis, langerhans-cell",luvometinib,,no_label,,,False
+d03826__sleep initiation and maintenance disorders,magnesium glycinate,; sleep gummies; sugar management gummies,possible,not_approved,dietary supplement label,False
+"d03861__acth syndrome, ectopic",clofutriben,,no_label,,,False
+"d03862__lymphoma, non-hodgkin",,,no_label,,,False
+d03882__bipolar disorder,icalcaprant,,no_label,,,False
+"d03882__depressive disorder, major",icalcaprant,,no_label,,,False
+d03884__cerebrovascular disorders,daphnetin,menthol,no,,,False
+d03917__diabetes mellitus,,,no_label,,,False
+"d03918__leukemia, myeloid, acute",sndx-,,no_label,,,False
+"d03952__leukemia, myeloid, acute",mocravimod,,no_label,,,False
+d03955__myelodysplastic syndromes,,,no_label,,,False
+"d03958__colitis, ulcerative",,,no_label,,,False
+d03973__hemochromatosis,vamifeport,,no_label,,,False
+d03982__hereditary sensory and autonomic neuropathies,netarsudil ophthalmic,"apraclonidine hydrochloride ophthalmic solution; hypromellose ophthalmic solution; netarsudil; netarsudil and latanoprost ophthalmic solution, 0.02%/0",no,,,False
+"d04004__lymphoma, large b-cell, diffuse",,,no_label,,,False
+d04007__hypoxia,consume istradefylline,istradefylline,no,,,False
+d04009__dysmenorrhea,vipoglanstat,,no_label,,,False
+d04011__chronic cough,gefapixant citrate,"anhydrous citric acid, trisodium citrate dihydrate, sodium phosphate, monobasic, monohydrate, dextrose monohydrate, and adenine; dextrose monohydrate,",no,,,False
+d04037__alcohol drinking,sunobinop,,no_label,,,False
+"d04039__sleep apnea, central",sivopixant,,no_label,,,False
+d04041__stroke,zuranolone,zuranolone,possible,not_approved,zuranolone label covers postpartum depression,False
+d04059__bronchiolitis obliterans syndrome,adrixetinib,,no_label,,,False
+d04078__atherosclerosis,obicetrapib,,no_label,,,False
+d04078__lipid metabolism,obicetrapib,,no_label,,,False
+"d04083__leukemia, lymphocytic, chronic, b-cell",hydroxydaunomycin,,no_label,,,False
+d04097__epilepsy,mangafodipir,,no_label,,,False
+"d04120__lymphoma, non-hodgkin",,,no_label,,,False
+d04164__ureter injury,lumitrace,,no_label,,,False
+"d04177__anemia, sickle cell",motixafortide,motixafortide,possible,not_approved,motixafortide label covers stem cell mobilization,False
+d04184__anemia,tebapivat,,no_label,,,False
+"d04184__anemia, sickle cell",tebapivat,,no_label,,,False
+d04194__liver cirrhosis,rencofilstat,,no_label,,,False
+d04220__hyperuricemia,dotinurad,,no_label,,,False
+d04226__epilepsy,nbi-,,no_label,,,False
+d04231__atherosclerosis,selnoflast,,no_label,,,False
+d04247__inflammation,diroximel; diroximel fumarate,diroximel fumarate,no,,,False
+d04264__fatigue,golexanolone,,no_label,,,False
+d04283__hepatitis,larsucosterol,,no_label,,,False
+d04303__mycoses,fosmanogepix,,no_label,,,False
+d04330__melanoma,belvarafenib,,no_label,,,False
+d04358__pancreatitis,,,no_label,,,False
+d04380__graft vs host disease,rovadicitinib,,no_label,,,False
+"d04402__leukemia, myeloid, acute",zelenirstat,,no_label,,,False
+d04426__heart failure,aldosterone,"acetaldehyde, dopamine hydrochloride, dhea (dehydroepiandrosterone), 7-oxo- dehydroepiandrosterone 3-acetate, folliculinum, oophorinum (suis), cholest",no,,,False
+d04462__autoimmune diseases,afimetoran,,no_label,,,False
+d04476__crohn disease,obefazimod,,no_label,,,False
+d04597__diabetes mellitus,chromium,"agaricus muscarius, coccus cacti, conium maculatum, lycopodium clavatum, phosphorus, aluminium metallicum, antimonium crudum, argentum metallicum, ars",possible,not_approved,homeopathic product label,False
+d04623__adjustment disorders,afobazole,,no_label,,,False
+"d04625__lymphoma, large-cell, anaplastic",p regimen,; aspirin,no,,,False
+d04628__dermatomyositis,,,no_label,,,False
+d04642__hypertension,lorundrostat,,no_label,,,False
+d04684__atherosclerosis,muvalaplin,,no_label,,,False
+"d04689__pulmonary disease, chronic obstructive",ensifentrine,ensifentrine,yes,approved,ensifentrine label: COPD,True
+d04718__asthma,,,no_label,,,False

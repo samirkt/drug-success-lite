@@ -84,3 +84,24 @@ by side with the published row-iid CIs, plus **paired** cluster deltas vs the
 full model. Cluster CIs are 16–49% wider; all pairwise orderings still hold
 (full − molecule+disease ΔROC 0.019 [0.002, 0.034]). Replacement wording for
 the overlapping-CI sentence in `manuscript_notes.md`.
+
+## `interaction_test/` — drug × disease interaction vs additive models
+
+    uv run python analysis/interaction_test/run.py [--smoke]
+
+Tests whether models learn *which diseases* a drug succeeds in, or only
+general drug/disease propensity. Identical features (molecule PCA-50 +
+ICD-SVD-50) and splits for an **additive** model (XGB with
+`interaction_constraints` separating the blocks; logistic regression) and an
+**interactive** one (unconstrained XGB; logreg + 20×20 cross-features).
+Unlike the other analyses this **trains models**. Evaluated on the temporal
+split (seen drugs) and drug-grouped 5-fold CV ×3 (unseen drugs), reporting
+overall AUC vs within-drug AUC with drug-cluster bootstrap CIs on the
+interactive − additive delta (`results.csv`, `deltas.csv`). Includes an
+additivity check and a within-drug label-permutation null. Criterion
+(pre-registered): within-drug Δ ≥ ~0.03 with CI excluding 0 while overall Δ <
+~0.01.
+
+## `novelty_value/` - do biological features matter more for novel drugs?
+
+Post-hoc over the saved `abl_*` predictions (no training). Novelty = max ECFP4 Tanimoto to any other train+valid drug; AUC per model x novelty tertile (all test drugs and unseen-only), paired drug-cluster bootstrap deltas, and the low-minus-high similarity contrast for (full - molecule) and (md+X - md), X in {target, pathway, ADMET}. `uv run python analysis/novelty_value/run.py` -> `results_auc.csv`, `results_delta.csv`; write-up in `manuscript_notes.md`.

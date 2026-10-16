@@ -1,0 +1,1770 @@
+candidate_id,prob,rationale
+"d00003__purpura, thrombocytopenic, idiopathic",0.01,Small repurposing study; no ITP registration program
+d00004__melanoma,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00006__cell therapy,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00006__multiple myeloma,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00008__endometriosis,0.6,Relugolix combination already FDA-approved for fibroid heavy bleeding
+d00010__cataract,0.2,Kowa phase 3 program in Fuchs dystrophy; drug not US-approved
+"d00010__corneal dystrophy, posterior polymorphous, 1",0.12,"Ripasudil corneal edema program plausible but early, US-naive drug"
+d00010__fuchs' endothelial dystrophy,0.2,Kowa phase 3 program in Fuchs dystrophy; drug not US-approved
+d00013__bipolar disorder,0.008,Generic repurposing by academics; no sponsor to file
+d00013__common cold,0.008,Generic repurposing by academics; no sponsor to file
+d00013__myocarditis acute,0.008,Generic repurposing by academics; no sponsor to file
+d00014__adrenoleukodystrophy,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00014__anxiety disorders,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00014__obsessive-compulsive disorder,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00015__multiple sclerosis,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00015__waldenstrom macroglobulinemia,0.03,"Used off-label in Waldenstrom; generic, no sponsor filing expected"
+d00016__cytopenia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00017__autoimmune,0.015,Exploratory investigator study; no registrational trial in this indication
+d00017__carcinoma,0.015,Exploratory investigator study; no registrational trial in this indication
+"d00017__carcinoma, merkel cell",0.015,Exploratory investigator study; no registrational trial in this indication
+"d00017__carcinoma, squamous cell",0.015,Exploratory investigator study; no registrational trial in this indication
+d00017__central nervous system lymphoma,0.015,Exploratory investigator study; no registrational trial in this indication
+d00017__cystinosis,0.015,Exploratory investigator study; no registrational trial in this indication
+"d00017__neoplasms, plasma cell",0.015,Exploratory investigator study; no registrational trial in this indication
+d00017__renal insufficiency,0.015,Exploratory investigator study; no registrational trial in this indication
+d00019__cannabis use disorder,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d00019__cocaine use disorder,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d00019__pancreatitis,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+"d00019__pulmonary disease, chronic obstructive",0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+"d00020__lymphoma, large b-cell, diffuse",0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00020__osteoarthritis,0.005,"Supplement/commodity agent; academic study, no NDA path"
+"d00020__urinary bladder, overactive",0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00021__brain death,0.05,Transplant label exists; this donor/brain-death context is academic
+d00021__disease,0.015,Exploratory investigator study; no registrational trial in this indication
+d00021__disease progression,0.015,Exploratory investigator study; no registrational trial in this indication
+d00021__lung transplant; complications,0.08,Envarsus lung transplant study; label expansion uncertain
+"d00021__lupus erythematosus, systemic",0.02,Used off-label in lupus nephritis; no US filing expected
+"d00021__muscular dystrophy, duchenne",0.015,Exploratory investigator study; no registrational trial in this indication
+d00021__neurotoxicity syndromes,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00021__primary membranous nephropathy,0.02,"Off-label nephrology use; generic, no filing"
+d00022__growth disorders,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00022__heart failure,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00022__melanoma,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00022__multiple sclerosis,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00022__spinal diseases,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00024__hearing loss,0.015,Exploratory investigator study; no registrational trial in this indication
+"d00024__lymphoma, b-cell",0.015,Exploratory investigator study; no registrational trial in this indication
+"d00024__lymphoma, follicular",0.015,Exploratory investigator study; no registrational trial in this indication
+d00025__acute leukemia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00025__chronic liver disease,0.05,Rifaximin cirrhosis complication prevention; phase 3 uncertain
+d00025__obesity,0.03,Common off-label SIBO use; no registrational program
+d00025__pouchitis,0.02,Off-label pouchitis use; small studies only
+d00026__aneurysm,0.008,Generic repurposing by academics; no sponsor to file
+d00026__double outlet right ventricle,0.008,Generic repurposing by academics; no sponsor to file
+d00026__menopause,0.008,Generic repurposing by academics; no sponsor to file
+d00026__sarcoma,0.008,Generic repurposing by academics; no sponsor to file
+"d00027__lupus erythematosus, systemic",0.5,"Dapirolizumab pegol; positive first phase 3, confirmatory trial pending"
+d00028__back pain,0.01,Perioperative/analgesic technique study; no new label sought
+"d00028__brain injuries, traumatic",0.01,Perioperative/analgesic technique study; no new label sought
+d00028__bronchiolitis obliterans syndrome,0.01,Perioperative/analgesic technique study; no new label sought
+d00028__cerebrovascular disorders,0.01,Perioperative/analgesic technique study; no new label sought
+d00028__cluster headache,0.02,"Liposomal bupivacaine block study; broad label already, no new indication"
+d00028__common cold,0.02,Liposomal bupivacaine block study; no distinct new indication
+d00028__dysphonia,0.01,Perioperative/analgesic technique study; no new label sought
+d00028__endometriosis,0.01,Perioperative/analgesic technique study; no new label sought
+d00028__intestinal diseases,0.01,Perioperative/analgesic technique study; no new label sought
+d00028__klippel-feil syndrome,0.01,Perioperative/analgesic technique study; no new label sought
+d00028__opioid,0.01,Perioperative/analgesic technique study; no new label sought
+d00028__pregnancy complications,0.01,Perioperative/analgesic technique study; no new label sought
+"d00028__stress disorders, post-traumatic",0.01,Perioperative/analgesic technique study; no new label sought
+"d00029__angina, unstable",0.03,Colchicine stroke prevention trials neutral so far
+"d00029__aortic valve, calcification of",0.008,Generic repurposing by academics; no sponsor to file
+d00029__cardiomyopathies,0.008,Generic repurposing by academics; no sponsor to file
+d00029__cerebral amyloid angiopathy,0.008,Generic repurposing by academics; no sponsor to file
+d00029__cerebral hemorrhage,0.03,Colchicine stroke prevention trials neutral so far
+d00029__community-acquired pneumonia,0.008,Generic repurposing by academics; no sponsor to file
+d00029__coronary disease,0.3,Low-dose colchicine already approved for cardiovascular risk reduction
+"d00029__diabetes mellitus, type 1",0.008,Generic repurposing by academics; no sponsor to file
+d00029__graft failure,0.008,Generic repurposing by academics; no sponsor to file
+d00029__heart failure,0.03,CLEAR SYNERGY negative post-MI; label expansion unlikely
+"d00029__osteoarthritis, hip",0.02,Academic OA trial; mixed evidence
+d00033__22q11 deletion syndrome,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00036__anorexia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00036__aortic valve disease,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00036__multiple myeloma,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00036__opioid-related disorders,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00039__acquired immunodeficiency syndrome,0.015,Exploratory investigator study; no registrational trial in this indication
+"d00039__arthritis, juvenile",0.12,JAK effective in JIA abroad; US filing for sJIA uncertain
+"d00039__brain injuries, traumatic",0.015,Exploratory investigator study; no registrational trial in this indication
+"d00039__depressive disorder, major",0.015,Exploratory investigator study; no registrational trial in this indication
+d00039__dermatomyositis,0.05,Investigator trials in dermatomyositis; no Lilly registration plan
+"d00039__diabetes mellitus, type 1",0.2,Promising BANDIT data; Lilly phase 3 in type 1 diabetes
+d00039__frontal fibrosing alopecia,0.02,Small investigator study in scarring alopecia
+d00039__graft vs host disease,0.03,Ruxolitinib already occupies GVHD; baricitinib academic only
+d00039__lichen planus,0.03,Phase 2 only in lichen planus
+d00039__neuromyelitis optica,0.015,Exploratory investigator study; no registrational trial in this indication
+"d00039__scleroderma, systemic",0.02,Small academic trial in systemic sclerosis
+d00039__vitiligo,0.05,"Phase 2 vitiligo; competitors ahead, Lilly not pursuing"
+d00040__breast feeding,0.015,Exploratory expansion study; outside sponsor registration plans
+d00040__coronary aneurysm,0.02,Pediatric academic anticoagulation study
+d00040__hemostatic disorders,0.015,Exploratory expansion study; outside sponsor registration plans
+"d00040__obesity, morbid",0.015,Exploratory expansion study; outside sponsor registration plans
+d00041__appendicitis,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00041__cerebral palsy,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00041__critical illness,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00041__heart arrest,0.005,"Supplement/commodity agent; academic study, no NDA path"
+"d00041__leukemia, myeloid, acute",0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00041__mesothelioma,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00041__neuralgia,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00041__tennis elbow,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00042__fanconi anemia,0.03,Niche trial for Fanconi anemia head-neck cancer
+d00042__gallbladder neoplasms,0.02,Small phase 2; afatinib development largely ended
+d00043__crohn disease,0.004,Generic strategy/comparator arm; no specific label sought
+"d00044__leukemia, myeloid, acute",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00045__diabetes, gestational",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00045__gastric intestinal metaplasia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00046__arthritis, juvenile",0.35,"Amgen pediatric program; adult PsA approved, juvenile extension plausible"
+d00046__depression,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00047__migraine without aura,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00048__diabetes insipidus,0.015,Exploratory investigator study; no registrational trial in this indication
+"d00048__lymphoma, b-cell, marginal zone",0.015,Exploratory investigator study; no registrational trial in this indication
+"d00050__depressive disorder, major",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00051__mesothelioma,0.02,Basket/early study outside EGFR-mutant NSCLC
+d00053__alzheimer disease,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00053__macular degeneration,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00054__giant cell arteritis,0.015,Exploratory expansion study; outside sponsor registration plans
+d00054__resistant hypertension,0.02,Aprocitentan took this niche; bosentan not pursued
+d00059__leukemia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00063__agnosia,0.012,"Exploratory cannabinoid study; evidence weak, no registrational program"
+d00063__alzheimer disease,0.012,"Exploratory cannabinoid study; evidence weak, no registrational program"
+"d00063__anemia, sickle cell",0.012,"Exploratory cannabinoid study; evidence weak, no registrational program"
+d00063__anorexia nervosa,0.012,"Exploratory cannabinoid study; evidence weak, no registrational program"
+d00063__back pain,0.012,"Exploratory cannabinoid study; evidence weak, no registrational program"
+"d00063__brain injuries, traumatic",0.012,"Exploratory cannabinoid study; evidence weak, no registrational program"
+d00063__breast neoplasms,0.012,"Exploratory cannabinoid study; evidence weak, no registrational program"
+d00063__coitus,0.012,"Exploratory cannabinoid study; evidence weak, no registrational program"
+d00063__endometriosis,0.012,"Exploratory cannabinoid study; evidence weak, no registrational program"
+"d00063__fractures, bone",0.012,"Exploratory cannabinoid study; evidence weak, no registrational program"
+d00063__knee arthritis,0.012,"Exploratory cannabinoid study; evidence weak, no registrational program"
+d00063__multiple sclerosis,0.012,"Exploratory cannabinoid study; evidence weak, no registrational program"
+"d00063__osteoarthritis, hip",0.012,"Exploratory cannabinoid study; evidence weak, no registrational program"
+"d00063__osteoarthritis, knee",0.012,"Exploratory cannabinoid study; evidence weak, no registrational program"
+"d00063__phobia, social",0.012,"Exploratory cannabinoid study; evidence weak, no registrational program"
+d00063__pruritus,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00063__rotator cuff injuries,0.012,"Exploratory cannabinoid study; evidence weak, no registrational program"
+d00063__sleep initiation and maintenance disorders,0.012,"Exploratory cannabinoid study; evidence weak, no registrational program"
+d00063__smoking,0.012,"Exploratory cannabinoid study; evidence weak, no registrational program"
+d00063__tobacco smoking,0.012,"Exploratory cannabinoid study; evidence weak, no registrational program"
+d00065__cardiac function,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00065__heart transplant infection,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00065__liver cirrhosis,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00067__brain neoplasms,0.02,LEAP-003 melanoma trial failed
+"d00067__carcinoma, merkel cell",0.02,Small phase 2 in Merkel cell
+"d00067__carcinoma, squamous cell",0.03,LEAP head-neck program failed; other squamous uncertain
+"d00067__diabetes mellitus, insulin-dependent, 12",0.02,LEAP-003 melanoma trial failed
+d00067__lung diseases,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00069__hypotension,0.01,Perioperative/analgesic technique study; no new label sought
+d00070__cholecystitis,0.01,Perioperative/analgesic technique study; no new label sought
+"d00070__dysautonomia, familial",0.03,Tiny rare-disease study of sublingual dexmedetomidine
+d00070__fibromyalgia,0.01,Perioperative/analgesic technique study; no new label sought
+d00070__foot diseases,0.01,Perioperative/analgesic technique study; no new label sought
+d00070__lacerations,0.01,Perioperative/analgesic technique study; no new label sought
+"d00070__osteoarthritis, hip",0.01,Perioperative/analgesic technique study; no new label sought
+"d00070__osteoarthritis, knee",0.01,Perioperative/analgesic technique study; no new label sought
+d00070__rib fractures,0.01,Perioperative/analgesic technique study; no new label sought
+d00070__st elevation myocardial infarction,0.01,Perioperative/analgesic technique study; no new label sought
+"d00070__tachycardia, ventricular",0.01,Perioperative/analgesic technique study; no new label sought
+d00072__anxiety disorders,0.003,"Treatment-as-usual arm, not a drug program"
+d00072__cataract,0.005,"Supplement/commodity agent; academic study, no NDA path"
+"d00072__depressive disorder, major",0.003,"Treatment-as-usual arm, not a drug program"
+"d00072__diabetes mellitus, type 2",0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00072__substance-related disorders,0.003,"Treatment-as-usual arm, not a drug program"
+d00073__cardiomyopathies,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00073__critical illness,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00073__hyperpigmentation,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00073__pneumonia,0.005,"Supplement/commodity agent; academic study, no NDA path"
+"d00073__sleep apnea, obstructive",0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00074__cystic fibrosis,0.01,Perioperative/analgesic technique study; no new label sought
+"d00074__sleep apnea, obstructive",0.01,Perioperative/analgesic technique study; no new label sought
+d00074__status epilepticus,0.5,Seizalam IM midazolam already FDA-approved for status epilepticus
+d00075__alzheimer disease,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00075__idiopathic pulmonary fibrosis,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00076__leukemia, myeloid, acute",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00077__estrogen,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00078__arachnophobia,0.01,Perioperative/analgesic technique study; no new label sought
+d00078__effect of drug,0.01,Perioperative/analgesic technique study; no new label sought
+d00078__emergence delirium,0.01,Perioperative/analgesic technique study; no new label sought
+d00078__hypoventilation,0.03,Opioid physiology study; no new indication
+d00078__idiopathic scoliosis,0.01,Perioperative/analgesic technique study; no new label sought
+"d00078__pulmonary disease, chronic obstructive",0.01,Perioperative/analgesic technique study; no new label sought
+d00080__mucormycosis,0.05,Used off-label for mucormycosis; no sponsor sNDA expected
+d00084__fibrosis,0.3,"Lanifibranor phase 3 NATiV3 in MASH; competitive, safety questions"
+d00086__aortic dissection,0.01,Perioperative/analgesic technique study; no new label sought
+d00086__cleft lip,0.01,Perioperative/analgesic technique study; no new label sought
+d00086__infertility,0.01,Perioperative/analgesic technique study; no new label sought
+d00086__lung diseases,0.01,Perioperative/analgesic technique study; no new label sought
+d00087__anxiety disorders,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d00087__arm,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d00087__atrioventricular block,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d00087__burns,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+"d00087__communicable diseases, emerging",0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d00087__cushing syndrome,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d00087__cytokine release syndrome,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d00087__deafness,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d00087__dysphonia,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d00087__endotoxemia,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d00087__fibrosis,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d00087__intervertebral disc degeneration,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d00087__labor induction,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+"d00087__lung diseases, interstitial",0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+"d00087__osteoarthritis, hip",0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d00087__rhabdomyolysis,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d00087__scoliosis,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d00087__sepsis,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+"d00087__sleep apnea, obstructive",0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d00087__steroids,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d00087__vitiligo,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d00088__intraabdominal infections,0.003,"Fluid comparator, not a drug approval program"
+d00089__hematuria,0.008,Generic repurposing by academics; no sponsor to file
+d00090__stem cell transplant complications,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00092__acute pain,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00092__placenta accreta,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00093__agnosia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00093__chronic pain,0.3,Qutenza approved for PHN/DPN; broader pain expansion ongoing
+"d00094__leukemia, myeloid, acute",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00094__lymphoma, b-cell",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00098__anemia, hemolytic, autoimmune",0.03,Phase 2 only in autoimmune hemolytic anemia
+d00100__aortic valve stenosis,0.01,Perioperative/analgesic technique study; no new label sought
+d00100__pneumonia,0.01,Perioperative/analgesic technique study; no new label sought
+d00100__spinal stenosis,0.01,Perioperative/analgesic technique study; no new label sought
+d00100__surgery-complications,0.01,Perioperative/analgesic technique study; no new label sought
+"d00101__depressive disorder, major",0.02,Opioid-modulator depression approaches previously failed at FDA
+d00101__schizophrenia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00102__alzheimer disease,0.015,Exploratory investigator study; no registrational trial in this indication
+d00102__anemia,0.015,Exploratory investigator study; no registrational trial in this indication
+"d00102__carcinoma, basal cell",0.015,Exploratory investigator study; no registrational trial in this indication
+"d00102__cardiomyopathy, dilated",0.015,Exploratory investigator study; no registrational trial in this indication
+d00102__cerebral intraventricular hemorrhage,0.015,Exploratory investigator study; no registrational trial in this indication
+d00102__epilepsy,0.15,Topical sirolimus approved for TSC angiofibroma; systemic use off-label
+d00102__evans syndrome,0.015,Exploratory investigator study; no registrational trial in this indication
+d00102__exophthalmos,0.015,Exploratory investigator study; no registrational trial in this indication
+d00102__hematopoietic,0.015,Exploratory investigator study; no registrational trial in this indication
+d00102__insulin resistance,0.015,Exploratory investigator study; no registrational trial in this indication
+d00102__intracranial aneurysm,0.015,Exploratory investigator study; no registrational trial in this indication
+"d00102__leukemia, lymphocytic, chronic, b-cell",0.015,Exploratory investigator study; no registrational trial in this indication
+d00102__perimenopausal,0.015,Exploratory investigator study; no registrational trial in this indication
+d00102__post-acute covid-19 syndrome,0.015,Exploratory investigator study; no registrational trial in this indication
+d00102__recurrence,0.015,Exploratory investigator study; no registrational trial in this indication
+d00102__thalassemia,0.015,Exploratory investigator study; no registrational trial in this indication
+d00102__thrombocytopenia,0.015,Exploratory investigator study; no registrational trial in this indication
+d00102__vitiligo,0.015,Exploratory investigator study; no registrational trial in this indication
+d00104__amyotrophic lateral sclerosis,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00104__cognitive dysfunction,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00104__hypertension,0.03,"Ubiquitous off-label insomnia use; generic, no filing"
+d00104__psychological well-being,0.03,"Ubiquitous off-label insomnia use; generic, no filing"
+"d00106__colitis, ulcerative",0.008,Generic repurposing by academics; no sponsor to file
+"d00106__diabetes, gestational",0.008,Generic repurposing by academics; no sponsor to file
+d00106__glomerulonephritis,0.03,"Academic IgAN trials, mostly China; no US filing"
+d00106__myocarditis,0.008,Generic repurposing by academics; no sponsor to file
+d00106__pre-eclampsia,0.008,Generic repurposing by academics; no sponsor to file
+d00107__sepsis,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00108__avoidant restrictive food intake disorder,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00108__myocardial infarction,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00109__arthritis, rheumatoid",0.005,"Supplement/commodity agent; academic study, no NDA path"
+"d00109__infertility, male",0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00109__myocardial infarction,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00109__phenylketonurias,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00109__precursor cell lymphoblastic leukemia-lymphoma,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00111__amyotrophic lateral sclerosis,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00111__carpal tunnel syndrome,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00111__covid-19,0.005,"Supplement/commodity agent; academic study, no NDA path"
+"d00111__hearing loss, sensorineural",0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00111__huntington disease,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00111__hysterectomy,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00111__irritable bowel syndrome,0.005,"Supplement/commodity agent; academic study, no NDA path"
+"d00111__leukemia, myeloid, acute",0.005,"Supplement/commodity agent; academic study, no NDA path"
+"d00111__lupus erythematosus, systemic",0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00111__lymphoma,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00111__multiple sclerosis,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00111__stomatitis,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00111__thrombotic microangiopathies,0.004,Generic strategy/comparator arm; no specific label sought
+d00111__tuberculosis,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00114__asthma,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00114__gallbladder diseases,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00114__tha,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00122__dementia,0.008,Generic repurposing by academics; no sponsor to file
+d00122__dry age-related macular degeneration,0.008,Generic repurposing by academics; no sponsor to file
+d00125__obesity,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00126__tobacco smoking,0.4,Bupropion SR already approved for smoking cessation
+d00127__hip joint,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00129__acute coronary syndrome,0.008,Generic repurposing by academics; no sponsor to file
+d00129__meningitis,0.008,Generic repurposing by academics; no sponsor to file
+d00129__neurofibromatosis 2,0.008,Generic repurposing by academics; no sponsor to file
+d00129__wet macular degeneration,0.008,Generic repurposing by academics; no sponsor to file
+d00130__acute bronchiolitis due to respiratory syncytial virus,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00130__anesthesia, local",0.01,Perioperative/analgesic technique study; no new label sought
+d00130__child behavior,0.01,Perioperative/analgesic technique study; no new label sought
+d00130__no-reflow phenomenon,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00130__obesity,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00130__shoulder pain,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00131__aortic coarctation,0.008,Generic repurposing by academics; no sponsor to file
+d00132__acute coronary syndrome,0.05,DAPA-MI did not show hard outcome benefit
+d00132__anemia,0.015,Exploratory expansion study; outside sponsor registration plans
+d00132__atrial fibrillation,0.015,Exploratory expansion study; outside sponsor registration plans
+d00132__cardio-renal syndrome,0.04,Heart failure already labeled; end-stage subgroup study only
+d00132__depression,0.015,Exploratory expansion study; outside sponsor registration plans
+d00132__diabetic macular edema,0.015,Exploratory expansion study; outside sponsor registration plans
+d00132__eye diseases,0.015,Exploratory expansion study; outside sponsor registration plans
+d00132__fontan circulation,0.015,Exploratory expansion study; outside sponsor registration plans
+"d00132__hepatitis b, chronic",0.015,Exploratory expansion study; outside sponsor registration plans
+"d00132__hypertension, pregnancy-induced",0.015,Exploratory expansion study; outside sponsor registration plans
+d00132__lupus nephritis,0.015,Exploratory expansion study; outside sponsor registration plans
+d00132__myocardial infarction,0.05,DAPA-MI did not show hard outcome benefit
+d00132__myocardial ischemia,0.015,Exploratory expansion study; outside sponsor registration plans
+d00132__nephrotic syndrome,0.004,Generic strategy/comparator arm; no specific label sought
+d00132__non-st elevated myocardial infarction,0.05,DAPA-MI did not show hard outcome benefit
+d00132__renal insufficiency,0.015,Exploratory expansion study; outside sponsor registration plans
+d00132__st elevation myocardial infarction,0.04,Post-MI SGLT2 data insufficient for label
+"d00133__diabetes mellitus, type 2",0.003,Placebo/vehicle-type agent; not a genuine approval program
+d00134__asymptomatic infections,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00134__cough,0.01,Perioperative/analgesic technique study; no new label sought
+d00134__erectile dysfunction,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00134__lupus erythematosus, systemic",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00134__pain, postoperative",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00135__rhinitis, allergic",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00139__diabetes mellitus, type 1",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00140__pulmonary hypertension due to left heart disease,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00140__shock,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00142__abdominal pain,0.015,Exploratory investigator study; no registrational trial in this indication
+d00142__aneurysm,0.015,Exploratory investigator study; no registrational trial in this indication
+d00142__glomerulonephritis rapidly progressive,0.015,Exploratory investigator study; no registrational trial in this indication
+d00142__renal insufficiency,0.015,Exploratory investigator study; no registrational trial in this indication
+d00146__appendicitis,0.004,Generic strategy/comparator arm; no specific label sought
+"d00146__pneumonia, ventilator-associated",0.004,Generic strategy/comparator arm; no specific label sought
+d00146__urinary tract infections,0.004,Generic strategy/comparator arm; no specific label sought
+d00147__bile duct neoplasms,0.02,Anlotinib China-focused; no US biliary filing
+d00147__breast neoplasm female,0.02,Anlotinib China-focused; no US filing
+"d00147__carcinoma, squamous cell",0.02,Anlotinib China-focused; no US filing
+d00147__idiopathic pulmonary fibrosis,0.01,"Anlotinib exploratory ILD study, China"
+"d00148__ichthyosis, x-linked",0.03,"Standard off-label sarcoma agent; generic, no filing"
+d00150__cataract,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00152__cognitive dysfunction,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00152__diabetes mellitus, type 2",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00152__type2 diabetes mellitus,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00157__alcohol drinking,0.008,Generic repurposing by academics; no sponsor to file
+"d00157__arthritis, rheumatoid",0.008,Generic repurposing by academics; no sponsor to file
+d00157__cerebral hemorrhage,0.008,Generic repurposing by academics; no sponsor to file
+d00158__anorexia nervosa,0.003,Placebo/vehicle-type agent; not a genuine approval program
+d00158__ascites,0.003,Placebo/vehicle-type agent; not a genuine approval program
+d00158__coronary artery disease,0.003,Placebo/vehicle-type agent; not a genuine approval program
+d00158__coronavirus infections,0.003,Placebo/vehicle-type agent; not a genuine approval program
+d00158__covid-19,0.003,Placebo/vehicle-type agent; not a genuine approval program
+d00158__crohn disease,0.003,Placebo/vehicle-type agent; not a genuine approval program
+d00158__decompression sickness,0.003,Placebo/vehicle-type agent; not a genuine approval program
+"d00158__dermatitis, atopic",0.003,Placebo/vehicle-type agent; not a genuine approval program
+d00158__digestive system diseases,0.003,Placebo/vehicle-type agent; not a genuine approval program
+d00158__ehlers-danlos syndrome,0.003,Placebo/vehicle-type agent; not a genuine approval program
+"d00158__fractures, open",0.003,Placebo/vehicle-type agent; not a genuine approval program
+d00158__hyperlipidemias,0.003,Placebo/vehicle-type agent; not a genuine approval program
+d00158__hypersensitivity,0.003,Placebo/vehicle-type agent; not a genuine approval program
+"d00158__hypertension, pulmonary",0.003,Placebo/vehicle-type agent; not a genuine approval program
+d00158__idiopathic pulmonary fibrosis,0.003,Placebo/vehicle-type agent; not a genuine approval program
+"d00158__infertility, male",0.003,Placebo/vehicle-type agent; not a genuine approval program
+d00158__iron deficiencies,0.003,Placebo/vehicle-type agent; not a genuine approval program
+d00158__placenta previa,0.003,Placebo/vehicle-type agent; not a genuine approval program
+d00158__pneumonia,0.003,Placebo/vehicle-type agent; not a genuine approval program
+d00158__surgical complication,0.003,Placebo/vehicle-type agent; not a genuine approval program
+d00158__trigeminal neuralgia,0.003,Placebo/vehicle-type agent; not a genuine approval program
+d00160__obesity,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00162__anorexia nervosa,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00162__chronic cough,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d00162__de quervain disease,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d00162__gingival recession,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d00162__keloid,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d00164__hypersensitivity,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00165__dyspnea,0.2,Triple approved for COPD; symptom-specific claim unlikely
+d00165__thoracic surgery,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00168__dilatation, pathologic",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00168__inflammatory response,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00168__leukemia, myeloid, acute",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00168__melanoma,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00168__musculoskeletal diseases,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00170__chorioamnionitis,0.008,Generic repurposing by academics; no sponsor to file
+d00170__critical illness,0.008,Generic repurposing by academics; no sponsor to file
+d00170__idiopathic pulmonary fibrosis,0.008,Generic repurposing by academics; no sponsor to file
+d00170__mortality,0.008,Generic repurposing by academics; no sponsor to file
+d00172__neuroendocrine tumors,0.85,CABINET positive; FDA approved cabozantinib for NETs in 2025
+"d00175__aortic aneurysm, abdominal",0.01,Perioperative/analgesic technique study; no new label sought
+d00175__patella fracture,0.01,Perioperative/analgesic technique study; no new label sought
+d00175__renal colic,0.01,Perioperative/analgesic technique study; no new label sought
+d00176__primary central nervous system lymphoma,0.55,Ono US filing for relapsed PCNSL based on PROSPECT study
+d00178__congenital bone marrow failure syndromes,0.15,Decitabine used in AML; oral decitabine-venetoclax combos advancing
+d00180__body weight,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00181__acute myocarditis,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d00181__agnosia,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d00181__dizziness,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d00181__gaucher disease,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d00181__hand osteoarthritis,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d00181__ischemia,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d00181__primary membranous nephropathy,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d00181__st elevation myocardial infarction,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d00183__breast neoplasm female,0.015,Exploratory investigator study; no registrational trial in this indication
+d00183__carcinoma in situ,0.03,"Widely used off-label; cooperative-group trial, generic drugs"
+"d00183__carcinoma, merkel cell",0.015,Exploratory investigator study; no registrational trial in this indication
+"d00186__aortic aneurysm, thoracoabdominal",0.01,Perioperative/analgesic technique study; no new label sought
+d00186__cholecystectomy,0.01,Perioperative/analgesic technique study; no new label sought
+d00186__cleft palate,0.01,Perioperative/analgesic technique study; no new label sought
+d00186__endometriosis,0.01,Perioperative/analgesic technique study; no new label sought
+d00186__spasm,0.01,Perioperative/analgesic technique study; no new label sought
+d00186__spinal stenosis,0.01,Perioperative/analgesic technique study; no new label sought
+"d00189__hypertension, pregnancy-induced",0.008,Generic repurposing by academics; no sponsor to file
+"d00192__lymphoma, large-cell, anaplastic",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00193__prostatic hyperplasia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00195__rhinitis, allergic",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00196__alcoholism,0.008,Generic repurposing by academics; no sponsor to file
+d00196__bone density,0.008,Generic repurposing by academics; no sponsor to file
+d00196__cardiomyopathies,0.008,Generic repurposing by academics; no sponsor to file
+"d00196__cholangitis, sclerosing",0.008,Generic repurposing by academics; no sponsor to file
+d00196__endometriosis,0.008,Generic repurposing by academics; no sponsor to file
+d00196__lymphoma,0.008,Generic repurposing by academics; no sponsor to file
+d00202__lethargy,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00204__joint infection,0.03,Small bone/joint infection study; no sNDA expected
+d00206__critical illness,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00206__neoplasms,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00207__autism spectrum disorder,0.12,Approved for schizophrenia; pediatric/autism-related use still investigational
+"d00207__depressive disorder, major",0.85,Positive phase 3s; adjunctive MDD approval obtained
+d00207__psychotic disorders,0.12,"Related psychosis studies; schizophrenia label exists, others uncertain"
+d00208__alzheimer disease,0.05,Phase 2 for sleep-wake disorder in Alzheimer's; no filing
+d00208__dementia,0.1,Approved for insomnia; dementia-related sleep use exploratory
+"d00208__depressive disorder, major",0.03,Exploratory comorbid insomnia study
+d00208__epilepsy,0.02,Exploratory comorbid insomnia study
+d00208__motor disorders,0.02,Exploratory comorbid insomnia study
+d00208__sleep,0.1,Sleep study; insomnia label already exists
+d00209__fallopian tube,0.015,Exploratory investigator study; no registrational trial in this indication
+d00213__acute myeloid leukemia in remission,0.1,Maintenance venetoclax trials; VIALE-M unclear
+"d00213__anemia, refractory, with excess of blasts",0.07,VERONA phase 3 in MDS missed survival endpoint
+"d00213__leukemia, hairy cell",0.02,Small phase 2 in hairy cell leukemia
+"d00213__leukemia, monocytic, acute",0.05,AML subtype; monocytic disease is relatively venetoclax-resistant
+"d00213__leukemia, promyelocytic, acute",0.01,APL highly curable already; exploratory
+d00213__precursor cell lymphoblastic leukemia-lymphoma,0.04,Academic ALL combinations; no registrational trial
+d00214__aneurysm,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00214__breast feeding,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00214__infertility, female",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00214__urinary tract infections,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00215__rem sleep behavior disorder,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00218__acute kidney injury,0.01,Perioperative/analgesic technique study; no new label sought
+"d00219__stress disorders, traumatic, acute",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00223__connective tissue diseases,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00227__adenosine,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00227__bronchopulmonary dysplasia,0.03,Caffeine citrate approved for apnea; BPD academic trials
+d00229__brain neoplasms,0.01,Perioperative/analgesic technique study; no new label sought
+d00229__labor and delivery,0.01,Perioperative/analgesic technique study; no new label sought
+d00229__sarcoma,0.01,Perioperative/analgesic technique study; no new label sought
+d00230__aneurysm,0.01,Perioperative/analgesic technique study; no new label sought
+d00230__cad,0.01,Perioperative/analgesic technique study; no new label sought
+"d00230__carcinoma, squamous cell",0.01,Perioperative/analgesic technique study; no new label sought
+d00230__hearing loss,0.01,Perioperative/analgesic technique study; no new label sought
+"d00230__hepatitis b, chronic",0.04,Vague nucleoside analogue strategy study in hepatitis B
+d00230__hpv,0.01,Perioperative/analgesic technique study; no new label sought
+d00230__syphilis,0.01,Perioperative/analgesic technique study; no new label sought
+d00230__tachycardia,0.01,Perioperative/analgesic technique study; no new label sought
+d00231__brain diseases,0.015,Exploratory investigator study; no registrational trial in this indication
+"d00233__hypertension, portal",0.01,Ultrasound contrast used investigationally; no therapeutic label path
+d00233__melanoma,0.01,Ultrasound contrast used investigationally; no therapeutic label path
+d00233__sarcoma,0.01,Ultrasound contrast used investigationally; no therapeutic label path
+"d00235__arthritis, juvenile",0.3,BMS pediatric program following adult psoriatic arthritis filing
+d00235__autoimmune diseases,0.45,Positive phase 2 PAISLEY; two phase 3 SLE trials ongoing
+d00235__epidermolysis bullosa simplex,0.02,Small investigator study in rare genodermatosis
+"d00235__lupus erythematosus, cutaneous",0.06,Phase 2 cutaneous lupus; no dedicated phase 3
+d00235__pityriasis rubra pilaris,0.02,Small investigator study in rare dermatosis
+d00235__sjogren's syndrome,0.3,Phase 3 Sjogren's program ongoing; disease historically difficult
+d00235__vitiligo,0.03,Early exploratory; TYK2 rationale weaker than JAK1 in vitiligo
+d00236__delirium,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00236__inflammation,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00237__atrial fibrillation,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00238__sleep initiation and maintenance disorders,0.015,Exploratory expansion study; outside sponsor registration plans
+d00239__ascites,0.008,Generic repurposing by academics; no sponsor to file
+d00239__brain death,0.008,Generic repurposing by academics; no sponsor to file
+"d00239__carcinoma, squamous cell",0.008,Generic repurposing by academics; no sponsor to file
+"d00239__colitis, ulcerative",0.008,Generic repurposing by academics; no sponsor to file
+d00239__covid-19,0.008,Generic repurposing by academics; no sponsor to file
+d00239__endometrial hyperplasia,0.008,Generic repurposing by academics; no sponsor to file
+d00239__fibrosis,0.008,Generic repurposing by academics; no sponsor to file
+"d00239__hypertension, pregnancy-induced",0.008,Generic repurposing by academics; no sponsor to file
+d00239__macular degeneration,0.008,Generic repurposing by academics; no sponsor to file
+d00239__obesity,0.008,Generic repurposing by academics; no sponsor to file
+d00239__tuberculosis,0.004,Generic strategy/comparator arm; no specific label sought
+d00242__clonorchiasis,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00242__depression, postpartum",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00245__spastic paraplegia, hereditary",0.005,"Supplement/commodity agent; academic study, no NDA path"
+"d00247__anemia, sickle cell",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00247__carcinoma,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00251__fibrosis,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00251__obesity,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00252__leukemia, lymphocytic, chronic, b-cell",0.08,Early-phase noncovalent BTK inhibitor in crowded field
+d00255__neurofibromatosis 1,0.015,Exploratory investigator study; no registrational trial in this indication
+d00257__lymphoma,0.4,BMS CELMoD with strong phase 1/2; phase 3 frontline LBCL ongoing
+"d00257__lymphoma, follicular",0.35,Phase 3 follicular lymphoma program; high response rates
+"d00257__lymphoma, large b-cell, diffuse",0.1,Rare subtype cohort; approval would come under broader LBCL
+"d00257__lymphoma, non-hodgkin",0.3,Golcadomide lymphoma phase 3 program broadly promising
+"d00258__carcinoma, squamous cell",0.03,"ICG imaging study; device-led, rarely new drug indication"
+d00258__digestive system diseases,0.03,"ICG imaging study; device-led, rarely new drug indication"
+d00258__esophageal atresia with or without tracheoesophageal fistula,0.02,"ICG imaging study; device-led, rarely new drug indication"
+d00258__hemophilia a,0.5,Nuwiq already FDA-approved for hemophilia A
+"d00258__obesity, morbid",0.02,"ICG imaging study; device-led, rarely new drug indication"
+d00258__sjogren's syndrome,0.003,"Placebo/control arm, not a drug program"
+d00258__urinary tract infections,0.003,"Placebo/control arm, not a drug program"
+d00259__abdominal neoplasms,0.01,Perioperative/analgesic technique study; no new label sought
+d00261__adult,0.015,Exploratory investigator study; no registrational trial in this indication
+d00261__cytokine release syndrome,0.015,Exploratory investigator study; no registrational trial in this indication
+d00261__mycosis fungoides,0.015,Exploratory investigator study; no registrational trial in this indication
+d00264__sepsis,0.015,Exploratory expansion study; outside sponsor registration plans
+"d00264__shock, septic",0.015,Exploratory expansion study; outside sponsor registration plans
+d00266__acute pain,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00266__esophageal achalasia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00267__covid-19,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00270__cachexia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00270__cholangitis, sclerosing",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00270__drug hypersensitivity,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00270__erectile dysfunction,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00270__low back pain,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00271__burns,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00271__drug effect,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00272__shock,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00273__endometriosis,0.008,Generic repurposing by academics; no sponsor to file
+d00273__heart transplant,0.008,Generic repurposing by academics; no sponsor to file
+d00273__pancreatitis,0.008,Generic repurposing by academics; no sponsor to file
+d00273__periodontitis,0.008,Generic repurposing by academics; no sponsor to file
+"d00273__purpura, thrombocytopenic, idiopathic",0.008,Generic repurposing by academics; no sponsor to file
+d00273__stomach neoplasms,0.008,Generic repurposing by academics; no sponsor to file
+"d00275__hearing loss, sensorineural",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00275__osteoporosis,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00275__tinnitus,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00276__cerebral hemorrhage,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00276__hypocalcemia,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00276__pre-eclampsia,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00276__sarcopenia,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00277__dyspnea,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00277__erectile dysfunction following radical prostatectomy,0.08,ED already labeled; penile rehabilitation trials mixed
+"d00277__hernias, diaphragmatic, congenital",0.03,Academic neonatal trial; no sponsor filing
+d00277__vascular diseases,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00281__histiocytosis, langerhans-cell",0.05,MEK inhibition active in histiocytosis; small phase 2 only
+"d00281__leukemia, lymphocytic, chronic, b-cell",0.01,Exploratory CLL study; no registrational path
+d00281__melanoma,0.01,MEK monotherapy in melanoma superseded
+d00286__agnosia,0.05,Sedation label exists; cognitive outcome study only
+d00286__constipation,0.02,Outcome study of anesthetic choice; no new indication
+d00286__delirium,0.02,Pharmacology study; no new indication
+d00286__depression,0.02,Sedation study in specific population; no new indication
+d00286__effect of drug,0.02,Pharmacology study; no new indication
+d00286__hypoxia,0.02,Sedation safety comparison; no new indication
+d00286__pain,0.12,General anesthesia approved abroad; US filing uncertain
+d00286__sedation,0.5,Byfavo already FDA-approved for procedural sedation
+"d00287__leukemia, myeloid, chronic, atypical, bcr-abl negative",0.02,"Rare disease, off-label hypomethylating use"
+"d00287__lymphoma, b-cell, marginal zone",0.02,Cooperative-group combination; uncertain benefit
+"d00287__lymphoma, t-cell, peripheral",0.03,Oral azacitidine PTCL data insufficient; no filing
+d00290__adenocarcinoma of esophagus,0.008,Generic repurposing by academics; no sponsor to file
+d00290__amyotrophic lateral sclerosis,0.008,Generic repurposing by academics; no sponsor to file
+"d00290__anemia, refractory, with excess of blasts",0.008,Generic repurposing by academics; no sponsor to file
+d00290__anterior cruciate ligament injuries,0.008,Generic repurposing by academics; no sponsor to file
+d00290__asthma,0.008,Generic repurposing by academics; no sponsor to file
+d00290__autoimmune diseases of the nervous system,0.008,Generic repurposing by academics; no sponsor to file
+d00290__bronchopulmonary dysplasia,0.008,Generic repurposing by academics; no sponsor to file
+d00290__chronic pain,0.008,Generic repurposing by academics; no sponsor to file
+d00290__cystic fibrosis,0.008,Generic repurposing by academics; no sponsor to file
+d00290__defect,0.008,Generic repurposing by academics; no sponsor to file
+d00290__developmental disabilities,0.008,Generic repurposing by academics; no sponsor to file
+d00290__fibromyalgia,0.008,Generic repurposing by academics; no sponsor to file
+d00290__fibrosis,0.008,Generic repurposing by academics; no sponsor to file
+d00290__glaucoma,0.008,Generic repurposing by academics; no sponsor to file
+d00290__gout,0.008,Generic repurposing by academics; no sponsor to file
+d00290__hand osteoarthritis,0.008,Generic repurposing by academics; no sponsor to file
+d00290__leprosy,0.008,Generic repurposing by academics; no sponsor to file
+"d00290__leukemia, myeloid, acute",0.008,Generic repurposing by academics; no sponsor to file
+"d00290__leukoplakia, oral",0.008,Generic repurposing by academics; no sponsor to file
+d00290__liver cirrhosis,0.008,Generic repurposing by academics; no sponsor to file
+d00290__marijuana abuse,0.008,Generic repurposing by academics; no sponsor to file
+d00290__menopause,0.008,Generic repurposing by academics; no sponsor to file
+d00290__multiple sclerosis,0.008,Generic repurposing by academics; no sponsor to file
+"d00290__pancreatitis, chronic",0.008,Generic repurposing by academics; no sponsor to file
+d00290__parkinson disease,0.008,Generic repurposing by academics; no sponsor to file
+d00290__retinal degeneration,0.008,Generic repurposing by academics; no sponsor to file
+d00290__sarcoma,0.008,Generic repurposing by academics; no sponsor to file
+d00291__agnosia,0.01,Perioperative/analgesic technique study; no new label sought
+d00291__anxiety disorders,0.01,Perioperative/analgesic technique study; no new label sought
+"d00291__depression, postpartum",0.01,Perioperative/analgesic technique study; no new label sought
+d00291__endometriosis,0.01,Perioperative/analgesic technique study; no new label sought
+d00291__fibromyalgia,0.01,Perioperative/analgesic technique study; no new label sought
+d00291__heart diseases,0.01,Perioperative/analgesic technique study; no new label sought
+d00291__herpes simplex,0.01,Perioperative/analgesic technique study; no new label sought
+d00291__irritable bowel syndrome,0.01,Perioperative/analgesic technique study; no new label sought
+"d00291__neuralgia, postherpetic",0.01,Perioperative/analgesic technique study; no new label sought
+d00291__parkinson disease,0.01,Perioperative/analgesic technique study; no new label sought
+d00291__rett syndrome,0.01,Perioperative/analgesic technique study; no new label sought
+d00291__sepsis,0.01,Perioperative/analgesic technique study; no new label sought
+d00294__covid-19,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00295__insulin resistance,0.015,Exploratory investigator study; no registrational trial in this indication
+d00295__vascular malformations,0.02,Sirolimus preferred; no everolimus program
+d00297__aortic valve disease,0.015,Exploratory expansion study; outside sponsor registration plans
+d00299__autism spectrum disorder,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00299__chronic pain,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00299__pain, postoperative",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00301__leukemia, hairy cell",0.05,Approved in follicular/marginal zone; this subtype exploratory
+d00301__oral ulcer,0.015,Exploratory investigator study; no registrational trial in this indication
+d00306__carcinoid tumor,0.02,PARP inhibitor exploratory in GEP tumors
+"d00306__leukemia, myeloid, acute",0.01,Exploratory AML study
+d00306__neuroendocrine tumors,0.02,Exploratory NET study
+d00308__immunoblastic lymphadenopathy,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00309__neoplasms,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d00309__subarachnoid hemorrhage,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d00312__immunoglobulin g4-related disease,0.015,Exploratory investigator study; no registrational trial in this indication
+"d00312__leukemia, myelomonocytic, chronic",0.015,Exploratory investigator study; no registrational trial in this indication
+d00315__neuritis,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00315__vulvodynia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00317__leukemia, myelomonocytic, chronic",0.1,"IDH1 inhibitor active in MDS; small market, limited trials"
+"d00318__aging, premature",0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00318__alzheimer disease,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00318__multiple myeloma,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00318__obesity,0.005,"Supplement/commodity agent; academic study, no NDA path"
+"d00319__cystitis, interstitial",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00320__catheter infection,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00320__fracture open tibia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00322__endometriosis,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00322__leishmaniasis, cutaneous",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00322__necrosis,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00324__sleep initiation and maintenance disorders,0.05,Approved for cessation; study outcome outside label
+d00329__colorectal neoplasms,0.05,Vague neoplasm basket; prostate indications already approved
+d00330__dystocia,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00331__inflammation,0.008,Generic repurposing by academics; no sponsor to file
+"d00331__muscular dystrophy, duchenne",0.008,Generic repurposing by academics; no sponsor to file
+d00331__st elevation myocardial infarction,0.008,Generic repurposing by academics; no sponsor to file
+d00335__labor,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00337__hypogonadism,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00339__diabetes mellitus, type 2",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00344__amyotrophic lateral sclerosis,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00345__anemia, refractory, with excess of blasts",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00345__cognitive dysfunction,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00345__stroke,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00346__diabetes insipidus,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00348__parkinson disease,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00348__weight gain,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00353__cerebral hemorrhage,0.008,Generic repurposing by academics; no sponsor to file
+d00353__chronic pain,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00357__hernia, umbilical",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00357__intervertebral disc degeneration,0.01,Perioperative/analgesic technique study; no new label sought
+d00361__cardiomegaly,0.03,RASopathy cardiomyopathy compassionate studies; tiny population
+d00361__histiocytosis,0.04,MEK inhibition works in histiocytosis; cobimetinib holds label
+d00361__leukemia,0.015,Exploratory investigator study; no registrational trial in this indication
+d00361__vascular malformations,0.03,Academic vascular anomaly trial
+d00366__hyperacusis,0.1,Pediatric migraine program; associated-symptom claim unlikely
+d00366__menstrual migraine,0.1,Sub-population study; acute label already covers
+d00367__epilepsy,0.05,Approved for glioblastoma; seizure-related outcome academic
+d00367__frailty,0.03,Off-label NET use with capecitabine; generic
+d00367__hepatoblastoma,0.015,Exploratory investigator study; no registrational trial in this indication
+d00370__eosinophilia,0.03,PPIs standard off-label for EoE; no filing
+d00374__inflammation,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d00375__cocaine use disorder,0.02,Academic agonist-therapy trials; regulatory path unlikely
+d00376__cystectomy,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00376__sedentary behavior,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00377__histiocytosis, langerhans-cell",0.05,RAF inhibitor plausible in LCH; small early study
+"d00377__leukemia, hairy cell",0.02,BRAF/MEK options exist; exploratory
+d00378__lung neoplasms,0.01,Perioperative/analgesic technique study; no new label sought
+"d00382__leukemia, myeloid, acute",0.02,Chidamide China-focused; no US AML filing
+d00383__excoriation disorder,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00384__anxiety disorders,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00388__sarcoma,0.03,Siremadlin MDM2 inhibitor; class has failed repeatedly
+d00389__down syndrome,0.15,Adult OSA combination near filing; special-population study early
+d00389__hypotension,0.12,Midodrine already labeled for orthostatic hypotension; comparison study
+d00390__prader-willi syndrome,0.3,Harmony phase 3 in Prader-Willi; phase 2 signal modest
+d00394__migraine disorders,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00394__tension-type headache,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00396__back pain,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00396__cannabinoid hyperemesis syndrome,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00398__epistaxis,0.02,Small academic HHT trial
+d00399__melanoma,0.1,Novel PI3K-delta inhibitor; randomized phase 2 in uveal melanoma
+d00402__binge-eating disorder,0.03,"Intranasal oxytocin; early-phase, weak precedent"
+"d00405__anemia, hemolytic, autoimmune",0.02,Small phase 2 in hemolytic anemia
+d00405__central nervous system lymphoma,0.04,Investigator PCNSL studies; no registrational plan
+d00405__lymphoma,0.2,Phase 3 ESCALADE in DLBCL; prior BTK frontline trials failed
+"d00405__lymphoma, b-cell",0.1,Approved in MCL/CLL; other B-NHL uncertain
+d00405__neuritis,0.01,Precursor condition; exploratory
+d00405__primary central nervous system lymphoma,0.04,Investigator PCNSL studies; no registrational plan
+"d00406__dysentery, bacillary",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00406__leishmaniasis, cutaneous",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00413__obsessive-compulsive disorder,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00415__dermatitis, atopic",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00418__diabetes mellitus, type 1",0.03,Academic beta-cell preservation trials; modest effect
+d00418__tachycardia,0.4,IV verapamil already labeled for supraventricular tachycardia
+d00419__neoplasms,0.05,Approved for myelofibrosis; vague basket here
+d00420__genetic predisposition to disease,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00422__acute graft versus host disease,0.03,Standard off-label GVHD prophylaxis; generic
+d00422__anxiety disorders,0.015,Exploratory investigator study; no registrational trial in this indication
+d00422__hand osteoarthritis,0.015,Exploratory investigator study; no registrational trial in this indication
+"d00422__leukemia, myelomonocytic, juvenile",0.015,Exploratory investigator study; no registrational trial in this indication
+d00422__polycythemia vera,0.015,Exploratory investigator study; no registrational trial in this indication
+d00422__synovitis,0.015,Exploratory investigator study; no registrational trial in this indication
+d00423__dengue,0.008,Generic repurposing by academics; no sponsor to file
+d00423__meniere disease,0.008,Generic repurposing by academics; no sponsor to file
+d00423__myocardial infarction,0.008,Generic repurposing by academics; no sponsor to file
+d00423__parkinson disease,0.008,Generic repurposing by academics; no sponsor to file
+"d00426__leukemia, large granular lymphocytic",0.1,PRIMO phase 2 active in PTCL; FDA wary of PI3K class
+"d00426__lymphoma, large-cell, anaplastic",0.03,ALCL subset; PI3K safety concerns
+"d00426__lymphoma, non-hodgkin",0.04,PI3K class withdrawn from indolent lymphoma indications
+d00426__mycosis fungoides,0.03,Small CTCL studies; PI3K safety concerns
+d00427__delayed graft function,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00427__hypertension, portal",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00431__acute graft versus host disease,0.03,"Steroids standard first-line; generic, no filing"
+d00431__acute pain,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d00431__ataxia,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d00431__colitis,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d00431__gaucher disease,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d00431__gout,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d00431__heart transplant,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+"d00431__leukemia, b-cell",0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d00431__pyoderma gangrenosum,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+"d00432__cardiomyopathy, hypertrophic",0.008,Generic repurposing by academics; no sponsor to file
+d00432__myocardial infarction,0.008,Generic repurposing by academics; no sponsor to file
+d00434__antiphospholipid syndrome,0.01,Exploratory autoimmune use
+"d00434__dendritic cell sarcoma, interdigitating",0.05,BTK inhibitors have failed to win DLBCL labels
+d00434__large b-cell lymphoma,0.05,BTK inhibitors have failed to win DLBCL labels
+"d00434__lymphohistiocytosis, hemophagocytic",0.01,Exploratory HLH study
+d00434__neoplasms,0.04,"Investigator PCNSL trials, largely China"
+d00434__primary central nervous system lymphoma,0.04,"Investigator PCNSL trials, largely China"
+d00434__primary membranous nephropathy,0.12,BeiGene randomized trial in membranous nephropathy; early evidence
+"d00434__purpura, thrombocytopenic, idiopathic",0.05,Other BTK inhibitors lead ITP; zanubrutinib exploratory
+d00435__autism spectrum disorder,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00435__dilatation, pathologic",0.004,Generic strategy/comparator arm; no specific label sought
+d00435__hepatic encephalopathy,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00435__laceration of skin,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00435__lymphoma, follicular",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00435__motor activity,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00437__aortic valve, calcification of",0.008,Generic repurposing by academics; no sponsor to file
+"d00437__diabetes mellitus, type 1",0.008,Generic repurposing by academics; no sponsor to file
+d00437__myocardial infarction,0.008,Generic repurposing by academics; no sponsor to file
+"d00438__lupus erythematosus, cutaneous",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00438__mycosis fungoides,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00439__crohn disease,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00440__alcoholism,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00440__alzheimer disease,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00440__excessive weight gain,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00440__fatty liver,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00442__lung transplant; complications,0.05,CMV prophylaxis labeled for other organs; lung data academic
+"d00444__fetal membranes, premature rupture",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00446__autoimmune diseases,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00446__prostatic hyperplasia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00446__tuberculosis, meningeal",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00449__acute kidney injury,0.003,"Standard-care arm, not a drug program"
+d00449__brain diseases,0.003,"Standard-care arm, not a drug program"
+d00449__cardiac surgery,0.003,"Standard-care arm, not a drug program"
+d00449__fanconi anemia,0.003,Not a therapeutic drug program
+"d00449__lymphoma, t-cell",0.01,Standard chemotherapy regimen; no filing
+d00449__respiratory distress syndrome,0.003,"Standard-care arm, not a drug program"
+d00449__stomatitis,0.003,"Standard-care arm, not a drug program"
+"d00449__tachycardia, ventricular",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00450__leukemia, myeloid, acute",0.01,EZH2 inhibition inactive in AML
+"d00450__lymphoma, large b-cell, diffuse",0.05,Approved for follicular lymphoma; grade 3b small subset
+d00452__acute leukemia,0.45,"J&J menin inhibitor; phase 3 underway, class validated"
+"d00453__infertility, male",0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00454__cyclopia sequence,0.008,Generic repurposing by academics; no sponsor to file
+d00454__parkinson disease,0.008,Generic repurposing by academics; no sponsor to file
+d00456__oral lesions,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00457__acth syndrome, ectopic",0.03,Old drug; small European studies only
+d00458__depression,0.05,NMDA modulator; predecessors failed phase 3
+"d00459__anemia, aplastic",0.02,Exploratory in aplastic anemia
+"d00459__anemia, refractory, with excess of blasts",0.02,Exploratory leukemia use
+"d00459__anemia, sickle cell",0.01,Exploratory sickle cell study
+d00459__castleman disease,0.02,Tiny rare-disease study
+d00459__exanthema,0.02,Topical JAK exploratory for rash
+"d00459__leukemia, biphenotypic, acute",0.05,COG Ph-like ALL trial; results modest
+"d00459__leukemia, large granular lymphocytic",0.02,Phase 2 T-cell lymphoma; modest responses
+"d00459__lupus erythematosus, discoid",0.03,Small investigator study in discoid lupus
+"d00459__lymphoma, non-hodgkin",0.02,Exploratory lymphoma use
+d00459__myelodysplastic syndromes,0.1,Approved in myelofibrosis; MDS/overlap use exploratory
+"d00459__myositis, inclusion body",0.01,Exploratory in inclusion body myositis
+d00459__neoplasm metastasis,0.1,Approved in myelofibrosis; trial context beyond label
+"d00460__anemia, hemolytic, autoimmune",0.003,"Standard-care arm, not a drug program"
+d00460__edema,0.003,"Standard-care arm, not a drug program"
+"d00460__hearing loss, sensorineural",0.003,"Standard-care arm, not a drug program"
+d00460__heart arrest,0.003,"Standard-care arm, not a drug program"
+"d00460__hepatitis b, chronic",0.003,Unspecified treatment arm
+d00460__premature ejaculation,0.01,Dapoxetine never US-approved; no filing expected
+"d00460__shock, septic",0.003,Unspecified treatment arm
+"d00464__arthritis, rheumatoid",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00464__myocardial infarction,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00464__parkinson disease,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00465__constipation,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00466__st elevation myocardial infarction,0.01,"Antiplatelet strategy study, not new indication"
+d00470__torticollis,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00472__obesity,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00474__hypoxia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00475__anemia, sickle cell",0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00475__fatty liver,0.005,"Supplement/commodity agent; academic study, no NDA path"
+"d00475__leukemia, lymphocytic, chronic, b-cell",0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00481__effect of drug,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00481__osteoarthritis,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00486__extranodal marginal zone b-cell lymphoma,0.04,InnoCare China-approved; US oncology filing deprioritized
+"d00486__lupus erythematosus, systemic",0.05,Phase 2b SLE signal; BTK class failed in lupus before
+d00486__lymphoma,0.04,InnoCare China-approved; US oncology filing deprioritized
+"d00486__lymphoma, b-cell, marginal zone",0.04,InnoCare China-approved; US oncology filing deprioritized
+"d00486__lymphoma, follicular",0.02,China combination study; no US path
+"d00486__lymphoma, large b-cell, diffuse",0.03,China phase 3 in DLBCL subset; no US path
+"d00486__lymphoma, mantle-cell",0.07,US MCL filing once planned but stalled
+d00486__primary central nervous system lymphoma,0.02,China investigator PCNSL studies
+"d00486__purpura, thrombocytopenic, idiopathic",0.05,China phase 3 ITP; rilzabrutinib ahead in US
+d00489__brain edema,0.01,Perioperative/analgesic technique study; no new label sought
+d00489__delirium,0.01,Perioperative/analgesic technique study; no new label sought
+d00489__intraoperative,0.01,Perioperative/analgesic technique study; no new label sought
+d00491__analgesic effect,0.01,Perioperative/analgesic technique study; no new label sought
+"d00491__fusion of spine, lumbar region",0.01,Perioperative/analgesic technique study; no new label sought
+d00491__musculoskeletal diseases,0.01,Perioperative/analgesic technique study; no new label sought
+"d00492__anemia, aplastic",0.02,Exploratory pacritinib study outside myelofibrosis
+d00492__fibrosis,0.03,Phase 2 GVHD prophylaxis; competitive
+"d00492__leukemia, monocytic, acute",0.01,Exploratory pacritinib study outside myelofibrosis
+"d00492__leukemia, myelomonocytic, chronic",0.02,Exploratory pacritinib study outside myelofibrosis
+d00492__lymphoma,0.02,Exploratory pacritinib study outside myelofibrosis
+"d00492__lymphoma, mantle-cell",0.01,Exploratory pacritinib study outside myelofibrosis
+d00495__back injuries,0.008,Generic repurposing by academics; no sponsor to file
+d00495__colorectal neoplasms,0.008,Generic repurposing by academics; no sponsor to file
+d00495__effect of drug,0.008,Generic repurposing by academics; no sponsor to file
+d00504__bronchiolitis obliterans syndrome,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00504__neoplasms,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00507__ear diseases,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d00507__muscular dystrophies,0.03,Steroid standard; deflazacort/vamorolone hold labels
+"d00507__myopathies, structural, congenital",0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d00508__hematopoietic stem cell transplantation,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00512__chronic pain,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00512__coma,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00512__epilepsy,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00512__substance-related disorders,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00513__adjustment disorders,0.2,"FDA complete response 2024; new phase 3 required, uncertain funding"
+d00513__borderline personality disorder,0.01,Very early MDMA study
+d00513__fibromyalgia,0.01,Very early MDMA study
+d00515__communicable diseases,0.005,Medical gas strategy study; no new indication
+d00515__coronary artery disease,0.005,Medical gas strategy study; no new indication
+d00515__depression,0.003,Sham gas comparator
+d00515__down syndrome,0.005,Medical gas strategy study; no new indication
+d00515__lung diseases,0.005,Medical gas strategy study; no new indication
+d00515__pulmonary embolism,0.005,Medical gas strategy study; no new indication
+d00516__intestinal diseases,0.01,Perioperative/analgesic technique study; no new label sought
+d00517__weight loss,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00519__covid-19,0.07,"EUA only; modest efficacy, NDA never completed"
+"d00520__leukemia, myeloid, acute",0.08,"LSD1 inhibitor; phase 1b/2 combination data, small sponsor"
+d00526__neuroendocrine tumors,0.2,Octreotide/lanreotide already approved in NETs; vague arm
+d00530__amyotrophic lateral sclerosis,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00533__barrett esophagus,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00533__bronchiectasis,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00533__sporotrichosis,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00533__tinea capitis,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00534__arthritis, juvenile",0.01,Filgotinib US development abandoned
+d00534__axial spondyloarthritis,0.01,Filgotinib US development abandoned
+d00534__behcet syndrome,0.01,Filgotinib US development abandoned
+d00535__atherosclerosis,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00538__alopecia areata,0.85,UP-AA phase 3 strongly positive; filing under way
+d00538__hidradenitis suppurativa,0.55,Phase 3 Step-Up HS ongoing after positive phase 2
+"d00538__polychondritis, relapsing",0.02,Tiny rare-disease study
+d00538__prurigo nodularis,0.08,Mechanistically plausible; no confirmed phase 3 program
+d00538__vitiligo,0.8,Viti-Up phase 3 positive; AbbVie filing
+d00542__covid-19,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00546__dyspepsia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00547__arrhythmias, cardiac",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00547__syncope,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00548__colorectal neoplasms,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00548__pancreatic neoplasms,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00549__aortic aneurysm, thoracic",0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00549__cognitive dysfunction,0.005,"Supplement/commodity agent; academic study, no NDA path"
+"d00549__heart failure, systolic",0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00550__orthopedic surgery,0.01,Perioperative/analgesic technique study; no new label sought
+"d00553__arthritis, rheumatoid",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00553__fibromyalgia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00554__central nervous system diseases,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00554__syphilis,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00555__hepatitis, alcoholic",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00557__leukemia, myeloid, acute",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00559__diabetes, gestational",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00559__mitral valve insufficiency,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00561__sarcoma,0.03,China sarcoma studies; no US filing
+"d00563__anemia, dyserythropoietic, congenital",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00563__brain injuries, traumatic",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00566__prostatic hyperplasia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00567__oligohydramnios,0.1,"Otsuka pediatric ARPKD study; small, uncertain endpoints"
+d00568__cystectomy,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00569__fatigue,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00577__bursitis,0.008,Generic repurposing by academics; no sponsor to file
+d00577__knee dislocation,0.008,Generic repurposing by academics; no sponsor to file
+d00577__microvascular angina,0.008,Generic repurposing by academics; no sponsor to file
+d00577__mood,0.008,Generic repurposing by academics; no sponsor to file
+d00578__body dysmorphic disorders,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00578__hodgkin disease,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00579__cognitive dysfunction,0.03,Approved for diabetes; cognitive outcome study exploratory
+d00579__metabolic syndrome,0.03,Not a regulatory indication
+"d00582__cholangitis, sclerosing",0.008,Generic repurposing by academics; no sponsor to file
+d00582__crohn disease,0.008,Generic repurposing by academics; no sponsor to file
+d00582__inflammation,0.008,Generic repurposing by academics; no sponsor to file
+d00582__obesity,0.008,Generic repurposing by academics; no sponsor to file
+d00582__postthrombotic syndrome,0.008,Generic repurposing by academics; no sponsor to file
+"d00586__acth syndrome, ectopic",0.08,Label covers Cushing's; mild autonomous secretion investigational
+d00587__anemia,0.08,Phase 2/3 HHT trial; small nonprofit-led program
+d00589__coronary disease,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00594__coronary aneurysm,0.008,Generic repurposing by academics; no sponsor to file
+"d00594__glomerulonephritis, membranous",0.008,Generic repurposing by academics; no sponsor to file
+d00594__obesity,0.008,Generic repurposing by academics; no sponsor to file
+d00597__chalazion,0.01,Perioperative/analgesic technique study; no new label sought
+d00597__communicable diseases,0.01,Perioperative/analgesic technique study; no new label sought
+d00597__respiratory distress syndrome,0.01,Perioperative/analgesic technique study; no new label sought
+d00602__agnosia,0.008,Generic repurposing by academics; no sponsor to file
+"d00602__diabetes mellitus, type 1",0.008,Generic repurposing by academics; no sponsor to file
+d00602__melanoma,0.008,Generic repurposing by academics; no sponsor to file
+d00602__psychotic disorders,0.008,Generic repurposing by academics; no sponsor to file
+d00603__sleep initiation and maintenance disorders,0.08,Vanda insomnia sNDA received complete response; prospects weak
+d00604__ankle injuries,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00605__diabetes mellitus,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00605__heart failure,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00605__nociceptive pain,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00607__cholangitis, sclerosing",0.25,"Positive phase 2 ELMWOOD in PSC; phase 3 needed, hard disease"
+d00609__anemia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00615__arrhythmias, cardiac",0.03,GSK-3 inhibitor academic trial; prior failures elsewhere
+d00617__macular edema,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00618__acquired immunodeficiency syndrome,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00621__lymphoma, non-hodgkin",0.07,IAP antagonist phase 2 in PTCL; modest activity
+d00622__latent tuberculosis,0.1,Approved for active TB; latent/other regimen study
+d00623__multiple myeloma,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00628__pancreatic cyst,0.015,Exploratory investigator study; no registrational trial in this indication
+d00630__parkinson disease,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00635__difficult or failed intubation,0.01,Perioperative/analgesic technique study; no new label sought
+d00635__inflammation,0.01,Perioperative/analgesic technique study; no new label sought
+"d00641__leukemia, myelomonocytic, chronic",0.03,Small phase 2 in CMML
+d00643__adjustment disorders,0.02,Early academic psilocybin study
+d00643__agnosia,0.02,Early academic psilocybin study
+d00643__alzheimer disease,0.1,"Depression signal real, but indication ill-defined"
+d00643__amyotrophic lateral sclerosis,0.01,Early academic psilocybin study
+d00643__anhedonia,0.15,Phase 3 MDD programs exist; symptom-specific claim unlikely
+d00643__bipolar disorder,0.15,TRD program advanced; bipolar population study exploratory
+"d00643__burnout, psychological",0.01,Early academic psilocybin study
+d00643__cerebral hemorrhage,0.01,Early academic psilocybin study
+d00643__chronic pain,0.01,Early academic psilocybin study
+d00643__conversion disorder,0.01,Early academic psilocybin study
+d00643__demoralization,0.02,Early academic psilocybin study
+d00643__fibromyalgia,0.01,Early academic psilocybin study
+d00643__generalized anxiety disorder,0.03,Early-phase GAD study; no pivotal program
+d00643__inflammation,0.02,Small exploratory headache studies
+d00643__marijuana abuse,0.01,Early academic psilocybin study
+d00643__mental disorders,0.03,Early-phase PTSD work
+d00643__neoplasms,0.04,Cancer-related distress studies; no clear label path
+d00643__opioid-related disorders,0.02,Early academic psilocybin study
+d00643__prolonged grief disorder,0.01,Early academic psilocybin study
+d00643__psychological well-being,0.005,Non-clinical population study
+d00643__self-injurious behavior,0.01,Early academic psilocybin study
+d00647__fatty liver,0.015,Exploratory investigator study; no registrational trial in this indication
+d00647__lymphangioma,0.3,Novartis EPIK-L1 phase 2/3; PROS approval supports mechanism
+d00648__thrombocytopenia,0.03,"Hengrui TPO agonist; China-focused, no US filing"
+d00651__central nervous system lymphoma,0.02,Exploratory selinexor CNS lymphoma study
+d00651__myeloproliferative disorders,0.35,"Phase 3 SENTRY with ruxolitinib; spleen benefit likely, symptoms uncertain"
+d00652__carcinoma,0.008,Generic repurposing by academics; no sponsor to file
+d00652__periodontal diseases,0.008,Generic repurposing by academics; no sponsor to file
+d00653__pulmonary arterial hypertension,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00655__leukemia, myeloid, acute",0.02,Exploratory outside CML/Ph+ ALL
+d00656__corneal ulcer,0.015,Exploratory investigator study; no registrational trial in this indication
+d00656__inflammation,0.015,Exploratory investigator study; no registrational trial in this indication
+d00656__primary membranous nephropathy,0.015,Exploratory investigator study; no registrational trial in this indication
+"d00659__anemia, sickle cell",0.02,Exploratory sickle cell study
+d00659__bronchiolitis obliterans syndrome,0.03,Phase 3 in warm AIHA missed primary endpoint
+d00661__alcohol withdrawal,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00665__dementia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00670__burkitt lymphoma,0.05,Approved in mantle cell; aggressive subtypes unlikely
+d00670__leukemia,0.4,Pirtobrutinib already approved for CLL; leukemia label exists
+"d00670__lymphoma, b-cell, marginal zone",0.08,Active in Waldenstrom; no registrational trial known
+"d00670__lymphoma, follicular",0.05,BTK inhibitors modest in follicular lymphoma
+"d00673__arthritis, infectious",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00673__implant capsular contracture,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00675__alcoholism,0.008,Generic repurposing by academics; no sponsor to file
+d00675__macular edema,0.008,Generic repurposing by academics; no sponsor to file
+d00676__preterm labor with preterm delivery,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00677__acute pain,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00678__diabetes mellitus,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00679__back injuries,0.012,"Exploratory cannabinoid study; evidence weak, no registrational program"
+d00679__back pain,0.012,"Exploratory cannabinoid study; evidence weak, no registrational program"
+d00679__coitus,0.012,"Exploratory cannabinoid study; evidence weak, no registrational program"
+"d00679__diabetes mellitus, type 2",0.012,"Exploratory cannabinoid study; evidence weak, no registrational program"
+d00679__dyspnea,0.012,"Exploratory cannabinoid study; evidence weak, no registrational program"
+d00679__hiv,0.012,"Exploratory cannabinoid study; evidence weak, no registrational program"
+d00679__knee injuries,0.012,"Exploratory cannabinoid study; evidence weak, no registrational program"
+"d00679__osteoarthritis, knee",0.012,"Exploratory cannabinoid study; evidence weak, no registrational program"
+"d00681__sarcoma, kaposi",0.015,Exploratory investigator study; no registrational trial in this indication
+d00683__fetal growth retardation,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00683__obesity, morbid",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00683__respiratory distress syndrome,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00684__heart failure,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00690__cicatrix,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00691__hidradenitis suppurativa,0.015,Exploratory investigator study; no registrational trial in this indication
+d00691__inflammation,0.015,Exploratory investigator study; no registrational trial in this indication
+"d00691__lymphoma, t-cell, cutaneous",0.015,Exploratory investigator study; no registrational trial in this indication
+d00691__rosacea,0.015,Exploratory investigator study; no registrational trial in this indication
+d00691__stevens-johnson syndrome,0.015,Exploratory investigator study; no registrational trial in this indication
+"d00699__abortion, incomplete",0.015,Exploratory investigator study; no registrational trial in this indication
+d00699__endometrial hyperplasia,0.015,Exploratory investigator study; no registrational trial in this indication
+"d00699__infertility, male",0.015,Exploratory investigator study; no registrational trial in this indication
+"d00699__pregnancy, ectopic",0.015,Exploratory investigator study; no registrational trial in this indication
+d00701__aortic dissection,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00701__respiratory distress syndrome,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00703__anemia, iron-deficiency",0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00703__chronic pain,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00703__fever,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00703__hyperoxia,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00703__pancreatitis,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00710__obesity,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00711__alzheimer disease,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00712__aphasia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00712__constipation,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00714__anosmia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00719__leukemia, hairy cell",0.03,BRAF/MEK active in HCL; small academic trial
+d00722__opioid-related disorders,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00723__depressive disorder, major",0.5,J&J orexin-2 antagonist; mixed but supportive phase 3 data
+"d00724__diabetes mellitus, type 2",0.003,Unspecified study arm
+d00725__arm injuries,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00731__multiple sclerosis,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00734__ischemia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00736__coronary artery disease,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00740__cytokine release syndrome,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00741__burkitt lymphoma,0.004,Generic strategy/comparator arm; no specific label sought
+d00741__myasthenia gravis,0.3,Merck KGaA phase 3 MyClad in myasthenia; novel use
+d00741__myelodysplastic syndromes,0.015,Exploratory investigator study; no registrational trial in this indication
+d00744__acquired immunodeficiency syndrome,0.015,Exploratory investigator study; no registrational trial in this indication
+d00744__neurofibromatosis 1,0.015,Exploratory investigator study; no registrational trial in this indication
+d00745__brain diseases,0.08,Approved for ESR1-mutant breast cancer; brain metastasis study small
+d00759__hyponatremia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00759__pituitary acth hypersecretion,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00762__idiopathic interstitial pneumonias,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00762__jaundice,0.005,"Supplement/commodity agent; academic study, no NDA path"
+"d00769__arthritis, rheumatoid",0.008,Generic repurposing by academics; no sponsor to file
+d00769__epilepsy,0.008,Generic repurposing by academics; no sponsor to file
+d00769__infertility,0.008,Generic repurposing by academics; no sponsor to file
+"d00770__leukemia, myeloid, acute",0.3,Oral decitabine approved in MDS; AML combination data supportive
+d00775__anhedonia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00776__aneurysm,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00776__cigarette smoking,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00776__glucose intolerance,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00777__colorectal neoplasms,0.015,Exploratory expansion study; outside sponsor registration plans
+"d00780__granuloma, plasma cell",0.03,Small ALCL studies; crizotinib holds label
+d00784__parkinson disease,0.08,PDE1 inhibitor phase 2 in Parkinson's; unproven
+"d00786__genital diseases, male",0.12,Approved in earlier prostate settings; mCRPC combinations exploratory
+d00786__neoplasms,0.1,Vague basket; prostate indications already approved
+"d00788__carcinoma, squamous cell",0.015,Exploratory investigator study; no registrational trial in this indication
+d00788__sarcoma,0.015,Exploratory investigator study; no registrational trial in this indication
+d00790__klinefelter syndrome,0.12,Hypogonadism labeled; Klinefelter-specific pediatric study academic
+d00794__bronchiolitis obliterans,0.04,Phase 2 in BOS; Incyte deprioritized itacitinib
+d00794__leukemia,0.01,Itacitinib largely deprioritized by Incyte
+"d00794__leukemia, myeloid, acute",0.01,Itacitinib largely deprioritized by Incyte
+"d00794__lymphoma, large b-cell, diffuse",0.01,Itacitinib largely deprioritized by Incyte
+"d00794__lymphoma, non-hodgkin",0.01,Parsaclisib withdrawn in US; combination dead
+"d00794__scleroderma, systemic",0.01,Itacitinib largely deprioritized by Incyte
+"d00797__carcinoma, lobular",0.2,Neratinib approved for early HER2+ extended adjuvant; overlap possible
+d00797__ependymoma,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00799__somatoform disorders,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00805__barotrauma,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00806__alzheimer disease,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00807__mental disorders,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00809__neovascular age-related macular degeneration,0.003,Diluent/placebo arm
+"d00812__keratosis, actinic",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00812__rosacea,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00813__heart arrest,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00813__intracranial hypertension,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00818__leukemia, biphenotypic, acute",0.005,"Supplement/commodity agent; academic study, no NDA path"
+"d00819__stress disorders, post-traumatic",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00820__colorectal neoplasms,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00820__crohn disease,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00820__jaw cysts,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00820__proteinuria,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00821__anterior wall myocardial infarction,0.015,Exploratory expansion study; outside sponsor registration plans
+d00821__arteriovenous fistula,0.015,Exploratory expansion study; outside sponsor registration plans
+d00821__ascites,0.015,Exploratory expansion study; outside sponsor registration plans
+"d00821__carcinoma, hepatocellular",0.015,Exploratory expansion study; outside sponsor registration plans
+d00821__cardiovascular diseases,0.015,Exploratory expansion study; outside sponsor registration plans
+d00821__fibrosis,0.015,Exploratory expansion study; outside sponsor registration plans
+d00821__leg injuries,0.03,VTE label exists; injury-prophylaxis population academic
+d00821__postthrombotic syndrome,0.003,Generic anticoagulant strategy arm
+"d00824__glomerulonephritis, membranoproliferative",0.008,Generic repurposing by academics; no sponsor to file
+d00824__pain,0.008,Generic repurposing by academics; no sponsor to file
+d00833__pneumonia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00834__periapical periodontitis,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00837__polychondritis, relapsing",0.015,Exploratory investigator study; no registrational trial in this indication
+d00837__vitiligo,0.015,Exploratory investigator study; no registrational trial in this indication
+d00840__low back pain,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00841__sepsis,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00845__diabetes mellitus, type 2",0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00847__hypercapnia,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00847__kidney diseases,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00849__disease,0.07,NTM trials ongoing; no confirmed registrational success
+d00856__covid-19,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00856__pancreatitis,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00856__pneumoconiosis,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00858__amnesia,0.03,Long-marketed anesthetic gas; outcome study only
+"d00858__disruptive, impulse control, and conduct disorders",0.01,Perioperative/analgesic technique study; no new label sought
+d00858__obsessive-compulsive disorder,0.01,Perioperative/analgesic technique study; no new label sought
+d00858__vasectomy,0.01,Perioperative/analgesic technique study; no new label sought
+d00864__acquired immunodeficiency syndrome,0.015,Exploratory expansion study; outside sponsor registration plans
+d00864__aortic valve stenosis,0.015,Exploratory expansion study; outside sponsor registration plans
+"d00864__cardiomyopathy, hypertrophic",0.015,Exploratory expansion study; outside sponsor registration plans
+"d00864__colitis, ulcerative",0.015,Exploratory expansion study; outside sponsor registration plans
+d00864__critical illness,0.015,Exploratory expansion study; outside sponsor registration plans
+d00864__cystic fibrosis,0.015,Exploratory expansion study; outside sponsor registration plans
+"d00864__depressive disorder, major",0.015,Exploratory expansion study; outside sponsor registration plans
+d00864__fibrosis,0.015,Exploratory expansion study; outside sponsor registration plans
+"d00864__heart defects, congenital",0.015,Exploratory expansion study; outside sponsor registration plans
+d00864__metabolic syndrome,0.015,Exploratory expansion study; outside sponsor registration plans
+d00864__no-reflow phenomenon,0.015,Exploratory expansion study; outside sponsor registration plans
+d00864__obesity,0.015,Exploratory expansion study; outside sponsor registration plans
+d00864__pulmonary arterial hypertension,0.004,Generic strategy/comparator arm; no specific label sought
+d00867__gulf war illness,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00867__labor, induced",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00869__leukemia, myeloid, acute",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00870__acute coronary syndrome,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00870__gastrointestinal hemorrhage,0.004,Generic strategy/comparator arm; no specific label sought
+d00871__autism spectrum disorder,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00871__depressive disorder, major",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00871__substance-related disorders,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00872__coronavirus infections,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00880__bipolar disorder,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00880__epilepsy,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00882__leukemia, myeloid, acute",0.35,Revumenib approved for KMT2A/NPM1 leukemia; FLT3 combination exploratory
+"d00883__communicable diseases, emerging",0.03,Used empirically for Lassa; evidence weak
+d00883__lassa fever,0.03,Used empirically for Lassa; evidence weak
+d00886__primary myelofibrosis,0.015,Exploratory investigator study; no registrational trial in this indication
+d00889__anxiety disorders,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00889__neuralgia,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00890__alopecia areata,0.1,Approved for atopic dermatitis; other dermatoses exploratory
+d00890__dermatitis,0.5,Abrocitinib approved for atopic dermatitis; eczema equivalent
+d00890__fatigue,0.015,Exploratory investigator study; no registrational trial in this indication
+d00890__granuloma annulare,0.03,Small phase 2 in granuloma annulare
+d00894__alopecia areata,0.75,Deuruxolitinib approved for severe alopecia areata in 2024
+d00898__alopecia,0.6,Phase 3 clascoterone solution positive; NDA expected
+d00898__pilonidal sinus,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00898__rosacea,0.03,Small exploratory rosacea study
+d00904__multiple myeloma,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00907__primary myelofibrosis,0.3,"BOREAS phase 3 showed benefit; private sponsor, filing uncertain"
+d00908__friedreich ataxia,0.1,MOVE-FA missed primary; FDA complete response in 2025
+d00909__anus neoplasms,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00909__neuroendocrine tumors,0.6,Lutathera already approved for GEP-NETs including midgut
+d00910__hypertension,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00912__adenoviridae infections,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00913__lipoma,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00915__cardiovascular diseases,0.03,FDA rejected roxadustat for CKD anemia in 2021
+d00916__chronic cough,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00918__digestive system diseases,0.03,Bezafibrate unapproved in US; other PPARs took PBC
+d00920__carcinoma,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00924__heart arrest,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d00925__agnosia,0.01,Perioperative/analgesic technique study; no new label sought
+d00927__hematologic neoplasms,0.55,"BeiGene BCL2 inhibitor; strong CLL data, phase 3 ongoing"
+"d00927__leukemia, myeloid, acute",0.1,Early AML combination data; venetoclax entrenched
+d00927__lymphoma,0.2,Potentially registrational phase 2 in Waldenstrom
+"d00927__lymphoma, b-cell",0.5,Mantle cell filing leads; broad B-cell program
+d00927__multiple myeloma,0.15,t(11;14) myeloma early data; venetoclax failed to get label
+d00928__bacterial infections,0.4,Cefiderocol already approved for cUTI and HABP/VABP
+d00928__burns,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00930__leukemia, myeloid, acute",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00933__neuroendocrine tumors,0.015,Exploratory investigator study; no registrational trial in this indication
+"d00937__brain injuries, traumatic",0.01,Perioperative/analgesic technique study; no new label sought
+"d00938__diabetes mellitus, type 2",0.015,Exploratory expansion study; outside sponsor registration plans
+d00942__bacterial infections,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00942__lung diseases,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00942__pain,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00943__anxiety disorders,0.005,"Supplement/commodity agent; academic study, no NDA path"
+"d00945__pancreatitis, chronic",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00952__endometrial hyperplasia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00955__leukemia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00960__osteoarthritis,0.01,Mirogabalin not developed in US
+d00962__arthritis,0.01,Exploratory FMT study
+d00962__axial spondyloarthritis,0.01,Exploratory FMT study
+d00962__crohn disease,0.01,Exploratory FMT study
+d00964__brain diseases,0.015,Exploratory expansion study; outside sponsor registration plans
+d00964__chest pain,0.015,Exploratory expansion study; outside sponsor registration plans
+"d00964__fatigue syndrome, chronic",0.015,Exploratory expansion study; outside sponsor registration plans
+d00964__fibrosis,0.08,Approved for HFrEF; mechanistic fibrosis study
+d00965__covid-19,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00969__fetal growth retardation,0.008,Generic repurposing by academics; no sponsor to file
+d00969__fontan circulation,0.008,Generic repurposing by academics; no sponsor to file
+d00975__medium chain acyl coa dehydrogenase deficiency,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00976__carcinoma, squamous cell",0.08,Exelixis halted head-neck phase 3 progression
+d00976__neuroendocrine tumors,0.1,NET phase 3 targets well-differentiated disease; high-grade exploratory
+d00976__sarcoma,0.04,Early sarcoma study
+d00979__bronchiolitis obliterans syndrome,0.05,Approved for CML; non-CML context exploratory
+d00991__weight gain,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00994__cholangitis, sclerosing",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d00994__idiopathic pulmonary fibrosis,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d00998__leukemia, myeloid, acute",0.015,Exploratory investigator study; no registrational trial in this indication
+"d00998__lymphoma, t-cell, peripheral",0.015,Exploratory investigator study; no registrational trial in this indication
+d01000__neoplasms,0.3,"Belzutifan approved for RCC, VHL, paraganglioma; basket vague"
+"d01012__epilepsies, myoclonic",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01015__cardiovascular diseases,0.25,"BI aldosterone synthase inhibitor; phase 3 in CKD/HF, not diabetes itself"
+d01017__meniere disease,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01018__confusion,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01021__brain injuries,0.01,Perioperative/analgesic technique study; no new label sought
+d01021__leiomyoma,0.01,Perioperative/analgesic technique study; no new label sought
+d01026__vitiligo,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d01032__burkitt lymphoma,0.08,Approved for AML/MDS conditioning; other diseases off-label
+d01032__multiple myeloma,0.02,Conditioning outside labeled diseases
+"d01033__lymphoma, large b-cell, diffuse",0.05,Early-phase BTK inhibitor; DLBCL difficult for class
+d01034__hypertension,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d01042__carcinoma, hepatocellular",0.005,"Supplement/commodity agent; academic study, no NDA path"
+"d01053__cardiac output, low",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d01053__shock, septic",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01059__myelodysplastic syndromes,0.3,Approved for relapsed IDH1 MDS; frontline expansion plausible
+d01060__coronary microvascular angina,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01063__alzheimer disease,0.008,Generic repurposing by academics; no sponsor to file
+d01063__down syndrome,0.008,Generic repurposing by academics; no sponsor to file
+d01064__connective tissue diseases,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01065__obesity,0.03,Early Palatin obesity combination work
+d01077__acute kidney injury,0.02,RAGE inhibitor failed in Alzheimer's; exploratory
+d01077__brain neoplasms,0.03,RAGE inhibitor; early oncology studies
+d01078__obsessive-compulsive disorder,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01082__rett syndrome,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01083__cholera,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d01083__shock, septic",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01085__acute graft versus host disease,0.015,Exploratory investigator study; no registrational trial in this indication
+d01085__bronchiolitis obliterans syndrome,0.015,Exploratory investigator study; no registrational trial in this indication
+"d01085__hemosiderosis, pulmonary",0.015,Exploratory investigator study; no registrational trial in this indication
+d01085__multiple endocrine neoplasia,0.015,Exploratory investigator study; no registrational trial in this indication
+d01085__myelodysplastic syndromes,0.015,Exploratory investigator study; no registrational trial in this indication
+d01087__sarcoma,0.12,Leiomyosarcoma phase 2b/3 with doxorubicin ongoing
+"d01094__cardiomyopathy, dilated",0.004,Generic strategy/comparator arm; no specific label sought
+d01095__pulmonary infection,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01108__fatty liver,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01108__retinal detachment,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01110__breast feeding,0.1,PrEP approved; special-population pharmacology study
+d01110__substance-related disorders,0.1,PrEP approved; implementation study in special population
+d01111__back pain,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01111__migraine disorders,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01122__hypophosphatemia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01123__alzheimer disease,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01126__ecmo,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01126__hemorrhage,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01129__bipolar disorder,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01129__chronic pain,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01129__herpes zoster,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01133__mucormycosis,0.6,Isavuconazole already approved for invasive aspergillosis
+"d01134__fetal membranes, premature rupture",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d01134__labor, induced",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01141__bronchiolitis obliterans syndrome,0.03,CF label exists; other airway indication academic
+"d01141__osteoarthritis, hip",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01147__acquired immunodeficiency syndrome,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01148__community-acquired pneumonia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01148__obesity,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01150__pre-eclampsia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01151__asthma,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d01151__inflammation,0.005,"Supplement/commodity agent; academic study, no NDA path"
+"d01153__leukemia, myeloid, acute",0.03,AbbVie myelofibrosis program missed symptom endpoint; dropped
+d01153__precursor cell lymphoblastic leukemia-lymphoma,0.02,Pediatric ALL combination; no filing
+d01154__fibrosis,0.1,Zydus phase 2b in MASH; PBC is lead US indication
+d01158__autoimmune diseases,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01162__chronic pain,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01164__polycythemia vera,0.25,Merck LSD1 inhibitor; PV behind ET program
+"d01164__thrombocythemia, essential",0.5,Merck phase 3 in essential thrombocythemia; strong phase 2
+d01174__atrial fibrillation,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01175__hypotension,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01180__sexually transmitted diseases,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01184__depression,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01193__pressure ulcer,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d01199__sarcoma,0.015,Exploratory investigator study; no registrational trial in this indication
+d01202__basal ganglia diseases,0.05,Academic phase 3 in UK; ambroxol not US-approved
+d01203__sleep apnea syndromes,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01204__bipolar disorder,0.2,Xenon phase 3 bipolar depression; early-stage evidence
+d01204__depression,0.25,Phase 2 missed primary but signals; phase 3 ongoing
+d01208__breast feeding,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01226__critical illness,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01230__alopecia areata,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d01231__carcinoma, merkel cell",0.02,Exploratory radioligand study in Merkel cell
+d01231__disease progression,0.4,Approved for GEP-NETs; trial explores expanded settings
+d01239__dental plaque,0.003,Placebo/vehicle-type agent; not a genuine approval program
+d01240__sepsis,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01245__digestive system diseases,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d01245__laryngeal edema,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+"d01245__leukemia, plasma cell",0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d01257__acute lung injury,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01257__motor activity,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d01265__lymphoma, b-cell",0.05,Iberdomide focus is myeloma; lymphoma exploratory
+d01269__cognitive dysfunction,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01273__communicable diseases,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01273__covid-19,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01274__stroke,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01276__abortion,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d01276__genital diseases, female",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01276__migraine disorders,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01276__second trimester abortion,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01278__tuberculosis,0.4,Aminosalicylic acid already approved for tuberculosis
+d01284__anemia,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d01284__cannabis use,0.005,"Supplement/commodity agent; academic study, no NDA path"
+"d01286__lymphoma, large b-cell, diffuse",0.015,Exploratory investigator study; no registrational trial in this indication
+d01287__acne vulgaris,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01301__critical illness,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01302__magnesium,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d01305__geographic atrophy,0.05,Novartis geographic atrophy phase 2; not advanced
+"d01305__lupus erythematosus, systemic",0.2,"Phase 2 lupus nephritis; complement plausible, crowded field"
+d01305__myasthenia gravis,0.35,Novartis phase 3 in gMG; complement validated there
+d01307__carcinoma,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01309__dizziness,0.2,Sound Pharmaceuticals reports positive phase 3; small sponsor
+d01309__hearing loss,0.1,Phase 2 hearing studies; unproven endpoints
+d01314__amyotrophic lateral sclerosis,0.015,Exploratory expansion study; outside sponsor registration plans
+d01314__st elevation myocardial infarction,0.015,Exploratory expansion study; outside sponsor registration plans
+d01317__idiopathic pulmonary fibrosis,0.05,Cumberland phase 2 in IPF
+d01324__myeloproliferative disorders,0.35,Phase 3 IMpactMF with survival endpoint; phase 2 encouraging
+d01328__alcoholism,0.02,Academic LSD study; MindMed focused on anxiety
+d01328__cluster headache,0.02,Small academic LSD study
+d01328__depression,0.02,Pharmacology study of LSD
+d01328__lsd,0.02,Pharmacology study of LSD
+"d01330__charcot-marie-tooth disease, type 1f",0.15,Phase 3 RMS program; mapped condition unclear
+d01330__dermatitis,0.3,Positive phase 2 in HS; phase 3 ongoing
+d01330__multiple sclerosis,0.4,Phase 3 REMODEL vs teriflunomide; BTK class mixed in RMS
+d01330__myasthenia gravis,0.3,Phase 3 in myasthenia gravis; BTK unproven there
+d01330__relapsing multiple sclerosis,0.4,Phase 3 REMODEL vs teriflunomide; BTK class mixed in RMS
+d01336__aortic valve stenosis,0.01,Korean SGLT2 inhibitor; no US development
+"d01336__cardiomyopathy, hypertrophic",0.01,Korean SGLT2 inhibitor; no US development
+d01336__diabetes mellitus,0.01,Korean SGLT2 inhibitor; no US development
+"d01336__diabetes mellitus, type 2",0.01,Korean SGLT2 inhibitor; no US development
+d01336__tricuspid valve insufficiency,0.01,Korean SGLT2 inhibitor; no US development
+d01340__neuroendocrine tumors,0.03,Approved for carcinoid diarrhea; antitumor trial failed
+d01342__leukemia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d01351__lymphohistiocytosis, hemophagocytic",0.015,Exploratory investigator study; no registrational trial in this indication
+d01352__neoplasms,0.5,Apalutamide approved for prostate cancer settings
+d01355__melanoma,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01357__medium chain acyl coa dehydrogenase deficiency,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01369__pulmonary arterial hypertension,0.4,Seralutinib phase 3 PROSERA; phase 2 modest but positive
+d01371__covid-19,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d01371__hepatic encephalopathy,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d01371__intermittent claudication,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d01371__oligohydramnios,0.005,"Supplement/commodity agent; academic study, no NDA path"
+"d01378__acidosis, lactic",0.005,"Supplement/commodity agent; academic study, no NDA path"
+d01378__parkinson disease,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d01380__hyperthermia,0.005,"Supplement/commodity agent; academic study, no NDA path"
+"d01386__leukemia, myeloid, acute",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01388__anosmia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01388__gout,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01406__hypoglycemia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01408__endocarditis,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01408__tuberculosis,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d01415__leukemia, hairy cell",0.03,BRAF/MEK active in HCL; small academic trial
+d01417__fatty liver,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01417__stroke,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01424__autoimmune diseases,0.2,"Alumis TYK2 inhibitor; phase 2b lupus, class signal exists"
+d01439__neoplasms,0.07,Topical pirenzepine phase 2; CIPN notoriously hard
+d01440__hematologic neoplasms,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01444__beta-thalassemia,0.015,Exploratory investigator study; no registrational trial in this indication
+"d01444__histiocytosis, langerhans-cell",0.015,Exploratory investigator study; no registrational trial in this indication
+d01444__nausea,0.015,Exploratory investigator study; no registrational trial in this indication
+d01444__syringomyelia,0.015,Exploratory investigator study; no registrational trial in this indication
+d01445__celiac disease,0.005,"Supplement/commodity agent; academic study, no NDA path"
+"d01446__depressive disorder, major",0.12,Navacaprant first phase 3 failed; remaining trials uncertain
+d01448__aggression,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01448__sleep initiation and maintenance disorders,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01452__extracorporeal membrane oxygenation,0.01,Perioperative/analgesic technique study; no new label sought
+d01456__neuralgia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01465__carcinoid tumor,0.5,Approved in acromegaly; phase 3 carcinoid syndrome after good phase 2
+"d01469__hypertension, pulmonary",0.03,Small phase 2; no approved therapy precedent
+d01489__melanoma,0.55,IDEAYA registrational trial with crizotinib; strong PFS signal
+d01491__bipolar disorder,0.12,Adjunctive schizophrenia phase 3; VMAT2 rationale uncertain
+d01491__torticollis,0.02,Exploratory movement disorder study
+d01491__trichotillomania,0.03,Small exploratory study
+d01493__dyspnea,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01501__dysuria,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01512__covid-19,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01518__local anesthetic,0.6,Chloroprocaine ophthalmic gel already approved for ocular anesthesia
+"d01523__bronchitis, chronic",0.5,Umeclidinium/vilanterol already approved for COPD
+d01529__diarrhea,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d01539__diabetes mellitus, type 2",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01540__ketosis,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01546__eosinophilic esophagitis,0.2,Phathom phase 2 in EoE; PPI-like mechanism plausible
+d01546__gastrointestinal hemorrhage,0.05,Asian academic bleeding trials; no US program
+d01551__parkinson disease,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d01553__carcinoma, squamous cell",0.08,QBiotics intratumoral agent; early phase 2
+d01553__neoplasm metastasis,0.1,Encouraging phase 2 sarcoma responses; small sponsor
+d01554__body weight changes,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01554__heart failure,0.03,Class effect known; Merck not pursuing HF label
+d01558__alcoholism,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01558__cannabis use disorder,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01558__depression,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d01567__hernia, abdominal",0.01,Perioperative/analgesic technique study; no new label sought
+d01567__neoplasms,0.01,Perioperative/analgesic technique study; no new label sought
+d01569__muscle weakness,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d01570__primary myelofibrosis,0.08,BET inhibitor phase 1/2; class efficacy modest
+"d01577__hepatitis b, chronic",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d01582__leukemia, myelogenous, chronic, bcr-abl positive",0.02,Navtemadlin exploratory in CML
+"d01590__arthritis, rheumatoid",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d01590__depressive disorder, major",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d01590__dermatitis, atopic",0.02,Small investigator trial; topical form holds AD label
+d01590__hidradenitis suppurativa,0.04,Small topical HS study
+"d01590__lymphoma, large b-cell, diffuse",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01590__psoriasis,0.4,Topical roflumilast already approved for plaque psoriasis
+"d01594__hernia, inguinal",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01594__pyelonephritis,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01597__hyperthermia,0.015,Exploratory investigator study; no registrational trial in this indication
+d01599__hereditary sensory and autonomic neuropathies,0.02,GSK-3 inhibitor early study
+d01600__diarrhea,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01600__stimulant use disorder,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01603__asthma,0.05,Phase 2 asthma; uncertain JAK risk-benefit
+d01603__hidradenitis,0.8,Phase 3 STOP-HS trials positive; NDA under review
+d01603__prurigo nodularis,0.5,Phase 3 prurigo program after strong phase 2
+d01605__rheumatic heart disease,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01612__burkitt lymphoma,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01614__tobacco use cessation,0.75,Cytisinicline NDA filed after two positive phase 3 trials
+d01616__acute heart failure,0.3,Approved for HFpEF/HFmrEF; acute-setting trials ongoing
+d01616__glomerulonephritis,0.4,FIND-CKD positive in non-diabetic CKD; label expansion plausible
+d01616__hypertension,0.03,Hypertension not pursued as indication
+d01616__proteinuria,0.5,Approved for diabetic CKD; broader CKD/proteinuria data positive
+"d01620__constriction, pathologic",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01623__arthritis,0.15,Orforglipron obesity-related outcome study; OA label uncertain
+d01623__heart diseases,0.3,Cardiovascular outcomes program; GLP-1 class precedent supportive
+d01623__hypertension,0.2,Phase 3 hypertension-with-obesity study; unusual label
+d01625__cardiomyopathies,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01625__coronary microvascular dysfunction,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01627__calcium metabolism disorders,0.88,Phase 3 CALIBRATE positive; NDA filed for ADH1
+d01633__huntington disease,0.4,"PTC518 lowers huntingtin; accelerated pathway possible, clinical benefit unproven"
+d01642__liver cirrhosis,0.07,China phase 3 in HBV fibrosis; US program early
+d01648__migraine disorders,0.6,Zavegepant nasal spray already approved for acute migraine
+d01649__carcinoma,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d01649__leukemia, myeloid, acute",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01655__apl,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01658__constipation,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01669__acne vulgaris,0.25,Tetracyclines already labeled as adjunct in severe acne
+d01679__posterior urethral valve,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01680__anhedonia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01681__weight loss,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d01682__lung diseases, interstitial",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01682__pulmonary fibrosis,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01684__breast neoplasms,0.015,Exploratory investigator study; no registrational trial in this indication
+d01684__colorectal neoplasms,0.015,Exploratory investigator study; no registrational trial in this indication
+d01684__sarcoma,0.015,Exploratory investigator study; no registrational trial in this indication
+d01691__endometriosis,0.03,GnRH agonist class used; triptorelin lacks US endometriosis program
+d01691__lymphoma,0.05,Ovarian suppression use off-label; no sNDA expected
+"d01693__leukemia, myeloid, chronic, atypical, bcr-abl negative",0.03,Early PLK1 inhibitor study
+d01703__covid-19,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d01708__pregnancy, prolonged",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d01709__glaucoma, open-angle",0.003,Placebo/vehicle-type agent; not a genuine approval program
+d01711__cardiovascular diseases,0.015,Exploratory expansion study; outside sponsor registration plans
+d01722__heart arrest,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01735__acute kidney injury,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01740__melanoma,0.03,Galectin-3 inhibitor early phase 2
+d01759__alzheimer disease,0.03,Early synaptic regenerative small molecule
+d01759__schizophrenia,0.03,Early synaptic regenerative small molecule
+d01764__fabry disease,0.45,Phase 3 Fabry data mixed-positive; Sanofi filing possible
+"d01770__hepatitis b, chronic",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01782__cachexia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01786__opioid-related disorders,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01787__stroke,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01792__obesity,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01798__diabetes mellitus,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01801__vitiligo,0.008,"Generic corticosteroid; academic trial, no sNDA expected"
+d01804__melanoma,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01806__pericarditis,0.2,Oral cannabidiol phase 3 MAVERIC; open-label phase 2 supportive
+d01807__functional dyspepsia,0.03,Approved in Japan; US development abandoned
+d01815__subarachnoid hemorrhage,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01831__neoplasms,0.008,Generic repurposing by academics; no sponsor to file
+d01832__endometrial hyperplasia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01833__hallucinations,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d01839__depressive disorder, major",0.005,"Supplement/commodity agent; academic study, no NDA path"
+d01854__tuberculosis,0.4,Ethionamide already approved for tuberculosis
+"d01860__muscular dystrophy, facioscapulohumeral",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01863__hypercalciuria,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01871__brain diseases,0.45,Phase 3 Tourette trial positive; NDA expected
+d01873__cognitive dysfunction,0.03,Approved analgesic; cognitive outcome study only
+"d01878__diabetes mellitus, type 1",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01879__axial spondyloarthritis,0.01,Chinese IL-17 antibody; no US development
+"d01879__spondylitis, ankylosing",0.01,Chinese IL-17 antibody; no US development
+d01886__autoimmune diseases,0.3,Phase 3 OPUS in SLE; phase 2b missed primary
+d01894__heart failure,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d01901__aortic valve stenosis,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01902__alzheimer disease,0.45,ADEPT phase 3 in Alzheimer's psychosis; early readout mixed
+d01902__bipolar disorder,0.3,BMS phase 3 bipolar mania; mechanism plausible
+d01909__bruxism,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01912__escherichia coli infections,0.05,Approved for uncomplicated UTI; febrile UTI academic
+d01913__dental caries,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01932__opioid-related disorders,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01937__myocardial ischemia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01939__obesity,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d01948__osteoarthritis, knee",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01948__parkinson disease,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01951__liver cirrhosis,0.5,Approved for noncirrhotic MASH; cirrhosis outcomes trial pending
+d01952__aphasia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01963__attention deficit disorder with hyperactivity,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01963__fatigue,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d01963__sleep apnea, obstructive",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d01979__postpartum hemorrhage,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d01981__restless legs syndrome,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d01984__lupus erythematosus, systemic",0.01,Perioperative/analgesic technique study; no new label sought
+d01985__fatty liver,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d02000__lymphoma, t-cell",0.01,Exploratory in T-cell lymphoma
+d02000__myelodysplastic syndromes,0.05,IDH2 MDS phase 2; no registrational plan
+d02002__sarcopenia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02003__fetal growth retardation,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d02003__neonatal encephalopathy, unspecified",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02007__alzheimer disease,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02007__prostate ca,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02011__primary myelofibrosis,0.3,"MANIFEST-2 met spleen endpoint, missed symptoms; filing delayed"
+d02014__schizophrenia,0.2,One positive phase 3; second trial and funding uncertain
+"d02017__diabetes mellitus, type 1",0.05,Early phase 2 in type 1 diabetes
+d02017__hidradenitis suppurativa,0.05,Phase 2 HS; Pfizer advancing other assets
+d02017__keloid,0.03,Exploratory keloid study
+d02017__vitiligo,0.5,Pfizer phase 3 vitiligo program after positive phase 2b
+d02018__brain neoplasms,0.05,Approved for parkinsonian imaging; glioma use investigational
+d02022__skin diseases,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d02028__hernia, inguinal",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02031__gastroesophageal reflux,0.75,US phase 3 TRIUMpH positive; NDA submitted
+d02051__precursor cell lymphoblastic leukemia-lymphoma,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d02073__leukemia, lymphocytic, chronic, b-cell",0.4,Merck phase 3 BELLWAVE program; active after covalent BTK failure
+"d02073__lymphoma, mantle-cell",0.15,Phase 2 mantle cell data; crowded space
+d02074__hidradenitis suppurativa,0.15,DPP1 phase 2 in HS; sinusitis study failed
+"d02076__heart failure, diastolic",0.005,"Supplement/commodity agent; academic study, no NDA path"
+"d02076__renal insufficiency, chronic",0.005,"Supplement/commodity agent; academic study, no NDA path"
+d02090__acute ischemia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02092__common variable immunodeficiency,0.12,Approved for APDS; CVID phase 2 exploratory
+d02098__multiple myeloma,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02099__diabetes insipidus,0.005,"Supplement/commodity agent; academic study, no NDA path"
+"d02100__diabetes, gestational",0.005,"Supplement/commodity agent; academic study, no NDA path"
+d02100__pre-eclampsia,0.005,"Supplement/commodity agent; academic study, no NDA path"
+"d02105__malaria, vivax",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02120__dermatitis,0.003,Placebo/vehicle-type agent; not a genuine approval program
+"d02121__anemia, sickle cell",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02121__fatty liver,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02121__legg-calve-perthes disease,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d02132__lymphoma, non-hodgkin",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02133__agnosia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02134__inflammation,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02145__intermittent claudication,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d02157__dyspepsia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02168__facial pain,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02169__skin ulcer,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02171__amyotrophic lateral sclerosis,0.005,Failed HEALEY ALS platform trial
+d02183__respiratory hypersensitivity,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02189__dengue,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02189__respiration disorders,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02206__gata2 deficiency,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02206__sarcoma,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02223__motor activity,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02226__optic neuritis,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02228__acute lung injury,0.1,Phase 3 targets chronic allograft dysfunction; this context differs
+d02228__lung transplant rejection,0.25,Sanofi phase 3 for chronic lung allograft dysfunction
+d02228__multiple myeloma,0.01,Exploratory myeloma study
+"d02254__auditory diseases, central",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02254__multiple sclerosis,0.008,Generic repurposing by academics; no sponsor to file
+d02259__psoriasis,0.015,Exploratory investigator study; no registrational trial in this indication
+"d02263__anemia, hemolytic, autoimmune",0.35,Approved for ITP; phase 3 in warm AIHA ongoing
+"d02263__anemia, sickle cell",0.1,Early sickle cell study
+d02264__atrial fibrillation,0.005,"Supplement/commodity agent; academic study, no NDA path"
+"d02281__mpox, monkeypox",0.05,PALM007 and STOMP showed no mpox benefit
+"d02282__leukoencephalopathy, progressive multifocal",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02287__agnosia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d02307__carcinoma, squamous cell",0.07,CERPASS missed in cutaneous SCC; melanoma is lead
+"d02315__leukemia, myeloid, acute",0.015,Exploratory investigator study; no registrational trial in this indication
+d02320__melanoma,0.015,Exploratory investigator study; no registrational trial in this indication
+"d02321__anemia, sickle cell",0.1,Pfizer HbS polymerization inhibitor; voxelotor withdrawal clouds class
+d02322__thrombocytopenia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d02323__colitis, ulcerative",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02326__mycosis fungoides,0.03,Early EZH2 inhibitor study
+d02328__sleep apnea syndromes,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02329__sarcopenia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02345__acidosis,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d02345__hyponatremia,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d02356__breast neoplasms,0.03,Approved for neuroblastoma; chemoprevention elsewhere unproven
+d02369__binge-eating disorder,0.2,Axsome phase 3 in binge eating; outcome uncertain
+"d02369__depressive disorder, major",0.03,Phase 3 MDD trial failed
+d02369__fatigue,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02375__schizophrenia,0.07,EMPOWER phase 2 trials failed in 2024
+d02379__colorectal neoplasms,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02379__lymphoma,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02388__bacterial infections,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02393__covid-19,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d02398__leukemia, myeloid, acute",0.03,p53 Y220C reactivator; MDS exploratory
+d02403__anemia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02408__migraine disorders,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02419__pituitary acth hypersecretion,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02429__chronic pain,0.2,FDA complete response 2024; new phase 3 required
+d02436__bacterial infections,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02447__alzheimer disease,0.05,Insomnia in Alzheimer's exploratory; label covers insomnia generally
+d02470__pruritus,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02489__biliary dyskinesia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d02496__dysentery, bacillary",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02498__anxiety disorders,0.05,Approved for withdrawal symptoms; other use exploratory
+"d02499__arthritis, psoriatic",0.6,Takeda phase 3 PsA; psoriasis phase 3 positive
+"d02499__colitis, ulcerative",0.15,Phase 2 Crohn's; TYK2 class weak in IBD
+d02499__hidradenitis suppurativa,0.1,Early HS study
+"d02503__hepatitis b, chronic",0.03,Nucleoside analogue strategy study
+d02507__diabetic nephropathies,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02507__parkinson disease,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02522__covid-19,0.02,Exploratory long COVID study
+d02522__parkinson disease,0.05,Small phase 2 in Parkinson's; BioVie limited resources
+d02544__diabetes mellitus,0.03,China-approved glucokinase activator; no US filing
+"d02544__diabetes mellitus, type 2",0.03,China-approved glucokinase activator; no US filing
+d02544__exocrine pancreatic insufficiency,0.01,Exploratory study
+d02564__cystic fibrosis,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d02566__carcinoma, basal cell",0.45,Aminolevulinic acid PDT phase 3 in superficial BCC positive
+d02573__filariasis,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02573__nephrotic syndrome,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02582__amyotrophic lateral sclerosis,0.08,HEALEY missed primary; phase 3 planned
+"d02588__anemia, sickle cell",0.2,HbF inducer with promising phase 1b; early
+d02592__agnosia,0.1,Approved for acute pain; this study context non-labeling
+d02592__pain,0.75,Suzetrigine approved for moderate-to-severe acute pain in 2025
+d02600__appendicitis,0.1,Labeled for intra-abdominal infection; strategy study
+d02631__alcohol drinking,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02631__alzheimer disease,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02631__cerebrovascular disorders,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02632__obesity,0.1,Veru phase 2b muscle-preservation data; regulatory path unclear
+"d02640__colitis, ulcerative",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02644__trigeminal neuralgia,0.15,Noema phase 2/3 in trigeminal neuralgia
+d02645__cardiomyopathies,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02663__cognitive dysfunction,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02673__tuberculosis,0.03,Chinese bedaquiline analogue; no US filing
+d02693__neuroendocrine tumors,0.03,NCI combination study with radioligand
+d02701__anemia,0.5,Pediatric PK deficiency data supportive; adult approval exists
+"d02701__anemia, hemolytic",0.4,"RISE UP met hemoglobin, missed crisis endpoint; filing planned"
+"d02701__anemia, sickle cell",0.4,"RISE UP met hemoglobin, missed crisis endpoint; filing planned"
+d02705__heat stress disorders,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d02715__colitis, ulcerative",0.07,Gilead TPL2 inhibitor phase 2
+"d02717__colitis, ulcerative",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02717__renal insufficiency,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02724__trigeminal neuralgia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02725__acute kidney injury,0.1,Approved for septic shock; kidney outcome study exploratory
+"d02725__brain injuries, traumatic",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d02734__arthritis, psoriatic",0.65,"J&J oral IL-23 peptide; phase 3 PsA, psoriasis data strong"
+"d02734__colitis, ulcerative",0.45,Positive phase 2b ANTHEM-UC; phase 3 ongoing
+d02734__crohn disease,0.35,Phase 2b/3 in Crohn's; IL-23 class validated
+"d02769__shock, cardiogenic",0.05,Windtree phase 2; sponsor financially distressed
+d02773__acquired immunodeficiency syndrome,0.6,Fostemsavir already approved for multidrug-resistant HIV
+d02781__pulmonary arterial hypertension,0.4,Phase 3 PROSERA; phase 2 modest but positive
+"d02808__diabetes mellitus, type 1",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02809__sjogren syndrome with keratoconjunctivitis,0.25,Approved for dry eye disease; Sjogren subset study
+d02824__leukemia,0.6,Midostaurin already approved for FLT3-mutated AML
+d02830__hypoglycemia,0.5,Amylyx phase 3 LUCIDITY; consistent phase 2 efficacy
+d02831__arthralgia,0.15,Olatec NLRP3 inhibitor phase 2/3 in gout flares
+"d02831__diabetes mellitus, type 2",0.02,Exploratory NLRP3 study
+d02831__inflammation,0.02,Exploratory NLRP3 study
+d02831__melanoma,0.02,Exploratory NLRP3 study
+d02834__malaria,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02841__bipolar disorder,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02841__depression,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02863__st elevation myocardial infarction,0.5,CELEBRATE phase 3 positive; NDA anticipated
+d02877__myelodysplastic syndromes,0.03,Early CXCR1/2 inhibitor study
+d02881__infections,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d02882__diabetes mellitus, type 2",0.5,Ertugliflozin already approved for type 2 diabetes
+"d02901__acth syndrome, ectopic",0.15,"Crinetics ACTH antagonist; Cushing's early, CAH lead"
+d02924__non-alcoholic fatty liver disease,0.1,Corcept phase 2b in MASH
+d02931__amyotrophic lateral sclerosis,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d02944__acquired immunodeficiency syndrome,0.7,Lenacapavir already approved for multidrug-resistant HIV treatment
+d02944__hiv pre-exposure prophylaxis,0.9,Lenacapavir approved for PrEP in 2025
+d02949__cholangitis,0.45,VANTAGE interim positive for cholestatic pruritus
+"d02949__cholangitis, sclerosing",0.4,VISTAS pivotal PSC pruritus trial; IBAT mechanism validated
+d02966__adenomatous polyposis coli,0.12,Recursion MEK inhibitor phase 2 in FAP
+d02996__essential tremor,0.05,Approved for Parkinson's OFF; other movement disorder exploratory
+d03014__colitis,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d03028__diabetes mellitus,0.01,Perioperative/analgesic technique study; no new label sought
+"d03028__leukemia, myeloid, acute",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d03030__neoplasms,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d03031__babesiosis,0.1,Small-sponsor babesiosis trials; approved for malaria
+"d03034__epilepsies, myoclonic",0.3,Harmony phase 3 in Dravet; serotonergic mechanism validated
+d03034__lennox gastaut syndrome,0.25,Harmony phase 3 in LGS
+d03043__spinal stenosis,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d03048__parkinson disease, secondary",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d03052__tuberculosis,0.05,"GSK ethionamide booster, phase 2"
+d03058__opioid-related disorders,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d03075__autoimmune lymphoproliferative syndrome,0.08,ITK inhibitor early rare-disease study
+"d03075__dermatitis, atopic",0.1,Encouraging phase 1; phase 2 ongoing
+d03093__alzheimer disease,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d03102__hypertension, pulmonary",0.2,Merck inhaled sGC stimulator phase 2/3 in PH-COPD
+d03104__arthralgia,0.1,Approved for influenza; study context differs
+d03104__dengue,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d03111__nausea,0.1,Vanda targets GLP-1 nausea; early evidence
+d03114__carcinoma,0.6,Zipalertinib exon 20 NDA based on REZILIENT1
+d03125__colorectal neoplasms,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d03160__pemphigus,0.03,Japan-focused pemphigus program
+d03160__primary central nervous system lymphoma,0.55,Ono US filing for relapsed PCNSL
+d03166__attention deficit disorder with hyperactivity,0.012,"Exploratory cannabinoid study; evidence weak, no registrational program"
+"d03177__lymphoma, t-cell, cutaneous",0.3,First phase 3 positive; confirmatory FLASH2 required
+d03196__primary central nervous system lymphoma,0.03,Early PI3K/mTOR study
+d03197__smoking,0.005,"Supplement/commodity agent; academic study, no NDA path"
+"d03208__anemia, sickle cell",0.3,Novo phase 2/3 HIBISCUS; PK activator class promising
+d03213__polycythemia vera,0.25,Bomedemstat ET phase 3; PV program behind
+"d03213__thrombocythemia, essential",0.5,Bomedemstat phase 3 in ET by Merck
+d03226__bradycardia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d03253__mastocytosis, systemic",0.5,"Next-gen KIT inhibitor; phase 2/3 HARBOR, avapritinib precedent"
+d03267__hypertension,0.02,Approved hypnotic; cardiovascular outcome study academic
+"d03267__microcephaly, primary autosomal recessive, 6",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d03289__acute-graft-versus-host disease,0.05,ECP used off-label for GVHD; no sNDA
+d03289__sarcoma,0.015,Exploratory investigator study; no registrational trial in this indication
+d03291__dermatomyositis,0.85,Phase 3 VALOR positive; NDA filed
+d03291__lichen planus,0.05,Small phase 2 in scarring alopecia
+d03291__sarcoidosis,0.15,Positive small phase 2; further trials needed
+d03305__hypertension,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d03318__hyperaldosteronism,0.45,AZ phase 3 program; mechanism directly targets aldosterone
+d03322__astigmatism,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d03331__nash,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d03338__breast carcinoma in situ,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d03352__multiple sclerosis, chronic progressive",0.6,FENtrepid met noninferiority to ocrelizumab; liver safety watch
+d03352__relapsing multiple sclerosis,0.65,FENhance phase 3 positive versus teriflunomide
+"d03354__lung diseases, interstitial",0.9,Nerandomilast approved for IPF; progressive fibrosis data positive
+d03355__diabetic macular edema,0.04,Early connexin-43 inhibitor study
+"d03391__lymphoma, t-cell, peripheral",0.004,Generic strategy/comparator arm; no specific label sought
+d03408__agnosia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d03415__obesity,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d03424__pulmonary arterial hypertension,0.45,Positive phase 2b; Insmed phase 3 underway
+"d03450__lymphoma, non-hodgkin",0.15,C4 degrader with good early myeloma data; needs pivotal trials
+d03460__idiopathic pulmonary fibrosis,0.15,Vicore AT2 agonist phase 2b
+d03472__depressive disorder,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d03474__post-acute covid-19 syndrome,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d03482__lupus erythematosus, systemic",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d03502__cerebral infarction,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d03515__cardiovascular diseases,0.15,Inhaled sGC activator phase 2
+d03585__fibromyalgia,0.02,Chinese gabapentinoid; no US program
+d03585__restless legs syndrome,0.02,Chinese gabapentinoid; no US program
+d03619__cystic fibrosis,0.3,Xenon-129 MRI approved for ventilation imaging
+"d03619__lung diseases, interstitial",0.15,Gas-exchange imaging not yet labeled
+"d03638__leukemia, myeloid, acute",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d03644__alzheimer disease,0.07,Lilly D1 PAM; phase 2 mixed
+"d03652__niemann-pick disease, type c",0.25,Azafaros phase 3 in Niemann-Pick C
+d03662__dyspnea,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d03670__alcoholism,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d03690__leukoencephalopathies,0.15,"eIF2B activator; rare disease phase 1b/2, failed in ALS"
+d03692__amyotrophic lateral sclerosis,0.1,DAZALS missed primary; survival signal exploratory
+d03743__burkitt lymphoma,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d03750__delayed emergence from anesthesia,0.01,Perioperative/analgesic technique study; no new label sought
+"d03787__lupus erythematosus, cutaneous",0.12,TLR7/8 inhibitor phase 2 mixed in SLE
+"d03802__histiocytosis, langerhans-cell",0.03,China-approved MEK inhibitor; no US filing
+d03826__sleep initiation and maintenance disorders,0.005,"Supplement/commodity agent; academic study, no NDA path"
+"d03861__acth syndrome, ectopic",0.03,HSD-1 inhibitor early study
+"d03862__lymphoma, non-hodgkin",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d03882__bipolar disorder,0.08,AbbVie kappa antagonist phase 2; class setbacks
+"d03882__depressive disorder, major",0.1,AbbVie kappa antagonist phase 2; class setbacks
+d03884__cerebrovascular disorders,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d03917__diabetes mellitus,0.2,Phase 2 FALCON passed interim; potentially registrational
+"d03918__leukemia, myeloid, acute",0.85,Revumenib approved for KMT2A and NPM1-mutated AML
+"d03952__leukemia, myeloid, acute",0.2,Phase 3 in AML transplant setting; novel S1P approach
+d03955__myelodysplastic syndromes,0.05,Iron chelator phase 2
+"d03958__colitis, ulcerative",0.07,RIPK1 inhibitor phase 2; class disappointing
+d03973__hemochromatosis,0.05,Ferroportin inhibitor phase 2
+d03982__hereditary sensory and autonomic neuropathies,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d04004__lymphoma, large b-cell, diffuse",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d04007__hypoxia,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d04009__dysmenorrhea,0.06,mPGES-1 inhibitor phase 2
+d04011__chronic cough,0.05,FDA rejected gefapixant twice
+d04037__alcohol drinking,0.07,Nociceptin agonist phase 2
+"d04039__sleep apnea, central",0.05,Shionogi P2X3 phase 2
+d04041__stroke,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d04059__bronchiolitis obliterans syndrome,0.04,Early kinase inhibitor study in cGVHD
+d04078__atherosclerosis,0.5,Lipid trials positive; outcomes claim awaits PREVAIL
+d04078__lipid metabolism,0.6,BROADWAY/BROOKLYN positive; filing may await PREVAIL outcomes
+"d04083__leukemia, lymphocytic, chronic, b-cell",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d04097__epilepsy,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d04120__lymphoma, non-hodgkin",0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d04164__ureter injury,0.08,Approved GFR agent; ureter visualization exploratory
+"d04177__anemia, sickle cell",0.1,Stem-cell mobilization for gene therapy; early
+d04184__anemia,0.15,Agios PK activator phase 2b in MDS anemia
+"d04184__anemia, sickle cell",0.15,Agios PK activator phase 2 in sickle cell
+d04194__liver cirrhosis,0.01,Sponsor wound down program
+d04220__hyperuricemia,0.5,Approved in Japan; US phase 3 gout program ongoing
+d04226__epilepsy,0.08,Phase 2 rare epilepsy; focal epilepsy study failed
+d04231__atherosclerosis,0.03,Roche NLRP3 early study
+d04247__inflammation,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d04264__fatigue,0.07,Phase 2 for PBC fatigue
+d04283__hepatitis,0.2,"AHFIRM missed primary; mortality signal, phase 3 planned"
+d04303__mycoses,0.4,"Basilea phase 3 antifungal; novel mechanism, unmet need"
+d04330__melanoma,0.05,RAF dimer inhibitor; development slowed
+d04358__pancreatitis,0.15,Auxora phase 2b signals; phase 3 pending
+d04380__graft vs host disease,0.03,China-focused JAK/ROCK inhibitor
+"d04402__leukemia, myeloid, acute",0.03,Early NMT inhibitor study
+d04426__heart failure,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+d04462__autoimmune diseases,0.12,BMS TLR7/8 inhibitor phase 2 in SLE
+d04476__crohn disease,0.3,UC phase 3 positive; Crohn's phase 2b ongoing
+d04597__diabetes mellitus,0.005,"Supplement/commodity agent; academic study, no NDA path"
+d04623__adjustment disorders,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label
+"d04625__lymphoma, large-cell, anaplastic",0.004,Generic strategy/comparator arm; no specific label sought
+d04628__dermatomyositis,0.03,Small calcinosis study
+d04642__hypertension,0.75,Phase 3 Launch-HTN positive; NDA filed
+d04684__atherosclerosis,0.35,Oral Lp(a) inhibitor; phase 3 outcomes program long
+"d04689__pulmonary disease, chronic obstructive",0.9,Ensifentrine approved for COPD maintenance in 2024
+d04718__asthma,0.01,Investigator-initiated repurposing study; no sponsor pursuing FDA label

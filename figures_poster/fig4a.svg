@@ -1,0 +1,1537 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="451.45908mm"
+   height="243.26163mm"
+   viewBox="0 0 451.45908 243.26163"
+   version="1.1"
+   id="svg1"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm">
+    <inkscape:page
+       x="0"
+       y="6.0661605e-23"
+       width="451.45908"
+       height="243.26163"
+       id="page2"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1">
+    <marker
+       id="arrow-3"
+       markerWidth="9"
+       markerHeight="9"
+       refX="8"
+       refY="4.5"
+       orient="auto">
+      <path
+         d="M 0,0 9,4.5 0,9 Z"
+         fill="#111111"
+         id="path1-0" />
+    </marker>
+    <marker
+       id="arrow-3-5"
+       markerWidth="9"
+       markerHeight="9"
+       refX="8"
+       refY="4.5"
+       orient="auto">
+      <path
+         d="M 0,0 9,4.5 0,9 Z"
+         fill="#111111"
+         id="path1-0-0" />
+    </marker>
+    <marker
+       id="arrow-5"
+       markerWidth="9"
+       markerHeight="9"
+       refX="8"
+       refY="4.5"
+       orient="auto">
+      <path
+         d="M 0,0 9,4.5 0,9 Z"
+         fill="#111111"
+         id="path1-1" />
+    </marker>
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-81.216551,-30.903728)">
+    <text
+       x="118.16066"
+       y="43.458359"
+       class="step"
+       id="text3-2"
+       style="font-weight:700;font-size:9.68811px;font-family:Arial, Helvetica, sans-serif;fill:#111111;stroke-width:0.336393"
+       transform="scale(0.98216968,1.018154)">Inputs</text>
+    <g
+       id="drug_structure"
+       transform="matrix(0.36223759,0,0,0.36973432,81.506097,120.25815)">
+      <rect
+         x="-0.022911474"
+         y="-0.02296043"
+         width="196.44479"
+         height="83.773834"
+         rx="8.6349363"
+         fill="#ffffff"
+         stroke="#111111"
+         stroke-width="1.55283"
+         id="rect3" />
+      <line
+         x1="0"
+         y1="24"
+         x2="182"
+         y2="24"
+         stroke="#d1d5db"
+         stroke-width="1"
+         id="line3-9" />
+      <text
+         x="12"
+         y="18"
+         style="font-weight:700;font-size:15.6px;font-family:Arial, Helvetica, sans-serif;fill:#111111"
+         id="text4-1">Semaglutide</text>
+      <text
+         x="12"
+         y="47"
+         style="font-size:16.8px;font-family:'Courier New', monospace;fill:#111111"
+         id="text5-0">CC[C@H](C)[C@@H]...</text>
+      <text
+         x="12"
+         y="69"
+         style="font-size:16.8px;font-family:'Courier New', monospace;fill:#111111"
+         id="text6-9" />
+      <text
+         x="10.856221"
+         y="67.413712"
+         style="font-size:12px;font-family:Arial, Helvetica, sans-serif;fill:#4b5563"
+         id="text7-3">Abridged SMILES representation</text>
+    </g>
+    <text
+       x="92.344078"
+       y="101.68039"
+       class="head"
+       id="text8-0"
+       style="font-weight:700;font-size:8.07341px;font-family:Arial, Helvetica, sans-serif;fill:#111111;stroke-width:0.336393"
+       transform="scale(0.9821697,1.018154)">Drug (SMILES)</text>
+    <text
+       x="93.213287"
+       y="178.798"
+       class="head"
+       id="text9-0"
+       style="font-weight:700;font-size:8.07341px;font-family:Arial, Helvetica, sans-serif;fill:#111111;stroke-width:0.336393"
+       transform="scale(0.9821697,1.018154)">Disease (ICD-10)</text>
+    <g
+       id="disease_icon"
+       transform="matrix(0.33039525,0,0,0.34250012,95.728423,194.47172)">
+      <rect
+         x="-3.9984915"
+         y="0.05676569"
+         width="138.53152"
+         height="78.421005"
+         rx="8.6582203"
+         fill="#ffffff"
+         stroke="#4b75ae"
+         stroke-width="2.11353"
+         id="rect9" />
+      <rect
+         x="-3.5483501"
+         y="0"
+         width="137.63124"
+         height="22"
+         rx="8.6019526"
+         fill="#4b75ae"
+         id="rect10"
+         style="stroke-width:1.03694" />
+      <text
+         x="64"
+         y="16"
+         text-anchor="middle"
+         style="font-weight:700;font-size:15.6px;font-family:Arial, Helvetica, sans-serif;fill:#ffffff"
+         id="text10-3">ICD-10</text>
+      <text
+         x="64.925652"
+         y="47"
+         text-anchor="middle"
+         style="font-weight:700;font-size:28.8px;font-family:Arial, Helvetica, sans-serif;fill:#111111"
+         id="text11-0">E11.9</text>
+      <text
+         x="65.851303"
+         y="66"
+         text-anchor="middle"
+         style="font-size:12px;font-family:Arial, Helvetica, sans-serif;fill:#4b5563"
+         id="text12-1">Type 2 diabetes mellitus</text>
+    </g>
+    <text
+       x="276.81827"
+       y="43.758659"
+       class="step"
+       text-anchor="middle"
+       style="font-weight:700;font-size:8.88082px;font-family:Arial, Helvetica, sans-serif;fill:#111111;stroke-width:0.336393"
+       id="text14-6"
+       transform="scale(0.98216968,1.018154)">Feature construction</text>
+    <g
+       id="feature-columns"
+       transform="matrix(1.232,0,0,1.232,-1.538851,-340.03874)">
+      <text
+         x="164.46404"
+         y="330.20267"
+         text-anchor="middle"
+         class="head blue"
+         id="text16"
+         style="font-weight:700;font-size:7.2084px;font-family:Arial, Helvetica, sans-serif;fill:#1e5aa8;stroke-width:0.300351"
+         transform="scale(0.98216969,1.018154)">Target</text>
+      <text
+         x="149"
+         y="336.18231"
+         text-anchor="middle"
+         class="head blue"
+         id="text17"
+         style="font-weight:700;font-size:7.2084px;font-family:Arial, Helvetica, sans-serif;fill:#1e5aa8;stroke-width:0.300351"
+         transform="scale(0.98216968,1.018154)" />
+      <g
+         id="target_icon"
+         transform="matrix(0.34219508,0,0,0.35473227,159.71794,367.49077)">
+        <circle
+           cx="0"
+           cy="0"
+           r="29"
+           fill="#ffffff"
+           stroke="#1e5aa8"
+           stroke-width="2"
+           id="circle17" />
+        <circle
+           cx="0"
+           cy="0"
+           r="20"
+           fill="none"
+           stroke="#1e5aa8"
+           stroke-width="2"
+           id="circle18" />
+        <circle
+           cx="0"
+           cy="0"
+           r="9"
+           fill="none"
+           stroke="#1e5aa8"
+           stroke-width="2"
+           id="circle19" />
+        <line
+           x1="-38"
+           y1="0"
+           x2="38"
+           y2="0"
+           stroke="#1e5aa8"
+           stroke-width="2"
+           id="line19" />
+        <line
+           x1="0"
+           y1="-38"
+           x2="0"
+           y2="38"
+           stroke="#1e5aa8"
+           stroke-width="2"
+           id="line20" />
+      </g>
+      <g
+         id="target_db"
+         transform="matrix(0.34219508,0,0,0.35473227,159.71752,406.7861)">
+        <ellipse
+           cx="0"
+           cy="0"
+           rx="28"
+           ry="10"
+           fill="#ffffff"
+           stroke="#1e5aa8"
+           stroke-width="2"
+           id="ellipse20" />
+        <line
+           x1="-28"
+           y1="0"
+           x2="-28"
+           y2="36"
+           stroke="#1e5aa8"
+           stroke-width="2"
+           id="line21" />
+        <line
+           x1="28"
+           y1="0"
+           x2="28"
+           y2="36"
+           stroke="#1e5aa8"
+           stroke-width="2"
+           id="line22" />
+        <path
+           d="m -28,12 c 0,5 13,9 28,9 15,0 28,-4 28,-9"
+           fill="none"
+           stroke="#1e5aa8"
+           stroke-width="2"
+           id="path22" />
+        <path
+           d="m -28,24 c 0,5 13,9 28,9 15,0 28,-4 28,-9"
+           fill="none"
+           stroke="#1e5aa8"
+           stroke-width="2"
+           id="path23" />
+        <path
+           d="m -27.981217,35.872193 c 0,5 13,9 28.00000005,9 14.99999995,0 27.99999995,-4 27.99999995,-9"
+           fill="none"
+           stroke="#1e5aa8"
+           stroke-width="2"
+           id="path23-1" />
+        <circle
+           cx="14.815163"
+           cy="13.436096"
+           r="2.0999999"
+           fill="#1e5aa8"
+           stroke="none"
+           id="circle23" />
+        <circle
+           cx="15"
+           cy="24.805771"
+           r="2.0999999"
+           fill="#1e5aa8"
+           stroke="none"
+           id="circle24" />
+        <circle
+           cx="15.184837"
+           cy="37.099632"
+           r="2.0999999"
+           fill="#1e5aa8"
+           stroke="none"
+           id="circle25" />
+      </g>
+      <text
+         x="161.12047"
+         y="425.08624"
+         text-anchor="middle"
+         class="body"
+         id="text25-9"
+         style="font-size:6.1272px;font-family:Arial, Helvetica, sans-serif;fill:#111111;stroke-width:0.300351"
+         transform="scale(0.98216969,1.018154)">ChEMBL</text>
+      <text
+         x="161.12047"
+         y="434.09677"
+         text-anchor="middle"
+         class="body"
+         id="text26-0"
+         style="font-size:6.1272px;font-family:Arial, Helvetica, sans-serif;fill:#111111;stroke-width:0.300351"
+         transform="scale(0.98216969,1.018154)">OpenTargets</text>
+      <line
+         x1="178.47841"
+         y1="351.15363"
+         x2="178.47841"
+         y2="471.02869"
+         class="dash"
+         id="line29-1"
+         style="fill:none;stroke:#333333;stroke-width:0.450526;stroke-dasharray:1.2014, 1.50176" />
+      <text
+         x="202.77689"
+         y="330.20267"
+         text-anchor="middle"
+         class="head green"
+         id="text30"
+         style="font-weight:700;font-size:7.2084px;font-family:Arial, Helvetica, sans-serif;fill:#287a36;stroke-width:0.300351"
+         transform="scale(0.98216969,1.018154)">Pathway</text>
+      <text
+         x="194"
+         y="336.18231"
+         text-anchor="middle"
+         class="head green"
+         id="text31"
+         style="font-weight:700;font-size:7.2084px;font-family:Arial, Helvetica, sans-serif;fill:#287a36;stroke-width:0.300351"
+         transform="scale(0.98216968,1.018154)" />
+      <g
+         id="pathway_icon"
+         transform="matrix(0.34219508,0,0,0.35473227,194.63638,366.94014)">
+        <rect
+           x="-28"
+           y="-8"
+           width="16"
+           height="16"
+           rx="3"
+           fill="#eaf5ea"
+           stroke="#287a36"
+           stroke-width="2"
+           id="rect31" />
+        <rect
+           x="8"
+           y="-28"
+           width="16"
+           height="16"
+           rx="3"
+           fill="#eaf5ea"
+           stroke="#287a36"
+           stroke-width="2"
+           id="rect32" />
+        <rect
+           x="8"
+           y="12"
+           width="16"
+           height="16"
+           rx="3"
+           fill="#eaf5ea"
+           stroke="#287a36"
+           stroke-width="2"
+           id="rect33" />
+        <rect
+           x="42"
+           y="-8"
+           width="16"
+           height="16"
+           rx="3"
+           fill="#eaf5ea"
+           stroke="#287a36"
+           stroke-width="2"
+           id="rect34" />
+        <line
+           x1="-12"
+           y1="0"
+           x2="8"
+           y2="-20"
+           stroke="#287a36"
+           stroke-width="2"
+           id="line34" />
+        <line
+           x1="-12"
+           y1="0"
+           x2="8"
+           y2="20"
+           stroke="#287a36"
+           stroke-width="2"
+           id="line35" />
+        <line
+           x1="24"
+           y1="-20"
+           x2="42"
+           y2="0"
+           stroke="#287a36"
+           stroke-width="2"
+           id="line36" />
+        <line
+           x1="24"
+           y1="20"
+           x2="42"
+           y2="0"
+           stroke="#287a36"
+           stroke-width="2"
+           id="line37" />
+      </g>
+      <g
+         id="pathway_db"
+         transform="matrix(0.34219508,0,0,0.35473227,199.18661,406.39424)">
+        <ellipse
+           cx="0"
+           cy="0"
+           rx="28"
+           ry="10"
+           fill="#ffffff"
+           stroke="#287a36"
+           stroke-width="2"
+           id="ellipse37" />
+        <line
+           x1="-28"
+           y1="0"
+           x2="-28"
+           y2="36"
+           stroke="#287a36"
+           stroke-width="2"
+           id="line38" />
+        <line
+           x1="28"
+           y1="0"
+           x2="28"
+           y2="36"
+           stroke="#287a36"
+           stroke-width="2"
+           id="line39" />
+        <path
+           d="m -28,12 c 0,5 13,9 28,9 15,0 28,-4 28,-9"
+           fill="none"
+           stroke="#287a36"
+           stroke-width="2"
+           id="path39" />
+        <path
+           d="m -28,24 c 0,5 13,9 28,9 15,0 28,-4 28,-9"
+           fill="none"
+           stroke="#287a36"
+           stroke-width="2"
+           id="path40" />
+        <path
+           d="m -28.113183,35.424762 c 0,5 13,9 28.00000007,9 14.99999993,0 27.99999993,-4 27.99999993,-9"
+           fill="none"
+           stroke="#287a36"
+           stroke-width="2"
+           id="path40-0" />
+        <circle
+           cx="15"
+           cy="13.434085"
+           r="2.0999999"
+           fill="#287a36"
+           stroke="none"
+           id="circle40" />
+        <circle
+           cx="15.443409"
+           cy="25.099197"
+           r="2.0999999"
+           fill="#287a36"
+           stroke="none"
+           id="circle41" />
+        <circle
+           cx="15.886817"
+           cy="35.877495"
+           r="2.0999999"
+           fill="#287a36"
+           stroke="none"
+           id="circle42" />
+      </g>
+      <text
+         x="203.19482"
+         y="425.08624"
+         text-anchor="middle"
+         class="body"
+         id="text42-6"
+         style="font-size:6.1272px;font-family:Arial, Helvetica, sans-serif;fill:#111111;stroke-width:0.300351"
+         transform="scale(0.98216969,1.018154)">Reactome</text>
+      <text
+         x="203.19482"
+         y="434.09677"
+         text-anchor="middle"
+         class="body"
+         id="text43-4"
+         style="font-size:6.1272px;font-family:Arial, Helvetica, sans-serif;fill:#111111;stroke-width:0.300351"
+         transform="scale(0.98216969,1.018154)">OpenTargets</text>
+      <line
+         x1="221.61545"
+         y1="351.15363"
+         x2="221.61545"
+         y2="471.02869"
+         class="dash"
+         id="line45"
+         style="fill:none;stroke:#333333;stroke-width:0.450526;stroke-dasharray:1.2014, 1.50176" />
+      <text
+         x="245.56018"
+         y="330.20267"
+         text-anchor="middle"
+         class="head"
+         style="font-weight:700;font-size:7.2084px;font-family:Arial, Helvetica, sans-serif;fill:#6b7280;stroke-width:0.300351"
+         id="text46-4"
+         transform="scale(0.98216969,1.018154)">Molecular</text>
+      <text
+         x="245.55983"
+         y="336.9126"
+         text-anchor="middle"
+         class="head"
+         style="font-weight:700;font-size:7.2084px;font-family:Arial, Helvetica, sans-serif;fill:#6b7280;stroke-width:0.300351"
+         id="text47-8"
+         transform="scale(0.98216969,1.018154)">fingerprint</text>
+      <g
+         id="fingerprint_icon"
+         transform="matrix(0.34219508,0,0,0.35473227,242.83824,366.05948)">
+        <rect
+           x="-30"
+           y="-30"
+           width="60"
+           height="60"
+           rx="6"
+           fill="#ffffff"
+           stroke="#6b7280"
+           stroke-width="1.8"
+           id="rect47" />
+        <rect
+           x="-20"
+           y="-20"
+           width="8"
+           height="8"
+           fill="#9ca3af"
+           stroke="#6b7280"
+           stroke-width="0.6"
+           id="rect48" />
+        <rect
+           x="-8"
+           y="-20"
+           width="8"
+           height="8"
+           fill="#9ca3af"
+           stroke="#6b7280"
+           stroke-width="0.6"
+           id="rect49" />
+        <rect
+           x="4"
+           y="-20"
+           width="8"
+           height="8"
+           fill="#9ca3af"
+           stroke="#6b7280"
+           stroke-width="0.6"
+           id="rect50" />
+        <rect
+           x="16"
+           y="-20"
+           width="8"
+           height="8"
+           fill="#9ca3af"
+           stroke="#6b7280"
+           stroke-width="0.6"
+           id="rect51" />
+        <rect
+           x="-20"
+           y="-8"
+           width="8"
+           height="8"
+           fill="#ffffff"
+           stroke="#6b7280"
+           stroke-width="0.6"
+           id="rect52" />
+        <rect
+           x="-8"
+           y="-8"
+           width="8"
+           height="8"
+           fill="#9ca3af"
+           stroke="#6b7280"
+           stroke-width="0.6"
+           id="rect53" />
+        <rect
+           x="4"
+           y="-8"
+           width="8"
+           height="8"
+           fill="#ffffff"
+           stroke="#6b7280"
+           stroke-width="0.6"
+           id="rect54" />
+        <rect
+           x="16"
+           y="-8"
+           width="8"
+           height="8"
+           fill="#9ca3af"
+           stroke="#6b7280"
+           stroke-width="0.6"
+           id="rect55" />
+        <rect
+           x="-20"
+           y="4"
+           width="8"
+           height="8"
+           fill="#9ca3af"
+           stroke="#6b7280"
+           stroke-width="0.6"
+           id="rect56" />
+        <rect
+           x="-8"
+           y="4"
+           width="8"
+           height="8"
+           fill="#ffffff"
+           stroke="#6b7280"
+           stroke-width="0.6"
+           id="rect57" />
+        <rect
+           x="4"
+           y="4"
+           width="8"
+           height="8"
+           fill="#9ca3af"
+           stroke="#6b7280"
+           stroke-width="0.6"
+           id="rect58" />
+        <rect
+           x="16"
+           y="4"
+           width="8"
+           height="8"
+           fill="#ffffff"
+           stroke="#6b7280"
+           stroke-width="0.6"
+           id="rect59" />
+        <rect
+           x="-20"
+           y="16"
+           width="8"
+           height="8"
+           fill="#ffffff"
+           stroke="#6b7280"
+           stroke-width="0.6"
+           id="rect60" />
+        <rect
+           x="-8"
+           y="16"
+           width="8"
+           height="8"
+           fill="#9ca3af"
+           stroke="#6b7280"
+           stroke-width="0.6"
+           id="rect61" />
+        <rect
+           x="4"
+           y="16"
+           width="8"
+           height="8"
+           fill="#9ca3af"
+           stroke="#6b7280"
+           stroke-width="0.6"
+           id="rect62" />
+        <rect
+           x="16"
+           y="16"
+           width="8"
+           height="8"
+           fill="#ffffff"
+           stroke="#6b7280"
+           stroke-width="0.6"
+           id="rect63" />
+      </g>
+      <g
+         id="fingerprint_algo"
+         transform="matrix(0.29499576,0,0,0.30580368,242.79996,411.81062)">
+        <rect
+           x="-28"
+           y="-24"
+           width="56"
+           height="48"
+           rx="8"
+           fill="#ffffff"
+           stroke="#6b7280"
+           stroke-width="1.8"
+           id="rect64" />
+        <text
+           x="-12"
+           y="8"
+           text-anchor="middle"
+           style="font-weight:700;font-size:24px;font-family:'Courier New', monospace;fill:#6b7280"
+           id="text64">&lt;</text>
+        <text
+           x="0"
+           y="8"
+           text-anchor="middle"
+           style="font-weight:700;font-size:24px;font-family:'Courier New', monospace;fill:#6b7280"
+           id="text65">/</text>
+        <text
+           x="12"
+           y="8"
+           text-anchor="middle"
+           style="font-weight:700;font-size:24px;font-family:'Courier New', monospace;fill:#6b7280"
+           id="text66">&gt;</text>
+        <line
+           x1="-18"
+           y1="14"
+           x2="18"
+           y2="14"
+           stroke="#d1d5db"
+           stroke-width="1"
+           id="line66" />
+      </g>
+      <text
+         x="246.68297"
+         y="425.4913"
+         text-anchor="middle"
+         class="body"
+         id="text67"
+         style="font-size:6.1272px;font-family:Arial, Helvetica, sans-serif;fill:#111111;stroke-width:0.300351"
+         transform="scale(0.98216969,1.018154)">ECFP4</text>
+      <text
+         x="246.68297"
+         y="434.50183"
+         text-anchor="middle"
+         class="body"
+         id="text68-6"
+         style="font-size:6.1272px;font-family:Arial, Helvetica, sans-serif;fill:#111111;stroke-width:0.300351"
+         transform="scale(0.98216969,1.018154)">MACCS</text>
+      <line
+         x1="261.5"
+         y1="351.15363"
+         x2="261.5"
+         y2="471.02869"
+         class="dash"
+         id="line70"
+         style="fill:none;stroke:#333333;stroke-width:0.450526;stroke-dasharray:1.2014, 1.50176" />
+      <text
+         x="284.71548"
+         y="330.20267"
+         text-anchor="middle"
+         class="head orange"
+         id="text71"
+         style="font-weight:700;font-size:7.2084px;font-family:Arial, Helvetica, sans-serif;fill:#d26b00;stroke-width:0.300351"
+         transform="scale(0.98216969,1.018154)">ADMET</text>
+      <text
+         x="284"
+         y="336.18231"
+         text-anchor="middle"
+         class="head orange"
+         id="text72"
+         style="font-weight:700;font-size:7.2084px;font-family:Arial, Helvetica, sans-serif;fill:#d26b00;stroke-width:0.300351"
+         transform="scale(0.98216968,1.018154)" />
+      <g
+         id="admet_icon"
+         transform="matrix(0.34219508,0,0,0.35473227,279.16339,367.22686)">
+        <rect
+           x="-11"
+           y="-30"
+           width="22"
+           height="60"
+           rx="8"
+           fill="#ffffff"
+           stroke="#d26b00"
+           stroke-width="2"
+           id="rect72" />
+        <rect
+           x="-14"
+           y="-37"
+           width="28"
+           height="8"
+           rx="3"
+           fill="#ffffff"
+           stroke="#d26b00"
+           stroke-width="2"
+           id="rect73" />
+        <circle
+           cx="4"
+           cy="-6"
+           r="2"
+           fill="#d26b00"
+           stroke="none"
+           id="circle73" />
+        <circle
+           cx="-3"
+           cy="5"
+           r="2"
+           fill="#d26b00"
+           stroke="none"
+           id="circle74" />
+        <circle
+           cx="4"
+           cy="15"
+           r="2"
+           fill="#d26b00"
+           stroke="none"
+           id="circle75-1" />
+      </g>
+      <g
+         id="admet_db"
+         transform="matrix(0.34219508,0,0,0.35473227,279.1634,411.39815)">
+        <rect
+           x="-30"
+           y="-24"
+           width="60"
+           height="48"
+           rx="8"
+           fill="#ffffff"
+           stroke="#d26b00"
+           stroke-width="1.8"
+           id="rect75-4" />
+        <line
+           x1="-12"
+           y1="-12"
+           x2="14"
+           y2="-7"
+           stroke="#d26b00"
+           stroke-width="1.4"
+           id="line75-0" />
+        <line
+           x1="-12"
+           y1="-12"
+           x2="14"
+           y2="7"
+           stroke="#d26b00"
+           stroke-width="1.4"
+           id="line76" />
+        <line
+           x1="-12"
+           y1="0"
+           x2="14"
+           y2="-7"
+           stroke="#d26b00"
+           stroke-width="1.4"
+           id="line77" />
+        <line
+           x1="-12"
+           y1="0"
+           x2="14"
+           y2="7"
+           stroke="#d26b00"
+           stroke-width="1.4"
+           id="line78" />
+        <line
+           x1="-12"
+           y1="12"
+           x2="14"
+           y2="-7"
+           stroke="#d26b00"
+           stroke-width="1.4"
+           id="line79" />
+        <line
+           x1="-12"
+           y1="12"
+           x2="14"
+           y2="7"
+           stroke="#d26b00"
+           stroke-width="1.4"
+           id="line80" />
+        <circle
+           cx="-12"
+           cy="-12"
+           r="4.5"
+           fill="#ffffff"
+           stroke="#d26b00"
+           stroke-width="1.4"
+           id="circle80" />
+        <circle
+           cx="-12"
+           cy="0"
+           r="4.5"
+           fill="#ffffff"
+           stroke="#d26b00"
+           stroke-width="1.4"
+           id="circle81" />
+        <circle
+           cx="-12"
+           cy="12"
+           r="4.5"
+           fill="#ffffff"
+           stroke="#d26b00"
+           stroke-width="1.4"
+           id="circle82" />
+        <circle
+           cx="14"
+           cy="-7"
+           r="5"
+           fill="#ffffff"
+           stroke="#d26b00"
+           stroke-width="1.4"
+           id="circle83" />
+        <circle
+           cx="14"
+           cy="7"
+           r="5"
+           fill="#ffffff"
+           stroke="#d26b00"
+           stroke-width="1.4"
+           id="circle84-8" />
+      </g>
+      <text
+         x="284"
+         y="425.08624"
+         text-anchor="middle"
+         class="body"
+         id="text84-1"
+         style="font-size:6.1272px;font-family:Arial, Helvetica, sans-serif;fill:#111111;stroke-width:0.300351"
+         transform="scale(0.98216968,1.018154)">ADMET-AI</text>
+    </g>
+    <path
+       d="m 359.32563,163.71129 h 15.68"
+       stroke="#111111"
+       stroke-width="0.672787"
+       fill="none"
+       marker-end="url(#arrow-3)"
+       id="path87"
+       style="marker-end:url(#arrow-3)"
+       sodipodi:nodetypes="cc" />
+    <path
+       d="m 157.87342,163.71129 h 15.68"
+       stroke="#111111"
+       stroke-width="0.672787"
+       fill="none"
+       marker-end="url(#arrow-3-5)"
+       id="path87-7"
+       style="marker-end:url(#arrow-3-5)"
+       sodipodi:nodetypes="cc" />
+    <path
+       d="m 514.5854,163.71129 h 17.41743"
+       stroke="#111111"
+       stroke-width="0.672787"
+       fill="none"
+       marker-end="url(#arrow-5)"
+       id="path87-0"
+       style="marker-end:url(#arrow-5)"
+       sodipodi:nodetypes="cc" />
+    <path
+       d="m 175.05569,247.34989 v 4.10999 h 86.9568 q 2.6432,0 2.6432,2.73999 0,-2.73999 2.6432,-2.73999 h 84.7168 v -4.10999"
+       class="thin"
+       id="path88"
+       style="fill:none;stroke:#111111;stroke-width:0.504589" />
+    <text
+       x="265.05826"
+       y="259.08646"
+       class="body"
+       text-anchor="middle"
+       id="text88-0"
+       style="font-size:6.86246px;font-family:Arial, Helvetica, sans-serif;fill:#111111;stroke-width:0.336393"
+       transform="scale(0.98216968,1.018154)">Lookup and aggregate features</text>
+    <text
+       x="265.05826"
+       y="267.83267"
+       class="body"
+       text-anchor="middle"
+       id="text89-3"
+       style="font-size:6.86246px;font-family:Arial, Helvetica, sans-serif;fill:#111111;stroke-width:0.336393"
+       transform="scale(0.98216968,1.018154)">for the given drug–disease pair</text>
+    <text
+       x="394.83612"
+       y="43.885406"
+       class="step"
+       id="text91-1"
+       style="font-weight:700;font-size:9.68811px;font-family:Arial, Helvetica, sans-serif;fill:#111111;stroke-width:0.336393"
+       transform="scale(0.9821697,1.018154)">Integrated feature vector</text>
+    <g
+       id="integrated-vector-panel"
+       transform="matrix(1.232,0,0,1.232,-14.938921,-340.2632)">
+      <path
+         d="m 359.19121,316.94923 h -2.62543 v 35.21894 h 2.62543"
+         stroke="#1e5aa8"
+         stroke-width="0.641061"
+         fill="none"
+         id="path91" />
+      <path
+         d="m 359.19398,353.31947 h -2.63111 v 34.2622 h 2.63111"
+         stroke="#287a36"
+         stroke-width="0.632975"
+         fill="none"
+         id="path92" />
+      <path
+         d="m 359.19524,388.65934 h -2.63358 v 33.85472 h 2.63358"
+         stroke="#d26b00"
+         stroke-width="0.629496"
+         fill="none"
+         id="path93" />
+      <rect
+         x="363.04208"
+         y="329.13577"
+         width="18.289738"
+         height="152.90186"
+         fill="#ffffff"
+         stroke="#111111"
+         stroke-width="0.450526"
+         id="rect93" />
+      <g
+         stroke="#111111"
+         stroke-width="1"
+         id="g118"
+         transform="matrix(0.34219508,0,0,0.35473227,83.71668,254.47079)">
+        <rect
+           x="812"
+           y="176"
+           width="62"
+           height="20"
+           fill="#85b7e5"
+           stroke="#111111"
+           stroke-width="1"
+           id="rect94" />
+        <rect
+           x="812"
+           y="196"
+           width="62"
+           height="20"
+           fill="#85b7e5"
+           stroke="#111111"
+           stroke-width="1"
+           id="rect95" />
+        <rect
+           x="812"
+           y="216"
+           width="62"
+           height="20"
+           fill="#85b7e5"
+           stroke="#111111"
+           stroke-width="1"
+           id="rect96" />
+        <rect
+           x="812"
+           y="236"
+           width="62"
+           height="20"
+           fill="#85b7e5"
+           stroke="#111111"
+           stroke-width="1"
+           id="rect97" />
+        <rect
+           x="812"
+           y="256"
+           width="62"
+           height="20"
+           fill="#85b7e5"
+           stroke="#111111"
+           stroke-width="1"
+           id="rect98" />
+        <rect
+           x="812"
+           y="276"
+           width="62"
+           height="20"
+           fill="#7fc36f"
+           stroke="#111111"
+           stroke-width="1"
+           id="rect99" />
+        <rect
+           x="812"
+           y="296"
+           width="62"
+           height="20"
+           fill="#7fc36f"
+           stroke="#111111"
+           stroke-width="1"
+           id="rect100" />
+        <rect
+           x="812"
+           y="316"
+           width="62"
+           height="20"
+           fill="#7fc36f"
+           stroke="#111111"
+           stroke-width="1"
+           id="rect101-5" />
+        <rect
+           x="812"
+           y="336"
+           width="62"
+           height="20"
+           fill="#7fc36f"
+           stroke="#111111"
+           stroke-width="1"
+           id="rect102" />
+        <rect
+           x="812"
+           y="356"
+           width="62"
+           height="20"
+           fill="#7fc36f"
+           stroke="#111111"
+           stroke-width="1"
+           id="rect103" />
+        <rect
+           x="812"
+           y="376"
+           width="62"
+           height="20"
+           fill="#f0a03b"
+           stroke="#111111"
+           stroke-width="1"
+           id="rect104" />
+        <rect
+           x="812"
+           y="396"
+           width="62"
+           height="20"
+           fill="#f0a03b"
+           stroke="#111111"
+           stroke-width="1"
+           id="rect105" />
+        <rect
+           x="812"
+           y="416"
+           width="62"
+           height="20"
+           fill="#f0a03b"
+           stroke="#111111"
+           stroke-width="1"
+           id="rect106-0" />
+        <rect
+           x="812"
+           y="436"
+           width="62"
+           height="20"
+           fill="#f0a03b"
+           stroke="#111111"
+           stroke-width="1"
+           id="rect107" />
+        <rect
+           x="812"
+           y="456"
+           width="62"
+           height="20"
+           fill="#f0a03b"
+           stroke="#111111"
+           stroke-width="1"
+           id="rect108-8" />
+        <rect
+           x="812"
+           y="476"
+           width="62"
+           height="20"
+           fill="#d1d5db"
+           stroke="#111111"
+           stroke-width="1"
+           id="rect109-4" />
+        <rect
+           x="812"
+           y="496"
+           width="62"
+           height="20"
+           fill="#d1d5db"
+           stroke="#111111"
+           stroke-width="1"
+           id="rect110-9" />
+        <rect
+           x="812"
+           y="516"
+           width="62"
+           height="20"
+           fill="#d1d5db"
+           stroke="#111111"
+           stroke-width="1"
+           id="rect111-3" />
+        <rect
+           x="812"
+           y="536"
+           width="62"
+           height="20"
+           fill="#d1d5db"
+           stroke="#111111"
+           stroke-width="1"
+           id="rect112-0" />
+        <rect
+           x="812"
+           y="556"
+           width="62"
+           height="20"
+           fill="#d1d5db"
+           stroke="#111111"
+           stroke-width="1"
+           id="rect113-5" />
+        <rect
+           x="812"
+           y="576"
+           width="62"
+           height="20"
+           fill="#ddd6fe"
+           stroke="#111111"
+           stroke-width="1"
+           id="rect114" />
+        <rect
+           x="812"
+           y="596"
+           width="62"
+           height="20"
+           fill="#ddd6fe"
+           stroke="#111111"
+           stroke-width="1"
+           id="rect115" />
+        <rect
+           x="812"
+           y="616"
+           width="62"
+           height="20"
+           fill="#ddd6fe"
+           stroke="#111111"
+           stroke-width="1"
+           id="rect116" />
+        <rect
+           x="812"
+           y="636"
+           width="62"
+           height="20"
+           fill="#ddd6fe"
+           stroke="#111111"
+           stroke-width="1"
+           id="rect117" />
+        <rect
+           x="812"
+           y="656"
+           width="62"
+           height="20"
+           fill="#ddd6fe"
+           stroke="#111111"
+           stroke-width="1"
+           id="rect118" />
+      </g>
+      <text
+         x="378.86005"
+         y="468.25864"
+         text-anchor="middle"
+         class="head"
+         id="text118"
+         style="font-weight:700;font-size:7.2084px;font-family:Arial, Helvetica, sans-serif;fill:#111111;stroke-width:0.300351"
+         transform="scale(0.98216969,1.018154)">...</text>
+      <text
+         x="378.60098"
+         y="433.72241"
+         text-anchor="middle"
+         class="head"
+         id="text119-2"
+         style="font-weight:700;font-size:7.2084px;font-family:Arial, Helvetica, sans-serif;fill:#111111;stroke-width:0.300351"
+         transform="scale(0.98216969,1.018154)">...</text>
+      <text
+         x="379.06085"
+         y="398.90158"
+         text-anchor="middle"
+         class="head"
+         id="text120-3"
+         style="font-weight:700;font-size:7.2084px;font-family:Arial, Helvetica, sans-serif;fill:#111111;stroke-width:0.300351"
+         transform="scale(0.98216969,1.018154)">...</text>
+      <text
+         x="378.55945"
+         y="363.85306"
+         text-anchor="middle"
+         class="head"
+         id="text121-8"
+         style="font-weight:700;font-size:7.2084px;font-family:Arial, Helvetica, sans-serif;fill:#111111;stroke-width:0.300351"
+         transform="scale(0.98216969,1.018154)">...</text>
+      <text
+         x="378.77255"
+         y="329.39746"
+         text-anchor="middle"
+         class="head"
+         id="text122-7"
+         style="font-weight:700;font-size:7.2084px;font-family:Arial, Helvetica, sans-serif;fill:#111111;stroke-width:0.300351"
+         transform="scale(0.98216969,1.018154)">...</text>
+      <text
+         x="341.32654"
+         y="323.73209"
+         text-anchor="middle"
+         class="head blue"
+         id="text123-8"
+         style="font-weight:700;font-size:7.2084px;font-family:Arial, Helvetica, sans-serif;fill:#1e5aa8;stroke-width:0.300351"
+         transform="scale(0.98216969,1.018154)">Target</text>
+      <text
+         x="341.32654"
+         y="332.14188"
+         text-anchor="middle"
+         class="head blue"
+         id="text124-0"
+         style="font-weight:700;font-size:7.2084px;font-family:Arial, Helvetica, sans-serif;fill:#1e5aa8;stroke-width:0.300351"
+         transform="scale(0.98216969,1.018154)">features</text>
+      <text
+         x="341.32654"
+         y="341.15244"
+         text-anchor="middle"
+         class="body blue"
+         id="text125-4"
+         style="font-size:6.1272px;font-family:Arial, Helvetica, sans-serif;fill:#1e5aa8;stroke-width:0.300351"
+         transform="scale(0.98216969,1.018154)">(d<tspan
+   baseline-shift="sub"
+   font-size="4.3251px"
+   id="tspan124"
+   style="stroke-width:0.300351">t</tspan>)</text>
+      <text
+         x="341.83493"
+         y="356.21924"
+         text-anchor="middle"
+         class="head green"
+         id="text126-5"
+         style="font-weight:700;font-size:7.2084px;font-family:Arial, Helvetica, sans-serif;fill:#287a36;stroke-width:0.300351"
+         transform="scale(0.98216969,1.018154)">Pathway</text>
+      <text
+         x="341.83493"
+         y="364.62903"
+         text-anchor="middle"
+         class="head green"
+         id="text127-7"
+         style="font-weight:700;font-size:7.2084px;font-family:Arial, Helvetica, sans-serif;fill:#287a36;stroke-width:0.300351"
+         transform="scale(0.98216969,1.018154)">features</text>
+      <text
+         x="341.83493"
+         y="373.63959"
+         text-anchor="middle"
+         class="body green"
+         id="text128-1"
+         style="font-size:6.1272px;font-family:Arial, Helvetica, sans-serif;fill:#287a36;stroke-width:0.300351"
+         transform="scale(0.98216969,1.018154)">(d<tspan
+   baseline-shift="sub"
+   font-size="4.3251px"
+   id="tspan127"
+   style="stroke-width:0.300351">p</tspan>)</text>
+      <text
+         x="342.34329"
+         y="391.64877"
+         text-anchor="middle"
+         class="head orange"
+         id="text129-0"
+         style="font-weight:700;font-size:7.2084px;font-family:Arial, Helvetica, sans-serif;fill:#d26b00;stroke-width:0.300351"
+         transform="scale(0.98216969,1.018154)">ADMET</text>
+      <text
+         x="342.34329"
+         y="400.05859"
+         text-anchor="middle"
+         class="head orange"
+         id="text130-6"
+         style="font-weight:700;font-size:7.2084px;font-family:Arial, Helvetica, sans-serif;fill:#d26b00;stroke-width:0.300351"
+         transform="scale(0.98216969,1.018154)">features</text>
+      <text
+         x="342.34329"
+         y="409.06912"
+         text-anchor="middle"
+         class="body orange"
+         id="text131-0"
+         style="font-size:6.1272px;font-family:Arial, Helvetica, sans-serif;fill:#d26b00;stroke-width:0.300351"
+         transform="scale(0.98216969,1.018154)">(d<tspan
+   baseline-shift="sub"
+   font-size="4.3251px"
+   id="tspan130"
+   style="stroke-width:0.300351">a</tspan>)</text>
+      <text
+         x="394.10239"
+         y="398.35495"
+         class="body"
+         id="text132-3"
+         style="font-size:6.1272px;font-family:Arial, Helvetica, sans-serif;fill:#111111;stroke-width:0.300351"
+         transform="scale(0.98216968,1.018154)"><tspan
+           style="font-weight:bold;stroke-width:0.300351"
+           id="tspan262">Concatenated</tspan></text>
+      <text
+         x="394.10239"
+         y="406.46448"
+         class="body"
+         id="text133-3"
+         style="font-size:6.1272px;font-family:Arial, Helvetica, sans-serif;fill:#111111;stroke-width:0.300351"
+         transform="scale(0.98216968,1.018154)"><tspan
+           style="font-weight:bold;stroke-width:0.300351"
+           id="tspan263">feature vector</tspan></text>
+      <text
+         x="392.34665"
+         y="414.21054"
+         class="body"
+         font-style="italic"
+         id="text134-5"
+         style="font-size:6.1272px;font-family:Arial, Helvetica, sans-serif;fill:#111111;stroke-width:0.300351"
+         transform="scale(0.98216969,1.018154)">d = d<tspan
+   style="font-weight:normal;font-size:3.9827px;baseline-shift:sub;stroke-width:0.300351"
+   id="tspan254">t</tspan>+d<tspan
+   style="font-weight:normal;font-size:3.9827px;baseline-shift:sub;stroke-width:0.300351"
+   id="tspan255">p</tspan>+d<tspan
+   style="font-weight:normal;font-size:3.9827px;baseline-shift:sub;stroke-width:0.300351"
+   id="tspan256">ₐ</tspan>+d<tspan
+   style="font-weight:normal;font-size:3.9827px;baseline-shift:sub;stroke-width:0.300351"
+   id="tspan257">f</tspan>+d<tspan
+   style="font-weight:normal;font-size:3.9827px;baseline-shift:sub;stroke-width:0.300351"
+   id="tspan258">i</tspan></text>
+      <g
+         id="fingerprint_bracket"
+         transform="matrix(0.29499576,0,0,0.30580368,114.98879,275.47375)">
+        <path
+           d="m 827.64881,484.53313 h -8.91028 v 113.38042 h 8.91028"
+           stroke="#6b7280"
+           stroke-width="2.11897"
+           fill="none"
+           id="path134" />
+        <text
+           x="749.17151"
+           y="515.75549"
+           text-anchor="middle"
+           class="head"
+           style="font-weight:700;font-size:24px;font-family:Arial, Helvetica, sans-serif;fill:#6b7280"
+           id="text135-0">Fingerprint</text>
+        <text
+           x="749.17151"
+           y="543.75549"
+           text-anchor="middle"
+           class="head"
+           style="font-weight:700;font-size:24px;font-family:Arial, Helvetica, sans-serif;fill:#6b7280"
+           id="text136-2">features</text>
+        <text
+           x="749.17151"
+           y="573.75549"
+           text-anchor="middle"
+           class="body"
+           style="font-size:20.4px;font-family:Arial, Helvetica, sans-serif;fill:#6b7280"
+           id="text137-3">(d<tspan
+   baseline-shift="sub"
+   font-size="14.4px"
+   id="tspan136">f</tspan><tspan
+   id="tspan137">)</tspan></text>
+      </g>
+      <g
+         id="icd_bracket"
+         transform="matrix(0.29499576,0,0,0.30580368,117.44927,275.31433)">
+        <path
+           d="m 819.21187,602.32188 h -8.92963 v 110.66357 h 8.92963"
+           stroke="#7c3aed"
+           stroke-width="2.0957"
+           fill="none"
+           id="path137" />
+        <text
+           x="740.20221"
+           y="630.82947"
+           text-anchor="middle"
+           class="head"
+           style="font-weight:700;font-size:24px;font-family:Arial, Helvetica, sans-serif;fill:#7c3aed"
+           id="text138-2">ICD</text>
+        <text
+           x="740.20221"
+           y="658.82947"
+           text-anchor="middle"
+           class="head"
+           style="font-weight:700;font-size:24px;font-family:Arial, Helvetica, sans-serif;fill:#7c3aed"
+           id="text139-7">encoding</text>
+        <text
+           x="740.20221"
+           y="688.82947"
+           text-anchor="middle"
+           class="body"
+           style="font-size:20.4px;font-family:Arial, Helvetica, sans-serif;fill:#7c3aed"
+           id="text140-1">(d<tspan
+   baseline-shift="sub"
+   font-size="14.4px"
+   id="tspan139">i</tspan><tspan
+   id="tspan140">)</tspan></text>
+      </g>
+    </g>
+    <ellipse
+       cx="102.80012"
+       cy="40.801914"
+       fill="#ffffff"
+       id="circle4-6"
+       stroke="#111827"
+       stroke-width="0.874623"
+       rx="8.9206715"
+       ry="9.2475033" />
+    <text
+       x="104.66635"
+       y="40.747192"
+       class="num"
+       id="text4-0"
+       fill="#111827"
+       style="font-weight:700;font-size:9.68811px;font-family:Arial, Helvetica, sans-serif;dominant-baseline:middle;text-anchor:middle;fill:#111827;stroke-width:0.336393"
+       transform="scale(0.98216968,1.018154)">1</text>
+    <ellipse
+       cx="215.69057"
+       cy="40.588543"
+       fill="#ffffff"
+       id="circle4-6-7"
+       stroke="#111827"
+       stroke-width="0.874623"
+       rx="8.9206715"
+       ry="9.2475033" />
+    <text
+       x="219.60622"
+       y="40.537628"
+       class="num"
+       id="text4-0-7"
+       fill="#111827"
+       style="font-weight:700;font-size:9.68811px;font-family:Arial, Helvetica, sans-serif;dominant-baseline:middle;text-anchor:middle;fill:#111827;stroke-width:0.336393"
+       transform="scale(0.98216969,1.018154)">2</text>
+    <ellipse
+       cx="374.96973"
+       cy="41.307575"
+       fill="#ffffff"
+       id="circle4-6-5"
+       stroke="#111827"
+       stroke-width="0.874623"
+       rx="8.9206715"
+       ry="9.2475033" />
+    <text
+       x="381.77692"
+       y="41.243835"
+       class="num"
+       id="text4-0-5"
+       fill="#111827"
+       style="font-weight:700;font-size:9.68811px;font-family:Arial, Helvetica, sans-serif;dominant-baseline:middle;text-anchor:middle;fill:#111827;stroke-width:0.336393"
+       transform="scale(0.98216969,1.018154)">3</text>
+  </g>
+</svg>

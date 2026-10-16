@@ -1,0 +1,1770 @@
+candidate_id,drug,indication
+"d00003__purpura, thrombocytopenic, idiopathic",Teriflunomide,immune thrombocytopenia
+d00004__melanoma,Crizotinib,metastatic uveal melanoma
+d00006__cell therapy,Letermovir,cell therapy
+d00006__multiple myeloma,Letermovir,relapsed refractory multiple myeloma (rrmm)
+d00008__endometriosis,Relugolix Combination Tablet,uterine fibroids
+d00010__cataract,Ripasudil,fuchs' endothelial dystrophy
+"d00010__corneal dystrophy, posterior polymorphous, 1",Ripasudil,corneal edema
+d00010__fuchs' endothelial dystrophy,Ripasudil,fuchs
+d00013__bipolar disorder,Ibuprofen 800 mg,bipolar depression
+d00013__common cold,Ibuprofen + Loratadine fixed dose,common cold
+d00013__myocarditis acute,ibuprofen,myocarditis acute
+d00014__adrenoleukodystrophy,Pramipexole,adrenoleukodystrophy
+d00014__anxiety disorders,Pramipexole Pill,anxiety disorders
+d00014__obsessive-compulsive disorder,Pramipexole,obsessive-compulsive disorder
+d00015__multiple sclerosis,Bendamustine,primary progressive multiple sclerosis
+d00015__waldenstrom macroglobulinemia,Bendamustine,waldenstrom macroglobulinemia
+d00016__cytopenia,Danazol Pill,"cirrhosis, liver"
+d00017__autoimmune,Fludarabine,autoimmune
+d00017__carcinoma,Fludarabine,"kita-kyushu lung cancer antigen 1, human"
+"d00017__carcinoma, merkel cell",Fludarabine,"solid tumor, adult"
+"d00017__carcinoma, squamous cell",Fludarabine,squamous cell carcinoma of head and neck
+d00017__central nervous system lymphoma,Fludarabine,central nervous system lymphoma
+d00017__cystinosis,Fludarabine,siod
+"d00017__neoplasms, plasma cell",Fludarabine phosphate,myeloma
+d00017__renal insufficiency,Fludarabine,kidney failure
+d00019__cannabis use disorder,Hydrocortisone Oral,cannabis use disorder
+d00019__cocaine use disorder,Hydrocortisone,cocaine use disorder
+d00019__pancreatitis,Hydrocortisone,pancreatitis
+"d00019__pulmonary disease, chronic obstructive",Hydrocortisone,chronic obstructive pulmonary disease (copd)
+"d00020__lymphoma, large b-cell, diffuse",Vitamin D3 (Cholecalciferol),diffuse large b-cell lymphoma
+d00020__osteoarthritis,Vitamin D3,osteoarthritis
+"d00020__urinary bladder, overactive",Vitamin D3,overactive bladder
+d00021__brain death,Tacrolimus,organ transplant failure or rejection
+d00021__disease,Tacrolimus,hematologic disease and disorders
+d00021__disease progression,Tacrolimus,vitiligo
+d00021__lung transplant; complications,Tacrolimus Extended Release Oral Tablet [Envarsus],lung transplant; complications
+"d00021__lupus erythematosus, systemic",Tacrolimus,systemic lupus erythematosus
+"d00021__muscular dystrophy, duchenne",Tacrolimus,duchenne muscular dystrophy
+d00021__neurotoxicity syndromes,Envarsus,neurotoxicity
+d00021__primary membranous nephropathy,Tacrolimus,primary membranous nephropathy
+d00022__growth disorders,Oral Vancomycin,environmental enteric dysfunction (eed)
+d00022__heart failure,Vancomycin,chronic heart failure
+d00022__melanoma,Vancomycin,melanoma
+d00022__multiple sclerosis,Vancomycin,multiple sclerosis
+d00022__spinal diseases,Vancomycin,spine disease
+d00024__hearing loss,Cisplatin,hearing loss
+"d00024__lymphoma, b-cell",Cisplatin,"lymphoma, b-cell"
+"d00024__lymphoma, follicular",Cisplatin,"solid tumor, adult"
+d00025__acute leukemia,Rifaximin 200Mg Tab,acute leukemia
+d00025__chronic liver disease,Rifaximin 550 MG,chronic liver disease
+d00025__obesity,Rifaximin,bacterial overgrowth syndrome small bowel
+d00025__pouchitis,Rifaximin 550 MG Oral Tablet [XIFAXAN],pouchitis
+d00026__aneurysm,Propranolol Hydrochloride,obesity
+d00026__double outlet right ventricle,Propranolol Hydrochloride,tetralogy of fallot
+d00026__menopause,Propranolol Hydrochloride,menopause
+d00026__sarcoma,Propranolol Hydrochloride,kaposi sarcoma
+"d00027__lupus erythematosus, systemic",DZP,systemic lupus erythematosus
+d00028__back pain,Trigger point injection with bupivacaine,myofacial pain
+"d00028__brain injuries, traumatic",Bupivacaine Injection,post-traumatic headache
+d00028__bronchiolitis obliterans syndrome,Bupivacaine injection,cholecystitis
+d00028__cerebrovascular disorders,scalp nerve block with 0.25% hydrochloride bupivacaine and 0.67% bupivacaine liposome solution,brain tumor adult
+d00028__cluster headache,Exparel (Bupivacaine Liposome),craniofacial pain
+d00028__common cold,Liposomal bupivacaine,pain syndrome
+d00028__dysphonia,Laryngeal sensory block with topical bupivacaine,laryngeal dystonia
+d00028__endometriosis,Bupivacaine Hydrochloride,endometriosis
+d00028__intestinal diseases,Liposomal Bupivicaine/Bupivacaine Admixture,bowel disease
+d00028__klippel-feil syndrome,Bupivacaine Hcl 0.25% Inj,cervical spine fusion
+d00028__opioid,Erector Spinae (ESP) Block with Bupivacaine (Marcaine®),opioid
+d00028__pregnancy complications,Spinal analgesia with bupivacaine,pregnancy complications
+"d00028__stress disorders, post-traumatic",Bupivacaine,post traumatic stress disorder
+"d00029__angina, unstable",Colchicine 0.5 MG,stroke
+"d00029__aortic valve, calcification of",Colchicine,aortic valve disease
+d00029__cardiomyopathies,Colchicine,cardiomyopathies
+d00029__cerebral amyloid angiopathy,Colchicine 0.5mg,cerebral amyloid angiopathy
+d00029__cerebral hemorrhage,Colchicine only,stroke
+d00029__community-acquired pneumonia,Colchicine,pneumonia
+d00029__coronary disease,Colchicine 0.5 mg,coronary heart disease
+"d00029__diabetes mellitus, type 1","Colchicine tablet 0.5 mg once-daily for two weeks, then twice daily for two weeks",type 1 diabetes
+d00029__graft failure,Colchicine,graft failure
+d00029__heart failure,Colchicine,"myocardial infarction, acute"
+"d00029__osteoarthritis, hip",Colchicine,"osteoarthritis, knee"
+d00033__22q11 deletion syndrome,Sertraline,neurodevelopmental disorders
+d00036__anorexia,Olanzapine,advanced malignant solid neoplasm
+d00036__aortic valve disease,Olanzapine 10 MG,coronary artery disease
+d00036__multiple myeloma,Olanzapine,multiple myeloma
+d00036__opioid-related disorders,Olanzapine,opioid use disorder
+d00039__acquired immunodeficiency syndrome,Baricitinib 2 MG Oral Tablet,human immunodeficiency virus
+"d00039__arthritis, juvenile",Baricitinib,systemic juvenile idiopathic arthritis
+"d00039__brain injuries, traumatic",Baricitinib 4 MG,traumatic brain injury
+"d00039__depressive disorder, major",Baricitinib,major depressive disorder
+d00039__dermatomyositis,Baricitinib,dermatomyositis
+"d00039__diabetes mellitus, type 1",Baricitinib,type 1 diabetes
+d00039__frontal fibrosing alopecia,Baricitinib 4 MG Oral Tablet,frontal fibrosing alopecia
+d00039__graft vs host disease,Baricitinib,graft-versus-host-disease
+d00039__lichen planus,Baricitinib (LY3009104) 2 mg,cutaneous lichen planus
+d00039__neuromyelitis optica,Baricitinib,nmo spectrum disorder
+"d00039__scleroderma, systemic",Baricitinib,systemic sclerosis
+d00039__vitiligo,Baricitinib,"vitiligo, generalized"
+d00040__breast feeding,Rivaroxaban 10 MG Oral Tablet,postpartum
+d00040__coronary aneurysm,Rivaroxaban Oral Tablet [Xarelto],kawasaki disease
+d00040__hemostatic disorders,Rivaroxaban,coagulation disorder
+"d00040__obesity, morbid",rivaroxaban 20 mg once daily 8 days,bariatric surgery
+d00041__appendicitis,Intravenous magnesium sulfate,opioid consumption
+d00041__cerebral palsy,Magnesium sulfate,cerebral palsy
+d00041__critical illness,Magnesium sulfate,critical illness
+d00041__heart arrest,Magnesium Sulfate,cardiac arrest
+"d00041__leukemia, myeloid, acute",Magnesium Sulfate,acute myeloid leukemia (aml)
+d00041__mesothelioma,Magnesium Sulfate,mesothelioma
+d00041__neuralgia,Magnesium sulfate,neuropathic pain
+d00041__tennis elbow,Magnesium sulfate,lateral epicondylitis
+d00042__fanconi anemia,Afatinib,fanconi anemia
+d00042__gallbladder neoplasms,Afatinib,gallbladder carcinoma
+d00043__crohn disease,Group A,crohn disease
+"d00044__leukemia, myeloid, acute",Entrectinib,acute myeloid leukemia
+"d00045__diabetes, gestational",Ursodeoxycholic Acid,gestational diabetes
+d00045__gastric intestinal metaplasia,Ursodeoxycholic Acid,gastric intestinal metaplasia
+"d00046__arthritis, juvenile",Apremilast,active juvenile psoriatic arthritis
+d00046__depression,Apremilast,depression
+d00047__migraine without aura,Topiramate,tinnitus
+d00048__diabetes insipidus,Carboplatin,basal ganglia germinoma
+"d00048__lymphoma, b-cell, marginal zone",Carboplatin,recurrent diffuse large b-cell lymphoma
+"d00050__depressive disorder, major",Perampanel,"depressive disorder, major"
+d00051__mesothelioma,Osimertinib,"solid tumor, adult"
+d00053__alzheimer disease,dimethyl fumarate,mci
+d00053__macular degeneration,Dimethyl Fumarate (TECFIDERA™),age-related macular degeneration (amd)
+d00054__giant cell arteritis,Bosentan and dapagliflozin,large vessel vasculitis
+d00054__resistant hypertension,Bosentan,resistant hypertension
+d00059__leukemia,Capivasertib,acute lymphoblastic leukemia
+d00063__agnosia,Cannabidiol (CBD) oral solution,diabetic peripheral neuropathic pain (dpn)
+d00063__alzheimer disease,Cannabidiol,mild cognitive impairment
+"d00063__anemia, sickle cell",Cannabidiol,sickle cell disease
+d00063__anorexia nervosa,Cannabidiol,anorexia nervosa
+d00063__back pain,CBD,back pain
+"d00063__brain injuries, traumatic",Cannabidiol,post traumatic stress disorder
+d00063__breast neoplasms,Cannabidiol,breast carcinoma
+d00063__coitus,Cannabidiol oral solution,cannabis use disorder
+d00063__endometriosis,Cannabidiol (CBD) Extract,endometriosis
+"d00063__fractures, bone",Cannabidiol,fracture
+d00063__knee arthritis,Cannabidiol (CBD),knee arthritis
+d00063__multiple sclerosis,Cannabidiol (CBD),multiple sclerosis
+"d00063__osteoarthritis, hip",CBD,osteoarthritis of knee
+"d00063__osteoarthritis, knee",cannabidiol,"pain, postoperative"
+"d00063__phobia, social",Cannabidiol,social anxiety disorder
+d00063__pruritus,10% urea lotion plus 1% cannabidiol,mediciine
+d00063__rotator cuff injuries,Epidiolex,shoulder osteoarthritis
+d00063__sleep initiation and maintenance disorders,Cannabidiol (CBD) Capsule 75mg,insomnia
+d00063__smoking,300 mg Cannabidiol,tobacco use
+d00063__tobacco smoking,Epidiolex,cbd
+d00065__cardiac function,L-thyroxine,cardiac function
+d00065__heart transplant infection,Levothyroxine,heart transplant infection
+d00065__liver cirrhosis,Synthroid,nonalcoholic steatohepatitis
+d00067__brain neoplasms,Lenvatinib,melanoma
+"d00067__carcinoma, merkel cell",Lenvatinib Oral Product,merkel cell carcinoma
+"d00067__carcinoma, squamous cell",Lenvatinib,"carcinoma, squamous cell"
+"d00067__diabetes mellitus, insulin-dependent, 12",Lenvatinib,melanoma
+d00067__lung diseases,Lenvatinib,human papilloma virus
+d00069__hypotension,Paracetamol (acetaminophen),paracetamol
+d00070__cholecystitis,inj. dexmedetomidine infusion @ 0.2-0.4 μg/kg/h,hemodynamics instability
+"d00070__dysautonomia, familial",Dexmedetomidine Sublingual,familial dysautonomia
+d00070__fibromyalgia,Pregabalin with dexmedetomidine,fibromyalgia
+d00070__foot diseases,Dexmedetomidine,ankle disease
+d00070__lacerations,Ropivacaine 2-2.5mg/kg + dexmedetomidine 1 mcg/kg delivered via a single-shot adductor canal block under ultrasound guidance,anterior cruciate ligament
+"d00070__osteoarthritis, hip",Dexmedetomidine,hip osteoarthritis
+"d00070__osteoarthritis, knee",Dexmedetomidine,knee osteoarthritis
+d00070__rib fractures,Dexmedetomidine,rib fractures
+d00070__st elevation myocardial infarction,Dexmedetomidine (DEX),st-segment elevation myocardial infarction (stemi)
+"d00070__tachycardia, ventricular",Dexmedetomidine,ventricular tachycardia
+d00072__anxiety disorders,TAU,depression
+d00072__cataract,Taurine,cataract
+"d00072__depressive disorder, major",TAU,major depressive disorder (mdd
+"d00072__diabetes mellitus, type 2",Active comparator Taurine,"diabetes mellitus, type 2"
+d00072__substance-related disorders,TAU,stimulant use disorder
+d00073__cardiomyopathies,Melatonin 10 MG,cardiomyopathies
+d00073__critical illness,Melatonin,delirium
+d00073__hyperpigmentation,melatonin (Circadin),melasma
+d00073__pneumonia,Melatonin,pneumonia childhood
+"d00073__sleep apnea, obstructive",Melatonin 3 MG Oral Tablet,obstructive sleep apnea of adult
+d00074__cystic fibrosis,Midazolam,cystic fibrosis
+"d00074__sleep apnea, obstructive",Midazolam and propofol,sedative effect during drug-induced sleep endoscopy
+d00074__status epilepticus,Seizalam,status epilepticus
+d00075__alzheimer disease,Senicapoc,mild cognitive impairment
+d00075__idiopathic pulmonary fibrosis,Senicapoc,"pulmonary fibrosis, interstitial lung disease"
+"d00076__leukemia, myeloid, acute",Niclosamide,acute myeloid leukemia (aml)
+d00077__estrogen,ganirelix acetate,estrogen
+d00078__arachnophobia,Morphine,fear of spiders
+d00078__effect of drug,Morphine,effect of drug
+d00078__emergence delirium,Morphine,tonsillitis
+d00078__hypoventilation,Morphine,pain
+d00078__idiopathic scoliosis,Morphine,idiopathic scoliosis
+"d00078__pulmonary disease, chronic obstructive",Morphine hydrochloride,chronic obstructive pulmonary disease
+d00080__mucormycosis,Posaconazole 600 mg followed by posaconazole 300 mg once daily,mucormycosis; pulmonary (etiology)
+d00084__fibrosis,IVA337,nash - nonalcoholic steatohepatitis
+d00086__aortic dissection,Ketorolac,aortic dissection
+d00086__cleft lip,Ketorolac,cleft lip and palate
+d00086__infertility,Ketorolac (Toradol),infertility
+d00086__lung diseases,Intravenous paracetamol and ketorolac,lung diseases
+d00087__anxiety disorders,Dexamethasone 4 Mg/mL Injectable Solution,postoperative pain
+d00087__arm,intravenous dexamethasone,arm
+d00087__atrioventricular block,Dexamethasone,avb - atrioventricular block
+d00087__burns,Dexamethasone,severe burns
+"d00087__communicable diseases, emerging",Dexamethasone,lassa fever
+d00087__cushing syndrome,Dexamethasone,cushing syndrome
+d00087__cytokine release syndrome,Dexamethasone,hemophagocytic lymphohistiocytoses
+d00087__deafness,dexamethasone,sudden sensorineural hearing loss
+d00087__dysphonia,Dexamethasone,voice change
+d00087__endotoxemia,Dexamethasone,sepsis
+d00087__fibrosis,Dexamethasone,hearing loss
+d00087__intervertebral disc degeneration,Dexamethasone,spinal stenosis lumbar
+d00087__labor induction,Dexamethasone (Decadron) 8mg IM injection,labor induction
+"d00087__lung diseases, interstitial",Dexamethasone Oral,lung cancer
+"d00087__osteoarthritis, hip",Dexamethasone,hip osteoarthritis
+d00087__rhabdomyolysis,Dexamethasone,rhabdomyolysis
+d00087__scoliosis,Dexamethasone,neuromuscular scoliosis
+d00087__sepsis,Dexamethasone,sepsis
+"d00087__sleep apnea, obstructive",Dexamethasone,obstructive sleep apnea
+d00087__steroids,Dexamethasone,steroids
+d00087__vitiligo,Dexamethasone (0.1 mg/kg),vitiligo
+d00088__intraabdominal infections,Acetate Ringer's Solution,sepsis
+d00089__hematuria,Furosemide,bph with urinary obstruction
+d00090__stem cell transplant complications,Loratadine,stem cell transplant complications
+d00092__acute pain,Oxytocin,acute pain
+d00092__placenta accreta,oxytocin,placenta accreta spectrum
+d00093__agnosia,Capsaicin 0.1% Cream,pain management
+d00093__chronic pain,Capsaicin 8% patch,neuropathic pain
+"d00094__leukemia, myeloid, acute",Pemigatinib,acute myeloid leukemia
+"d00094__lymphoma, b-cell",Pemigatinib,relapsed or refractory b-cell non-hodgkin lymphoma
+"d00098__anemia, hemolytic, autoimmune",Ibrutinib,refractory/relapsed autoimmune hemolytic anemia
+d00100__aortic valve stenosis,Propofol/ Sevoflurane,aortic valve stenosis
+d00100__pneumonia,propofol (drug),the critically ill patient is requiring intubation
+d00100__spinal stenosis,Propofol Injection,lumbar spinal stenosis
+d00100__surgery-complications,Propofol,surgery-complications
+"d00101__depressive disorder, major",Buprenorphine,major depressive disorder
+d00101__schizophrenia,Buprenorphine 0.15 MG [Belbuca],schizophrenia
+d00102__alzheimer disease,Rapamune,"cognitive impairment, mild"
+d00102__anemia,Sirolimus,"accelerated phase chronic myelogenous leukemia, bcr-abl1 positive"
+"d00102__carcinoma, basal cell",Sirolimus,clinical stage iii cutaneous melanoma ajcc v8
+"d00102__cardiomyopathy, dilated",Sirolimus,dilated cardiomyopathy
+d00102__cerebral intraventricular hemorrhage,Rapamycin,communicating hydrocephalus
+d00102__epilepsy,Rapamycin,tuberous sclerosis complex
+d00102__evans syndrome,Sirolimus,warm autoimmune hemolytic anemia
+d00102__exophthalmos,Sirolimus 1 mg Oral Tablet,thyroid-associated ophthalmopathy
+d00102__hematopoietic,Sirolimus,hematopoietic
+d00102__insulin resistance,Rapamycin,insulin sensitivity
+d00102__intracranial aneurysm,Sirolimus,cerebral aneurysm
+"d00102__leukemia, lymphocytic, chronic, b-cell",rapamycin,"lymphoma, b-cell"
+d00102__perimenopausal,Rapamycin,perimenopausal
+d00102__post-acute covid-19 syndrome,Sirolimus,pulmonary fibrosis
+d00102__recurrence,Rapamycin,large b-cell lymphoma
+d00102__thalassemia,Sirolimus,thalassemia in children
+d00102__thrombocytopenia,Sirolimus,antiphospholipid (apl)-positive
+d00102__vitiligo,Rapamycin,vitiligo
+d00104__amyotrophic lateral sclerosis,Trazodone Hydrochloride oral solution,"motor neuron disease, amyotrophic lateral sclerosis"
+d00104__cognitive dysfunction,Trazodone,mild cognitive impairment
+d00104__hypertension,Trazodone,insomnia
+d00104__psychological well-being,Trazodone,insomnia
+"d00106__colitis, ulcerative",Hydroxychloroquine,ulcerative colitis (disorder)
+"d00106__diabetes, gestational",Hydroxychloroquine Oral Tablet,diabetes in pregnancy
+d00106__glomerulonephritis,Hydroxychloroquine and SoC,iga nephropathy
+d00106__myocarditis,Hydroxychloroquine,inflammatory cardiomyopathy
+d00106__pre-eclampsia,Hydroxychloroquine,preeclampsia
+d00107__sepsis,Ceftazidime-avibactam + Fosfomycin,bloodstream infection
+d00108__avoidant restrictive food intake disorder,Cyproheptadine,"pediatric feeding disorder, chronic"
+d00108__myocardial infarction,Cyproheptadine 4 Mg Oral Tablet,ischemic mitral regurgitation
+"d00109__arthritis, rheumatoid",L-carnitine,rheumatoid arthritis
+"d00109__infertility, male",L-carnitine,oligoasthenozoospermia
+d00109__myocardial infarction,L-Carnitine,"reperfusion injury, myocardial"
+d00109__phenylketonurias,L-carnitine,phenylketonuria
+d00109__precursor cell lymphoblastic leukemia-lymphoma,Levocarnitine,acute lymphoblastic leukemia
+d00111__amyotrophic lateral sclerosis,Acetylcysteine,amyotrophic lateral sclerosis
+d00111__carpal tunnel syndrome,N-Acetyl cysteine,carpal tunnel syndrome
+d00111__covid-19,N-acetylcysteine,covid-19
+"d00111__hearing loss, sensorineural",Acetyl cysteine,cisplatin-induced ototoxicity
+d00111__huntington disease,NAC,huntington disease
+d00111__hysterectomy,IV N-acetylcysteine,hysterectomy
+d00111__irritable bowel syndrome,rifaximin 66mg + N-acetylcysteine 560mg three times daily,ibs (irritable bowel syndrome)
+"d00111__leukemia, myeloid, acute",N-acetyl-L-cysteine,acute myeloid leukemia
+"d00111__lupus erythematosus, systemic",N-acetylcysteine,systemic lupus erythematosus
+d00111__lymphoma,N-Acetylcysteine,lymphoma
+d00111__multiple sclerosis,N-acetyl cysteine,multiple sclerosis
+d00111__stomatitis,N-acetylcysteine (NAC) spray,oral mucositis
+d00111__thrombotic microangiopathies,N-Acetylcysteine (NAC) Treatment,thrombotic microangiopathy
+d00111__tuberculosis,N-acetyl cysteine,tuberculosis
+d00114__asthma,Duloxetine 30 MG,refractory chronic cough
+d00114__gallbladder diseases,Duloxetine,biliary disease
+d00114__tha,Duloxetine,tha
+d00122__dementia,Clopidogrel,covert brain infarction
+d00122__dry age-related macular degeneration,Clopidogrel,dry age-related macular degeneration
+d00125__obesity,Drospirenone,overweight
+d00126__tobacco smoking,Bupropion,tobacco smoking
+d00127__hip joint,Flumazenil,hip joint
+d00129__acute coronary syndrome,Doxycycline,tuberculosis
+d00129__meningitis,Doxycycline,"tuberculosis, meningeal"
+d00129__neurofibromatosis 2,Doxycycline Injection [Doxy],neurofibromatosis type 2
+d00129__wet macular degeneration,Doxycycline Hyclate,exudative macular degeneration
+d00130__acute bronchiolitis due to respiratory syncytial virus,Adrenaline,acute bronchiolitis due to respiratory syncytial virus
+"d00130__anesthesia, local",Epinephrine / Ropivacaine,"anesthesia, local"
+d00130__child behavior,"Mepivacaine 2% with epinephrine 1:100,000",dental caries in children
+d00130__no-reflow phenomenon,Epinephrine,st elevation myocardial infarction
+d00130__obesity,Epinephrine,obesity
+d00130__shoulder pain,Epinephrine,shoulder arthropathy
+d00131__aortic coarctation,Amlodipine,coarctation of aorta
+d00132__acute coronary syndrome,Dapagliflozin,myocardial infarction
+d00132__anemia,Dapagliflozin,anemia
+d00132__atrial fibrillation,Dapagliflozin,atrial fibrillation recurrent
+d00132__cardio-renal syndrome,Dapagliflozin 10mg,end-stage heart failure
+d00132__depression,Dapagliflozin,depression
+d00132__diabetic macular edema,Dapagliflozin,diabetic macular edema
+d00132__eye diseases,Dapagliflozin,retinal degeneration
+d00132__fontan circulation,Dapagliflozin tablet,fontan circulation
+"d00132__hepatitis b, chronic",Dapagliflozin 10mg Tab,chronic hepatitis b
+"d00132__hypertension, pregnancy-induced",Dapagliflozin 10mg Tab,gestational hypertension
+d00132__lupus nephritis,dapagliflozin,sle
+d00132__myocardial infarction,Dapagliflozin,myocardial infarction
+d00132__myocardial ischemia,Dapagliflozin 10mg Tab,myocardial ischemia
+d00132__nephrotic syndrome,Dapagliflozin and Standard therapy (ACEI or ARB).,nephrotic syndrome
+d00132__non-st elevated myocardial infarction,Dapagliflozin propanediol (FORXIGA™/FARXIGA™1),ami
+d00132__renal insufficiency,Dapagliflozin 10 mg,heart transplant failure
+d00132__st elevation myocardial infarction,Dapagliflozin 10Mg Tab,stemi - st elevation myocardial infarction
+"d00133__diabetes mellitus, type 2",Dextrose,type 2 diabetes
+d00134__asymptomatic infections,Mupirocin and Chlorhexidine,staphylococcus aureus
+d00134__cough,"Lidocaine hydrochloride 0,05% with chlorhexidine","postoperative sore throat, cough, hoarseness"
+d00134__erectile dysfunction,Chlorhexidine,erectile dysfunction
+"d00134__lupus erythematosus, systemic",626,systemic lupus erythematosus (sle)
+"d00134__pain, postoperative",Chlorhexidine,chronic apical periodontitis
+"d00135__rhinitis, allergic",Arbidol,allergic rhinitis
+"d00139__diabetes mellitus, type 1",Phentolamine,"diabetes mellitus, type 1"
+d00140__pulmonary hypertension due to left heart disease,Milrinone inhalation,pulmonary hypertension due to left heart disease
+d00140__shock,Milrinone,"shock, cardiogenic"
+d00142__abdominal pain,Cyclophosphamide,crohns disease
+d00142__aneurysm,cyclophosphamide,aneurysm
+d00142__glomerulonephritis rapidly progressive,Cyclophosphamid,glomerulonephritis rapidly progressive
+d00142__renal insufficiency,"Rituximab, Fludarabine, Cyclophosphamide, Thymic irradiation and Siplizumab",renal failure
+d00146__appendicitis,Antibiotic,acute appendicitis
+"d00146__pneumonia, ventilator-associated",standard antibiotic therapy,ventilator associated pneumonia
+d00146__urinary tract infections,Antibiotic,urinary tract infections
+d00147__bile duct neoplasms,Anlotinib,bile duct carcinoma
+d00147__breast neoplasm female,"anlotinib, fulvestrant",breast neoplasm female
+"d00147__carcinoma, squamous cell",Anlotinib hydrochloride,esophageal squamous cell carcinoma
+d00147__idiopathic pulmonary fibrosis,Anlotinib,interstitial lung diseases
+"d00148__ichthyosis, x-linked",Ifosfamide,soft tissue sarcoma
+d00150__cataract,Metoclopramide 10mg,cataract
+d00152__cognitive dysfunction,Nicorandil,dementia
+"d00152__diabetes mellitus, type 2",Nicorandil 10 MG,"diabetes mellitus, type 2"
+d00152__type2 diabetes mellitus,Nicorandil 10 MG Oral Tablet,type2 diabetes mellitus
+d00157__alcohol drinking,Spironolactone,alcohol use disorder
+"d00157__arthritis, rheumatoid",Spironolactone,rheumatoid arthritis
+d00157__cerebral hemorrhage,Spironolactone Pill,intracerebral hemorrhage
+d00158__anorexia nervosa,Sodium chloride,anorexia nervosa
+d00158__ascites,sodium chloride,decompensated cirrhosis and ascites
+d00158__coronary artery disease,0.9 % sodium chloride,coronary artery disease (cad)
+d00158__coronavirus infections,0.9%sodium chloride,covid19
+d00158__covid-19,Sodium Chloride 9mg/mL,covid-19
+d00158__crohn disease,0.9% sodium chloride,crohn disease (cd)
+d00158__decompression sickness,Sodium Chloride 0.9% Inj pre-exposure,decompression sickness
+"d00158__dermatitis, atopic",sodium chloride injection,"dermatitis, atopic"
+d00158__digestive system diseases,Sodium Chloride 0.9% Inj,"pancreatitis, chronic"
+d00158__ehlers-danlos syndrome,0.9% Sodium Chloride Injection,ehlers-danlos syndrome
+"d00158__fractures, open",0.9% Sodium Chloride,open fracture
+d00158__hyperlipidemias,Sodium Chloride Injection,hyperlipidemia
+d00158__hypersensitivity,Sodium Chloride (NaCl) 0.9 %,chronic obstructive pulmonary disease (copd)
+"d00158__hypertension, pulmonary",Sodium Chloride (NaCl) 0.9 %,pulmonary hypertension
+d00158__idiopathic pulmonary fibrosis,0.9% sodium chloride (normal saline),idiopathic pulmonary fibrosis
+"d00158__infertility, male",Sodium chloride,"infertility, male"
+d00158__iron deficiencies,Sodium Chloride 0.9% Inj,"myocardial infarction, acute"
+d00158__placenta previa,Tranexamic Acid / Sodium chloride,postpartum hemorrhage
+d00158__pneumonia,Saline solution 0.9% of sodium chloride,pneumonia
+d00158__surgical complication,0.9%sodium chloride,surgical complication
+d00158__trigeminal neuralgia,"Sodium Chloride 0.9% for Injection, Preservative Free",trigeminal neuralgia
+d00160__obesity,Moxifloxacin,obesity
+d00162__anorexia nervosa,Naltrexone Hydrochloride,anorexia nervosa/bulimia
+d00162__chronic cough,Triamcinolone Acetonide Injectable Suspension,chronic cough (cc)
+d00162__de quervain disease,"Triamcinolone injection to the shoulder, elbow, wrist, or hand",osteoarthritis
+d00162__gingival recession,triamcinolone acetonide,"gingival recession, localized"
+d00162__keloid,Triamcinolone,keloid scar
+d00164__hypersensitivity,Desloratadine / Betamethasone in fixed dose,allergic rhinitis
+d00165__dyspnea,TRIXEO AEROSPHERE,copd
+d00165__thoracic surgery,Formoterol Fumarate 12 mcg (Foradil Aerolizer),thoracic surgery
+"d00168__dilatation, pathologic",Tranexamic acid,abortion
+d00168__inflammatory response,Tranexamic acid,inflammatory response
+"d00168__leukemia, myeloid, acute",Tranexamic acid,myelodysplastic syndromes
+d00168__melanoma,Tranexamic acid,melanoma
+d00168__musculoskeletal diseases,Tranexamic acid,intraoperative blood loss
+d00170__chorioamnionitis,Azithromycin,preterm premature rupture of membrane
+d00170__critical illness,Azithromycin,pediatric asthma
+d00170__idiopathic pulmonary fibrosis,Azithromycin,idiopathic pulmonary fibrosis
+d00170__mortality,Azithromycin,mortality
+d00172__neuroendocrine tumors,Cabozantinib,metastatic well differentiated neuroendocrine neoplasm
+"d00175__aortic aneurysm, abdominal",Ropivacaine,"aortic aneurysm, abdominal"
+d00175__patella fracture,Ropivacaine HCL 1% 15ml,patella fracture
+d00175__renal colic,Ropivacaine injection,renal colic
+d00176__primary central nervous system lymphoma,Tirabrutinib,primary central nervous system lymphoma
+d00178__congenital bone marrow failure syndromes,Decitabine,acute myeloid leukemia
+d00180__body weight,Actos,pre-diabetes
+d00181__acute myocarditis,Methylprednisolone 125 MG,acute myocarditis
+d00181__agnosia,Methylprednisolone,pain management
+d00181__dizziness,Methylprednisolon,meniere disease
+d00181__gaucher disease,Methylprednisolone,parkinson disease
+d00181__hand osteoarthritis,120mg methylprednisolone acetate,hand osteoarthritis
+d00181__ischemia,Methylprednisolone,paediatric stroke
+d00181__primary membranous nephropathy,Methylprednisolone,primary membranous nephropathy
+d00181__st elevation myocardial infarction,Methylprednisolone 250 mg,stemi - st elevation myocardial infarction
+d00183__breast neoplasm female,Docetaxel,breast neoplasm female
+d00183__carcinoma in situ,Intravesical Gemcitabine and Docetaxel,bladder cancer
+"d00183__carcinoma, merkel cell",Docetaxel,solid tumor
+"d00186__aortic aneurysm, thoracoabdominal",Ketamine,descending aortic dissection
+d00186__cholecystectomy,Ketalar,cholecystectomy
+d00186__cleft palate,Nebulization of dexmedetomidine and ketamine,sedation
+d00186__endometriosis,Ketamine,endometriosis
+d00186__spasm,Ketamine,uterine cramps
+d00186__spinal stenosis,Ketamine,spine fusion
+"d00189__hypertension, pregnancy-induced",Acetylsalicylic acid,embryo transfer
+"d00192__lymphoma, large-cell, anaplastic",Vinblastine (Velban),"anaplastic large cell lymphoma, alk-positive"
+d00193__prostatic hyperplasia,raloxifene,bph (benign prostatic hyperplasia)
+"d00195__rhinitis, allergic",Ganciclovir Oral Capsule,"rhinitis, allergic"
+d00196__alcoholism,Simvastatin 40mg,liver fibrosis
+d00196__bone density,Simvastatin,bone density
+d00196__cardiomyopathies,simvastatin therapy,dilated cardiomyopathy
+"d00196__cholangitis, sclerosing",Simvastatin 40mg,primary sclerosing cholangitis
+d00196__endometriosis,simvastatin 10mg,endometriosis
+d00196__lymphoma,Simvastatin,lymphoma
+d00202__lethargy,Risperidone 2 mg,apathy
+d00204__joint infection,Omadacycline Pill,joint infection
+d00206__critical illness,Noradrenaline,critical illness
+d00206__neoplasms,Norepinephrine or phenylephrine,tumor
+d00207__autism spectrum disorder,Lumateperone,schizophrenia
+"d00207__depressive disorder, major",Lumateperone,major depressive disorder
+d00207__psychotic disorders,Lumateperone,psychosis
+d00208__alzheimer disease,Lemborexant 25 mg,alzheimer disease
+d00208__dementia,Lemborexant 5 MG,insomnia
+"d00208__depressive disorder, major",Lemborexant,major depressive disorder(mdd)
+d00208__epilepsy,Lemborexant,epilepsy
+d00208__motor disorders,Lemborexant,parkinson's disease
+d00208__sleep,Lemborexant,sleep
+d00209__fallopian tube,Paclitaxel/Bev (control),fallopian tube
+d00213__acute myeloid leukemia in remission,Venetoclax,acute myeloid leukemia in remission
+"d00213__anemia, refractory, with excess of blasts",Venetoclax,myelodysplastic syndromes
+"d00213__leukemia, hairy cell",Venetoclax,recurrent hairy cell leukemia
+"d00213__leukemia, monocytic, acute",Venetoclax,acute monocytic leukemia
+"d00213__leukemia, promyelocytic, acute",venetoclax,acute promyelocytic leukemia
+d00213__precursor cell lymphoblastic leukemia-lymphoma,Venetoclax,acute lymphoblastic leukemia
+d00214__aneurysm,Estradiol (mylan or vivelle dot patch),perimenopause
+d00214__breast feeding,Estradiol,breastfeeding
+"d00214__infertility, female",Estradiol Valerate 4mg,female infertility
+d00214__urinary tract infections,Estradiol,urinary tract infections
+d00215__rem sleep behavior disorder,Idebenone,rapid eye movement sleep behavior disorder
+d00218__acute kidney injury,Rocuronium,"kidney failure, acute"
+"d00219__stress disorders, traumatic, acute",Cyclobenzaprine HCl,acute stress reaction
+d00223__connective tissue diseases,Oral treprostinil (UT-15C) sustained release tablets,raynaud's disease
+d00227__adenosine,Caffeine (200 mg),adenosine
+d00227__bronchopulmonary dysplasia,Caffeine,bronchopulmonary dysplasia
+d00229__brain neoplasms,Fentanyl (IV),epilepsy
+d00229__labor and delivery,Ropivacaine + Fentanyl,labor and delivery
+d00229__sarcoma,Fentanyl,intrathecal
+d00230__aneurysm,Lidocaine (drug),aneurysmal subarachnoid hemorrhage (asah)
+d00230__cad,Lidocaine Hydrochloride,cad
+"d00230__carcinoma, squamous cell",Lidocaine 1% Injectable Solution,oropharyngeal squamous cell carcinoma (opscca)
+d00230__hearing loss,IV Lidocaine,tinnitus
+"d00230__hepatitis b, chronic",NA therapy,chronic hepatitis b
+d00230__hpv,Lidocaine injection,hpv
+d00230__syphilis,Lidocaine,syphilis infection
+d00230__tachycardia,Lidocaine,blood pressure
+d00231__brain diseases,"Etoposide; Oral, 50 Mg",diffuse intrinsic pontine glioma
+"d00233__hypertension, portal",Perflutren Lipid Microspheres,portal hypertension
+d00233__melanoma,Definity,melanoma
+d00233__sarcoma,Definity,soft tissue sarcoma
+"d00235__arthritis, juvenile",Deucravacitinib,juvenile psoriatic arthritis
+d00235__autoimmune diseases,Deucravacitinib,systemic lupus erythematosus
+d00235__epidermolysis bullosa simplex,deucravacitinib,epidermolysis bullosa simplex
+"d00235__lupus erythematosus, cutaneous",Deucravacitinib,"lupus erythematosus, discoid"
+d00235__pityriasis rubra pilaris,Deucravacitinib,pityriasis rubra pilaris
+d00235__sjogren's syndrome,Deucravacitinib,sjögren's syndrome
+d00235__vitiligo,Deucravacitinib,"vitiligo, generalized"
+d00236__delirium,Valproate,delirium
+d00236__inflammation,sodium valproate,temporomandibular joint internal derangement (adwr)
+d00237__atrial fibrillation,Mannitol,atrial fibrillation
+d00238__sleep initiation and maintenance disorders,Ticagrelor Tablets,insomnia
+d00239__ascites,Atorvastatin 20mg,cirrhosis
+d00239__brain death,Atorvastatin 20mg,cerebrovascular event
+"d00239__carcinoma, squamous cell",Atorvastatin,hearing loss
+"d00239__colitis, ulcerative",Atorvastatin Calcium,colorectal carcinoma
+d00239__covid-19,Atorvastatin,covid-19
+d00239__endometrial hyperplasia,Medroxyprogesterone acetate + Atorvastatin,atypical endometrial hyperplasia
+d00239__fibrosis,Atorvastatin 20mg,liver fibroses
+"d00239__hypertension, pregnancy-induced",Atorvastatin 10 mg,hypertensive disorders of pregnancy
+d00239__macular degeneration,Atorvastatin 80mg,age-related macular degeneration
+d00239__obesity,Atorvastatin,obesity
+d00239__tuberculosis,Atorvastatin with standard anti tuberculosis drugs,"tuberculosis, pulmonary"
+d00242__clonorchiasis,Albendazole,clonorchiasis
+"d00242__depression, postpartum",Albendazole,malnutrition in pregnancy
+"d00245__spastic paraplegia, hereditary",calcium folinate,hereditary spastic paraplegia
+"d00247__anemia, sickle cell",Famotidine 400 mg/50 mL,sickle cell disease
+d00247__carcinoma,Famotidine,"kita-kyushu lung cancer antigen 1, human"
+d00251__fibrosis,Esomeprazole 20mg,liver cirrhosis
+d00251__obesity,Esomeprazole,obesity
+"d00252__leukemia, lymphocytic, chronic, b-cell",Docirbrutinib,b-cell malignancy
+d00255__neurofibromatosis 1,Vincristine Sulfate,low grade glioma
+d00257__lymphoma,Golcadomide,large b-cell lymphoma
+"d00257__lymphoma, follicular",golcadomide,follicular lymphoma stage ii
+"d00257__lymphoma, large b-cell, diffuse",Golcadomide,large b-cell lymphoma with irf4 rearrangement
+"d00257__lymphoma, non-hodgkin",Golcadomide,non-hodgkin lymphoma
+"d00258__carcinoma, squamous cell",ICG (Indocyanine Green),squamous cell carcinoma
+d00258__digestive system diseases,Indocyanine green,hepatic and hepatobiliary disorders
+d00258__esophageal atresia with or without tracheoesophageal fistula,Indocyanine green,tracheo-esophageal fistula with atresia of esophagus
+d00258__hemophilia a,Nuwiq (low dose protocol),hemophilia a
+"d00258__obesity, morbid",Indocyanine green,"ulcer, gastric"
+d00258__sjogren's syndrome,Saline Water (Control),sjorgren&#39;s syndrome
+d00258__urinary tract infections,Sterile Water,urinary tract infections
+d00259__abdominal neoplasms,Liposomal Bupivacaine,abdominal tumor
+d00261__adult,Gemcitabine injection,adult
+d00261__cytokine release syndrome,Gemcitabine,b-cell non-hodgkins lymphoma
+d00261__mycosis fungoides,Gemcitabine,mycosis fungoides
+d00264__sepsis,Ivabradine,sepsis
+"d00264__shock, septic",Ivabradine,septic shock
+d00266__acute pain,Valacyclovir 500 MG,acute apical abscess
+d00266__esophageal achalasia,ValACYclovir 1000 MG,achalasia
+d00267__covid-19,Lopinavir and ritonavir,covid-19
+d00270__cachexia,Amoxicillin,severe acute malnutrition
+"d00270__cholangitis, sclerosing",oral vancomycin and oral amoxicillin,primary sclerosing cholangitis
+d00270__drug hypersensitivity,Amoxicillin 250 MG,penicillin allergy
+d00270__erectile dysfunction,Augmentin,erectile dysfunction
+d00270__low back pain,Amoxicillin,msk conditions
+d00271__burns,Meropenem I.V. 2g as a 3 hour infusion every 8 hours,sepsis
+d00271__drug effect,Meropenem 1000 mg,drug effect
+d00272__shock,Midodrine,vasoplegia
+d00273__endometriosis,Aspirin,endometriosis
+d00273__heart transplant,aspirin,heart transplant
+d00273__pancreatitis,100mg aspirin,recurrent acute pancreatitis
+d00273__periodontitis,Low-dose aspirin,periodontitis
+"d00273__purpura, thrombocytopenic, idiopathic",Aspirin,immune thrombocytopenia
+d00273__stomach neoplasms,Aspirin 100mg,aspirin
+"d00275__hearing loss, sensorineural",Donepezil,bilateral sensorineural hearing loss
+d00275__osteoporosis,Donepezil,osteoporosis
+d00275__tinnitus,Donepezil group,tinnitus
+d00276__cerebral hemorrhage,Vitamin D,intracerebral hemorrhage
+d00276__hypocalcemia,Vitamin D,hypocalcemia
+d00276__pre-eclampsia,Vitamin D,pre-eclampsia
+d00276__sarcopenia,Vitamin D,sarcopenia
+d00277__dyspnea,Sildenafil Citrate,chronic obstructive pulmonary disease
+d00277__erectile dysfunction following radical prostatectomy,Sildenafil,erectile dysfunction following radical prostatectomy
+"d00277__hernias, diaphragmatic, congenital",Sildenafil Oral Suspension,congenital diaphragmatic hernia
+d00277__vascular diseases,Sildenafil,vascular diseases
+"d00281__histiocytosis, langerhans-cell",Mirdametinib,langerhans cell histiocytosis (lch)
+"d00281__leukemia, lymphocytic, chronic, b-cell",Mirdametinib,recurrent chronic lymphocytic leukemia
+d00281__melanoma,Mirdametinib,advanced unresectable melanoma
+d00286__agnosia,Remimazolam,sedation and analgesia
+d00286__constipation,Remimazolam,postoperative complications
+d00286__delirium,Remimazolam,benzodiazepines
+d00286__depression,Remimazolam,parkinson's disease
+d00286__effect of drug,Remimazolam,effect of drug
+d00286__hypoxia,remimazolam,hypoxia
+d00286__pain,Remimazolam,anesthesia
+d00286__sedation,Remimazolam,sedation
+"d00287__leukemia, myeloid, chronic, atypical, bcr-abl negative",Azacitidine,atypical chronic myeloid leukemia
+"d00287__lymphoma, b-cell, marginal zone",Oral Azacitidine,ann arbor stage iii diffuse large b-cell lymphoma
+"d00287__lymphoma, t-cell, peripheral",Azacitidine,peripheral t-cell lymphoma
+d00290__adenocarcinoma of esophagus,Metformin,melanoma
+d00290__amyotrophic lateral sclerosis,Metformin,c9orf72 amyotrophic lateral sclerosis (als)
+"d00290__anemia, refractory, with excess of blasts",Metformin,preleukemia
+d00290__anterior cruciate ligament injuries,Metformin,"osteoarthritis, knee"
+d00290__asthma,Metformin hydrochloride extended-release tablets,asthma
+d00290__autoimmune diseases of the nervous system,Metformin Hydrochloride 850 mg Oral Tablet,multiple sclerosis
+d00290__bronchopulmonary dysplasia,Metformin (open-label),bronchopulmonary dysplasia (bpd)
+d00290__chronic pain,Metformin,tendinopathy
+d00290__cystic fibrosis,Metformin Hydrochloride,cystic fibrosis-related diabetes
+d00290__defect,Metformin Hydrochloride Sustained-release Tablets,defect
+d00290__developmental disabilities,Metformin,intellectual disability
+d00290__fibromyalgia,Metformin,fibromyalgia syndrome
+d00290__fibrosis,Metformin,cirrhosis
+d00290__glaucoma,Metformin,glaucoma
+d00290__gout,Metformin,gout
+d00290__hand osteoarthritis,Metformin,hand osteoarthritis
+d00290__leprosy,Metformin,leprosy
+"d00290__leukemia, myeloid, acute",Metformin,"acute myeloid leukemia, in relapse"
+"d00290__leukoplakia, oral",Metformin Hydrochloride,oral leukoplakia
+d00290__liver cirrhosis,Metformin,non-alcoholic fatty liver disease
+d00290__marijuana abuse,Metformin,psychosis
+d00290__menopause,Metformin,menopause
+d00290__multiple sclerosis,Metformin,multiple sclerosis (ms)
+"d00290__pancreatitis, chronic",Metformin,chronic pancreatitis
+d00290__parkinson disease,Metformin,parkinson disease
+d00290__retinal degeneration,Metformin hydrochloride,abca4 retinopathy
+d00290__sarcoma,Metformin Hydrochloride ER,sarcoma metastatic
+d00291__agnosia,Esketamine,pain
+d00291__anxiety disorders,Esketamine,anxiety
+"d00291__depression, postpartum",Esketamine,esketamine
+d00291__endometriosis,Esketamine hydrochloride,endometriosis
+d00291__fibromyalgia,Esketamine plus pregabalin and venlafaxine concomitant therapy,fibromyalgia
+d00291__heart diseases,Esketamine hydrochloride injection,heart diseases
+d00291__herpes simplex,Esketamine group,"zoster; herpes, trigeminal neuralgia (etiology)"
+d00291__irritable bowel syndrome,Esketamine,irritable bowel syndrome
+"d00291__neuralgia, postherpetic",esketamine,postherpetic neuralgia
+d00291__parkinson disease,esketamine,pd - parkinson's disease
+d00291__rett syndrome,Esketamine hydrochloride,rett syndrome
+d00291__sepsis,Esketamine hydrochloride,esketamine
+d00294__covid-19,Fluoxetine,covid-19
+d00295__insulin resistance,Everolimus 0.5 MG once per day,aging
+d00295__vascular malformations,Everolimus 10mg daily,vascular malformations
+d00297__aortic valve disease,Edoxaban,aortic valve stenosis
+d00299__autism spectrum disorder,Zolpidem,autism
+d00299__chronic pain,Psilocybin therapy with Zolpidem,chronic low-back pain
+"d00299__pain, postoperative",Zolpidem Tartrate 10 mg,spine fusion
+"d00301__leukemia, hairy cell",Lenalidomide,indolent b-cell non-hodgkin lymphoma
+d00301__oral ulcer,Lenalidomide 10 mg,oral ulcer
+d00306__carcinoid tumor,Olaparib,gastroenteropancreatico tumors
+"d00306__leukemia, myeloid, acute",Olaparib,acute myeloid leukemia
+d00306__neuroendocrine tumors,olaparib,neuroendocrine tumors
+d00308__immunoblastic lymphadenopathy,Fenretinide,t-cell lymphoma
+d00309__neoplasms,Fludrocortisone/ Fludrocortisone acetate,malignant neoplasm
+d00309__subarachnoid hemorrhage,Fludrocortisone,aneurysmal subarachnoid hemorrhage
+d00312__immunoglobulin g4-related disease,Mycophenolate mofetil,igg4-related disease
+"d00312__leukemia, myelomonocytic, chronic",Mycophenolate Mofetil,myelodysplastic syndromes
+d00315__neuritis,Ketotifen Oral Tablet,neuropathy;peripheral
+d00315__vulvodynia,Ketotifen Fumarate 0.25% Cream,provoked vestibulodynia
+"d00317__leukemia, myelomonocytic, chronic",Olutasidenib,myelodysplastic syndromes
+"d00318__aging, premature",quercetin,schizophrenia
+d00318__alzheimer disease,Quercetin,mild cognitive impairment
+d00318__multiple myeloma,Quercetin,recurrent multiple myeloma
+d00318__obesity,Quercetin 1000mg,obesity
+"d00319__cystitis, interstitial",Nitrofurantoin 100 MG,overactive bladder
+d00320__catheter infection,Gentamicin,catheter infection
+d00320__fracture open tibia,Gentamicin,fracture open tibia
+d00322__endometriosis,Metronidazole Oral,endometriosis
+"d00322__leishmaniasis, cutaneous",Metronidazole,cutaneous leishmaniasis
+d00322__necrosis,Metronidazole,acute mesenteric ischemia
+d00324__sleep initiation and maintenance disorders,Varenicline,tobacco use
+d00329__colorectal neoplasms,Enzalutamide,neoplasms
+d00330__dystocia,Calcium Carbonate 500 MG,labor dystocia
+d00331__inflammation,Metoprolol,non-traumatic subarachnoid hemorrhage
+"d00331__muscular dystrophy, duchenne",Metoprolol Succinate,"muscular dystrophy, duchenne"
+d00331__st elevation myocardial infarction,Metoprolol (MET),st segment elevation myocardial infarction (stemi)
+d00335__labor,Ephedrine,labor
+d00337__hypogonadism,Goserelin 3.6 MG,musculoskeletal injury
+"d00339__diabetes mellitus, type 2",Fingolimod,"diabetes mellitus, type 2"
+d00344__amyotrophic lateral sclerosis,Cromolyn Sodium (34.2 mg BID),amyotrophic lateral sclerosis (als)
+"d00345__anemia, refractory, with excess of blasts",Levetiracetam,hematologic malignancy
+d00345__cognitive dysfunction,Levetiracetam,parkinson disease
+d00345__stroke,Levetiracetam,suspected stroke
+d00346__diabetes insipidus,estradiol valerate,avp deficiency
+d00348__parkinson disease,Tenofovir Disoproxil Fumarate,parkinson disease
+d00348__weight gain,Tenofovir Disoproxil Fumarate,weight gain
+d00353__cerebral hemorrhage,Exforge HCT® or Three Individual drug amlodipine + valsartan + hydrochlorothiazide,intracerebral hemorrhage
+d00353__chronic pain,Hydrochlorothiazide 12.5mg,chronic pain
+"d00357__hernia, umbilical",Rectus Sheath Block with Clonidine,"hernia, umbilical"
+d00357__intervertebral disc degeneration,"Bupivacaine-Epinephrine 0.25%-1:200,000 Injectable Solution plus clonidine",lumbar spinal stenosis
+d00361__cardiomegaly,Trametinib tablet,cardiomegaly
+d00361__histiocytosis,Trametinib,histiocytosis
+d00361__leukemia,Trametinib,"acute lymphoblastic leukemia, in relapse"
+d00361__vascular malformations,Trametinib tablet,vascular anomalies
+d00366__hyperacusis,Rimegepant/BHV3000,pediatric migraine
+d00366__menstrual migraine,Rimegepant,menstrual migraine
+d00367__epilepsy,Temozolomide,glioblastoma
+d00367__frailty,Temozolomide capsule,neuroendocrine tumors
+d00367__hepatoblastoma,Temozolomide,solid tumors
+d00370__eosinophilia,Omeprazole 20mg BID,eosinophilic esophagitis
+d00374__inflammation,Clobetasol Propionate,cataracts infantile
+d00375__cocaine use disorder,d-amphetamine,cocaine use disorder
+d00376__cystectomy,Fluconazole,cystectomy
+d00376__sedentary behavior,Fluconazole 150 mg,cardiovascular
+"d00377__histiocytosis, langerhans-cell",Tovorafenib,recurrent langerhans cell histiocytosis
+"d00377__leukemia, hairy cell",Tovorafenib,hairy cell leukemia
+d00378__lung neoplasms,ciprofol,myocardial injury
+"d00382__leukemia, myeloid, acute",Chidamide,"leukemia, myeloid, acute"
+d00383__excoriation disorder,Memantine,trichotillomania (hair-pulling disorder)
+d00384__anxiety disorders,Xenon,psychological stress
+d00388__sarcoma,HDM201,advanced soft-tissue sarcoma
+d00389__down syndrome,Atomoxetine and oxybutynin (ato-oxy),obstructive sleep apnea
+d00389__hypotension,Midodrine or atomoxetine pill,"orthostatic; hypotension, neurogenic"
+d00390__prader-willi syndrome,Pitolisant oral tablets,prader-willi syndrome
+d00394__migraine disorders,Desvenlafaxine,migraine
+d00394__tension-type headache,Desvenlafaxine,tension type headache
+d00396__back pain,Haloperidol,back pain
+d00396__cannabinoid hyperemesis syndrome,Haloperidol,cannabis hyperemesis syndrome
+d00398__epistaxis,Nintedanib,"telangiectasia, hereditary hemorrhagic"
+d00399__melanoma,roginolisib,uveal melanoma
+d00402__binge-eating disorder,TNX-1900 (Tonix Pharmaceuticals),binge-eating disorder
+"d00405__anemia, hemolytic, autoimmune",Acalabrutinib,autoimmune hemolytic anemia
+d00405__central nervous system lymphoma,Acalabrutinib,central nervous system lymphoma
+d00405__lymphoma,R-CHOP + acalabrutinib,diffuse large b cell lymphoma
+"d00405__lymphoma, b-cell",Acalabrutinib,b-cell non-hodgkin lymphoma
+d00405__neuritis,Acalabrutinib,igm mgus
+d00405__primary central nervous system lymphoma,Acalabrutinib,primary central nervous system lymphoma
+"d00406__dysentery, bacillary",Ciprofloxacin 500 mg,shigellosis
+"d00406__leishmaniasis, cutaneous",Ciprofloxacin (BAYO9867),cutaneous leishmaniasis
+d00413__obsessive-compulsive disorder,Venlafaxine,obsessive-compulsive disorder
+"d00415__dermatitis, atopic",Dabigatran Etexilate,atopic dermatitis
+"d00418__diabetes mellitus, type 1",Verapamil SR 120 mg,"diabetes mellitus, type 1"
+d00418__tachycardia,Verapamil Injection,supraventricular tachycardia (svtach)
+d00419__neoplasms,Momelotinib,neoplasms
+d00420__genetic predisposition to disease,Minoxidil,breast reconstruction
+d00422__acute graft versus host disease,Methotrexate,acute graft versus host disease
+d00422__anxiety disorders,Methotrexate,depression
+d00422__hand osteoarthritis,Methotrexate Tablets,hand osteoarthritis
+"d00422__leukemia, myelomonocytic, juvenile",Methotrexate,recurrent childhood acute myeloid leukemia
+d00422__polycythemia vera,Methotrexate (MTX),polycythemia vera (pv)
+d00422__synovitis,Methotrexate (MTX),osteo arthritis of the knee
+d00423__dengue,Montelukast,dengue
+d00423__meniere disease,Montelukast,meniere disease
+d00423__myocardial infarction,Montelukast,myocardial infarction (mi)
+d00423__parkinson disease,Montelukast,parkinson disease
+"d00426__leukemia, large granular lymphocytic",Duvelisib,t-cell lymphomas
+"d00426__lymphoma, large-cell, anaplastic",Duvelisib,anaplastic lymphoma kinase
+"d00426__lymphoma, non-hodgkin",Duvelisib,non-hodgkin lymphoma
+d00426__mycosis fungoides,Duvelisib,stage iib mycosis fungoides and sezary syndrome ajcc v8
+d00427__delayed graft function,terlipressin,kidney transplant
+"d00427__hypertension, portal",Terlipressin,liver transplantation
+d00431__acute graft versus host disease,Prednisone,acute graft versus host disease
+d00431__acute pain,Prednisone,osteoarthritis
+d00431__ataxia,Prednisone,friedreich ataxia
+d00431__colitis,Prednisone,melanoma stage iii
+d00431__gaucher disease,Prednisone,"gaucher disease, type 2"
+d00431__gout,Prednisone,gout
+d00431__heart transplant,Prednisone,heart transplant
+"d00431__leukemia, b-cell",Prednisone (or equivalent),chronic lymphocytic leukaemia
+d00431__pyoderma gangrenosum,Prednisone,pyoderma gangrenosum
+"d00432__cardiomyopathy, hypertrophic",Bisoprolol,non-obstructive hypertrophic cardiomyopathy
+d00432__myocardial infarction,Bisoprolol Oral Tablet,myocardial infarct
+d00434__antiphospholipid syndrome,zanubrutinib,antiphospholipid syndrome
+"d00434__dendritic cell sarcoma, interdigitating",Zanubrutinib,diffuse large b-cell lymphoma
+d00434__large b-cell lymphoma,Zanubrutinib,large b-cell lymphoma
+"d00434__lymphohistiocytosis, hemophagocytic",Zanubrutinib,hemophagocytic lymphohistiocytosis
+d00434__neoplasms,Zanubrutinib,primary central nervous system lymphoma
+d00434__primary central nervous system lymphoma,zanubrutinib 160 mg BID orally,primary central nervous system lymphoma
+d00434__primary membranous nephropathy,Zanubrutinib,primary membranous nephropathy
+"d00434__purpura, thrombocytopenic, idiopathic",Zanubrutinib,immune thrombocytopenia
+d00435__autism spectrum disorder,Diphenhydramine,autism
+"d00435__dilatation, pathologic",Treatment with Diphenhydramine,labor dystocia
+d00435__hepatic encephalopathy,Diphenhydramine,acute liver failure
+d00435__laceration of skin,Diphenhydramine,laceration of skin
+"d00435__lymphoma, follicular",Diphenhydramine,follicular lymphoma
+d00435__motor activity,Diphenhydramine hydrochloride,histamine
+"d00437__aortic valve, calcification of",PCSK9 inhibitors and statins with or without ezetimibe,aortic stenosis
+"d00437__diabetes mellitus, type 1",Ezetimibe Tablets,type 1 diabetes
+d00437__myocardial infarction,Ezetimibe 10mg + Rosuvastatin 5mg,myocardial infarction
+"d00438__lupus erythematosus, cutaneous",IMIQUIMOD cream 50mg/g,cutaneous lupus erythematosus
+d00438__mycosis fungoides,Imiquimod,mycosis fungoides
+d00439__crohn disease,Xanthohumol,crohn disease
+d00440__alcoholism,Niacin,ptsd
+d00440__alzheimer disease,Extended Release Niacin,alzheimer disease
+d00440__excessive weight gain,Niacin,excessive weight gain
+d00440__fatty liver,Niacin (250mg),metabolic dysfunction-associated steatotic liver disease (masld)
+d00442__lung transplant; complications,Valganciclovir,lung transplant; complications
+"d00444__fetal membranes, premature rupture",Erythromycin,premature rupture of membrane
+d00446__autoimmune diseases,Adalimumab,"diabetes mellitus, type 1"
+d00446__prostatic hyperplasia,Adalimumab,benign prostatic hyperplasia (bph)
+"d00446__tuberculosis, meningeal",Adalimumab Injection,tuberculous meningitis
+d00449__acute kidney injury,standard care,covid19
+d00449__brain diseases,Standard Care (which may include intravenous Alteplase),basilar artery occlusion
+d00449__cardiac surgery,Standard Care Arm,cardiac surgery
+d00449__fanconi anemia,Alcohol,alcohol-related carcinoma
+"d00449__lymphoma, t-cell",DA-EPOCH Protocol,t cell lymphoma
+d00449__respiratory distress syndrome,Standard care,respiratory distress syndrome
+d00449__stomatitis,Basic oral care,oral mucositis
+"d00449__tachycardia, ventricular",Venous ethanol,ventricular tachycardia
+"d00450__leukemia, myeloid, acute",Tazemetostat,recurrent acute myeloid leukemia
+"d00450__lymphoma, large b-cell, diffuse",Tazemetostat,grade 3b follicular lymphoma
+d00452__acute leukemia,Bleximenib,acute leukemia
+"d00453__infertility, male",Multivitamin (Vitamin C 500mg + Vitamin E 100IU + Beta Carotene 10000IU),male infertility
+d00454__cyclopia sequence,Celecoxib,major depressive disorder
+d00454__parkinson disease,Celecoxib 200mg,parkinson disease
+d00456__oral lesions,Proflavine hemisulfate,oral lesions
+"d00457__acth syndrome, ectopic",Metyrapone,autonomous cortisol secretion
+d00458__depression,"Apimostinel Infusion, Intravenous",depression
+"d00459__anemia, aplastic",Ruxolitinib,severe aplastic anemia
+"d00459__anemia, refractory, with excess of blasts",Ruxolitinib,leukemia
+"d00459__anemia, sickle cell",Ruxolitinib,sickle cell disease
+d00459__castleman disease,Ruxolitinib,castleman's disease (cd)
+d00459__exanthema,Ruxolitinib Topical Cream,exanthema
+"d00459__leukemia, biphenotypic, acute",Ruxolitinib,acute lymphoblastic leukemia
+"d00459__leukemia, large granular lymphocytic",Ruxolitinib,t-cell lymphomas
+"d00459__lupus erythematosus, discoid",Ruxolitinib,discoid lupus erythematosus
+"d00459__lymphoma, non-hodgkin",Ruxolitinib,non-hodgkin lymphoma
+d00459__myelodysplastic syndromes,Ruxolitinib,myelofibrosis
+"d00459__myositis, inclusion body",Ruxolitinib,"inclusion body myositis, sporadic"
+d00459__neoplasm metastasis,Ruxolitinib,myelofibrosis
+"d00460__anemia, hemolytic, autoimmune","treatment ""standard""",prolonged anticoagulation
+d00460__edema,Standard Treatment,heart failure
+"d00460__hearing loss, sensorineural",Standard treatment,sudden hearing loss
+d00460__heart arrest,standard treatment,cardiac arrest
+"d00460__hepatitis b, chronic",Treatment,"hepatitis b, chronic"
+d00460__premature ejaculation,Standard treatment (dapoxetine 30 mg as needed),premature ejaculation
+"d00460__shock, septic",Treatment,septic shock
+"d00464__arthritis, rheumatoid",Fexofenadine,rheumatoid arthritis
+d00464__myocardial infarction,Fexofenadine 60 Mg Oral Tablet,zhejiang university
+d00464__parkinson disease,Fexofenadine,parkinson disease
+d00465__constipation,Levoﬂoxacin,constipation
+d00466__st elevation myocardial infarction,DAPT,stemi - st elevation myocardial infarction
+d00470__torticollis,Zinc citrate,cervical dystonia
+d00472__obesity,Degarelix,menopause
+d00474__hypoxia,Injectafer,hypoxia
+"d00475__anemia, sickle cell",Nicotinamide,sickle cell disease
+d00475__fatty liver,Nicotinamide,fatty liver
+"d00475__leukemia, lymphocytic, chronic, b-cell",Nicotinamide,chronic lymphocytic leukemia
+d00481__effect of drug,Captopril Tablets,effect of drug
+d00481__osteoarthritis,CP,osteearthritis
+d00486__extranodal marginal zone b-cell lymphoma,Orelabrutinib,extranodal marginal zone b-cell lymphoma
+"d00486__lupus erythematosus, systemic",Orelabrutinib (Low Dose),"systemic lupus erythematosus, sle"
+d00486__lymphoma,Orelabrutinib,marginal zone lymphoma
+"d00486__lymphoma, b-cell, marginal zone",Orelabrutinib,relapsed/refractory marginal zone lymphoma
+"d00486__lymphoma, follicular",Orelabrutinib and Rituximab,follicular lymphoma
+"d00486__lymphoma, large b-cell, diffuse",Orelabrutinib + R-CHOP,diffuse large b cell lymphoma (dlbcl)
+"d00486__lymphoma, mantle-cell",Orelabrutinib High dose,mantle cell lymphoma
+d00486__primary central nervous system lymphoma,orelabrutinib,primary central nervous system lymphoma
+"d00486__purpura, thrombocytopenic, idiopathic",Orelabrutinib,immune thrombocytopenia
+d00489__brain edema,Desflurane,brain edema caused by drugs
+d00489__delirium,Desflurane,delirium
+d00489__intraoperative,Desflurane (volatile anesthetic),intraoperative
+d00491__analgesic effect,Levobupivacaine Hydrochloride 0.25 % Injectable Solution,analgesic effect
+"d00491__fusion of spine, lumbar region",Levobupivacaine,"fusion of spine, lumbar region"
+d00491__musculoskeletal diseases,0.5% Levobupivacaine,musculoskeletal diseases or conditions
+"d00492__anemia, aplastic",pacritinib,myelodysplastic syndromes
+d00492__fibrosis,Pacritinib,graft vs host disease
+"d00492__leukemia, monocytic, acute",Pacritinib,acute myeloid leukemia
+"d00492__leukemia, myelomonocytic, chronic",Pacritinib,chronic myelomonocytic leukemia
+d00492__lymphoma,Pacritinib,waldenström macroglobulinemia
+"d00492__lymphoma, mantle-cell",Pacritinib,recurrent mantle cell lymphoma
+d00495__back injuries,Naproxen 500 Mg,opioid use
+d00495__colorectal neoplasms,Naproxen,t cells
+d00495__effect of drug,Naproxen Sodium 550mg,effect of drug
+d00504__bronchiolitis obliterans syndrome,Mesna,hematologic neoplasms
+d00504__neoplasms,Mesna,neuroblastoma
+d00507__ear diseases,Prednisolone,"hearing loss, sensorineural"
+d00507__muscular dystrophies,Prednisolone,duchenne muscular dystrophy
+"d00507__myopathies, structural, congenital",Prednisolone,x-linked myotubular myopathy
+d00508__hematopoietic stem cell transplantation,Zoledronate,hematopoietic stem cell transplantation
+d00512__chronic pain,Methylphenidate,chronic pain
+d00512__coma,Methylphenidate,brain injury traumatic severe (diagnosis)
+d00512__epilepsy,Methylphenidate,epilepsy
+d00512__substance-related disorders,Methylphenidate,nicotine dependence
+d00513__adjustment disorders,MDMA,post-traumatic stress disorder
+d00513__borderline personality disorder,MDMA,borderline personality disorder
+d00513__fibromyalgia,MDMA,fibromyalgia
+d00515__communicable diseases,Oxygen,infection
+d00515__coronary artery disease,Oxygen,coronary artery disease
+d00515__depression,Medical air,depression
+d00515__down syndrome,Oxygen,down syndrome
+d00515__lung diseases,Oxygen,swimming induced pulmonary edema (sipe)
+d00515__pulmonary embolism,Oxygen Therapy,pulmonary embolism
+d00516__intestinal diseases,Sugammadex,bowel dysfunction
+d00517__weight loss,Megestrol Acetate,neoadjuvant chemotherapy
+d00519__covid-19,Molnupiravir 200 mg,"sars-cov-2 infection, covid-19"
+"d00520__leukemia, myeloid, acute",Iadademstat,"acute myeloid leukemia, in relapse"
+d00526__neuroendocrine tumors,Somatostatin analog,neuroendocrine tumors
+d00530__amyotrophic lateral sclerosis,Acamprosate calcium,amyotrophic lateral sclerosis
+d00533__barrett esophagus,Itraconazole in capsule form,barrett oesophagitis with dysplasia
+d00533__bronchiectasis,Itraconazole 65 MG,bronchiectasis
+d00533__sporotrichosis,Itraconazole,sporotrichosis
+d00533__tinea capitis,Itraconazole,tinea capitis
+"d00534__arthritis, juvenile",Filgotinib,juvenile idiopathic arthritis
+d00534__axial spondyloarthritis,Filgotinib,axial spondyloarthritis
+d00534__behcet syndrome,Filgotinib,behcet's disease
+d00535__atherosclerosis,Berberine plus lifestyle intervention,prediabetes
+d00538__alopecia areata,Upadacitinib,alopecia areata
+d00538__hidradenitis suppurativa,Upadacitinib,hidradenitis suppurativa (hs)
+"d00538__polychondritis, relapsing",Upadacitinib,relapsing polychondritis
+d00538__prurigo nodularis,Upadacitinib,prurigo nodularis
+d00538__vitiligo,Upadacitinib,non-segmental vitiligo
+d00542__covid-19,Citicoline,covid-19
+d00546__dyspepsia,Minocycline,"gastritis, indigestion, helicobacter pylori infection, gastric cancer, peptic ulcer"
+"d00547__arrhythmias, cardiac",Ondansetron 8mg,atrial fibrillation
+d00547__syncope,Ondansetron,vasovagal syncope (vvs)
+d00548__colorectal neoplasms,all trans Retinoic Acid,colorectal cancer
+d00548__pancreatic neoplasms,all trans retinoic acid,effect of drug
+"d00549__aortic aneurysm, thoracic",Nicotinamide riboside (NR),smooth muscle dysfunction syndrome (smds)
+d00549__cognitive dysfunction,Nicotinamide riboside,mild cognitive impairment
+"d00549__heart failure, systolic",Nicotinamide riboside,"heart failure, systolic"
+d00550__orthopedic surgery,Sufentanil Citrate,orthopedic surgery
+"d00553__arthritis, rheumatoid",Diosmin and Hesperidin Combination,rheumatoid arthritis
+d00553__fibromyalgia,Diosmin / Hesperidin (Daflon),fibromyalgia (fm)
+d00554__central nervous system diseases,Linezolid (LZD),tuberculous meningitis
+d00554__syphilis,Linezolid 600 mg,early latent syphilis
+"d00555__hepatitis, alcoholic",Sodium Hyaluronate,alcoholic hepatitis
+"d00557__leukemia, myeloid, acute",Gadolinium,acute myeloid leukemia
+"d00559__diabetes, gestational",Phenylephrine,postpartum hemorrhage
+d00559__mitral valve insufficiency,Mydfrin,mitral regurgitation
+d00561__sarcoma,Fruquintinib,soft tissue sarcoma
+"d00563__anemia, dyserythropoietic, congenital",zoledronic acid,congenital dyserythropoietic anemia (cda)
+"d00563__brain injuries, traumatic",Zoledronic Acid Injection,traumatic brain injury
+d00566__prostatic hyperplasia,Low dose Tranilast,"prostatic hypertrophy, benign"
+d00567__oligohydramnios,Tolvaptan Suspension,autosomal recessive polycystic kidney (arpkd)
+d00568__cystectomy,Trimethoprim,cystectomy
+d00569__fatigue,Valine,end stage renal disease
+d00577__bursitis,Losartan,adhesive capsulitis of shoulder
+d00577__knee dislocation,losartan 25 mg,multi-ligament knee injury
+d00577__microvascular angina,Losartan,covid-19 associated cardiac involvement
+d00577__mood,Losartan with BA,mood
+d00578__body dysmorphic disorders,Dextromethorphan,obsessive-compulsive disorder
+d00578__hodgkin disease,Dextromethorphan,hodgkin lymphoma
+d00579__cognitive dysfunction,Liraglutide,type 2 diabetes mellitus
+d00579__metabolic syndrome,Liraglutide,metabolic syndrome
+"d00582__cholangitis, sclerosing",Rosuvastatin,primary sclerosing cholangitis
+d00582__crohn disease,Rosuvastatin,crohn's ileocolitis
+d00582__inflammation,Rosuvastatin,clonal cytopenia of undetermined significance
+d00582__obesity,Rosuvastatin,obesity
+d00582__postthrombotic syndrome,Rosuvastatin Calcium,venous thromboembolism
+"d00586__acth syndrome, ectopic",Osilodrostat 1 MG,mild autonomous cortisol secretion
+d00587__anemia,Pazopanib,hereditary hemorrhagic telangiectasia
+d00589__coronary disease,Thiamine,coronary heart disease
+d00594__coronary aneurysm,Warfarin,kawasaki disease
+"d00594__glomerulonephritis, membranous",Warfarin Sodium,idiopathic membranous nephropathy
+d00594__obesity,Warfarin,obesity
+d00597__chalazion,Sevoflurane,chalazion
+d00597__communicable diseases,Sevoflurane,leg ulcer
+d00597__respiratory distress syndrome,Inhaled sedation with sevoflurane,acute respiratory distress syndrome
+d00602__agnosia,Acetazolamide 500 MG Extended Release Oral Capsule,post operative pain
+"d00602__diabetes mellitus, type 1",Acetazolamide,type 1 diabetes
+d00602__melanoma,Acetazolamide,tumor
+d00602__psychotic disorders,Acetazolamide,schizophrenia
+d00603__sleep initiation and maintenance disorders,Tasimelteon Oral Suspension,insomnia disorder
+d00604__ankle injuries,HYDROcodone Oral Tablet,foot injuries and disorders
+d00605__diabetes mellitus,Esmolol Injection [Brevibloc],cirrhosis
+d00605__heart failure,Esmolol,heart failure
+d00605__nociceptive pain,Esmolol Hydrochloride,"opioid use, unspecified"
+"d00607__cholangitis, sclerosing",Elafibranor,primary sclerosing cholangitis
+d00609__anemia,Nelfinavir,myelofibrosis
+"d00615__arrhythmias, cardiac",Tideglusib,arrhythmogenic cardiomyopathy
+d00617__macular edema,Mecobalamin 5 MG,retinal vein occlusion (rvo)
+d00618__acquired immunodeficiency syndrome,Cefixime 400mg,syphilis
+"d00621__lymphoma, non-hodgkin",Tolinapant,relapsed/refractory peripheral t-cell lymphoma
+d00622__latent tuberculosis,Ethambutol,"tuberculosis, pulmonary"
+d00623__multiple myeloma,epirubicin,multiple myeloma
+d00628__pancreatic cyst,Tamoxifen 20mg,pancreatic cyst
+d00630__parkinson disease,Etoricoxib,parkinson disease
+d00635__difficult or failed intubation,remimazolam combined with remifentanil,difficult or failed intubation
+d00635__inflammation,Remifentanil (Target-Controlled Infusion),surgical stress response
+"d00641__leukemia, myelomonocytic, chronic",Cobimetinib,chronic myelomonocytic leukemia (cmml)
+d00643__adjustment disorders,Psilocybin therapy,adjustment disorder
+d00643__agnosia,Psilocybin,opioid-related disorders
+d00643__alzheimer disease,Psilocybin,depressive symptoms
+d00643__amyotrophic lateral sclerosis,Psilocybin,amyotrophic lateral sclerosis
+d00643__anhedonia,Psilocybin,major depressive disorder
+d00643__bipolar disorder,Psilocybin,treatment resistant depression
+"d00643__burnout, psychological","Psilocybin, [3-[2-(dimethylamino)ethyl]-1H-indol-4-yl] dihydrogen phosphate",burnout
+d00643__cerebral hemorrhage,Psilocybin (Usona Institute),stroke
+d00643__chronic pain,Psilocybin,phantom limb pain
+d00643__conversion disorder,Psilocybin,functional neurological disorder
+d00643__demoralization,Psilocybin,demoralization
+d00643__fibromyalgia,Psilocybin,"fibromyalgia, primary"
+d00643__generalized anxiety disorder,Psilocybin (drug),generalized anxiety disorder (gad)
+d00643__inflammation,Psilocybin,migraine headache
+d00643__marijuana abuse,Psilocybin,cannabis use disorder
+d00643__mental disorders,Psilocybin,ptsd
+d00643__neoplasms,Psilocybin,cancer
+d00643__opioid-related disorders,Psilocybin with facilitated counseling,opioid use disorder
+d00643__prolonged grief disorder,Psilocybin 25 mg,prolonged grief disorder
+d00643__psychological well-being,Psilocybin plus mindfulness training,mental health
+d00643__self-injurious behavior,Psilocybin 5 mg with cognitive behavioural therapy intervention,self harm
+d00647__fatty liver,Alpelisib 300 mg,insulin resistance
+d00647__lymphangioma,Alpelisib,lymphatic malformations
+d00648__thrombocytopenia,Hetrombopag,thrombocytopenia
+d00651__central nervous system lymphoma,Selinexor,central nervous system lymphoma
+d00651__myeloproliferative disorders,Selinexor,myelofibrosis
+d00652__carcinoma,Lovastatin,clinical stage iv hpv-mediated (p16-positive) oropharyngeal carcinoma ajcc v8
+d00652__periodontal diseases,Subgingival application of 1.2% lovastatin,periodontal diseases
+d00653__pulmonary arterial hypertension,Artesunate,pulmonary arterial hypertension (pah)
+"d00655__leukemia, myeloid, acute",olverembatinib,relapsed/refractory acute myeloid leukaemia
+d00656__corneal ulcer,Cyclosporine A,fungal keratitis
+d00656__inflammation,Cyclosporine A,takotsubo cardiomyopathy
+d00656__primary membranous nephropathy,Cyclosporine,primary membranous nephropathy
+"d00659__anemia, sickle cell",Fostamatinib,sickle cell disease
+d00659__bronchiolitis obliterans syndrome,fostamatinib,immune mediated anemia
+d00661__alcohol withdrawal,Prazosin,alcohol withdrawal
+d00665__dementia,Deferiprone pill,sah
+d00670__burkitt lymphoma,Pirtobrutinib,non hodgkin lymphoma
+d00670__leukemia,Pirtobrutinib,leukemia
+"d00670__lymphoma, b-cell, marginal zone",Pirtobrutinib,waldenstrom macroglobulinemia
+"d00670__lymphoma, follicular",Pirtobrutinib,grade 1 follicular lymphoma
+"d00673__arthritis, infectious",IV cefazolin or IV flucloxacillin followed by oral cefalexin,bone infection
+d00673__implant capsular contracture,"Gentamicin, Cefazolin and Vancomycin",implant complication
+d00675__alcoholism,Diclofenac,alcohol use disorder
+d00675__macular edema,diclofenac 0.1% ophthalmic susp.,macular oedema
+d00676__preterm labor with preterm delivery,Ampicillin Only Product,preterm labor with preterm delivery
+d00677__acute pain,Nimodipine,colectomy
+d00678__diabetes mellitus,Mirabegron,prediabetes
+d00679__back injuries,Dronabinol,low back pain
+d00679__back pain,THC,back pain
+d00679__coitus,Dronabinol,pain
+"d00679__diabetes mellitus, type 2",THC,type 2 diabetes
+d00679__dyspnea,Dronabinol 2.5mg Capsule,copd
+d00679__hiv,Dronabinol Capsules,hiv
+d00679__knee injuries,Dronabinol,knee osteoarthritis
+"d00679__osteoarthritis, knee",Dronabinol,"osteoarthritis, knee"
+"d00681__sarcoma, kaposi",Ixazomib Citrate,kaposi sarcoma
+d00683__fetal growth retardation,Misoprostol,fetal growth restriction
+"d00683__obesity, morbid",Misoprostol,morbid obesity
+d00683__respiratory distress syndrome,Misoprostol,misoprostol
+d00684__heart failure,Bendroflumethiazide,heart failure
+d00690__cicatrix,Bimatoprost,scars
+d00691__hidradenitis suppurativa,Secukinumab 300 MG; Tofacitinib 11mg,hidradenitis suppurativa
+d00691__inflammation,tofacitinib,sjogren's syndrome
+"d00691__lymphoma, t-cell, cutaneous",tofacitinib 2% cream,cutaneous t-cell lymphoma
+d00691__rosacea,Tofacitinib,erythematotelangiectatic rosacea
+d00691__stevens-johnson syndrome,Tofacitinib,toxic epidermal necrolysis
+"d00699__abortion, incomplete",Letrozole,silent miscarriage
+d00699__endometrial hyperplasia,Letrozole 2.5mg,endometrial neoplasms
+"d00699__infertility, male",Letrozole tablets,male reproductive problem
+"d00699__pregnancy, ectopic",Letrozole,ectopic pregnancy
+d00701__aortic dissection,Sivelestat,aortic dissection
+d00701__respiratory distress syndrome,Sivelestat sodium,acute respiratory distress syndrome
+"d00703__anemia, iron-deficiency",Vitamin C,iron deficiency anemia
+d00703__chronic pain,Vitamin C,chronic pain
+d00703__fever,Vitamin C Injection,obstetric labor complications
+d00703__hyperoxia,Vitamin C (Ascorbic Acid),oxygen
+d00703__pancreatitis,Vitamin C (Ascorbic Acid),severe acute pancreatitis
+d00710__obesity,Pregabalin 150mg,obesity
+d00711__alzheimer disease,Dasatinib + Quercetin,alzheimer disease
+d00712__aphasia,Escitalopram 10mg,aphasia
+d00712__constipation,Lexapro,irritable bowel syndrome with constipation
+d00714__anosmia,isotretinoin,smell dysfunction
+"d00719__leukemia, hairy cell",binimetinib,hairy cell leukemia
+d00722__opioid-related disorders,Alprazolam,opioid abuse
+"d00723__depressive disorder, major",Seltorexant Dose 1,"depressive disorder, major"
+"d00724__diabetes mellitus, type 2",Group II,periodontal diseases
+d00725__arm injuries,Clindamycin,cat bite
+d00731__multiple sclerosis,Antihistamine,multiple sclerosis
+d00734__ischemia,Fondaparinux Sodium,nstemi - non-st segment elevation myocardial infarction (mi)
+d00736__coronary artery disease,CoQ10 1200 mg orally with Glutathione 1000 mg orally,renal failure
+d00740__cytokine release syndrome,Methylene Blue,cytokine release syndrome
+d00741__burkitt lymphoma,"Thiotepa, cyclophosphamide, cladribine, and cytarabine conditioning regimen",burkitt lymphoma
+d00741__myasthenia gravis,Cladribine Low Dose,generalized myasthenia gravis
+d00741__myelodysplastic syndromes,Cladribine,myelodysplastic syndromes
+d00744__acquired immunodeficiency syndrome,Abemaciclib,kaposi sarcoma
+d00744__neurofibromatosis 1,Abemaciclib,neurofibromatosis 1
+d00745__brain diseases,Elacestrant,breast neoplasms
+d00759__hyponatremia,DDAVP,hyponatremia
+d00759__pituitary acth hypersecretion,Desmopressin acetate,cushing's disease
+d00762__idiopathic interstitial pneumonias,Zinc,idiopathic pulmonary fibrosis
+d00762__jaundice,Zinc sulfate,indirect hyperbilirubinemia
+"d00769__arthritis, rheumatoid",Pentoxifylline,rheumatoid arthritis
+d00769__epilepsy,Pentoxifylline 400 MG,epilepsy
+d00769__infertility,pentoxifylline 400 mg,embryo transfer
+"d00770__leukemia, myeloid, acute",Decitabine and Cedazuridine (ASTX727),acute myeloid leukemia
+d00775__anhedonia,Carbidopa Levodopa,depression
+d00776__aneurysm,Tadalafil,duchenne muscular dystrophy
+d00776__cigarette smoking,Tadalafil,chronic obstructive pulmonary disease
+d00776__glucose intolerance,Tadalafil 10 MG,pre-diabetes
+d00777__colorectal neoplasms,Canagliflozin,colorectal cancer
+"d00780__granuloma, plasma cell",Brigatinib,"anaplastic large cell lymphoma, alk-positive"
+d00784__parkinson disease,Lenrispodun,parkinson disease
+"d00786__genital diseases, male",Darolutamide,mcrpc (metastatic castration-resistant prostate cancer)
+d00786__neoplasms,"Darolutamide (Nubeqa, BAY1841788)",cancer
+"d00788__carcinoma, squamous cell",Niraparib,head and neck squamous cell carcinoma
+d00788__sarcoma,Niraparib,"sarcoma,soft tissue"
+d00790__klinefelter syndrome,Testosterone gel,klinefelter syndrome
+d00794__bronchiolitis obliterans,Itacitinib,bronchiolitis obliterans
+d00794__leukemia,Itacitinib,"leukemia, acute"
+"d00794__leukemia, myeloid, acute",Itacitinib,acute lymphoblastic leukemia
+"d00794__lymphoma, large b-cell, diffuse",Itacitinib,diffuse large b cell lymphoma
+"d00794__lymphoma, non-hodgkin",parsaclisib + itacitinib,b-cell malignancies
+"d00794__scleroderma, systemic",Itacitinib,systemic sclerosis
+"d00797__carcinoma, lobular",Neratinib,anatomic stage i breast cancer
+d00797__ependymoma,Neratinib,neurofibromatosis type 2
+d00799__somatoform disorders,Pregabalin + Amantadine,amantadine
+d00805__barotrauma,Pseudoephedrine Pill,barotrauma
+d00806__alzheimer disease,Pramlintide challenge test,alzheimer disease
+d00807__mental disorders,Telmisartan Only Product in Oral Dose Form,panic disorder
+d00809__neovascular age-related macular degeneration,Diluent,neovascular age-related macular degeneration
+"d00812__keratosis, actinic",Imipramine,imipramine
+d00812__rosacea,Imipramine,rosacea
+d00813__heart arrest,Sodium Lactate Solution,cardiac arrest
+d00813__intracranial hypertension,Sodium Lactate,lactate
+"d00818__leukemia, biphenotypic, acute",Vitamin A,acute lymphoblastic leukemia
+"d00819__stress disorders, post-traumatic",Brexanolone Injection [Zulresso],post-traumatic stress disorder
+d00820__colorectal neoplasms,Coenzyme Q10,colorectal cancer
+d00820__crohn disease,CoQ10,crohn disease
+d00820__jaw cysts,Coenzyme Q10,"cyst, jaw"
+d00820__proteinuria,Co-Enzyme Q10,chronic kidney diseases
+d00821__anterior wall myocardial infarction,Apixaban 2.5 MG PO BID,acute myocardial infarction of anterior wall
+d00821__arteriovenous fistula,Apixaban,endstage renal disease
+d00821__ascites,Apixaban,cirrhosis
+"d00821__carcinoma, hepatocellular","Enoxaparin, warfarrin, or apixaban",cirrhosis
+d00821__cardiovascular diseases,Apixaban 2.5 mg Oral Tablet,liver cirrhosis
+d00821__fibrosis,Apixaban,cirrhosis
+d00821__leg injuries,Apixaban,thrombosis
+d00821__postthrombotic syndrome,"Commercially available/market approved anticoagulation medication including but not limited to: Heparin Sodium, Coumadin, Rivaroxaban, Apixaban, etc.",venous thromboembolism
+"d00824__glomerulonephritis, membranoproliferative",Enalapril,c3 glomerulopathy
+d00824__pain,Enalapril,venous malformation
+d00833__pneumonia,Increase the frequency and extended infusion time of Piperacillin Sodium and Tazobactam Sodium for Injection (Bonda) 4.5g,pneumonia
+d00834__periapical periodontitis,Sodium Hypochlorite.,apical periodontitis
+"d00837__polychondritis, relapsing",Azathioprine (AZA),relapsing polychondritis
+d00837__vitiligo,Azathioprine,vitiligo
+d00840__low back pain,Naloxone infusion,low back pain
+d00841__sepsis,Paroxetine,septic shock
+"d00845__diabetes mellitus, type 2",Trehalose,type 2 diabetes
+d00847__hypercapnia,Carbon Dioxide,oxygen toxicity
+d00847__kidney diseases,CO2,peripheral vascular diseases
+d00849__disease,Bedaquiline,pulmonary disease due to mycobacteria (diagnosis)
+d00856__covid-19,Pirfenidone,covid19
+d00856__pancreatitis,Pirfenidone Oral Tablet,"pancreatitis, acute"
+d00856__pneumoconiosis,Pirfenidone Capsules,pneumoconiosis
+d00858__amnesia,Nitrous oxide,anesthesia
+"d00858__disruptive, impulse control, and conduct disorders",Nitrous oxide,intermittent explosive disorder
+d00858__obsessive-compulsive disorder,Nitrous Oxide,obsessive-compulsive disorder
+d00858__vasectomy,Nitrous Oxide,vasectomy
+d00864__acquired immunodeficiency syndrome,Empagliflozin (oral),metabolic syndrome
+d00864__aortic valve stenosis,Empagliflozin,aortic valve stenosis
+"d00864__cardiomyopathy, hypertrophic",Empagliflozin 10 MG,hypertrophic cardiomyopathy
+"d00864__colitis, ulcerative",Empagliflozin 10 MG,ulcerative colitis
+d00864__critical illness,Empagliflozin 10 MG,sepsis
+d00864__cystic fibrosis,Empagliflozin,cystic fibrosis-related diabetes
+"d00864__depressive disorder, major",Empagliflozin,major depressive disorder
+d00864__fibrosis,Empagliflozin 10 MG,chronic hepatitis b
+"d00864__heart defects, congenital",Empagliflozin 10 MG OD,congenital heart disease
+d00864__metabolic syndrome,Empagliflozin 20 mg,metabolic syndrome
+d00864__no-reflow phenomenon,Empagliflozin 25 milgrams (Mg),stemi
+d00864__obesity,Empagliflozin 10 MG,obesity
+d00864__pulmonary arterial hypertension,empagliflozin in treatment pulmonary aerterial hypertension,pulmonary arterial hypertension
+d00867__gulf war illness,Mifepristone,gulf war illness
+"d00867__labor, induced",Mifepristone,"labor, induced"
+"d00869__leukemia, myeloid, acute",Sulfasalazine,acute myeloid leukemia
+d00870__acute coronary syndrome,PPI,coronary artery disease
+d00870__gastrointestinal hemorrhage,Standard IV PPI,gi bleeding
+d00871__autism spectrum disorder,Suvorexant,autism
+"d00871__depressive disorder, major",Suvorexant (dual orexin receptor antagonist),suicide risk
+d00871__substance-related disorders,Belsomra,nicotine dependence
+d00872__coronavirus infections,Nitazoxanide 500 MG,coronavirus infection
+d00880__bipolar disorder,Anhydrous Amiloride Hydrochloride,bipolar disorder
+d00880__epilepsy,Amiloride,migraine with aura
+"d00882__leukemia, myeloid, acute",Revumenib,acute myeloid leukemia with flt3/itd mutation
+"d00883__communicable diseases, emerging",Ribavirin,lassa fever
+d00883__lassa fever,Ribavirin,lassa fever
+d00886__primary myelofibrosis,Ulixertinib,myelofibrosis
+d00889__anxiety disorders,Ozone therapy,chemotherapy induced peripheral neuropathy (cipn)
+d00889__neuralgia,Ozone,chemotherapy-induced peripheral neuropathy
+d00890__alopecia areata,Abrocitinib,atopic dermatitis
+d00890__dermatitis,Abrocitinib,eczema
+d00890__fatigue,Abrocitinib,post-covid condition
+d00890__granuloma annulare,Abrocitinib 200 mg,granuloma annulare
+d00894__alopecia areata,Deuruxolitinib,alopecia areata
+d00898__alopecia,Clascoterone 5% solution,"alopecia, androgenetic"
+d00898__pilonidal sinus,1% Clascoterone,pilonidal disease
+d00898__rosacea,Clascoterone Cream 1%,papular-pustular rosacea
+d00904__multiple myeloma,Tropisetron,multiple myeloma
+d00907__primary myelofibrosis,Navtemadlin,myelofibrosis
+d00908__friedreich ataxia,Vatiquinone,friedreich ataxia
+d00909__anus neoplasms,Prasterone,anal carcinoma
+d00909__neuroendocrine tumors,177Lu-Dotatate (7.4 Gigabecquerel/cycle) during 30 min intravenous infusion every 16 weeks (q8w) x 4 cycles; 2) and 3) as in the experimental arm.,grade1-2 advanced midgut neuroendocrine tumors (nets)
+d00910__hypertension,Cosyntropin (Group 3),radiotracer
+d00912__adenoviridae infections,Cidofovir,cystitis
+d00913__lipoma,Kybella,lipoma
+d00915__cardiovascular diseases,Roxadustat,"kidney failure, chronic"
+d00916__chronic cough,Amitriptyline 25 MG,interstitial lung disease
+d00918__digestive system diseases,Bezafibrate 400 mg in addition to UDCA therapy,bpc
+d00920__carcinoma,Ipatasertib,clinical stage iii hpv-mediated (p16-positive) oropharyngeal carcinoma ajcc v8
+d00924__heart arrest,Hydrogen,cardiac arrest
+d00925__agnosia,Vecuronium (0.1 mg/kg),cleft lip palate
+d00927__hematologic neoplasms,Sonrotoclax,chronic lymphocytic leukemia
+"d00927__leukemia, myeloid, acute",sonrotoclax,acute myeloid leukemia
+d00927__lymphoma,Sonrotoclax,waldenstrom macroglobulinemia
+"d00927__lymphoma, b-cell",Sonrotoclax,b-cell malignancy
+d00927__multiple myeloma,Sonrotoclax,relapsed/refractory multiple myeloma
+d00928__bacterial infections,Cefiderocol,bacterial infections
+d00928__burns,Cefiderocol,drug clearance after severe burn injury
+"d00930__leukemia, myeloid, acute",Tomivosertib,acute myeloid leukemia
+d00933__neuroendocrine tumors,Talazoparib,neuroendocrine tumors
+"d00937__brain injuries, traumatic",Isoflurane,traumatic brain injury
+"d00938__diabetes mellitus, type 2",Bempedoic acid,type 2 diabetes
+d00942__bacterial infections,Iohexol,bacterial infection
+d00942__lung diseases,Iohexol (320mgI/mL) with 120kVp,pulmonary disease
+d00942__pain,Iohexol,pain
+d00943__anxiety disorders,Pregnenolone,anxiety and depression
+"d00945__pancreatitis, chronic",Paricalcitol,chronic pancreatitis
+d00952__endometrial hyperplasia,MET,endometrial neoplasms
+d00955__leukemia,Tegavivint,recurrent leukemia
+d00960__osteoarthritis,Mirogabalin,pain postoperative
+d00962__arthritis,FMT,axial spondyloarthritis
+d00962__axial spondyloarthritis,active FMT,axial spondyloarthritis
+d00962__crohn disease,FMT,fecal microbiota transplantation
+d00964__brain diseases,Vericiguat,endothelial dysfunction
+d00964__chest pain,Vericiguat,chest pain
+"d00964__fatigue syndrome, chronic",Vericiguat Oral Tablet,post-covid me/cfs
+d00964__fibrosis,Vericiguat,heart failure with reduced ejection fraction (hfref)
+d00965__covid-19,Mitoquinone/mitoquinol mesylate,respiratory viral infection
+d00969__fetal growth retardation,Pravastatin 40 mg,preeclampsia (pe)
+d00969__fontan circulation,"Pravastatin 20 mg oral tablet (ages <13 years), or 40 mg oral tablet (≥14 years)",fontan circulation
+d00975__medium chain acyl coa dehydrogenase deficiency,Sodium phenylbutyrate,medium-chain acyl-coa dehydrogenase deficiency
+"d00976__carcinoma, squamous cell",Zanzalintinib,head and neck neoplasms
+d00976__neuroendocrine tumors,Zanzalintinib,high grade neuroendocrine neoplasms
+d00976__sarcoma,Zanzalintinib,advanced leiomyosarcoma
+d00979__bronchiolitis obliterans syndrome,asciminib,"leukemia, chronic myelogenous"
+d00991__weight gain,Tenofovir alafenamide,weight gain
+"d00994__cholangitis, sclerosing",Hymecromone,primary sclerosing cholangitis
+d00994__idiopathic pulmonary fibrosis,hymecromone,interstitial lung disease
+"d00998__leukemia, myeloid, acute",Thiotepa,acute myeloid leukaemia
+"d00998__lymphoma, t-cell, peripheral",Thiotepa,peripheral t cell lymphoma
+d01000__neoplasms,Belzutifan,neoplasm malignant
+"d01012__epilepsies, myoclonic",Fenfluramine,cognitive function
+d01015__cardiovascular diseases,Vicadrostat,"diabetes mellitus, type 2"
+d01017__meniere disease,nortriptyline + topiramate,ménière
+d01018__confusion,Tianeptine,nervous system diseases
+d01021__brain injuries,Methadone,brain injury
+d01021__leiomyoma,Methadone,fibroid uterus
+d01026__vitiligo,Topical application of 0.05% Clobetasol propionate,vitiligo
+d01032__burkitt lymphoma,Treosulfan,acute leukemia
+d01032__multiple myeloma,Treosulfan,multiple myeloma
+"d01033__lymphoma, large b-cell, diffuse",Rocbrutinib,diffuse large b-cell lymphoma (dlbcl)
+d01034__hypertension,iloperidone,hypertension
+"d01042__carcinoma, hepatocellular",Epigallocatechin gallate (EGCG),"cirrhosis, liver"
+"d01053__cardiac output, low",Landiolol,cardiac failure
+"d01053__shock, septic",Landiolol,septic shock
+d01059__myelodysplastic syndromes,Ivosidenib,hypomethylating agent (hma) naive myelodysplastic syndromes (mds)
+d01060__coronary microvascular angina,"Macitentan 10 mg tablet, once daily.",coronary microvascular angina
+d01063__alzheimer disease,Bumetanide,alzheimer disease
+d01063__down syndrome,Bumetanide,down syndrome
+d01064__connective tissue diseases,Tetrandrine Tablets,interstitial lung disease (ild)
+d01065__obesity,bremelanotide,obesity
+d01077__acute kidney injury,Azeliragon,covid-19
+d01077__brain neoplasms,Azeliragon,cancer
+d01078__obsessive-compulsive disorder,"3,4-Methyl enedioxy methamphetamine",obsessive-compulsive disorder
+d01082__rett syndrome,Vorinostat (SAHA),rett syndrome
+d01083__cholera,Blood and Dopamine,shock hypovolemic
+"d01083__shock, septic",Dopamine,fluid refractory septic shock
+d01085__acute graft versus host disease,Leflunomide,acute graft versus host disease
+d01085__bronchiolitis obliterans syndrome,Leflunomide,chronic graft versus host disease
+"d01085__hemosiderosis, pulmonary",Leflunomide,idiopathic pulmonary hemosiderosis
+d01085__multiple endocrine neoplasia,Leflunomide Pill,neuroendocrine tumors
+d01085__myelodysplastic syndromes,Leflunomide 10mg,myelodysplastic syndromes
+d01087__sarcoma,Lurbinectedin,advanced soft-tissue sarcoma
+"d01094__cardiomyopathy, dilated",Bromocriptine mesylate plus standard GDMT,dilated cardiomyopathy
+d01095__pulmonary infection,Iloprost,pulmonary infection
+d01108__fatty liver,UDCA (Ursodeoxycholic acid),metabolic dysfunction-associated fatty liver disease (mafld)
+d01108__retinal detachment,Ursolvan,retinal detachment
+d01110__breast feeding,Cabotegravir Injection [Apretude],pre-exposure prophylaxis (prep)
+d01110__substance-related disorders,APRETUDE (cabotegravir),hiv
+d01111__back pain,Tizanidine,chronic pain
+d01111__migraine disorders,Tizanidine Hydrochloride,migraine without aura
+d01122__hypophosphatemia,Iron isomaltoside,hypophosphatemia
+d01123__alzheimer disease,Emtriva Capsule,"alzheimer disease, early onset"
+d01126__ecmo,Nafamostat,ecmo
+d01126__hemorrhage,Nafamostat Mesylate,dialysis; complications
+d01129__bipolar disorder,Lacosamide,bipolar affective disorder
+d01129__chronic pain,Lacosamide,chronic pain
+d01129__herpes zoster,Lacosamide,herpes zoster (hz)
+d01133__mucormycosis,Isavuconazole,aspergillosis invasive
+"d01134__fetal membranes, premature rupture",Papaverine arm,premature rupture of membranes
+"d01134__labor, induced",Papaverine 80 mg IV,"labor, induced"
+d01141__bronchiolitis obliterans syndrome,Tobramycin inhalation solution,cystic fibrosis lung
+"d01141__osteoarthritis, hip",Vancomycin + Tobramycin,"arthroplasty, replacement, hip"
+d01147__acquired immunodeficiency syndrome,Plerixafor,hiv
+d01148__community-acquired pneumonia,Acyclovir,"pneumonia, viral"
+d01148__obesity,Acyclovir,obesity
+d01150__pre-eclampsia,Eplerenone,preeclampsia
+d01151__asthma,L-citrulline,post deployment related asthma
+d01151__inflammation,L-Citrulline,heart failure with preserved ejection fraction
+"d01153__leukemia, myeloid, acute",Navitoclax,myeloid malignancy
+d01153__precursor cell lymphoblastic leukemia-lymphoma,Navitoclax,acute lymphoblastic leukemia
+d01154__fibrosis,Saroglitazar Magnesium 2 mg,nonalcoholic steatohepatitis
+d01158__autoimmune diseases,Lorazepam,down syndrome
+d01162__chronic pain,Probenecid,chronic pain
+d01164__polycythemia vera,Bomedemstat,polycythemia vera
+"d01164__thrombocythemia, essential",Bomedemstat,essential thrombocythemia
+d01174__atrial fibrillation,Allisartan Isoproxil,atrial fibrillation
+d01175__hypotension,Atenolol Succinate Oral Tablet,hypotension drug-induced
+d01180__sexually transmitted diseases,Tinidazole,mycoplasma genitalium
+d01184__depression,Baclofen,major depression
+d01193__pressure ulcer,zinc oxide,pressure injury
+d01199__sarcoma,Palbociclib,sarcoma
+d01202__basal ganglia diseases,Ambroxol Hydrochloride (420mg),parkinson disease
+d01203__sleep apnea syndromes,Oxymetazoline Hydrochloride,sleep apnea
+d01204__bipolar disorder,Azetukalner,bipolar disorder
+d01204__depression,Azetukalner,major depressive disorder
+d01208__breast feeding,Cimetidine 200 MG,postpartum
+d01226__critical illness,Vasopressin,critical illness
+d01230__alopecia areata,"Vancomycin, Neomycin and MTT capsules",alopecia areata
+"d01231__carcinoma, merkel cell",Lutetium Lu 177 dotatate,merkel cell carcinoma
+d01231__disease progression,Lutathera,neuroendocrine tumors
+d01239__dental plaque,Sucrose,ph
+d01240__sepsis,Colistin/Polymyxin B + Sulbactam,bloodstream infection
+d01245__digestive system diseases,budesonide,functional dyspepsia
+d01245__laryngeal edema,budesonide,stridor
+"d01245__leukemia, plasma cell",Budesonide EC,multiple myeloma
+d01257__acute lung injury,Maraviroc,primary graft dysfunction
+d01257__motor activity,Maraviroc,stroke
+"d01265__lymphoma, b-cell",CC-220,"lymphoma, b-cell"
+d01269__cognitive dysfunction,Lamivudine 300 MG,mild cognitive impairment
+d01273__communicable diseases,Favipiravir,infectious disease
+d01273__covid-19,Favipiravir Combined With Tocilizumab,covid-19
+d01274__stroke,Levosimendan,sub-arachnoid haemorrhage
+d01276__abortion,Cabergoline,abortion
+"d01276__genital diseases, female",Cabergoline,gynecologic disease
+d01276__migraine disorders,Cabergoline 0.5 MG,migraine
+d01276__second trimester abortion,Cabergoline,second trimester abortion
+d01278__tuberculosis,Para-Aminosalicylic Acid,pulmonary tuberculosis
+d01284__anemia,choline bitartrate,pediatric iron deficiency
+d01284__cannabis use,Choline,cannabis use
+"d01286__lymphoma, large b-cell, diffuse",Pomalidomide plus R-ICE,diffuse large b cell lymphoma
+d01287__acne vulgaris,dihydroartemisinin,acne vulgaris
+d01301__critical illness,Testosterone cypionate (200mg/3ml),weaning failure
+d01302__magnesium,Magnesium sulphate,magnesium
+d01305__geographic atrophy,Iptacopan (LNP023),age-related macular degeneration
+"d01305__lupus erythematosus, systemic",Iptacopan (part 1),lupus nephritis
+d01305__myasthenia gravis,Iptacopan,generalized myasthenia gravis
+d01307__carcinoma,Elimusertib,clinical stage iii hpv-mediated (p16-positive) oropharyngeal carcinoma ajcc v8
+d01309__dizziness,Ebselen,meniere disease
+d01309__hearing loss,Ebselen,hearing loss
+d01314__amyotrophic lateral sclerosis,Ranolazine,amyotrophic lateral sclerosis
+d01314__st elevation myocardial infarction,Ranolazine,stemi (st elevation mi)
+d01317__idiopathic pulmonary fibrosis,Ifetroban Sodium,idiopathic pulmonary fibrosis
+d01324__myeloproliferative disorders,Imetelstat,myelofibrosis
+d01328__alcoholism,LSD,alcohol use disorder (aud)
+d01328__cluster headache,LSD tartrate,chronic cluster headache
+d01328__depression,LSD,lsd
+d01328__lsd,LSD,lsd
+"d01330__charcot-marie-tooth disease, type 1f",Remibrutinib,relapsing multiple sclerosis
+d01330__dermatitis,Remibrutinib Dose A,hidradenitis suppurativa
+d01330__multiple sclerosis,Remibrutinib (Open Label),multiple sclerosis (ms) - relapsing-remitting
+d01330__myasthenia gravis,Remibrutinib (Blinded),generalized myasthenia gravis
+d01330__relapsing multiple sclerosis,Remibrutinib oral treatment,relapsing multiple sclerosis
+d01336__aortic valve stenosis,Enavogliflozin,aortic valve stenosis
+"d01336__cardiomyopathy, hypertrophic",enavogliflozin 0.3mg,nonobstructive hypertrophic cardiomyopathy
+d01336__diabetes mellitus,Enavogliflozin,obesity and type 2 diabetes
+"d01336__diabetes mellitus, type 2",Enavogliflozin,type 2 diabetes
+d01336__tricuspid valve insufficiency,Enavogliflozin,tricuspid regurgitation
+d01340__neuroendocrine tumors,Telotristat Ethyl,locally advanced neuroendocrine neoplasm
+d01342__leukemia,Dalbavancin,leukemia
+"d01351__lymphohistiocytosis, hemophagocytic",Golidocitinib,"lymphohistiocytosis, hemophagocytic"
+d01352__neoplasms,Apalutamide 60Mg Tab,prostatic neoplasms
+d01355__melanoma,Ceralasertib,melanoma
+d01357__medium chain acyl coa dehydrogenase deficiency,Triheptanoin,medium-chain acyl-coa dehydrogenase deficiency
+d01369__pulmonary arterial hypertension,GB002,pulmonary arterial hypertension
+d01371__covid-19,Atorvastatin + L-arginine + Folic acid + Nicorandil + Nebivolol,covid19
+d01371__hepatic encephalopathy,Arginine,overt hepatic encephalopathy
+d01371__intermittent claudication,L-Arginine,"claudication, intermittent"
+d01371__oligohydramnios,"L-Arginine, 1000 Mg Oral Tablet",oligohydramnios
+"d01378__acidosis, lactic",Glycerol Tributyrate,melas syndrome
+d01378__parkinson disease,tributyrin,parkinson disease
+d01380__hyperthermia,Hydrogen Peroxide 3 % Topical Solution,warts
+"d01386__leukemia, myeloid, acute",Eltanexor,relapsed myelodysplastic syndrome
+d01388__anosmia,Sodium Citrate,long haul covid-19
+d01388__gout,Potassium Citrate Tablets,hyperuricemia or gout
+d01406__hypoglycemia,Glibenclamide,"transient; hypoglycemia, neonatal"
+d01408__endocarditis,Tedizolid Oral Tablet,endocarditis infective
+d01408__tuberculosis,Tedizolid arm (SIVEXTRO®),tuberculosis
+"d01415__leukemia, hairy cell",Encorafenib,hairy cell leukemia
+d01417__fatty liver,Cilostazol,fatty liver
+d01417__stroke,Cilostazol,cerebral microbleeds
+d01424__autoimmune diseases,Envudeucitinib,sle
+d01439__neoplasms,WST-057 Active,chemotherapy-induced peripheral neuropathy
+d01440__hematologic neoplasms,CFI-400945,acute myeloid leukemia
+d01444__beta-thalassemia,Thalidomide 100mg,beta-thalassemia
+"d01444__histiocytosis, langerhans-cell",Thalidomide (100mg),langerhans cell histiocytosis
+d01444__nausea,Thalidomide,pancreatic cancer stage iv
+d01444__syringomyelia,Thalidomide,syringomyelia
+d01445__celiac disease,L-Tryptophan,tryptophan metabolism alterations
+"d01446__depressive disorder, major",NMRA-335140,major depressive disorder
+d01448__aggression,Pimavanserin 34 mg,intermittent explosive disorder
+d01448__sleep initiation and maintenance disorders,Pimavanserin,post-traumatic stress disorder
+d01452__extracorporeal membrane oxygenation,Hydromorphone,extracorporeal membrane oxygenation
+d01456__neuralgia,Calcitonin,calcitonin
+d01465__carcinoid tumor,Paltusotine,carcinoid syndrome
+"d01469__hypertension, pulmonary",Selexipag,sarcoidosis-associated pulmonary hypertension
+d01489__melanoma,Darovasertib,uveal melanoma
+d01491__bipolar disorder,Valbenazine,schizophrenia
+d01491__torticollis,Valbenazine,cervical dystonia
+d01491__trichotillomania,Valbenazine Oral Capsule,trichotillomania (hair-pulling disorder)
+d01493__dyspnea,L-menthol,interstitial lung disease (ild)
+d01501__dysuria,Tamsulosin,multiple sclerosis
+d01512__covid-19,Plitidepsin,covid-19 infection
+d01518__local anesthetic,Chloroprocaine 3% eye gel,local anesthetic
+"d01523__bronchitis, chronic",Vilanterol / Umeclidinium (25/62.5 mcg),copd bronchitis
+d01529__diarrhea,Paromomycin,dientamoeba fragilis infection
+"d01539__diabetes mellitus, type 2","Diazoxide, 3 mg/kg per dose",insulin resistance
+d01540__ketosis,Acipimox 250 Mg Oral Capsule,type2diabetes
+d01546__eosinophilic esophagitis,Vonoprazan,eosinophilic esophagitis
+d01546__gastrointestinal hemorrhage,Vonoprazan,upper gi bleeding
+d01551__parkinson disease,Febuxostat,parkinson's disease (pd)
+"d01553__carcinoma, squamous cell",Tigilanol Tiglate,head and neck cancer
+d01553__neoplasm metastasis,Tigilanol Tiglate,soft tissue sarcoma
+d01554__body weight changes,"Ertugliflozin 5 mg, 15mg",liver fat
+d01554__heart failure,Ertugliflozin,heart failure
+d01558__alcoholism,Guanfacine Extended Release (XR),alcohol use disorder
+d01558__cannabis use disorder,Guanfacine Extended Release Oral Tablet,cannabis use disorder
+d01558__depression,Guanfacine,depression
+"d01567__hernia, abdominal",Nalbuphine Injection,cholecystectomy
+d01567__neoplasms,Nalbuphine,tramadol
+d01569__muscle weakness,Depo-Medrol,muscle weakness
+d01570__primary myelofibrosis,BMS-986158,myelofibrosis
+"d01577__hepatitis b, chronic",Terbinafine,chronic hepatitis b
+"d01582__leukemia, myelogenous, chronic, bcr-abl positive",KRT-232,chronic myeloid leukemia
+"d01590__arthritis, rheumatoid",Roflumilast,rheumatoid arthritis
+"d01590__depressive disorder, major",Roflumilast 500Mcg Tab,major depressive disorder
+"d01590__dermatitis, atopic",Oral roflumilast,atopic dermatitis
+d01590__hidradenitis suppurativa,Topical roflumilast 0.3% foam,hidradenitis suppurativa
+"d01590__lymphoma, large b-cell, diffuse",Roflumilast,diffuse large b-cell lymphoma
+d01590__psoriasis,Roflumilast,psoriasis
+"d01594__hernia, inguinal",Intravenous Cefuroxime,inguinal hernia
+d01594__pyelonephritis,Cefuroxime,pyelonephritis in pregnancy
+d01597__hyperthermia,Dacarbazine,"sarcoma,soft tissue"
+d01599__hereditary sensory and autonomic neuropathies,9-ING-41,myelofibrosis
+d01600__diarrhea,Mirtazapine,ibs - irritable bowel syndrome
+d01600__stimulant use disorder,Mirtazapine,stimulant use disorder
+d01603__asthma,povorcitinib,moderate to severe asthma
+d01603__hidradenitis,Povorcitinib,hidradenitis suppurativa (hs)
+d01603__prurigo nodularis,Povorcitinib,prurigo nodularis
+d01605__rheumatic heart disease,phenoxymethyl penicillin,rheumatic heart disease
+d01612__burkitt lymphoma,Sepantronium Bromide,high-grade b-cell lymphoma
+d01614__tobacco use cessation,Cytisine,tobacco
+d01616__acute heart failure,Finerenone Oral Tablet,acute heart failure
+d01616__glomerulonephritis,Finerenone,glomerulonephritis
+d01616__hypertension,Combination Product: Stabilized doses of loop diuretic and finerenone,hypertension (htn)
+d01616__proteinuria,"Finerenone (Kerendia, BAY94-8862)",chronic kidney disease
+"d01620__constriction, pathologic",Nepafenac and lubricant,epiphora
+d01623__arthritis,Orforglipron,osteoarthritis
+d01623__heart diseases,Orforglipron,atherosclerosis cardiovascular disease
+d01623__hypertension,Orforglipron,hypertension
+d01625__cardiomyopathies,Bivalirudin,heart failure
+d01625__coronary microvascular dysfunction,Bivalirudin,coronary microvascular dysfunction
+d01627__calcium metabolism disorders,Encaleret,autosomal dominant hypocalcemia (adh)
+d01633__huntington disease,Votoplam,huntington disease
+d01642__liver cirrhosis,Hydronidone capsules,liver fibrosis
+d01648__migraine disorders,Zavegepant,migraine
+d01649__carcinoma,Peposertib,advanced head and neck squamous cell carcinoma
+"d01649__leukemia, myeloid, acute",Peposertib,recurrent acute myeloid leukemia
+d01655__apl,RIF,apl
+d01658__constipation,Tenapanor,synucleinopathy
+d01669__acne vulgaris,Tetracycline,acne vulgaris
+d01679__posterior urethral valve,Trimethoprim/sulfamethoxazole (TMP/SMZ),posterior urethral valve
+d01680__anhedonia,Raclopride C11,depression
+d01681__weight loss,Balance Tablet,micronutrient deficiencies
+"d01682__lung diseases, interstitial",Dotarem,interstitial lung disease
+d01682__pulmonary fibrosis,Gadoterate Meglumine,pulmonary fibrosis
+d01684__breast neoplasms,Fluzoparib,breast neoplasm
+d01684__colorectal neoplasms,Fluzoparib,colorectal cancer
+d01684__sarcoma,Fluzoparib,"sarcoma,soft tissue"
+d01691__endometriosis,Triptorelin Embonate,endometriosis
+d01691__lymphoma,Triptorelin Embonate,breast cancer female
+"d01693__leukemia, myeloid, chronic, atypical, bcr-abl negative",Onvansertib,recurrent chronic myelomonocytic leukemia
+d01703__covid-19,Ramatroban,covid-19 pneumonia
+"d01708__pregnancy, prolonged",Isosorbide Mononitrate,cervical ripening
+"d01709__glaucoma, open-angle",Artificial tears,primary open angle glaucoma or ocular hypertension
+d01711__cardiovascular diseases,"Sacubitril, Valsartan 97-103 mg Oral Tablet",diabetes mellitus
+d01722__heart arrest,Flecainide,mitral valve prolapse
+d01735__acute kidney injury,Irbesartan,covid19
+d01740__melanoma,GB1211,metastatic melanoma
+d01759__alzheimer disease,SPG302,alzheimer disease
+d01759__schizophrenia,SPG302,schizophrenia
+d01764__fabry disease,Venglustat (GZ402671),fabry disease
+"d01770__hepatitis b, chronic",AZVUDINE,chronic hepatitis b
+d01782__cachexia,Sulfadoxine (12.5 mg)/Pyrimethamine (250 mg),severe acute malnutrition
+d01786__opioid-related disorders,[F-18]Fallypride,withdrawal symptoms
+d01787__stroke,DRF,stroke
+d01792__obesity,Lisdexamfetamine Dimesylate (Medication),loss-of-control eating
+d01798__diabetes mellitus,Proglumide,safety issues
+d01801__vitiligo,Beclomethasone,vitiligo
+d01804__melanoma,Rigosertib,clinical stage iii cutaneous melanoma ajcc v8
+d01806__pericarditis,CardiolRx,recurrent pericarditis
+d01807__functional dyspepsia,Acotiamide hydrochloride hydrate,functional dyspepsia
+d01815__subarachnoid hemorrhage,Telavancin Injection,"subarachnoid hemorrhage, aneurysmal"
+d01831__neoplasms,Propranolol (Beta-Blocker) and Etodolac (COX-2 Inhibitor),ovarian cancer
+d01832__endometrial hyperplasia,Progestin,endometrial hyperplasia
+d01833__hallucinations,Scopolamine,"hallucinations, auditory"
+"d01839__depressive disorder, major",L-leucine,major depression
+d01854__tuberculosis,Ethionamide,pulmonary tuberculosis
+"d01860__muscular dystrophy, facioscapulohumeral",Clenbuterol,"muscular dystrophy, facioscapulohumeral"
+d01863__hypercalciuria,Indapamide 1.5 MG SR,hypoparathyroidism post-surgical
+d01871__brain diseases,Ecopipam,tourette syndrome
+d01873__cognitive dysfunction,Bupivacaine liposome,anesthesia
+"d01878__diabetes mellitus, type 1",Fenofibrate,diabetic nephropathies
+d01879__axial spondyloarthritis,608,axial spondyloarthritis
+"d01879__spondylitis, ankylosing",608 dose,ankylosing spondylitis
+d01886__autoimmune diseases,Cenerimod,"lupus erythematosus, systemic"
+d01894__heart failure,Genistein,heart failure
+d01901__aortic valve stenosis,Icosapent ethyl,aortic valve stenosis
+d01902__alzheimer disease,Xanomeline/Trospium Chloride Capsule,alzheimer disease
+d01902__bipolar disorder,Xanomeline/Trospium Chloride,mania
+d01909__bruxism,Orphenadrine Citrate,orofacial pain
+d01912__escherichia coli infections,Pivmecillinam,febrile urinary tract infection
+d01913__dental caries,Silver diamine fluoride- potassium iodide,dental caries
+d01932__opioid-related disorders,Tezampanel,opioid use disorder
+d01937__myocardial ischemia,Gadavist,ischemic heart disease (ihd)
+d01939__obesity,COC,overweight
+"d01948__osteoarthritis, knee",Vutiglabridin,knee osteoarthritis (knee oa)
+d01948__parkinson disease,Vutiglabridin,parkinson disease
+d01951__liver cirrhosis,Resmetirom,nash
+d01952__aphasia,Neflamapimod,nonfluent variant primary progressive aphasia (nfvppa)
+d01963__attention deficit disorder with hyperactivity,Reboxetine,posttraumatic stress disorder
+d01963__fatigue,Reboxetine Pill,fatigue
+"d01963__sleep apnea, obstructive",Reboxetine 4 MG Oral Tablet,"sleep apnea, obstructive"
+d01979__postpartum hemorrhage,Calcium chloride,uterine atony
+d01981__restless legs syndrome,Dipyridamole 50mg tid,restless leg syndrome due to uraemia
+"d01984__lupus erythematosus, systemic","Administration of methylprednisolone, paracetamol and dexchlorpheniramine",lupus nephritis
+d01985__fatty liver,Erdosteine,fatty liver
+"d02000__lymphoma, t-cell",Enasidenib,t-cell lymphoma
+d02000__myelodysplastic syndromes,Enasidenib,myelodysplastic syndrome
+d02002__sarcopenia,Nandrolone Decanoate,sarcopenia
+d02003__fetal growth retardation,SonoVue,fetal growth restriction
+"d02003__neonatal encephalopathy, unspecified",Sulfur Hexafluoride,"neonatal encephalopathy, unspecified"
+d02007__alzheimer disease,Fasudil,"cognitive decline, mild"
+d02007__prostate ca,Fasudil hydrochloride and PD1 inhibitor combined with androgen deprivation therapy,prostate ca
+d02011__primary myelofibrosis,Pelabresib,myelofibrosis
+d02014__schizophrenia,Brilaroxazine,schizophrenia
+"d02017__diabetes mellitus, type 1",Ritlecitinib,"diabetes mellitus, type 1"
+d02017__hidradenitis suppurativa,Ritlecitinib,hidradenitis suppurativa
+d02017__keloid,Ritlecitinib,keloid
+d02017__vitiligo,Ritlecitinib,vitiligo
+d02018__brain neoplasms,Fluorodopa F 18,malignant brain neoplasm
+d02022__skin diseases,Diphenylcyclopropenone (DPCP),skin diseases
+"d02028__hernia, inguinal",Methocarbamol,ventral hernia
+d02031__gastroesophageal reflux,Tegoprazan 50 mg,gastroesophageal reflux disease
+d02051__precursor cell lymphoblastic leukemia-lymphoma,homoharringtonine,acute lymphoblastic leukemia
+"d02073__leukemia, lymphocytic, chronic, b-cell",Nemtabrutinib,chronic lymphocytic leukemia
+"d02073__lymphoma, mantle-cell",Nemtabrutinib,mantle cell lymphoma
+d02074__hidradenitis suppurativa,Brensocatib,hidradenitis suppurativa
+"d02076__heart failure, diastolic",Sulforaphane,diastolic dysfunction
+"d02076__renal insufficiency, chronic",Sulforaphane (Avmacol Extra Strength),chronic kidney disease stage 3
+d02090__acute ischemia,Cangrelor,acute ischemia
+d02092__common variable immunodeficiency,Leniolisib,common variable immunodeficiency (cvid)
+d02098__multiple myeloma,Plinabulin,multiple myeloma
+d02099__diabetes insipidus,Calcium Gluconate,trauma
+"d02100__diabetes, gestational",Acetylcholine,gestational diabetes
+d02100__pre-eclampsia,Acetylcholine,preeclampsia
+"d02105__malaria, vivax",Artemether 20 mg-Lumefantrine 120 mg,plasmodium vivax malaria
+d02120__dermatitis,Vaseline,inflammation
+"d02121__anemia, sickle cell",Alendronate Sodium,sickle cell disease
+d02121__fatty liver,Alendronate Sodium,nonalcoholic fatty liver
+d02121__legg-calve-perthes disease,Alendronate (Fosamax),osteonecrosis
+"d02132__lymphoma, non-hodgkin",Abexinostat,non hodgkin lymphoma
+d02133__agnosia,Anrikefon,patients who undergo pancreaticoduodenectomy
+d02134__inflammation,Dobutamine,acute myocardial infarction
+d02145__intermittent claudication,Fisetin,peripheral arterial disease
+d02157__dyspepsia,Furazolidone,gastritis
+d02168__facial pain,Granisetron,tmd
+d02169__skin ulcer,Acetic Acid,"ulcer, skin"
+d02171__amyotrophic lateral sclerosis,Verdiperstat,amyotrophic lateral sclerosis
+d02183__respiratory hypersensitivity,Penehyclidine hydrochloride,respiratory hypersensitivity
+d02189__dengue,Remdesivir 100mg,dengue
+d02189__respiration disorders,Remdesivir,respiratory syncytial virus (rsv)
+d02206__gata2 deficiency,Cirtuvivint,acute myeloid leukemia
+d02206__sarcoma,Cirtuvivint,soft tissue sarcoma (sts)
+d02223__motor activity,Eldecalcitol,sarcopenia
+d02226__optic neuritis,Edaravone,optic neuritis
+d02228__acute lung injury,Belumosudil,lung transplant
+d02228__lung transplant rejection,Belumosudil,lung transplant rejection
+d02228__multiple myeloma,Belumosudil mesylate,multiple myeloma
+"d02254__auditory diseases, central",Clemastine Fumarate Combined With Pink Noise,central auditory processing disorder
+d02254__multiple sclerosis,Metformin and clemastine in combination,multiple sclerosis
+d02259__psoriasis,Ivarmacitinib,palmoplantar pustulosis (ppp)
+"d02263__anemia, hemolytic, autoimmune",rilzabrutinib,autoimmune haemolytic anaemia
+"d02263__anemia, sickle cell",Rilzabrutinib,sickle cell disease
+d02264__atrial fibrillation,Magnesium oxide,critical illness
+"d02281__mpox, monkeypox",Tecovirimat,monkeypox
+"d02282__leukoencephalopathy, progressive multifocal",Brincidofovir,progressive multifocal leukoencephalopathy
+d02287__agnosia,ACB,analgesia
+"d02307__carcinoma, squamous cell",RP1,squamous cell carcinoma
+"d02315__leukemia, myeloid, acute",Avapritinib,"aml, childhood"
+d02320__melanoma,tunlametinib,melanoma
+"d02321__anemia, sickle cell",Osivelotor,sickle cell disease
+d02322__thrombocytopenia,etamsylate,hematopoietic stem cell transplantation
+"d02323__colitis, ulcerative",Desloratadine,ulcerative colitis (uc)
+d02326__mycosis fungoides,Tulmimetostat,mycosis fungoides
+d02328__sleep apnea syndromes,Bexagliflozin 20 mg,sleep apnea
+d02329__sarcopenia,Oxandrolone,anterior cruciate ligament (acl) reconstruction
+d02345__acidosis,Urea in the dialysate,dysequilibrium syndrome
+d02345__hyponatremia,Urea,hyponatremia
+d02356__breast neoplasms,DFMO,cancer
+d02369__binge-eating disorder,Solriamfetol,binge eating disorder
+"d02369__depressive disorder, major",Solriamfetol 300 mg,major depressive disorder
+d02369__fatigue,Solriamfetol 75 MG,insomnia
+d02375__schizophrenia,Emraclidine,schizophrenia
+d02379__colorectal neoplasms,Eliglustat+Immune checkpoint inhibitor,colorectal cancer
+d02379__lymphoma,"Eliglustat, CD30 target immunotherapy",lymphoma
+d02388__bacterial infections,Ofloxacin,short bowel syndrome
+d02393__covid-19,Aviptadil,covid-19
+"d02398__leukemia, myeloid, acute",Rezatapopt,myelodysplastic syndrome
+d02403__anemia,Enarodustat,chronic kidney disease associated anemia
+d02408__migraine disorders,Tenoxicam Injectable Product,migraine
+d02419__pituitary acth hypersecretion,Fimepinostat,cushing disease
+d02429__chronic pain,"3,4-methylenedioxymethamphetamine",post traumatic stress disorder
+d02436__bacterial infections,Teicoplanin,bacterial infections
+d02447__alzheimer disease,Daridorexant 50 mg,alzheimer disease
+d02470__pruritus,Tricalm Hydrogel,immunotherapy-related pruritus
+d02489__biliary dyskinesia,Trimedat®,irritable bowel syndrome
+"d02496__dysentery, bacillary",Tebipenem Pivoxil,shigellosis
+d02498__anxiety disorders,Lofexidine,opioid use disorder
+"d02499__arthritis, psoriatic",Zasocitinib,psoriatic arthritis
+"d02499__colitis, ulcerative",Zasocitinib,crohn's disease
+d02499__hidradenitis suppurativa,Zasocitinib (Dose A),hidradenitis suppurativa
+"d02503__hepatitis b, chronic",NAs,chronic hepatitis b
+d02507__diabetic nephropathies,Vinpocetine,diabetic kidney disease
+d02507__parkinson disease,Vinpocetine,parkinson disease
+d02522__covid-19,NE3107,long covid
+d02522__parkinson disease,NE3107,parkinson disease
+d02544__diabetes mellitus,Dorzagliatin,diabetes mellitus
+"d02544__diabetes mellitus, type 2",Dorzagliatin,"diabetes mellitus, type 2"
+d02544__exocrine pancreatic insufficiency,Dorzagliatin,pancreatic insufficiency
+d02564__cystic fibrosis,Maralixibat 9.5 MG/ML [Livmarli],constipation chronic idiopathic
+"d02566__carcinoma, basal cell",ALA,basal cell carcinoma
+d02573__filariasis,Levamisole 3 days,loiasis
+d02573__nephrotic syndrome,Levamisole,nephrotic syndrome in children
+d02582__amyotrophic lateral sclerosis,Pridopidine,amyotrophic lateral sclerosis
+"d02588__anemia, sickle cell",Pociredir oral capsule(s),sickle cell disease
+d02592__agnosia,Suzetrigine (SUZ),pain control
+d02592__pain,Suzetrigine,pain
+d02600__appendicitis,Cefoxitin,appendicitis (diagnosis)
+d02631__alcohol drinking,[18F]NOS,alcohol use disorder
+d02631__alzheimer disease,[18F]NOS,alzheimer disease
+d02631__cerebrovascular disorders,iNO,cerebrovascular disorders
+d02632__obesity,Enobosarm,obesity & overweight
+"d02640__colitis, ulcerative",Mebendazole,ulcerative colitis
+d02644__trigeminal neuralgia,Basimglurant,trigeminal neuralgia
+d02645__cardiomyopathies,Ammonium Chloride,heart failure
+d02663__cognitive dysfunction,Butylphthalide,focal epilepsy
+d02673__tuberculosis,Sudapyridine,rifampin-resistant pulmonary tuberculosis
+d02693__neuroendocrine tumors,Triapine,metastatic digestive system neuroendocrine neoplasm
+d02701__anemia,Mitapivat,pediatric pyruvate kinase deficiency
+"d02701__anemia, hemolytic",Mitapivat,sickle cell disease
+"d02701__anemia, sickle cell",Mitapivat,sickle cell disease
+d02705__heat stress disorders,Elagolix Oral Tablet,menopause
+"d02715__colitis, ulcerative",Tilpisertib Fosmecarbil,ulcerative colitis
+"d02717__colitis, ulcerative",Rupatadine,ulcerative colitis
+d02717__renal insufficiency,Rupatadine,renal impairment
+d02724__trigeminal neuralgia,Oxcarbazepine,trigeminal neuralgia
+d02725__acute kidney injury,Giapreza,septic shock
+"d02725__brain injuries, traumatic",Angiotensin (1-7),traumatic brain injury
+"d02734__arthritis, psoriatic",Icotrokinra,"arthritis, psoriatic"
+"d02734__colitis, ulcerative",Icotrokinra,"colitis, ulcerative"
+d02734__crohn disease,Icotrokinra,crohn disease
+"d02769__shock, cardiogenic",Istaroxime,cardiogenic shock
+d02773__acquired immunodeficiency syndrome,Fostemsavir,human immunodeficiency virus (hiv)
+d02781__pulmonary arterial hypertension,Seralutinib,pulmonary arterial hypertension
+"d02808__diabetes mellitus, type 1",Dichloroacetate,"diabetes mellitus, type 1"
+d02809__sjogren syndrome with keratoconjunctivitis,TRYPTYR (Acoltremon ophthalmic solution 0.003%),sjogren syndrome with keratoconjunctivitis
+d02824__leukemia,Midostaurin,acute myeloid leukemia
+d02830__hypoglycemia,Avexitide,post bariatric hypoglycemia
+d02831__arthralgia,Dapansutrile,acute gout flare
+"d02831__diabetes mellitus, type 2",Dapansutrile,"diabetes mellitus, type 2"
+d02831__inflammation,dapansutrile,parkinson disease
+d02831__melanoma,Dapansutrile,melanoma
+d02834__malaria,DHAP,malaria asymptomatic parasitaemia
+d02841__bipolar disorder,OSU6162,bipolar depression
+d02841__depression,OSU6162,depression
+d02863__st elevation myocardial infarction,zalunfiban,st-elevation myocardial infarction (stemi)
+d02877__myelodysplastic syndromes,SX-682,myelodysplastic syndromes
+d02881__infections,Benzylpenicillin,infection
+"d02882__diabetes mellitus, type 2",ertugliflozine,type 2 diabetes
+"d02901__acth syndrome, ectopic",atumelnant,cushing syndrome
+d02924__non-alcoholic fatty liver disease,Miricorilant,nonalcoholic steatohepatitis (nash)
+d02931__amyotrophic lateral sclerosis,Darifenacin 7.5 MG Extended Release Oral Tablet,amyotrophic lateral sclerosis
+d02944__acquired immunodeficiency syndrome,Lenacapavir,human immunodeficiency virus
+d02944__hiv pre-exposure prophylaxis,Lenacapavir Injection,hiv pre-exposure prophylaxis
+d02949__cholangitis,Volixibat,primary biliary cholangitis
+"d02949__cholangitis, sclerosing",Volixibat,primary sclerosing cholangitis
+d02966__adenomatous polyposis coli,REC-4881,familial adenomatous polyposis
+d02996__essential tremor,Apomorphine Injectable Solution,parkinson disease
+d03014__colitis,Etrasimod,immune checkpoint inhibitor-related diarrhea and colitis
+d03028__diabetes mellitus,VA（anesthesia with sevoflurane and remifentanil）,postoperative delirium (pod)
+"d03028__leukemia, myeloid, acute",VA,"acute myeloid leukemia, adult"
+d03030__neoplasms,estazolam 1-2 mg,cancer
+d03031__babesiosis,Tafenoquine,babesiosis
+"d03034__epilepsies, myoclonic",Clemizole HCl,dravet syndrome
+d03034__lennox gastaut syndrome,Clemizole HCl,lennox gastaut syndrome
+d03043__spinal stenosis,Metaxalone 640 mg Oral Tablet,sciatica acute
+"d03048__parkinson disease, secondary",Terazosin,rem sleep behavior disorder
+d03052__tuberculosis,Alpibectir (GSK3729098),pulmonary tuberculosis
+d03058__opioid-related disorders,"Carfentanil, C-11",opioid use disorder
+d03075__autoimmune lymphoproliferative syndrome,Soquelitinib,autoimmune lymphoproliferative syndrome
+"d03075__dermatitis, atopic",Soquelitinib,atopic dermatitis
+d03093__alzheimer disease,Siponimod,alzheimer disease
+"d03102__hypertension, pulmonary",Frespaciguat,pulmonary hypertension
+d03104__arthralgia,Zanamivir,"influenza, human"
+d03104__dengue,Zanamivir,dengue fever
+d03111__nausea,Tradipitant,obesity
+d03114__carcinoma,TAS6417,advanced or metastatic nsclc harboring epidermal growth factor receptor (egfr) exon 20 insertion (ex20ins) mutations
+d03125__colorectal neoplasms,Vorbipiprant,colorectal cancer
+d03160__pemphigus,ONO-4059,pemphigus
+d03160__primary central nervous system lymphoma,ONO-4059,primary central nervous system lymphoma
+d03166__attention deficit disorder with hyperactivity,Cannabigerol,attention-deficit/hyperactivity disorder
+"d03177__lymphoma, t-cell, cutaneous",Hypericin,cutaneous t cell lymphoma
+d03196__primary central nervous system lymphoma,PAXALISIB,primary central nervous system lymphoma
+d03197__smoking,Kava,smoking
+"d03208__anemia, sickle cell",Etavopivat,sickle cell disease
+d03213__polycythemia vera,IMG-7289,essential thrombocythemia
+"d03213__thrombocythemia, essential",IMG-7289,"thrombocythemia, essential"
+d03226__bradycardia,Phosphocreatine,hypotension
+"d03253__mastocytosis, systemic",Elenestinib,indolent systemic mastocytosis
+d03267__hypertension,Eszopiclone 3 mg,insomnia
+"d03267__microcephaly, primary autosomal recessive, 6",Eszopiclone,obstructive sleep apnea
+d03289__acute-graft-versus-host disease,Uvadex,acute-graft-versus-host disease
+d03289__sarcoma,"Combination metyrosine-derivative, low-dose methoxsalen, phenytoin and sirolimus (MPS)","sarcoma, ewing"
+d03291__dermatomyositis,Brepocitinib,dermatomyositis
+d03291__lichen planus,Oral Brepocitinib,lichen planopilaris
+d03291__sarcoidosis,Oral Brepocitinib,cutaneous sarcoidosis
+d03305__hypertension,TUDCA,hypertension
+d03318__hyperaldosteronism,Baxdrostat,primary hyperaldosteronism
+d03322__astigmatism,Systane Complete,ophthalmology
+d03331__nash,CSG452,nash
+d03338__breast carcinoma in situ,Acolbifene Hydrochloride,breast atypical hyperplasia
+"d03352__multiple sclerosis, chronic progressive",Fenebrutinib,"multiple sclerosis, primary progressive"
+d03352__relapsing multiple sclerosis,Fenebrutinib,relapsing multiple sclerosis
+"d03354__lung diseases, interstitial",Nerandomilast,interstitial lung diseases
+d03355__diabetic macular edema,Tonabersat,diabetic macular edema
+"d03391__lymphoma, t-cell, peripheral",BCL regimen,peripheral t-cell lymphoma
+d03408__agnosia,Escin,postoperative pain
+d03415__obesity,Asiaticoside tablets,"overweight , obesity"
+d03424__pulmonary arterial hypertension,Treprostinil Palmitil,pulmonary arterial hypertension
+"d03450__lymphoma, non-hodgkin",cemsidomide,multiple myeloma
+d03460__idiopathic pulmonary fibrosis,Buloxibutid,idiopathic pulmonary fibrosis (ipf)
+d03472__depressive disorder,Enoxolone,unipolar depression
+d03474__post-acute covid-19 syndrome,Sonlicromanol,post covid condition
+"d03482__lupus erythematosus, systemic",Benazepril Pill,systemic lupus erythematosus
+d03502__cerebral infarction,Glycine,"ischemic stroke, hyperacute"
+d03515__cardiovascular diseases,Mosliciguat,pulmonary hypertension
+d03585__fibromyalgia,Crisugabalin,fibromyalgia
+d03585__restless legs syndrome,Crisugabalin,restless leg syndrome (rls)
+d03619__cystic fibrosis,129Xe,cystic fibrosis
+"d03619__lung diseases, interstitial",Hyperpolarized 129Xe,interstitial lung disease
+"d03638__leukemia, myeloid, acute",MHA,myeloid neoplasm
+d03644__alzheimer disease,Mevidalen,alzheimer disease
+"d03652__niemann-pick disease, type c",Nizubaglustat,niemann-pick type c disease
+d03662__dyspnea,dodecafluoropentane (0.025 mL/kg),mild respiratory distress
+d03670__alcoholism,PT150,alcohol use disorder
+d03690__leukoencephalopathies,Fosigotifator,vanishing white matter disease
+d03692__amyotrophic lateral sclerosis,Dazucorilant,amyotrophic lateral sclerosis
+d03743__burkitt lymphoma,Pidnarulex,burkitt lymphoma
+d03750__delayed emergence from anesthesia,pipecuronium bromide,neuromuscular blocking agents
+"d03787__lupus erythematosus, cutaneous",Enpatoran,systemic lupus erythematosus (sle)
+"d03802__histiocytosis, langerhans-cell",Luvometinib,langerhans cell histiocytosis (lch)
+d03826__sleep initiation and maintenance disorders,Magnesium glycinate,primary insomnia
+"d03861__acth syndrome, ectopic",clofutriben,type 2 diabetes
+"d03862__lymphoma, non-hodgkin",U16,relapsed or refractory non-hodgkin's lymphoma
+d03882__bipolar disorder,Icalcaprant,bipolar i disorder
+"d03882__depressive disorder, major",Icalcaprant,major depressive disorder
+d03884__cerebrovascular disorders,Daphnetin Capsule,cerebrovascular disorders
+d03917__diabetes mellitus,KL1333,primary mitochondrial disease
+"d03918__leukemia, myeloid, acute",SNDX-5613,acute myeloid leukemia
+"d03952__leukemia, myeloid, acute",mocravimod,adult acute myeloid leukemia
+d03955__myelodysplastic syndromes,SP-420,beta thalassemia major anemia
+"d03958__colitis, ulcerative",SAR443122,colitis ulcerative
+d03973__hemochromatosis,Vamifeport,homeostatic iron regulator gene-related hereditary hemochromatosis
+d03982__hereditary sensory and autonomic neuropathies,Netarsudil 0.02% Ophthalmic Solution [RHOPRESSA],rhegmatogenous retinal detachment
+"d04004__lymphoma, large b-cell, diffuse",GDP,"large cell lymphoma, diffuse"
+d04007__hypoxia,Consume 20mg of istradefylline,als
+d04009__dysmenorrhea,Vipoglanstat,endometriosis
+d04011__chronic cough,Gefapixant Citrate,chronic cough
+d04037__alcohol drinking,Sunobinop,alcohol use disorder
+"d04039__sleep apnea, central",Sivopixant,sleep apnea
+d04041__stroke,Zuranolone,post stroke depression
+d04059__bronchiolitis obliterans syndrome,Adrixetinib,chronic graft-versus-host disease
+d04078__atherosclerosis,Obicetrapib,dyslipidemias
+d04078__lipid metabolism,Obicetrapib,lipid metabolism
+"d04083__leukemia, lymphocytic, chronic, b-cell",Hydroxydaunomycin,richter syndrome
+d04097__epilepsy,Mangafodipir,epilepsy
+"d04120__lymphoma, non-hodgkin",CHP,post-transplant lymphoproliferative disorder
+d04164__ureter injury,Lumitrace,ureter injury
+"d04177__anemia, sickle cell",Motixafortide,sickle cell disease
+d04184__anemia,Tebapivat,myelodysplastic syndromes
+"d04184__anemia, sickle cell",Tebapivat,sickle cell disease
+d04194__liver cirrhosis,Rencofilstat,nonalcoholic steatohepatitis (nash)
+d04220__hyperuricemia,Dotinurad,tophaceous gout
+d04226__epilepsy,NBI-921352,scn8a developmental and epileptic encephalopathy syndrome
+d04231__atherosclerosis,Selnoflast,atherosclerosis
+d04247__inflammation,Diroximel fumarate (DRF),schizophrenia disorders
+d04264__fatigue,golexanolone,primary biliary cholangitis (pbc)
+d04283__hepatitis,Larsucosterol,hepatitis
+d04303__mycoses,Fosmanogepix IV infusion,invasive mold infections
+d04330__melanoma,Belvarafenib,melanoma
+d04358__pancreatitis,CM4620,acute pancreatitis
+d04380__graft vs host disease,Rovadicitinib,graft-versus-host disease
+"d04402__leukemia, myeloid, acute",zelenirstat,relapsed adult aml
+d04426__heart failure,Aldosterone,heart failure
+d04462__autoimmune diseases,Afimetoran,systemic lupus erythematosus
+d04476__crohn disease,Obefazimod,moderately to severely active crohn disease
+d04597__diabetes mellitus,Chromium,sacro iliac joint pain
+d04623__adjustment disorders,Afobazole,anxiety
+"d04625__lymphoma, large-cell, anaplastic",P regimen,pediatric anaplastic large cell lymphoma
+d04628__dermatomyositis,STS,systemic sclerosis
+d04642__hypertension,lorundrostat,hypertension
+d04684__atherosclerosis,Muvalaplin,elevated lp(a)
+"d04689__pulmonary disease, chronic obstructive",Ensifentrine,chronic obstructive pulmonary disease
+d04718__asthma,R848,innate inflammatory response

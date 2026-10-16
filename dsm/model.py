@@ -1,4 +1,4 @@
-"""Models: a tiny registry plus the xgb (default) and logreg wrappers.
+"""Models: a tiny registry plus the xgb (default), rf and logreg wrappers.
 
 All models implement `fit(X, y, X_val, y_val)`, `predict_proba`, and
 `feature_importances`. Adding one is a small wrapper + `@register`.
@@ -87,6 +87,49 @@ class XGBClassifierModel:
             except Exception:
                 pass  # older xgboost takes it as a fit-time arg instead
         self._clf.fit(X, y, sample_weight=sample_weight, eval_set=eval_set, verbose=False)
+
+    def predict_proba(self, X) -> np.ndarray:
+        return self._clf.predict_proba(X)
+
+    def feature_importances(self) -> Optional[np.ndarray]:
+        return getattr(self._clf, "feature_importances_", None)
+
+
+@register
+class RandomForestModel:
+    """Random-forest alternative to xgb. Class-weighted for imbalance; no early
+    stopping, so the inner-validation slice is ignored.
+    """
+
+    name = "rf"
+
+    DEFAULTS = dict(
+        n_estimators=500,
+        max_depth=None,
+        min_samples_leaf=2,
+        max_features="sqrt",
+        n_jobs=-1,
+    )
+
+    def __init__(
+        self,
+        *,
+        scale_pos_weight: Optional[float] = None,
+        random_state: int = 0,
+        **kwargs,
+    ) -> None:
+        from sklearn.ensemble import RandomForestClassifier
+
+        class_weight = (
+            "balanced" if scale_pos_weight is None else {0: 1.0, 1: float(scale_pos_weight)}
+        )
+        params = {**self.DEFAULTS, **kwargs}
+        self._clf = RandomForestClassifier(
+            class_weight=class_weight, random_state=random_state, **params
+        )
+
+    def fit(self, X, y, *, sample_weight=None, X_val=None, y_val=None) -> None:
+        self._clf.fit(X, y, sample_weight=sample_weight)
 
     def predict_proba(self, X) -> np.ndarray:
         return self._clf.predict_proba(X)
