@@ -1,0 +1,38 @@
+args: {'seeds': 2, 'hidden': 32, 'emb': 32, 'lr': 0.001, 'weight_decay': 0.0001, 'dropout': 0.1, 'batch_size': 256, 'max_epochs': 30, 'patience': 20, 'w_l2': 0.0, 'n_boot': 50, 'device': 'cpu', 'smoke': True, 'rebuild_features': False, 'tag': ''}
+features from runs/abl_md/model.joblib: inner=10347 val=1150 test=2637
+  seed 0 drug_only    best_epoch= 29 val_loss=1.0784 test_roc=0.6919
+  seed 0 disease_only best_epoch= 26 val_loss=1.1214 test_roc=0.6346
+  seed 0 additive     best_epoch= 26 val_loss=1.0343 test_roc=0.7111
+  seed 0 bilinear     best_epoch=  7 val_loss=1.0583 test_roc=0.7016
+  seed 1 drug_only    best_epoch= 14 val_loss=1.0847 test_roc=0.6883
+  seed 1 disease_only best_epoch= 28 val_loss=1.1265 test_roc=0.6174
+  seed 1 additive     best_epoch= 11 val_loss=1.0526 test_roc=0.6995
+  seed 1 bilinear     best_epoch=  6 val_loss=1.0510 test_roc=0.7020
+training done (5s); bootstrapping...
+subset        model  roc_auc  roc_sd  pr_auc  pr_sd  within_auc  within_lo  within_hi
+   all    drug_only    0.690   0.003   0.390  0.004       0.500      0.500      0.500
+   all disease_only    0.626   0.012   0.336  0.009       0.623      0.534      0.688
+   all     additive    0.705   0.008   0.413  0.008       0.621      0.546      0.667
+   all     bilinear    0.702   0.000   0.418  0.000       0.634      0.573      0.674
+  seen    drug_only    0.696   0.002   0.387  0.000       0.500      0.500      0.500
+  seen disease_only    0.626   0.012   0.329  0.009       0.626      0.551      0.681
+  seen     additive    0.713   0.006   0.415  0.004       0.623      0.561      0.669
+  seen     bilinear    0.707   0.000   0.419  0.001       0.636      0.582      0.687
+unseen    drug_only    0.654   0.012   0.429  0.038       0.500      0.500      0.500
+unseen disease_only    0.617   0.010   0.375  0.008       0.513      0.292      0.650
+unseen     additive    0.659   0.023   0.418  0.034       0.539      0.250      0.838
+unseen     bilinear    0.665   0.003   0.426  0.008       0.539      0.337      0.851
+
+subset     metric  delta     lo    hi  ci_excludes_0  seeds_bilinear_gt_additive  frac_drugs_bilinear_gt_additive
+   all    roc_auc -0.003 -0.013 0.005          False                           1                              NaN
+   all     pr_auc  0.005 -0.015 0.023          False                           2                              NaN
+   all within_auc  0.013 -0.042 0.060          False                           2                            0.259
+  seen    roc_auc -0.006 -0.017 0.003          False                           0                              NaN
+  seen     pr_auc  0.004 -0.017 0.018          False                           2                              NaN
+  seen within_auc  0.013 -0.033 0.067          False                           2                            0.260
+unseen    roc_auc  0.006 -0.019 0.026          False                           1                              NaN
+unseen     pr_auc  0.008 -0.030 0.048          False                           1                              NaN
+unseen within_auc  0.000 -0.044 0.119          False                           0                            0.250
+
+PRIMARY (all, ΔROC-AUC bilinear-additive): -0.0035 [-0.0126, +0.0046] -> no statistically meaningful improvement
+done in 8s

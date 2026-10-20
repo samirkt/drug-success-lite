@@ -32,6 +32,9 @@ deploy/
 # Large, regenerable per-drug prediction dumps from drug_disease_scan.py.
 figures/*_predictions.csv.gz
 
+# Regenerable feature cache for analysis/bilinear_interaction.
+analysis/bilinear_interaction/cache/
+
 # macOS.
 .DS_Store
 

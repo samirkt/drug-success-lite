@@ -102,6 +102,23 @@ additivity check and a within-drug label-permutation null. Criterion
 (pre-registered): within-drug Δ ≥ ~0.03 with CI excluding 0 while overall Δ <
 ~0.01.
 
+## `bilinear_interaction/` — neural additive vs bilinear drug × disease model
+
+    uv sync --group analysis   # torch, analysis-only dependency group
+    uv run --group analysis python analysis/bilinear_interaction/run.py [--smoke] [--w-l2 1e-2 --tag wl2_1e-2]
+
+**Trains models.** Four small PyTorch nets (drug-only, disease-only, additive
+`f_d + f_s`, bilinear `f_d + f_s + z_dᵀWz_s`) on the abl_md 50-d molecule /
+disease blocks (loaded from the saved `runs/abl_md` pipeline). The temporal
+split, stratified inner-val early stopping, and 5 seeds are shared by all
+models. Additive and bilinear share identical init and batches per seed, so
+the interaction term is the only difference. The script reports ROC/PR,
+within-drug AUC, and seen/unseen results, plus paired drug-cluster bootstrap
+CIs on bilinear − additive. It also writes `xgb_reference.csv`, which holds
+existing XGB numbers only (nothing is re-run). Result: ΔROC −0.006 [−0.013,
+0.001] and Δwithin-drug +0.012 [−0.033, 0.070], so there is no detectable
+interaction gain, which matches the XGB `interaction_test/`. See `notes.md`.
+
 ## `novelty_value/` - do biological features matter more for novel drugs?
 
 Post-hoc over the saved `abl_*` predictions (no training). Novelty = max ECFP4 Tanimoto to any other train+valid drug; AUC per model x novelty tertile (all test drugs and unseen-only), paired drug-cluster bootstrap deltas, and the low-minus-high similarity contrast for (full - molecule) and (md+X - md), X in {target, pathway, ADMET}. `uv run python analysis/novelty_value/run.py` -> `results_auc.csv`, `results_delta.csv`; write-up in `manuscript_notes.md`.
