@@ -1,0 +1,59 @@
+# TxGNN vs our model on our test set: summary
+
+## The question
+Does a model of therapeutic compatibility (TxGNN) generalize to FDA approval prediction, or does approval need
+outcome information? Metric: **pooled within-drug AUROC** (approved vs failed indications of the same drug;
+pair-weighted, ties count half, drug-level cluster bootstrap 95% CIs). Not the standard all-pairs AUROC: always
+state "within-drug" and the TxGNN version and subset. Our model scores 0.713 on all 208 eligible drugs (1,644 pairs).
+
+## What is built (`analysis/txgnn_comparison/`; TxGNN setup lives in `txgnn/`)
+* **TxGNN setup:** pretrained checkpoint, CPU. DGL 0.5.2 has no Mac ARM build; DGL 0.9.1 runs with no source changes.
+  Embeddings match the authors' saved ones to float precision.
+* **Comparison pipeline:** test pairs mapped to TxGNN (DrugBank id; ICD-10 -> MONDO -> disease nodes). 1,529 of 2,458
+  pairs are scoreable, giving **146 drugs / 785 pairs** for the comparison.
+* **Leakage controls:** inference-time edge masking, weak (the pair's own edges) and strong (all drug-disease edges of
+  the evaluated drugs); cross-check subsets without direct or adjacent-disease KG edges.
+* **XGBoost on TxGNN embeddings**, plus a control with the same learner on our own features.
+
+## Results (covered set, 146 drugs / 785 pairs)
+
+| Model | AUROC [95% CI] |
+|---|---|
+| Ours | 0.709 [0.644, 0.774] |
+| Disease approval-rate prior | 0.641 [0.573, 0.726] |
+| TxGNN as released | 0.696 [0.612, 0.757] |
+| TxGNN, pair's own edge removed | 0.687 [0.603, 0.749] |
+| TxGNN, all drug-disease edges removed | 0.589 [0.508, 0.660] |
+| XGB on masked TxGNN embeddings | 0.701 [0.638, 0.756] |
+| XGB on unmasked embeddings | 0.705 [0.627, 0.783] |
+| Same XGBoost on our features (control) | 0.724 [0.652, 0.792] |
+| TxGNN disease-only component | 0.449 [0.338, 0.551] |
+
+## What the results show
+1. TxGNN as released is indistinguishable from our model (-0.013 [-0.120, +0.080]).
+2. Direct-edge leakage is small: removing the pair's own edge changes almost nothing (-0.009).
+3. Removing all of a drug's known indications costs ~0.11 (0.696 -> 0.589). That mixes leakage with the model being
+   used on input it was not trained for, so it is a floor, not a clean leakage estimate.
+4. Adding approval labels recovers the loss: XGB on masked embeddings reaches 0.701 (+0.112 over the raw masked score,
+   CI just excludes zero). It does not beat our model or the same learner on our features.
+5. TxGNN's disease component carries no detectable approval signal (~0.45, CI includes 0.5); the approval prior gets 0.64.
+
+## Where this leaves the argument
+"Approval information improves disease selection over compatibility alone" is **directionally supported but not
+robust**: it holds against masked TxGNN (about +0.11 to +0.12, CIs only just excluding zero) and shows no detectable
+gain against TxGNN as released.
+
+## Open caveats
+* Disease mapping is unvalidated and has known errors (e.g. cytomegalovirus -> Burkitt lymphoma).
+* Leakage is bounded, not resolved: weights were trained on those edges, and `approval_date` is empty, so no temporal split.
+* Wide CIs (about +/-0.07 to 0.1) from a 146-drug sample.
+* Many comparisons, one hypothesis: only XGB-B (strong) vs ours was named in advance; the rest is exploratory.
+* 613 of 723 covered test drugs also appear in training (other indications).
+
+## Possible next steps
+* "Compatible-but-failed" lift analysis, and a test of whether TxGNN adds anything beyond the disease prior.
+* Positive control: does masked TxGNN still rank known indications highly?
+* Add the standard all-pairs AUROC and a macro-averaged variant to `run.py`.
+* Validate the disease mapping on a manually checked sample.
+
+Details, run order and per-subset tables: `README.md`; numbers: `results.csv`.
