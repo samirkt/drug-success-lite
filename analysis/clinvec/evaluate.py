@@ -7,7 +7,7 @@ Metrics: overall ROC/PR-AUC (dsm.evaluate.metrics, 1000-row bootstrap CI as in t
 metrics.json), within-drug pooled AUROC and top-1 (analysis/common.py, drug-cluster bootstrap,
 eligibility recomputed on the population). Deltas are paired (one drug resample serves both models).
 
-    uv run python analysis/clinvec/evaluate.py [seed] [abl_md|baseline_replica]
+    uv run python analysis/clinvec/evaluate.py [seed] [abl_md|baseline_replica|icd_do] [clinvec_|clinvec_do_]
 
 `baseline_replica` = the same recipe re-fit by this script's environment/seed (run.py --check-baseline),
 since the stored abl_md predictions do not reproduce bit-for-bit (see README).
@@ -28,6 +28,7 @@ from common import (cluster_bootstrap, cluster_bootstrap_rows, eligible, load_pr
 from dsm.evaluate import metrics  # noqa: E402
 
 BASE = sys.argv[2] if len(sys.argv) > 2 else "abl_md"
+PRE = sys.argv[3] if len(sys.argv) > 3 else "clinvec_"      # "clinvec_do_" for the disease-only pair
 
 
 def load(seed):
@@ -35,7 +36,7 @@ def load(seed):
     if BASE != "abl_md":
         p = pd.read_parquet(HERE / "predictions" / f"{BASE}_s{seed}.parquet").set_index("example_id")
         df[BASE] = df["example_id"].map(p["y_proba"])
-    for name in ("clinvec_full", "clinvec_covered"):
+    for name in (PRE + "full", PRE + "covered"):
         p = pd.read_parquet(HERE / "predictions" / f"{name}_s{seed}.parquet").set_index("example_id")
         df[name] = df["example_id"].map(p["y_proba"])           # NaN where the variant doesn't predict
     test = pd.read_parquet(DATASET)
@@ -94,11 +95,11 @@ def compare(df, pop, other, label):
 def main():
     seed = int(sys.argv[1]) if len(sys.argv) > 1 else 0
     df = load(seed)
-    rows = [compare(df, "covered", "clinvec_full", "A: covered subset | train=all rows, missing-feature strategy"),
-            compare(df, "covered", "clinvec_covered", "A': covered subset | train=covered rows only"),
-            compare(df, "full", "clinvec_full", "B: full cohort | missing-feature strategy")]
+    rows = [compare(df, "covered", PRE + "full", "A: covered subset | train=all rows, missing-feature strategy"),
+            compare(df, "covered", PRE + "covered", "A': covered subset | train=covered rows only"),
+            compare(df, "full", PRE + "full", "B: full cohort | missing-feature strategy")]
     res = pd.DataFrame(rows)
-    res.to_csv(HERE / f"results_{BASE}_s{seed}.csv", index=False)
+    res.to_csv(HERE / f"results_{BASE}_{PRE}s{seed}.csv", index=False)
     pd.set_option("display.width", 250)
     print(res.T.to_string())
 

@@ -8,6 +8,7 @@ Run order (`cache/` is gitignored):
 1. `uv run python analysis/clinvec/fetch.py` - ClinVec_icd10cm.csv + ClinGraph_nodes.csv from Harvard Dataverse (md5-checked)
 2. `uv run python analysis/clinvec/map_codes.py` - exact-match coverage -> `coverage.json`, `unmatched_codes.csv`
 3. `uv run python analysis/clinvec/run.py --seeds 0 1 2 3 4 --check-baseline` - fits models -> `predictions/`, `pca_info.json`
+3b. `uv run python analysis/clinvec/run.py --seeds 0 1 2 3 4 --disease-only` (molecule block dropped; writes `clinvec_do_*` and `icd_do`)
 4. `uv run python analysis/clinvec/evaluate.py <seed> baseline_replica` (per seed) -> `results_baseline_replica_s*.csv`;
    `results_all_seeds.csv` is their concatenation. `... 0 abl_md` compares to the stored baseline predictions.
 

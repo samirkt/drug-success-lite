@@ -1,0 +1,72 @@
+{
+  "clinvec_do_full_s0": {
+    "explained_variance_pca50": 0.9999710917472839,
+    "n_pca_fit_rows": 9072,
+    "n_pca_fit_unique_diseases": 1362,
+    "n_train": 11497,
+    "n_test": 2637
+  },
+  "clinvec_do_covered_s0": {
+    "explained_variance_pca50": 0.9999707937240601,
+    "n_pca_fit_rows": 9095,
+    "n_pca_fit_unique_diseases": 1384,
+    "n_train": 10106,
+    "n_test": 2086
+  },
+  "clinvec_do_full_s1": {
+    "explained_variance_pca50": 0.9999709129333496,
+    "n_pca_fit_rows": 9088,
+    "n_pca_fit_unique_diseases": 1367,
+    "n_train": 11497,
+    "n_test": 2637
+  },
+  "clinvec_do_covered_s1": {
+    "explained_variance_pca50": 0.9999712109565735,
+    "n_pca_fit_rows": 9095,
+    "n_pca_fit_unique_diseases": 1379,
+    "n_train": 10106,
+    "n_test": 2086
+  },
+  "clinvec_do_full_s2": {
+    "explained_variance_pca50": 0.9999707937240601,
+    "n_pca_fit_rows": 9102,
+    "n_pca_fit_unique_diseases": 1370,
+    "n_train": 11497,
+    "n_test": 2637
+  },
+  "clinvec_do_covered_s2": {
+    "explained_variance_pca50": 0.9999712109565735,
+    "n_pca_fit_rows": 9095,
+    "n_pca_fit_unique_diseases": 1372,
+    "n_train": 10106,
+    "n_test": 2086
+  },
+  "clinvec_do_full_s3": {
+    "explained_variance_pca50": 0.9999710321426392,
+    "n_pca_fit_rows": 9099,
+    "n_pca_fit_unique_diseases": 1369,
+    "n_train": 11497,
+    "n_test": 2637
+  },
+  "clinvec_do_covered_s3": {
+    "explained_variance_pca50": 0.9999712109565735,
+    "n_pca_fit_rows": 9095,
+    "n_pca_fit_unique_diseases": 1374,
+    "n_train": 10106,
+    "n_test": 2086
+  },
+  "clinvec_do_full_s4": {
+    "explained_variance_pca50": 0.9999712705612183,
+    "n_pca_fit_rows": 9077,
+    "n_pca_fit_unique_diseases": 1374,
+    "n_train": 11497,
+    "n_test": 2637
+  },
+  "clinvec_do_covered_s4": {
+    "explained_variance_pca50": 0.9999713897705078,
+    "n_pca_fit_rows": 9095,
+    "n_pca_fit_unique_diseases": 1367,
+    "n_train": 10106,
+    "n_test": 2086
+  }
+}

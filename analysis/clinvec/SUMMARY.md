@@ -59,3 +59,27 @@ and to newer-approved therapeutic areas. No patient data or approval labels are 
 but indirect temporal leakage cannot be ruled out, and any ClinVec gain would be an optimistic estimate. Since no robust gain was
 found, this does not change the conclusion. Newer ICD-10-CM codes (post-2019) exist in the graph but not in the 2019-era pipeline;
 those are among the codes that fail to match.
+
+## Disease-only models (no molecule features)
+Same setup with the molecule block dropped: ICD multi-hot + hierarchy tokens + SVD-50 vs. ClinVec PCA-50 (+ missing flag). Mean of 5 seeds.
+`run.py --disease-only`; per-seed numbers in `results_disease_only_all_seeds.csv`.
+
+| Population | Metric | ICD | ClinVec | Delta (mean) |
+|---|---|---|---|---|
+| **Covered subset** (2,086 rows, 179 eligible drugs), train on all rows + missing flag | ROC-AUC | 0.640 | 0.647 | +0.007 |
+| | PR-AUC | 0.391 | 0.396 | +0.005 |
+| | within-drug AUROC | 0.660 | 0.645 | -0.014 |
+| | top-1 | 0.545 | 0.597 | +0.051 |
+| Covered subset, train on covered rows only | ROC / PR | 0.640 / 0.391 | 0.644 / 0.396 | +0.004 / +0.005 |
+| | within-drug AUROC / top-1 | 0.660 / 0.545 | 0.648 / 0.582 | -0.011 / +0.037 |
+| **Full cohort** (2,637 rows, 212 eligible drugs), missing-feature strategy | ROC-AUC | 0.666 | 0.617 | **-0.049** |
+| | PR-AUC | 0.382 | 0.354 | **-0.029** |
+| | within-drug AUROC | 0.678 | 0.629 | **-0.049** |
+| | top-1 | 0.527 | 0.525 | -0.002 |
+
+- Covered subset: ROC-AUC and PR-AUC deltas are small and their CIs span 0 in every seed. The top-1 gain (+0.04 to +0.05) has CIs that exclude 0 in
+  only 2-3 of 5 seeds and are wide (about +/-0.07), and within-drug AUROC moves slightly the other way, so there is no consistent gain.
+- Full cohort: ClinVec is worse on ROC-AUC in all 5 seeds (CIs exclude 0) and on within-drug AUROC in 4 of 5. This is again mostly the 21% of test
+  pairs with no embedding, where the ICD model still has hierarchy tokens.
+- Disease-only ROC-AUC (about 0.64-0.67) is well below the molecule+disease models (about 0.75-0.76), so the molecule features carry most of the signal.
+- Top-1 random baseline is 0.430 on the covered subset and 0.407 on the full cohort; both disease-only models are above it.

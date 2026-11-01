@@ -35,7 +35,7 @@ N_COMP = 50
 OUT = HERE / "predictions"
 
 
-def fit_predict_clinvec(train_df, test_df, index, emb, *, seed, covered_only):
+def fit_predict_clinvec(train_df, test_df, index, emb, *, seed, covered_only, use_mol=True):
     """Returns (test scores, info dict). PCA reducers fit on the inner-train slice only."""
     tr_vec, tr_cov = pooled(train_df, index, emb)
     te_vec, te_cov = pooled(test_df, index, emb)
@@ -58,7 +58,8 @@ def fit_predict_clinvec(train_df, test_df, index, emb, *, seed, covered_only):
         d = np.zeros((len(vec), N_COMP), dtype=np.float32)   # uncovered -> PCA-space train mean (0)
         if cov.any():
             d[cov] = dis_pca.transform(vec[cov])
-        return np.hstack([mol_pca.transform(mol_m), d, (~cov).astype(np.float32)[:, None]]).astype(np.float32)
+        blocks = ([mol_pca.transform(mol_m)] if use_mol else []) + [d, (~cov).astype(np.float32)[:, None]]
+        return np.hstack(blocks).astype(np.float32)
 
     X_tr, X_te = feats(mol_tr, tr_vec, tr_cov), feats(mol_te, te_vec, te_cov)
     y_inner, y_val = y[inner_idx], y[val_idx]
@@ -84,6 +85,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--seeds", type=int, nargs="+", default=[0])
     ap.add_argument("--check-baseline", action="store_true")
+    ap.add_argument("--disease-only", action="store_true",
+                    help="drop the molecule block: writes clinvec_do_{full,covered} and icd_do (ICD multi-hot+SVD-50)")
     a = ap.parse_args()
     df = pd.read_parquet(DATASET)
     train_df = df[df.split.isin(["train", "valid"])].reset_index(drop=True)
@@ -91,15 +94,19 @@ def main():
     index, emb = load_clinvec()
     infos = {}
     for seed in a.seeds:
-        for name, cov_only in (("clinvec_full", False), ("clinvec_covered", True)):
-            te, s, info = fit_predict_clinvec(train_df, test_df, index, emb, seed=seed, covered_only=cov_only)
+        pre = "clinvec_do_" if a.disease_only else "clinvec_"
+        for name, cov_only in ((pre + "full", False), (pre + "covered", True)):
+            te, s, info = fit_predict_clinvec(train_df, test_df, index, emb, seed=seed, covered_only=cov_only,
+                                              use_mol=not a.disease_only)
             write(te, s, name, seed); infos[f"{name}_s{seed}"] = info
             print(name, seed, info, flush=True)
-        if a.check_baseline:
-            pipe, clf, *_ = fit_encoders_clf(train_df, ("molecule", "disease"), model="xgb", seed=seed, pca=N_COMP)
-            write(test_df, clf.predict_proba(pipe.transform(test_df))[:, 1], "baseline_replica", seed)
-            print("baseline_replica", seed, flush=True)
-    (HERE / "pca_info.json").write_text(json.dumps(infos, indent=2))
+        if a.check_baseline or a.disease_only:
+            feats = ("disease",) if a.disease_only else ("molecule", "disease")
+            pipe, clf, *_ = fit_encoders_clf(train_df, feats, model="xgb", seed=seed, pca=N_COMP)
+            name = "icd_do" if a.disease_only else "baseline_replica"
+            write(test_df, clf.predict_proba(pipe.transform(test_df))[:, 1], name, seed)
+            print(name, seed, flush=True)
+    (HERE / ("pca_info_disease_only.json" if a.disease_only else "pca_info.json")).write_text(json.dumps(infos, indent=2))
 
 
 if __name__ == "__main__":
