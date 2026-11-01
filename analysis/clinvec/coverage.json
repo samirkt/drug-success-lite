@@ -1,0 +1,27 @@
+{
+  "clinvec_icd10cm_codes": 34842,
+  "clinvec_dim": 128,
+  "our_unique_codes": 6658,
+  "codes_matched": 4195,
+  "codes_matched_pct": 0.6300690898167618,
+  "unique_diseases(code sets)": 1967,
+  "diseases_covered_pct": 0.8088459583121504,
+  "diseases_fully_covered_pct": 0.44738179969496694,
+  "unique_indication_strings": 4190,
+  "pairs_covered_pct_all": 0.862600820716004,
+  "pairs_fully_covered_pct_all": 0.3570114617235036,
+  "pairs_covered_pct_train": 0.8790119161520397,
+  "pairs_covered_pct_test": 0.7910504361016306,
+  "test_pairs": 2637,
+  "test_pairs_covered": 2086,
+  "mean_frac_codes_matched_among_covered": 0.7937915963629546,
+  "pos_rate_covered_test": 0.2660594439117929,
+  "pos_rate_uncovered_test": 0.12522686025408347,
+  "code_match_rate_by_length": {
+    "3": 0.812,
+    "4": 0.736,
+    "5": 0.718,
+    "6": 0.779,
+    "7": 0.0
+  }
+}
