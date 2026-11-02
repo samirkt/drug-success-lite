@@ -41,7 +41,8 @@ DRUG_DIS = ("indication", "contraindication", "off-label use")
 MODELS = ["ours", "prior", "txgnn_mean", "txgnn_max",
           "txgnn_weak", "txgnn_strong", "txgnn_weak_max", "txgnn_strong_max",
           "txgnn_dis", "txgnn_dis_strong", "txgnn_resid", "txgnn_resid_strong",
-          "xgb_B_strong", "xgb_A_strong", "xgb_C_strong", "xgb_B_ctrl", "xgb_A_ctrl", "xgb_C_ctrl", "xgb_own"]
+          "xgb_B_strong", "xgb_A_strong", "xgb_C_strong", "xgb_B_ctrl", "xgb_A_ctrl", "xgb_C_ctrl", "xgb_own",
+          "txgnn_w0_strong", "txgnn_w0_ctrl", "head_strong", "head_ctrl", "head_scratch_strong", "kg_degree_orig"]
 DELTAS = [("txgnn_mean", "ours"), ("txgnn_mean", "prior"), ("ours", "prior"), ("txgnn_max", "ours"),
           ("txgnn_weak", "txgnn_mean"), ("txgnn_strong", "txgnn_mean"),
           ("txgnn_weak", "ours"), ("txgnn_strong", "ours"), ("txgnn_strong", "prior"),
@@ -50,7 +51,10 @@ DELTAS = [("txgnn_mean", "ours"), ("txgnn_mean", "prior"), ("ours", "prior"), ("
           ("xgb_B_strong", "ours"), ("xgb_B_strong", "txgnn_strong"), ("xgb_B_strong", "prior"),
           ("xgb_B_strong", "xgb_C_strong"), ("xgb_B_strong", "xgb_own"), ("xgb_own", "ours"),
           ("xgb_B_ctrl", "ours"), ("xgb_B_ctrl", "txgnn_mean"), ("xgb_B_ctrl", "xgb_B_strong"),
-          ("xgb_B_ctrl", "xgb_own"), ("xgb_own", "prior")]
+          ("xgb_B_ctrl", "xgb_own"), ("xgb_own", "prior"),
+          ("head_strong", "txgnn_w0_strong"), ("head_strong", "head_scratch_strong"), ("head_ctrl", "txgnn_w0_ctrl"),
+          ("head_strong", "ours"), ("head_strong", "xgb_B_strong"), ("head_scratch_strong", "txgnn_w0_strong"),
+          ("txgnn_w0_strong", "kg_degree_orig")]
 
 
 def norm(i) -> str:
@@ -106,6 +110,9 @@ def load() -> pd.DataFrame:
     if xs.exists():                                   # stage 4 (xgb_on_embeddings.py), keyed on (drug, ICD set)
         x = pd.read_csv(xs, keep_default_na=False)
         out = out.merge(x, on=["drug", "icd_key"], how="left")
+    hs = HERE / "head_scores.csv"
+    if hs.exists():                                   # stage 4e (finetune_head.py), keyed on (drug, ICD set)
+        out = out.merge(pd.read_csv(hs, keep_default_na=False), on=["drug", "icd_key"], how="left")
     return out
 
 

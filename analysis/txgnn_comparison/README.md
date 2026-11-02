@@ -1,5 +1,8 @@
 # TxGNN vs our model — pooled within-drug AUC on the same test set
 
+> **Counting note.** In `results.csv` and the tables, "pairs" means approved-vs-failed *comparisons* within a drug (the unit the AUROC is computed over), not drug-indication rows. E.g. the covered set is 146 drugs / 623 drug-indication rows / 785 comparisons. Row counts: 2,458 test pairs, 1,529 covered, of which 119 have a direct KG edge.
+
+
 Question: for drugs with both an approved and a failed indication in the held-out test set, how often does
 the pretrained TxGNN score the approved indication higher — compared with our molecule+disease model on
 the *same* pairs? Metric is the pooled pair-weighted concordance AUC from `drug_disease_scan.py` /
@@ -13,6 +16,8 @@ Table S7; CIs are the drug-level cluster bootstrap from `analysis/common.py` (n_
     uv run python analysis/txgnn_comparison/xgb_prep.py                    # 4a. map all dataset rows to TxGNN nodes
     txgnn/.venv/bin/python analysis/txgnn_comparison/embed_txgnn.py        # 4b. TxGNN node embeddings (ctrl + strong-masked)
     uv run python analysis/txgnn_comparison/xgb_on_embeddings.py           # 4c. XGBoost on embeddings + own-feature control
+    txgnn/.venv/bin/python analysis/txgnn_comparison/export_head.py        # 4d. DistMult head inputs (post-prototype), ~40 s
+    uv run python analysis/txgnn_comparison/finetune_head.py               # 4e. fine-tune the head on our labels, ~20 s
     uv run python analysis/txgnn_comparison/run.py                         # 3. AUCs + bootstrap -> results.csv (run last)
 
 Stage 2 needs the TxGNN setup in `txgnn/` (`txgnn/setup.sh`, see `txgnn/README.md`). Stage 1 asserts it
@@ -141,6 +146,75 @@ Unmasked − strong (XGB-B) +0.004 [−0.065, +0.082]. Single-node pairs (63 dru
   act as a drug identifier; our model has the same property. CIs resample test drugs only, not retraining.
   Embeddings are from one checkpoint; training sees only covered rows (61% of the data).
 
+## Fine-tuned DistMult head (`export_head.py`, `finetune_head.py`)
+
+Does supervision help when it goes through **TxGNN's own scoring function**? TxGNN's indication score is
+`(h_drug ⊙ z_disease) · w0`, where `z_disease` is the disease embedding *after* the prototype step and `w0` is the
+`rev_indication` row of `w_rels`. With the encoder frozen, fine-tuning that head is logistic regression on the 512
+features `x = h_drug ⊙ mean_nodes(z)`: `logit = x·w + b`, class-weighted BCE + `λ/2·||w − w_ref||²`, L-BFGS.
+That is 513 parameters, so the whole stage takes about 1 min on a laptop CPU (export 40 s, fit 20 s).
+* Variants:
+  * `head_strong` (primary): strong-masked embeddings, initialized at and pulled toward `w0`.
+  * `head_ctrl`: the same on unmasked embeddings.
+  * `head_scratch_strong`: strong-masked embeddings, initialized at and pulled toward 0.
+* All three share the same frozen pretrained encoder, so pretrained vs scratch tests the **pretrained scoring
+  vector `w0`, not encoder pretraining**.
+* Zero-shot baselines (`txgnn_w0_*`) are `w = w0` on the **exact same** embeddings. The strong mask removes all
+  drug-disease edges of all 1,749 dataset drugs, as in the XGB analysis. That differs from the
+  evaluated-drugs-only mask behind `txgnn_strong` (0.589), so the fine-tuning lift is measured against
+  `txgnn_w0_strong`.
+* λ (1e-4…1e2) is picked per variant by 3-fold drug-grouped CV on training rows. The folds hold 157 / 145 / 144
+  eligible drugs (3,270 / 2,503 / 3,149 comparisons; at least 50 is asserted). `w = w0` is scored on the same folds.
+* Checks:
+  * The ctrl reconstruction matches `txgnn_scores.csv` (max diff 1.1e-5) and `txgnn_w0_ctrl` equals `txgnn_mean`.
+  * Strong drug embeddings equal `emb_strong.npz`.
+
+| Covered set (146 drugs / 785 comparisons) | AUC [95% CI] |
+|---|---|
+| ours | 0.709 [0.644, 0.774] |
+| TxGNN zero-shot, unmasked (`txgnn_w0_ctrl`) | 0.696 [0.612, 0.757] |
+| TxGNN zero-shot, strong (`txgnn_w0_strong`) | 0.578 [0.485, 0.665] |
+| **head_strong** (λ=0.01, cos(w, w0)=0.42) | **0.662 [0.580, 0.738]** |
+| head_scratch_strong (λ=0.01) | 0.666 [0.591, 0.734] |
+| head_ctrl (CV chose λ=100, i.e. w ≈ w0) | 0.705 [0.619, 0.768] |
+| leakage diagnostic: original indication degree alone | 0.580 [0.513, 0.646] |
+
+Differences:
+* Fine-tuning lift, **head_strong − txgnn_w0_strong: +0.084 [−0.069, +0.232]** (primary).
+* head_strong − head_scratch_strong: −0.004 [−0.017, +0.013].
+* head_ctrl − txgnn_w0_ctrl: +0.009 [−0.002, +0.019].
+* head_strong − ours: −0.047 [−0.106, +0.025].
+* head_strong − xgb_B_strong: −0.039 [−0.118, +0.046].
+
+On pairs with no direct or adjacent-disease edge (103 drugs), the lift is +0.000 [−0.142, +0.138]. On single-node
+pairs (63 drugs) it is +0.116 [−0.061, +0.308].
+
+**Reading.**
+* Retraining the head on masked embeddings moves the CV score from 0.555 (w0) to 0.619 and the test score from
+  0.578 to 0.662, but the test CI spans zero. On the cleanest subset the gain is nil.
+* The pretrained `w0` contributes nothing once the head is fit. The scratch head is indistinguishable, and the
+  chosen head is far from `w0` (|w − w0| / |w0| = 1.11). The masked embeddings carry some label-relevant signal
+  that a linear head can pick up, but TxGNN's learned relation vector is not what holds it.
+* Unmasked, CV keeps the head at `w0`: there is nothing to gain over the released head.
+* A linear head stays below our model and below XGB-B on the same embeddings (both CIs span zero).
+
+**Prototype-step leakage.** Message passing runs on the masked graph: 0 drug-disease edges of masked drugs remain
+(asserted). The prototype similarity profiles use only `disease_disease` and `rev_disease_protein` edges, which the
+mask leaves byte-identical (asserted), so the similarity matrix cannot carry masked edges. Prototype keys are taken
+from the masked `h`. Two channels stay open:
+1. **Disease degree.** The key set and the rarity coefficient read each disease's indication degree from the
+   original graph. Taken alone, that degree scores 0.580 within-drug, the same as `txgnn_w0_strong` (0.578;
+   difference −0.002 [−0.134, +0.117]). So the zero-shot masked score is no better than this residual
+   disease-popularity channel. It is a count, not drug identity.
+2. **Weights.** Layer weights, `w0` and the input embeddings were trained on the full KG, including the masked edges.
+   No inference-time mask removes that, and it applies to every strong-masked number in this README.
+
+Further caveat: 613 of 723 covered test drugs also appear in training (other indications).
+
+**Stopping rule (pre-set).** Full encoder fine-tuning would be considered only if `head_strong` beat
+`txgnn_w0_strong` with a CI excluding zero while still trailing ours / `xgb_own`. The CI spans zero, so it is not
+pursued.
+
 ## Caveats
 
 * **Coverage.** 1,529 of 2,458 pairs (62%) have both a drug and a disease in TxGNN; after eligibility that is 146
@@ -155,8 +229,12 @@ Unmasked − strong (XGB-B) +0.004 [−0.065, +0.082]. Single-node pairs (63 dru
 * **Leakage.** See the leakage test above. Not resolved: `approval_date` is empty, so I cannot tell whether a
   KG edge predates an approval, and an ICD-to-node mapping miss can hide the node that carries the edge from the
   weak mask and the pair-exclusion subsets (the strong mask covers it for evaluated drugs).
-* **Different targets.** TxGNN scores "is the drug indicated for the disease"; our labels are trial
-  approval vs failure. Public issues (mims-harvard/TxGNN #25, #29) report the released checkpoints
+* **Different targets.** TxGNN scores "is the drug indicated for the disease"; our labels are FDA
+  approval vs no FDA approval of the specific drug-indication pair. TxGNN's indication / off-label edges come from
+  broader sources (other countries, other formulations, established off-label use), and this analysis matches
+  drugs by DrugBank id, which collapses product-level formulations in our rows. Of 1,163 covered no-approval
+  pairs, 14 are direct KG indication edges (e.g. itraconazole / coccidioidomycosis, AmBisome / leishmaniasis);
+  some are formulation or mapping mismatches, not necessarily true compatible-but-unapproved pairs. Public issues (mims-harvard/TxGNN #25, #29) report the released checkpoints
   underperforming the paper.
 * Fidelity: the CPU/DGL 0.9.1 setup reproduces the authors' saved node embeddings to float precision
   (`txgnn/README.md`).
