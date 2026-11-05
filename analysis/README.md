@@ -135,3 +135,13 @@ has a paired seen-drug control and disease-only / prior baselines.
 * Full model (adds target / pathway / ADMET): unseen 0.637 (≈ prior), seen 0.708, gap +0.070 (10/10).
 
 See `unseen_drug_cv/README.md`.
+
+## `evidence_stratified/` - does the gap to masked TxGNN grow as disease evidence falls?
+
+    uv run python analysis/evidence_stratified/run.py
+
+Post-hoc over the `txgnn_comparison/` scores (no training). Stratifies by the number of non-evaluated drugs with a KG indication edge to the disease (0 / 1-4 / 5+).
+* Ours - masked TxGNN: Low +0.043, Medium +0.289, High +0.129.
+* Low - High: -0.086 [-0.394, +0.312]. The hypothesis is not supported, but the test is underpowered (327 of 785 comparisons stay within a level).
+* Full model (`run_full.py`): Low - High -0.062 [-0.380, +0.319], same conclusion; full - molecule+disease overall -0.001 [-0.036, +0.031].
+See `evidence_stratified/RESULTS.md`.
