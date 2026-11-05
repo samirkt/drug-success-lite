@@ -44,3 +44,12 @@ __pycache__/
 *.pyc
 .pytest_cache/
 uv.lock
+
+# Regenerable feature / OOF caches and smoke-run outputs for analysis/pairwise_ranking.
+analysis/pairwise_ranking/cache/
+analysis/pairwise_ranking/reranker/cache/
+analysis/pairwise_ranking/**/*_smoke.*
+analysis/pairwise_ranking/runs_smoke/
+
+# Large, regenerable out-of-fold predictions for analysis/unseen_drug_cv.
+analysis/unseen_drug_cv/oof_full.parquet
