@@ -1,0 +1,12 @@
+# Pinned for macOS arm64 / CPython 3.8. DGL 0.5.2 (TxGNN's stated version) has no arm64 wheel; see README.
+torch==1.12.1
+dgl==0.9.1
+numpy==1.23.5
+pandas==1.5.3
+scipy
+scikit-learn==1.2.2
+matplotlib
+tqdm
+goatools
+requests
+gdown

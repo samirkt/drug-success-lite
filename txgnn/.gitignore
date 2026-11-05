@@ -1,0 +1,6 @@
+.venv/
+vendor/
+data/
+model_ckpt/
+__pycache__/
+.dl_tmp.sh
