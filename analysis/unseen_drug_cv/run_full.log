@@ -1,0 +1,129 @@
+recipe check: reproduces repro/models/molecule_disease.pkl (max abs diff 0.0e+00)
+recipe check: reproduces repro/models/full.pkl (max abs diff 0.0e+00)
+pool: 14134 rows, 3238 drugs, 711 with mixed outcomes (8083 rows)
+repeat 0 [all]: md_unseen 0.617 [0.585, 0.648]  full_unseen 0.639 [0.602, 0.676]  prior_unseen 0.647 [0.618, 0.673]  full_unseen-prior_unseen -0.008 [-0.049, 0.031]  (711 drugs, 28705 pairs)
+repeat 0 [paired]: md_seen 0.704 [0.673, 0.736]  md_unseen 0.621 [0.586, 0.653]  full_seen 0.726 [0.698, 0.754]  full_unseen 0.642 [0.608, 0.677]  full_seen-full_unseen 0.083 [0.041, 0.128]  (487 drugs, 5708 pairs)
+  (57s)
+repeat 1 [all]: md_unseen 0.607 [0.581, 0.634]  full_unseen 0.634 [0.598, 0.673]  prior_unseen 0.651 [0.620, 0.677]  full_unseen-prior_unseen -0.017 [-0.063, 0.032]  (711 drugs, 28705 pairs)
+repeat 1 [paired]: md_seen 0.703 [0.673, 0.734]  md_unseen 0.617 [0.590, 0.648]  full_seen 0.708 [0.667, 0.745]  full_unseen 0.634 [0.595, 0.673]  full_seen-full_unseen 0.074 [0.035, 0.114]  (523 drugs, 5699 pairs)
+  (52s)
+repeat 2 [all]: md_unseen 0.628 [0.597, 0.657]  full_unseen 0.649 [0.613, 0.680]  prior_unseen 0.645 [0.619, 0.669]  full_unseen-prior_unseen 0.004 [-0.031, 0.035]  (711 drugs, 28705 pairs)
+repeat 2 [paired]: md_seen 0.694 [0.658, 0.727]  md_unseen 0.626 [0.598, 0.655]  full_seen 0.698 [0.658, 0.734]  full_unseen 0.648 [0.611, 0.680]  full_seen-full_unseen 0.050 [0.014, 0.092]  (498 drugs, 5823 pairs)
+  (56s)
+repeat 3 [all]: md_unseen 0.618 [0.586, 0.647]  full_unseen 0.634 [0.595, 0.669]  prior_unseen 0.644 [0.609, 0.675]  full_unseen-prior_unseen -0.011 [-0.059, 0.035]  (711 drugs, 28705 pairs)
+repeat 3 [paired]: md_seen 0.693 [0.665, 0.721]  md_unseen 0.624 [0.590, 0.653]  full_seen 0.714 [0.685, 0.746]  full_unseen 0.647 [0.609, 0.683]  full_seen-full_unseen 0.067 [0.029, 0.112]  (476 drugs, 5605 pairs)
+  (50s)
+repeat 4 [all]: md_unseen 0.641 [0.613, 0.667]  full_unseen 0.657 [0.628, 0.688]  prior_unseen 0.658 [0.629, 0.680]  full_unseen-prior_unseen -0.000 [-0.038, 0.036]  (711 drugs, 28705 pairs)
+repeat 4 [paired]: md_seen 0.694 [0.661, 0.724]  md_unseen 0.636 [0.607, 0.663]  full_seen 0.702 [0.669, 0.733]  full_unseen 0.651 [0.616, 0.685]  full_seen-full_unseen 0.051 [0.002, 0.098]  (495 drugs, 5769 pairs)
+  (53s)
+repeat 5 [all]: md_unseen 0.620 [0.586, 0.649]  full_unseen 0.633 [0.592, 0.671]  prior_unseen 0.643 [0.611, 0.671]  full_unseen-prior_unseen -0.010 [-0.052, 0.029]  (711 drugs, 28705 pairs)
+repeat 5 [paired]: md_seen 0.704 [0.674, 0.735]  md_unseen 0.622 [0.585, 0.655]  full_seen 0.710 [0.679, 0.740]  full_unseen 0.636 [0.591, 0.671]  full_seen-full_unseen 0.074 [0.028, 0.128]  (491 drugs, 5775 pairs)
+  (56s)
+repeat 6 [all]: md_unseen 0.629 [0.597, 0.661]  full_unseen 0.650 [0.617, 0.680]  prior_unseen 0.657 [0.631, 0.680]  full_unseen-prior_unseen -0.007 [-0.042, 0.026]  (711 drugs, 28705 pairs)
+repeat 6 [paired]: md_seen 0.702 [0.664, 0.733]  md_unseen 0.638 [0.603, 0.668]  full_seen 0.724 [0.691, 0.752]  full_unseen 0.662 [0.626, 0.692]  full_seen-full_unseen 0.062 [0.021, 0.106]  (500 drugs, 5769 pairs)
+  (55s)
+repeat 7 [all]: md_unseen 0.633 [0.610, 0.655]  full_unseen 0.628 [0.593, 0.661]  prior_unseen 0.651 [0.621, 0.676]  full_unseen-prior_unseen -0.023 [-0.067, 0.020]  (711 drugs, 28705 pairs)
+repeat 7 [paired]: md_seen 0.698 [0.664, 0.731]  md_unseen 0.627 [0.603, 0.653]  full_seen 0.708 [0.677, 0.739]  full_unseen 0.621 [0.586, 0.660]  full_seen-full_unseen 0.087 [0.042, 0.135]  (502 drugs, 5704 pairs)
+  (58s)
+repeat 8 [all]: md_unseen 0.624 [0.589, 0.658]  full_unseen 0.637 [0.605, 0.667]  prior_unseen 0.658 [0.630, 0.682]  full_unseen-prior_unseen -0.021 [-0.059, 0.016]  (711 drugs, 28705 pairs)
+repeat 8 [paired]: md_seen 0.688 [0.658, 0.719]  md_unseen 0.613 [0.574, 0.652]  full_seen 0.702 [0.674, 0.732]  full_unseen 0.628 [0.596, 0.659]  full_seen-full_unseen 0.074 [0.037, 0.116]  (488 drugs, 5773 pairs)
+  (61s)
+repeat 9 [all]: md_unseen 0.618 [0.584, 0.651]  full_unseen 0.637 [0.604, 0.670]  prior_unseen 0.660 [0.634, 0.682]  full_unseen-prior_unseen -0.022 [-0.060, 0.016]  (711 drugs, 28705 pairs)
+repeat 9 [paired]: md_seen 0.696 [0.664, 0.727]  md_unseen 0.621 [0.589, 0.653]  full_seen 0.706 [0.674, 0.736]  full_unseen 0.639 [0.605, 0.673]  full_seen-full_unseen 0.067 [0.017, 0.115]  (508 drugs, 5829 pairs)
+  (53s)
+
+subset  basis                         metric  median    min    max  median_ci_lo  median_ci_hi  ci_excludes_0_pos  ci_excludes_0_neg  n_drugs  n_pairs  repeats
+   all    all                      md_unseen   0.622  0.607  0.641         0.587         0.653                NaN                NaN      711    28705       10
+   all    all                    full_unseen   0.637  0.628  0.657         0.603         0.672                NaN                NaN      711    28705       10
+   all    all                     dis_unseen   0.644  0.637  0.655         0.613         0.673                NaN                NaN      711    28705       10
+   all    all                   prior_unseen   0.651  0.643  0.660         0.621         0.677                NaN                NaN      711    28705       10
+   all    all           md_unseen-dis_unseen  -0.023 -0.034 -0.005        -0.056         0.011                0.0                1.0      711    28705       10
+   all    all         md_unseen-prior_unseen  -0.027 -0.044 -0.016        -0.058         0.005                0.0                2.0      711    28705       10
+   all    all         full_unseen-dis_unseen  -0.007 -0.018  0.008        -0.052         0.036                0.0                0.0      711    28705       10
+   all    all       full_unseen-prior_unseen  -0.011 -0.023  0.004        -0.056         0.030                0.0                0.0      711    28705       10
+   all    all          full_unseen-md_unseen   0.018 -0.005  0.028        -0.007         0.040                2.0                0.0      711    28705       10
+   all    all                macro:md_unseen   0.642  0.620  0.664         0.618         0.665                NaN                NaN      711    28705       10
+   all    all              macro:full_unseen   0.653  0.643  0.668         0.630         0.676                NaN                NaN      711    28705       10
+   all    all               macro:dis_unseen   0.640  0.634  0.648         0.616         0.663                NaN                NaN      711    28705       10
+   all    all             macro:prior_unseen   0.651  0.644  0.656         0.627         0.674                NaN                NaN      711    28705       10
+   all    all     macro:md_unseen-dis_unseen   0.001 -0.020  0.016        -0.024         0.024                0.0                0.0      711    28705       10
+   all    all   macro:md_unseen-prior_unseen  -0.007 -0.031  0.014        -0.031         0.017                0.0                1.0      711    28705       10
+   all    all   macro:full_unseen-dis_unseen   0.012  0.007  0.021        -0.013         0.037                0.0                0.0      711    28705       10
+   all    all macro:full_unseen-prior_unseen   0.004 -0.011  0.019        -0.021         0.030                0.0                0.0      711    28705       10
+   all    all    macro:full_unseen-md_unseen   0.010 -0.002  0.035        -0.011         0.031                1.0                0.0      711    28705       10
+   all paired                      md_unseen   0.623  0.613  0.638         0.590         0.653                NaN                NaN      487     5708       10
+   all paired                    full_unseen   0.640  0.621  0.662         0.607         0.675                NaN                NaN      487     5708       10
+   all paired                     dis_unseen   0.643  0.633  0.655         0.613         0.674                NaN                NaN      487     5708       10
+   all paired                   prior_unseen   0.652  0.638  0.660         0.619         0.681                NaN                NaN      487     5708       10
+   all paired                        md_seen   0.697  0.688  0.704         0.664         0.729                NaN                NaN      487     5708       10
+   all paired                      full_seen   0.708  0.698  0.726         0.676         0.740                NaN                NaN      487     5708       10
+   all paired           md_unseen-dis_unseen  -0.014 -0.042 -0.010        -0.051         0.016                0.0                0.0      487     5708       10
+   all paired         md_unseen-prior_unseen  -0.024 -0.045 -0.016        -0.060         0.009                0.0                1.0      487     5708       10
+   all paired              md_seen-md_unseen   0.073  0.058  0.086         0.032         0.115               10.0                0.0      487     5708       10
+   all paired         full_unseen-dis_unseen  -0.000 -0.027  0.010        -0.048         0.043                0.0                0.0      487     5708       10
+   all paired       full_unseen-prior_unseen  -0.008 -0.034  0.005        -0.054         0.035                0.0                0.0      487     5708       10
+   all paired          full_seen-full_unseen   0.070  0.050  0.087         0.029         0.114               10.0                0.0      487     5708       10
+   all paired          full_unseen-md_unseen   0.017 -0.006  0.023        -0.012         0.045                1.0                0.0      487     5708       10
+   all paired              full_seen-md_seen   0.010  0.004  0.022        -0.008         0.030                3.0                0.0      487     5708       10
+   all paired                macro:md_unseen   0.645  0.619  0.662         0.614         0.675                NaN                NaN      487     5708       10
+   all paired              macro:full_unseen   0.661  0.639  0.675         0.631         0.690                NaN                NaN      487     5708       10
+   all paired               macro:dis_unseen   0.650  0.627  0.658         0.618         0.681                NaN                NaN      487     5708       10
+   all paired             macro:prior_unseen   0.655  0.631  0.677         0.624         0.684                NaN                NaN      487     5708       10
+   all paired                  macro:md_seen   0.677  0.670  0.693         0.646         0.707                NaN                NaN      487     5708       10
+   all paired                macro:full_seen   0.701  0.668  0.712         0.669         0.729                NaN                NaN      487     5708       10
+   all paired     macro:md_unseen-dis_unseen  -0.000 -0.040  0.013        -0.034         0.033                0.0                1.0      487     5708       10
+   all paired   macro:md_unseen-prior_unseen  -0.006 -0.050  0.009        -0.040         0.030                0.0                1.0      487     5708       10
+   all paired        macro:md_seen-md_unseen   0.030  0.018  0.060        -0.001         0.062                3.0                0.0      487     5708       10
+   all paired   macro:full_unseen-dis_unseen   0.014 -0.007  0.032        -0.022         0.050                0.0                0.0      487     5708       10
+   all paired macro:full_unseen-prior_unseen   0.005 -0.018  0.025        -0.030         0.041                0.0                0.0      487     5708       10
+   all paired    macro:full_seen-full_unseen   0.036  0.015  0.058         0.004         0.070                6.0                0.0      487     5708       10
+   all paired    macro:full_unseen-md_unseen   0.010 -0.006  0.053        -0.020         0.042                1.0                0.0      487     5708       10
+   all paired        macro:full_seen-md_seen   0.016 -0.008  0.031        -0.013         0.047                2.0                0.0      487     5708       10
+mature    all                      md_unseen   0.620  0.606  0.634         0.588         0.651                NaN                NaN      656    22021       10
+mature    all                    full_unseen   0.639  0.626  0.658         0.608         0.676                NaN                NaN      656    22021       10
+mature    all                     dis_unseen   0.638  0.626  0.652         0.604         0.672                NaN                NaN      656    22021       10
+mature    all                   prior_unseen   0.644  0.635  0.652         0.612         0.675                NaN                NaN      656    22021       10
+mature    all           md_unseen-dis_unseen  -0.017 -0.033  0.002        -0.050         0.015                0.0                0.0      656    22021       10
+mature    all         md_unseen-prior_unseen  -0.019 -0.040 -0.016        -0.047         0.009                0.0                2.0      656    22021       10
+mature    all         full_unseen-dis_unseen   0.005 -0.015  0.021        -0.035         0.042                0.0                0.0      656    22021       10
+mature    all       full_unseen-prior_unseen   0.000 -0.019  0.015        -0.037         0.036                0.0                0.0      656    22021       10
+mature    all          full_unseen-md_unseen   0.020 -0.002  0.033        -0.006         0.047                4.0                0.0      656    22021       10
+mature    all                macro:md_unseen   0.648  0.628  0.668         0.625         0.673                NaN                NaN      656    22021       10
+mature    all              macro:full_unseen   0.664  0.652  0.679         0.639         0.688                NaN                NaN      656    22021       10
+mature    all               macro:dis_unseen   0.640  0.633  0.654         0.615         0.664                NaN                NaN      656    22021       10
+mature    all             macro:prior_unseen   0.653  0.643  0.658         0.629         0.679                NaN                NaN      656    22021       10
+mature    all     macro:md_unseen-dis_unseen   0.006 -0.014  0.021        -0.017         0.031                0.0                0.0      656    22021       10
+mature    all   macro:md_unseen-prior_unseen  -0.003 -0.026  0.016        -0.028         0.022                0.0                1.0      656    22021       10
+mature    all   macro:full_unseen-dis_unseen   0.023  0.012  0.034        -0.005         0.048                1.0                0.0      656    22021       10
+mature    all macro:full_unseen-prior_unseen   0.014 -0.004  0.026        -0.014         0.040                0.0                0.0      656    22021       10
+mature    all    macro:full_unseen-md_unseen   0.015  0.002  0.038        -0.010         0.037                2.0                0.0      656    22021       10
+mature paired                      md_unseen   0.620  0.606  0.641         0.586         0.651                NaN                NaN      450     4401       10
+mature paired                    full_unseen   0.644  0.625  0.660         0.607         0.681                NaN                NaN      450     4401       10
+mature paired                     dis_unseen   0.632  0.619  0.651         0.597         0.667                NaN                NaN      450     4401       10
+mature paired                   prior_unseen   0.644  0.626  0.654         0.606         0.676                NaN                NaN      450     4401       10
+mature paired                        md_seen   0.683  0.675  0.694         0.653         0.719                NaN                NaN      450     4401       10
+mature paired                      full_seen   0.698  0.686  0.723         0.667         0.731                NaN                NaN      450     4401       10
+mature paired           md_unseen-dis_unseen  -0.012 -0.045 -0.004        -0.047         0.021                0.0                0.0      450     4401       10
+mature paired         md_unseen-prior_unseen  -0.018 -0.043 -0.011        -0.049         0.013                0.0                1.0      450     4401       10
+mature paired              md_seen-md_unseen   0.063  0.052  0.079         0.021         0.109               10.0                0.0      450     4401       10
+mature paired         full_unseen-dis_unseen   0.008 -0.025  0.027        -0.038         0.049                0.0                0.0      450     4401       10
+mature paired       full_unseen-prior_unseen   0.001 -0.023  0.020        -0.039         0.042                0.0                0.0      450     4401       10
+mature paired          full_seen-full_unseen   0.061  0.031  0.075         0.017         0.102                8.0                0.0      450     4401       10
+mature paired          full_unseen-md_unseen   0.023  0.000  0.033        -0.008         0.052                2.0                0.0      450     4401       10
+mature paired              full_seen-md_seen   0.016  0.002  0.031        -0.006         0.037                2.0                0.0      450     4401       10
+mature paired                macro:md_unseen   0.651  0.627  0.665         0.618         0.683                NaN                NaN      450     4401       10
+mature paired              macro:full_unseen   0.665  0.642  0.687         0.632         0.695                NaN                NaN      450     4401       10
+mature paired               macro:dis_unseen   0.651  0.618  0.659         0.619         0.683                NaN                NaN      450     4401       10
+mature paired             macro:prior_unseen   0.653  0.621  0.682         0.622         0.684                NaN                NaN      450     4401       10
+mature paired                  macro:md_seen   0.680  0.670  0.693         0.645         0.712                NaN                NaN      450     4401       10
+mature paired                macro:full_seen   0.701  0.667  0.717         0.668         0.731                NaN                NaN      450     4401       10
+mature paired     macro:md_unseen-dis_unseen   0.007 -0.024  0.028        -0.028         0.042                0.0                0.0      450     4401       10
+mature paired   macro:md_unseen-prior_unseen   0.006 -0.033  0.018        -0.032         0.040                0.0                0.0      450     4401       10
+mature paired        macro:md_seen-md_unseen   0.029  0.009  0.056        -0.005         0.065                3.0                0.0      450     4401       10
+mature paired   macro:full_unseen-dis_unseen   0.020  0.003  0.045        -0.014         0.055                1.0                0.0      450     4401       10
+mature paired macro:full_unseen-prior_unseen   0.015  0.001  0.034        -0.023         0.056                0.0                0.0      450     4401       10
+mature paired    macro:full_seen-full_unseen   0.031  0.012  0.047        -0.003         0.067                3.0                0.0      450     4401       10
+mature paired    macro:full_unseen-md_unseen   0.017 -0.003  0.048        -0.016         0.049                1.0                0.0      450     4401       10
+mature paired        macro:full_seen-md_seen   0.017 -0.008  0.036        -0.015         0.046                2.0                0.0      450     4401       10
+
+wrote oof_full.parquet, results_full.csv, summary_full.csv

@@ -122,3 +122,16 @@ interaction gain, which matches the XGB `interaction_test/`. See `notes.md`.
 ## `novelty_value/` - do biological features matter more for novel drugs?
 
 Post-hoc over the saved `abl_*` predictions (no training). Novelty = max ECFP4 Tanimoto to any other train+valid drug; AUC per model x novelty tertile (all test drugs and unseen-only), paired drug-cluster bootstrap deltas, and the low-minus-high similarity contrast for (full - molecule) and (md+X - md), X in {target, pathway, ADMET}. `uv run python analysis/novelty_value/run.py` -> `results_auc.csv`, `results_delta.csv`; write-up in `manuscript_notes.md`.
+
+## `unseen_drug_cv/` - within-drug disease selection on unseen drugs
+
+    uv run python analysis/unseen_drug_cv/run.py
+
+The temporal test set has only 7 unseen drugs with mixed outcomes. This analysis runs a drug-grouped 5-fold CV
+(10 repeats) of the served molecule+disease recipe over all 14,134 rows, which gives 711 mixed-outcome drugs. It
+has a paired seen-drug control and disease-only / prior baselines.
+* Unseen drugs: pooled within-drug AUROC 0.622, vs disease prior 0.651.
+* Seen drugs on identical comparisons: 0.697. Seen − unseen +0.073, CI > 0 in 10/10 repeats.
+* Full model (adds target / pathway / ADMET): unseen 0.637 (≈ prior), seen 0.708, gap +0.070 (10/10).
+
+See `unseen_drug_cv/README.md`.
