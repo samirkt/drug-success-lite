@@ -1,0 +1,206 @@
+dis,a,n,f,comps,specific
+covid-19,1,167,166,166,True
+anemia,3,47,44,132,True
+diabetes mellitus,5,20,15,75,True
+pain,6,17,11,66,True
+"leukemia, myeloid, acute",8,16,8,64,True
+neoplasms,5,17,12,60,False
+acute pain,5,16,11,55,True
+coronavirus infections,1,52,51,51,True
+"kidney failure, chronic",7,12,5,35,True
+anesthesia,2,19,17,34,False
+heart failure,4,12,8,32,True
+lymphoma,5,11,6,30,True
+"dermatitis, atopic",6,11,5,30,True
+"pulmonary disease, chronic obstructive",4,11,7,28,True
+melanoma,4,11,7,28,True
+infections,5,10,5,25,False
+carcinoma,3,11,8,24,False
+communicable diseases,2,12,10,20,False
+bacterial infections,4,9,5,20,True
+multiple myeloma,4,9,5,20,True
+obesity,2,12,10,20,True
+hypotension,3,9,6,18,True
+chronic pain,3,9,6,18,True
+"diabetes mellitus, type 2",1,19,18,18,True
+pruritus,3,9,6,18,True
+kidney diseases,3,9,6,18,False
+cognitive dysfunction,2,11,9,18,True
+disease,3,8,5,15,False
+coronary artery disease,3,8,5,15,True
+covid,1,16,15,15,True
+opioid use,1,16,15,15,True
+"colitis, ulcerative",2,9,7,14,True
+liver cirrhosis,2,9,7,14,True
+liver diseases,2,9,7,14,False
+tuberculosis,2,9,7,14,True
+"obesity, morbid",3,7,4,12,True
+essential hypertension,4,7,3,12,True
+idiopathic pulmonary fibrosis,4,7,3,12,True
+"depressive disorder, major",1,12,11,11,True
+agnosia,1,12,11,11,False
+inflammation,2,7,5,10,False
+"renal insufficiency, chronic",2,7,5,10,True
+cardiovascular diseases,2,7,5,10,False
+central nervous system diseases,3,6,3,9,False
+"osteoarthritis, knee",1,10,9,9,True
+alzheimer disease,1,10,9,9,True
+"arthritis, rheumatoid",1,10,9,9,True
+psoriasis vulgaris,3,6,3,9,True
+atherosclerosis,3,6,3,9,True
+leukemia,3,6,3,9,True
+st elevation myocardial infarction,2,6,4,8,True
+atrial fibrillation,1,9,8,8,True
+stem cell transplantation,2,6,4,8,False
+"brain injuries, traumatic",1,9,8,8,True
+amyotrophic lateral sclerosis,1,8,7,7,True
+critical illness,1,8,7,7,False
+parkinson disease,1,8,7,7,True
+"lymphoma, b-cell",1,8,7,7,True
+endometriosis,1,7,6,6,True
+epilepsy,2,5,3,6,True
+"leukemia, myelomonocytic, chronic",3,5,2,6,True
+myelodysplastic syndromes,3,5,2,6,True
+hypertension,1,7,6,6,True
+cystic fibrosis,2,5,3,6,True
+"lupus erythematosus, systemic",2,5,3,6,True
+headache,1,7,6,6,True
+wounds and injuries,3,5,2,6,False
+"angina, unstable",2,5,3,6,True
+"arthritis, psoriatic",3,5,2,6,True
+blood protein disorders,2,5,3,6,True
+cough,1,6,5,5,True
+alopecia,1,6,5,5,True
+treatment,5,6,1,5,False
+thrombosis,1,6,5,5,True
+alopecia areata,1,6,5,5,True
+acne vulgaris,5,6,1,5,True
+"sleep apnea, obstructive",1,6,5,5,True
+cataract,1,6,5,5,True
+"infertility, female",1,6,5,5,True
+sepsis,1,6,5,5,True
+lung diseases,2,4,2,4,False
+cardiomyopathies,4,5,1,4,True
+fibromyalgia,1,5,4,4,True
+sedative,2,4,2,4,True
+autoimmune diseases,2,4,2,4,False
+hepatitis b,1,5,4,4,True
+"lymphoma, large b-cell, diffuse",1,5,4,4,True
+immunoglobulin g4-related disease,2,4,2,4,True
+gout,2,4,2,4,True
+immunotherapy,2,4,2,4,True
+burns,1,5,4,4,True
+fibrosis,1,5,4,4,False
+bacteremia,4,5,1,4,True
+"leukemia, lymphocytic, chronic, b-cell",2,4,2,4,True
+common cold,1,5,4,4,True
+"anemia, iron-deficiency",1,5,4,4,True
+constipation,1,5,4,4,True
+psoriasis,4,5,1,4,True
+"arrhythmias, cardiac",2,4,2,4,True
+dermatitis,3,4,1,3,True
+pregnancy related,1,4,3,3,False
+"shock, septic",1,4,3,3,True
+colorectal neoplasms,1,4,3,3,True
+behavior,3,4,1,3,False
+mucositis,1,4,3,3,True
+diarrhea,1,4,3,3,True
+"hepatitis b, chronic",1,4,3,3,True
+acute heart failure,3,4,1,3,True
+anxiety disorders,1,4,3,3,True
+"heart failure, systolic",3,4,1,3,True
+asthma,1,4,3,3,True
+mesothelioma,1,4,3,3,True
+preeclampsia severe,1,4,3,3,True
+varicose veins,3,4,1,3,True
+bunion,1,4,3,3,True
+airway obstruction,1,4,3,3,True
+brain diseases,1,4,3,3,False
+bronchiolitis obliterans syndrome,1,4,3,3,True
+gastroesophageal reflux,1,4,3,3,True
+"carcinoma, basal cell",1,4,3,3,True
+motion sickness,1,3,2,2,True
+neuroendocrine tumors,1,3,2,2,True
+nephrotic syndrome,2,3,1,2,True
+"lymphoma, mantle-cell",2,3,1,2,True
+male,1,3,2,2,True
+arthritis,2,3,1,2,True
+"arthritis, juvenile",2,3,1,2,True
+"multiple sclerosis, chronic progressive",2,3,1,2,True
+migraine without aura,1,3,2,2,True
+neurodevelopmental disorders,1,3,2,2,True
+cardiac surgery,1,3,2,2,False
+leg injuries,1,3,2,2,True
+dyspepsia,1,3,2,2,True
+type2diabetes,2,3,1,2,True
+urinary incontinence,2,3,1,2,True
+eosinophilic esophagitis,1,3,2,2,True
+"epilepsies, partial",1,3,2,2,True
+chemotherapy,2,3,1,2,True
+"keratosis, actinic",1,3,2,2,True
+cicatrix,1,3,2,2,False
+diabetes mellitus type 2 without complication,1,3,2,2,True
+"cardiomyopathy, hypertrophic",2,3,1,2,True
+heart failure acute,2,3,1,2,True
+heart rate,1,3,2,2,False
+diabetes insipidus,1,3,2,2,True
+helicobacter pylori,2,3,1,2,True
+"depression, postpartum",1,3,2,2,True
+huntington disease,2,3,1,2,True
+"hypertension, pregnancy-induced",2,3,1,2,True
+"hypertension, pulmonary",1,3,2,2,True
+"anesthesia, general",1,3,2,2,False
+uterine hemorrhage,1,3,2,2,True
+hypoxia,1,3,2,2,False
+shock,2,3,1,2,True
+dry eye syndromes,1,3,2,2,True
+urticaria,1,2,1,1,True
+warts,1,2,1,1,True
+trochanteric bursitis,1,2,1,1,True
+"anemia, aplastic",1,2,1,1,True
+psychotic disorders,1,2,1,1,True
+acromegaly,1,2,1,1,True
+surgical wound infection,1,2,1,1,True
+spinal cord diseases,1,2,1,1,True
+pulmonary infection,1,2,1,1,True
+smallpox,1,2,1,1,True
+sleep initiation and maintenance disorders,1,2,1,1,True
+respiratory syncytial virus,1,2,1,1,True
+restless legs syndrome,1,2,1,1,True
+peptic ulcer,1,2,1,1,True
+benign prostatic hyperplasia with lower urinary tract symptoms,1,2,1,1,True
+parasitic diseases,1,2,1,1,True
+epstein-barr virus infections,1,2,1,1,True
+glomerulonephritis,1,2,1,1,True
+glaucoma,1,2,1,1,True
+genetic predisposition to disease,1,2,1,1,True
+general anesthetics,1,2,1,1,True
+filariasis,1,2,1,1,True
+esotropia,1,2,1,1,True
+chorea,1,2,1,1,True
+hip fractures,1,2,1,1,True
+chronic constipation,1,2,1,1,True
+"diabetes, gestational",1,2,1,1,True
+dementia,1,2,1,1,True
+delirium,1,2,1,1,True
+deglutition disorders,1,2,1,1,True
+death,1,2,1,1,False
+hepatitis,1,2,1,1,True
+hiv,1,2,1,1,True
+"anesthetics, intravenous",1,2,1,1,True
+metabolic syndrome,1,2,1,1,True
+anticoagulant,1,2,1,1,True
+no condition,1,2,1,1,True
+neuromuscular junction diseases,1,2,1,1,True
+"neuralgia, postherpetic",1,2,1,1,True
+nausea,1,2,1,1,True
+myocardial infarction,1,2,1,1,True
+"malaria, falciparum",1,2,1,1,True
+hypocalcemia,1,2,1,1,True
+"lupus erythematosus, cutaneous",1,2,1,1,True
+cystoid macular edema following cataract surgery,1,2,1,1,True
+bipolar i disorder,1,2,1,1,True
+"leukemia, t-cell",1,2,1,1,True
+bone marrow diseases,1,2,1,1,True
+"carcinoma, lobular",1,2,1,1,True
+"abortion, missed",1,2,1,1,True

@@ -145,3 +145,14 @@ Post-hoc over the `txgnn_comparison/` scores (no training). Stratifies by the nu
 * Low - High: -0.086 [-0.394, +0.312]. The hypothesis is not supported, but the test is underpowered (327 of 785 comparisons stay within a level).
 * Full model (`run_full.py`): Low - High -0.062 [-0.380, +0.319], same conclusion; full - molecule+disease overall -0.001 [-0.036, +0.031].
 See `evidence_stratified/RESULTS.md`.
+
+## `within_disease_feasibility/` - how much data supports within-disease drug comparison?
+
+    uv run python analysis/within_disease_feasibility/run.py
+
+Counts only, no training. Drug = molecule (canonical SMILES); comparison = approved x failed drug in the same disease.
+* Cohort: test 205 diseases / 1,831 comparisons, but only 20 / 45 when both drugs are unseen in train. Full 727 / 52,336; drug-grouped 5-fold about 10,443.
+* Precedent: 87.5% of test rows have an earlier different drug in the same disease, but the median nearest Tanimoto is 0.167 and only 12.2% reach 0.3.
+* Subgroups: comparison and coverage counts for CNS, solid and heme oncology, a rare-disease proxy, and antibacterials. The no-ICD filter removes about 91% of labeled solid-oncology rows.
+
+See `within_disease_feasibility/RESULTS.md`.
