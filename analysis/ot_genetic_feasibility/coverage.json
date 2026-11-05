@@ -1,0 +1,160 @@
+{
+  "rows": 14134,
+  "by_split_rows": {
+    "train": 11497,
+    "test": 2637
+  },
+  "joint": {
+    "T1": {
+      "all": {
+        "rows": 4805,
+        "frac": 0.3399603792273949
+      },
+      "test": {
+        "rows": 660,
+        "frac": 0.2502844141069397,
+        "n": 2637
+      },
+      "train": {
+        "rows": 4145,
+        "frac": 0.36052883360876753,
+        "n": 11497
+      },
+      "disease_mapped_frac": 0.5648790151407952
+    },
+    "T1+T2a": {
+      "all": {
+        "rows": 5088,
+        "frac": 0.3599830196688835
+      },
+      "test": {
+        "rows": 700,
+        "frac": 0.26545316647705725,
+        "n": 2637
+      },
+      "train": {
+        "rows": 4388,
+        "frac": 0.381664782117074,
+        "n": 11497
+      },
+      "disease_mapped_frac": 0.6003254563463988
+    },
+    "strict (T1+T2a+T3)": {
+      "all": {
+        "rows": 6182,
+        "frac": 0.43738502900806564
+      },
+      "test": {
+        "rows": 841,
+        "frac": 0.3189230185817217,
+        "n": 2637
+      },
+      "train": {
+        "rows": 5341,
+        "frac": 0.46455597112290165,
+        "n": 11497
+      },
+      "disease_mapped_frac": 0.723008348662799
+    },
+    "all (T1+T2a+T2b+T3)": {
+      "all": {
+        "rows": 6902,
+        "frac": 0.488326022357436
+      },
+      "test": {
+        "rows": 991,
+        "frac": 0.3758058399696625,
+        "n": 2637
+      },
+      "train": {
+        "rows": 5911,
+        "frac": 0.5141341219448552,
+        "n": 11497
+      },
+      "disease_mapped_frac": 0.8118720815055893
+    }
+  },
+  "waterfall": {
+    "T1": {
+      "all": {
+        "no_target_annotation": 0.34215367199660396,
+        "annotated_none_mapped": 0.06763831894721947,
+        "target_mapped_disease_unmapped": 0.2502476298287817,
+        "covered": 0.3399603792273949
+      },
+      "test": {
+        "no_target_annotation": 0.4235874099355328,
+        "annotated_none_mapped": 0.048919226393629126,
+        "target_mapped_disease_unmapped": 0.27720894956389835,
+        "covered": 0.2502844141069397
+      },
+      "train": {
+        "no_target_annotation": 0.32347568931025483,
+        "annotated_none_mapped": 0.07193180829781683,
+        "target_mapped_disease_unmapped": 0.24406366878316083,
+        "covered": 0.36052883360876753
+      }
+    },
+    "T1+T2a": {
+      "all": {
+        "no_target_annotation": 0.34215367199660396,
+        "annotated_none_mapped": 0.06763831894721947,
+        "target_mapped_disease_unmapped": 0.23022498938729305,
+        "covered": 0.3599830196688835
+      },
+      "test": {
+        "no_target_annotation": 0.4235874099355328,
+        "annotated_none_mapped": 0.048919226393629126,
+        "target_mapped_disease_unmapped": 0.2620401971937808,
+        "covered": 0.26545316647705725
+      },
+      "train": {
+        "no_target_annotation": 0.32347568931025483,
+        "annotated_none_mapped": 0.07193180829781683,
+        "target_mapped_disease_unmapped": 0.2229277202748543,
+        "covered": 0.381664782117074
+      }
+    },
+    "strict (T1+T2a+T3)": {
+      "all": {
+        "no_target_annotation": 0.34215367199660396,
+        "annotated_none_mapped": 0.06763831894721947,
+        "target_mapped_disease_unmapped": 0.15282298004811093,
+        "covered": 0.43738502900806564
+      },
+      "test": {
+        "no_target_annotation": 0.4235874099355328,
+        "annotated_none_mapped": 0.048919226393629126,
+        "target_mapped_disease_unmapped": 0.20857034508911643,
+        "covered": 0.3189230185817217
+      },
+      "train": {
+        "no_target_annotation": 0.32347568931025483,
+        "annotated_none_mapped": 0.07193180829781683,
+        "target_mapped_disease_unmapped": 0.1400365312690267,
+        "covered": 0.46455597112290165
+      }
+    },
+    "all (T1+T2a+T2b+T3)": {
+      "all": {
+        "no_target_annotation": 0.34215367199660396,
+        "annotated_none_mapped": 0.06763831894721947,
+        "target_mapped_disease_unmapped": 0.10188198669874063,
+        "covered": 0.488326022357436
+      },
+      "test": {
+        "no_target_annotation": 0.4235874099355328,
+        "annotated_none_mapped": 0.048919226393629126,
+        "target_mapped_disease_unmapped": 0.15168752370117558,
+        "covered": 0.3758058399696625
+      },
+      "train": {
+        "no_target_annotation": 0.32347568931025483,
+        "annotated_none_mapped": 0.07193180829781683,
+        "target_mapped_disease_unmapped": 0.09045838044707315,
+        "covered": 0.5141341219448552
+      }
+    }
+  },
+  "strict_candidate_efo_per_row_median": 1.0
+}

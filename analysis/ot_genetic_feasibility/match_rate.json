@@ -1,0 +1,114 @@
+{
+  "efo_terms_mapped_present_in_file": {
+    "strict (T1+T2a+T3)": {
+      "mapped": 1793,
+      "in_file": 1695
+    },
+    "all (T1+T2a+T2b+T3)": {
+      "mapped": 5116,
+      "in_file": 4516
+    }
+  },
+  "tiers": {
+    "strict (T1+T2a+T3)": {
+      "all": {
+        "rows": 14134,
+        "joint_covered": 6182,
+        "joint_covered_frac": 0.43738502900806564,
+        "pair_in_file": 5424,
+        "pair_in_file_frac_of_rows": 0.38375548323192304,
+        "pair_in_file_frac_of_covered": 0.8773859592364931,
+        "direct_pair_in_file": 5304,
+        "nonzero_genetic": 890,
+        "nonzero_genetic_frac_of_rows": 0.06296872789019387,
+        "nonzero_genetic_frac_of_covered": 0.14396635393076673,
+        "nonzero_genetic_frac_of_pair_in_file": 0.16408554572271386,
+        "nonzero_genetic_from_direct_row": 839,
+        "positive_rate_nz": 0.250561797752809,
+        "positive_rate_not_nz": 0.16958622772576262
+      },
+      "test": {
+        "rows": 2637,
+        "joint_covered": 841,
+        "joint_covered_frac": 0.3189230185817217,
+        "pair_in_file": 623,
+        "pair_in_file_frac_of_rows": 0.23625331816458095,
+        "pair_in_file_frac_of_covered": 0.7407847800237812,
+        "direct_pair_in_file": 593,
+        "nonzero_genetic": 112,
+        "nonzero_genetic_frac_of_rows": 0.04247250663632916,
+        "nonzero_genetic_frac_of_covered": 0.13317479191438764,
+        "nonzero_genetic_frac_of_pair_in_file": 0.1797752808988764,
+        "nonzero_genetic_from_direct_row": 100,
+        "positive_rate_nz": 0.41964285714285715,
+        "positive_rate_not_nz": 0.22851485148514852
+      },
+      "train": {
+        "rows": 11497,
+        "joint_covered": 5341,
+        "joint_covered_frac": 0.46455597112290165,
+        "pair_in_file": 4801,
+        "pair_in_file_frac_of_rows": 0.41758719665999827,
+        "pair_in_file_frac_of_covered": 0.8988953379516944,
+        "direct_pair_in_file": 4711,
+        "nonzero_genetic": 778,
+        "nonzero_genetic_frac_of_rows": 0.06766982691136818,
+        "nonzero_genetic_frac_of_covered": 0.14566560569181802,
+        "nonzero_genetic_frac_of_pair_in_file": 0.16204957300562384,
+        "nonzero_genetic_from_direct_row": 739,
+        "positive_rate_nz": 0.2262210796915167,
+        "positive_rate_not_nz": 0.15570482321112045
+      }
+    },
+    "all (T1+T2a+T2b+T3)": {
+      "all": {
+        "rows": 14134,
+        "joint_covered": 6902,
+        "joint_covered_frac": 0.488326022357436,
+        "pair_in_file": 5761,
+        "pair_in_file_frac_of_rows": 0.4075986981746144,
+        "pair_in_file_frac_of_covered": 0.834685598377282,
+        "direct_pair_in_file": 5639,
+        "nonzero_genetic": 973,
+        "nonzero_genetic_frac_of_rows": 0.06884109240130183,
+        "nonzero_genetic_frac_of_covered": 0.140973630831643,
+        "nonzero_genetic_frac_of_pair_in_file": 0.16889428918590524,
+        "nonzero_genetic_from_direct_row": 927,
+        "positive_rate_nz": 0.25590955806783144,
+        "positive_rate_not_nz": 0.16868019147481195
+      },
+      "test": {
+        "rows": 2637,
+        "joint_covered": 991,
+        "joint_covered_frac": 0.3758058399696625,
+        "pair_in_file": 698,
+        "pair_in_file_frac_of_rows": 0.2646947288585514,
+        "pair_in_file_frac_of_covered": 0.7043390514631686,
+        "direct_pair_in_file": 670,
+        "nonzero_genetic": 130,
+        "nonzero_genetic_frac_of_rows": 0.04929844520288206,
+        "nonzero_genetic_frac_of_covered": 0.1311806256306761,
+        "nonzero_genetic_frac_of_pair_in_file": 0.18624641833810887,
+        "nonzero_genetic_from_direct_row": 118,
+        "positive_rate_nz": 0.4153846153846154,
+        "positive_rate_not_nz": 0.22736338252891902
+      },
+      "train": {
+        "rows": 11497,
+        "joint_covered": 5911,
+        "joint_covered_frac": 0.5141341219448552,
+        "pair_in_file": 5063,
+        "pair_in_file_frac_of_rows": 0.44037575019570324,
+        "pair_in_file_frac_of_covered": 0.8565386567416681,
+        "direct_pair_in_file": 4969,
+        "nonzero_genetic": 843,
+        "nonzero_genetic_frac_of_rows": 0.07332347568931026,
+        "nonzero_genetic_frac_of_covered": 0.14261546269666722,
+        "nonzero_genetic_frac_of_pair_in_file": 0.16650207386924748,
+        "nonzero_genetic_from_direct_row": 809,
+        "positive_rate_nz": 0.2313167259786477,
+        "positive_rate_not_nz": 0.15487140979913647
+      }
+    }
+  }
+}

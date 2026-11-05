@@ -1,0 +1,150 @@
+{
+  "efo_release": "v2018-11-15",
+  "efo_universe_terms": 9770,
+  "mesh_release": "2018",
+  "distinct_indications": 4190,
+  "distinct_keys": 6377,
+  "rows": 14134,
+  "mesh_inconsistent_within_indication": 875,
+  "mesh_name_resolved_frac": 0.8678061784538184,
+  "tiers": {
+    "T1_mesh": {
+      "indications_frac": 0.5701670644391408,
+      "rows_frac": 0.5648790151407952,
+      "cumulative_indications_frac": 0.5701670644391408,
+      "cumulative_rows_frac": 0.5648790151407952,
+      "median_efo_per_mapped": 1.0,
+      "multi_efo_rate": 0.032364399160922985
+    },
+    "T2a_icd_exact": {
+      "indications_frac": 0.15011933174224343,
+      "rows_frac": 0.1211263619640583,
+      "cumulative_indications_frac": 0.6100238663484487,
+      "cumulative_rows_frac": 0.6003254563463988,
+      "median_efo_per_mapped": 2.0,
+      "multi_efo_rate": 0.5393548387096774
+    },
+    "T2b_icd_3char": {
+      "indications_frac": 0.5336515513126492,
+      "rows_frac": 0.49900948068487333,
+      "cumulative_indications_frac": 0.7496420047732697,
+      "cumulative_rows_frac": 0.7445167680769775,
+      "median_efo_per_mapped": 3.0,
+      "multi_efo_rate": 0.7267709291628335
+    },
+    "T3_text": {
+      "indications_frac": 0.6400954653937948,
+      "rows_frac": 0.703197962360266,
+      "cumulative_indications_frac": 0.7837708830548926,
+      "cumulative_rows_frac": 0.8118720815055893,
+      "median_efo_per_mapped": 1.0,
+      "multi_efo_rate": 0.2683764598122281
+    }
+  },
+  "strict_cumulative_excl_T2b": {
+    "indications_frac": 0.6763723150357995,
+    "rows_frac": 0.723008348662799
+  },
+  "top_unmapped": [
+    {
+      "indication": "covid-19",
+      "n_rows": 81
+    },
+    {
+      "indication": "renal impairment",
+      "n_rows": 61
+    },
+    {
+      "indication": "covid19",
+      "n_rows": 43
+    },
+    {
+      "indication": "hepatitis c",
+      "n_rows": 34
+    },
+    {
+      "indication": "contraception",
+      "n_rows": 26
+    },
+    {
+      "indication": "safety",
+      "n_rows": 25
+    },
+    {
+      "indication": "traumatic brain injury",
+      "n_rows": 21
+    },
+    {
+      "indication": "pregnancy",
+      "n_rows": 21
+    },
+    {
+      "indication": "acute pain",
+      "n_rows": 19
+    },
+    {
+      "indication": "opioid use",
+      "n_rows": 18
+    },
+    {
+      "indication": "low back pain",
+      "n_rows": 18
+    },
+    {
+      "indication": "chronic pain",
+      "n_rows": 17
+    },
+    {
+      "indication": "covid",
+      "n_rows": 16
+    },
+    {
+      "indication": "bacterial infections",
+      "n_rows": 15
+    },
+    {
+      "indication": "burns",
+      "n_rows": 13
+    },
+    {
+      "indication": "renal failure",
+      "n_rows": 13
+    },
+    {
+      "indication": "urinary tract infections",
+      "n_rows": 12
+    },
+    {
+      "indication": "fasting",
+      "n_rows": 12
+    },
+    {
+      "indication": "hepatitis b",
+      "n_rows": 11
+    },
+    {
+      "indication": "cocaine use disorder",
+      "n_rows": 11
+    },
+    {
+      "indication": "cesarean section",
+      "n_rows": 11
+    },
+    {
+      "indication": "spinal anesthesia",
+      "n_rows": 10
+    },
+    {
+      "indication": "treatment",
+      "n_rows": 10
+    },
+    {
+      "indication": "anesthesia, local",
+      "n_rows": 10
+    },
+    {
+      "indication": "pain, acute",
+      "n_rows": 10
+    }
+  ]
+}

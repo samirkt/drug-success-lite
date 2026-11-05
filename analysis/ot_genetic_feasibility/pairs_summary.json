@@ -1,0 +1,13 @@
+{
+  "md5": "eb36a3681ae5d1a03227b6a0a131cc44",
+  "md5_ok": true,
+  "rows": 3050013,
+  "targets": 28386,
+  "diseases": 10053,
+  "nonzero_genetic_frac": 0.1308456718053333,
+  "direct_frac": 0.41970411273656866,
+  "nonzero_genetic_by_direct": {
+    "false": 0.14240554604471414,
+    "true": 0.11486263214756938
+  }
+}
