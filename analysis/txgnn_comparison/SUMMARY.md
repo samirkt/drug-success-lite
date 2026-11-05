@@ -46,10 +46,19 @@ state "within-drug" and the TxGNN version and subset. Our model scores 0.713 on 
    zero-shot on the same embeddings, not significant. A head trained from scratch does as well (-0.004), so the pretrained
    relation vector adds nothing. Encoder fine-tuning was not pursued (pre-set stopping rule). See README.
 
+7. **Compatibility vs. approval supervision** uses identical linear heads on the same masked embeddings and drugs,
+   with only the labels changed (`compat_vs_approval.py`). The compatibility head (TxGNN's indication task, sampled
+   unknown negatives, test relationships excluded) validates well on held-out compatibility labels (0.83–0.85).
+   On FDA approval, approval − compatibility is −0.013 (median over 10 negative draws, range −0.032 to +0.013),
+   and no CI excludes 0. A size, balance and drug-matched control gives the same result (−0.010). On these
+   embeddings, approval supervision adds no detectable value over compatibility. See README.
+
 ## Where this leaves the argument
 "Approval information improves disease selection over compatibility alone" is **directionally supported but not
 robust**: it holds against masked TxGNN (about +0.11 to +0.12, CIs only just excluding zero) and shows no detectable
-gain against TxGNN as released.
+gain against TxGNN as released. In the controlled comparison, with the same embeddings, head and drugs and only
+the labels swapped, approval labels do no better than compatibility labels (item 7). So the gain over masked
+TxGNN comes from supervising a head at all, not from approval-specific supervision.
 
 ## Open caveats
 * Disease mapping is unvalidated and has known errors (e.g. cytomegalovirus -> Burkitt lymphoma).

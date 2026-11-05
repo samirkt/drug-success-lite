@@ -18,6 +18,7 @@ Table S7; CIs are the drug-level cluster bootstrap from `analysis/common.py` (n_
     uv run python analysis/txgnn_comparison/xgb_on_embeddings.py           # 4c. XGBoost on embeddings + own-feature control
     txgnn/.venv/bin/python analysis/txgnn_comparison/export_head.py        # 4d. DistMult head inputs (post-prototype), ~40 s
     uv run python analysis/txgnn_comparison/finetune_head.py               # 4e. fine-tune the head on our labels, ~20 s
+    uv run python analysis/txgnn_comparison/compat_vs_approval.py          # 5. compatibility vs approval heads, ~4 min
     uv run python analysis/txgnn_comparison/run.py                         # 3. AUCs + bootstrap -> results.csv (run last)
 
 Stage 2 needs the TxGNN setup in `txgnn/` (`txgnn/setup.sh`, see `txgnn/README.md`). Stage 1 asserts it
@@ -214,6 +215,120 @@ Further caveat: 613 of 723 covered test drugs also appear in training (other ind
 **Stopping rule (pre-set).** Full encoder fine-tuning would be considered only if `head_strong` beat
 `txgnn_w0_strong` with a CI excluding zero while still trailing ours / `xgb_own`. The CI spans zero, so it is not
 pursued.
+
+## Compatibility vs. approval supervision (`compat_vs_approval.py`)
+
+Does training on FDA approval outcomes capture anything that training on therapeutic compatibility does not? Two
+identical heads are trained, differing **only in their labels**:
+* **Inputs:** the same frozen strong-masked TxGNN embeddings (`head_strong.npz`).
+* **Head:** the same linear DistMult head (`finetune_head.fit`), with scratch init `w_ref = 0`, not TxGNN's `w0`,
+  which is itself compatibility-trained.
+* **Training:** the same class weighting and the same λ grid, chosen by 3-fold drug-grouped CV on each model's
+  own labels.
+* **Drugs:** the same 1,542 covered training drugs.
+
+The two label sets:
+* **B (approval)** uses our covered training rows, FDA approved vs. not. It reproduces `head_scratch_strong`
+  exactly (max diff 4e-16).
+* **A (compatibility)** follows TxGNN's own indication task:
+  * Positives are KG `indication` edges.
+  * Each positive gets one negative from the same drug: an *unknown* pair drawn uniformly from TxGNN's `fix_dst`
+    pool (the 1,339 diseases with ≥ 1 indication edge in its graph). Every disease the drug has any KG edge to
+    is removed from the pool first.
+  * There are 10 independent negative draws, each fitted and evaluated separately and never averaged.
+* **A_matched** subsamples A toward B's per-drug row count and positive rate (details below).
+
+**Leakage.** For every test row of a TxGNN drug, the following are removed from that drug's positives and from its
+negative pool, under any relation (indication, contraindication or off-label):
+* the pair's mapped nodes;
+* their `disease_disease` neighbours;
+* every node that any of its ICD codes reaches at any mapping tier.
+
+That is 25,434 (drug, node) exclusions on 822 drugs. They remove 209 of 6,060 indication edges. Another 14 edges
+point to diseases that are not in TxGNN's graph and are dropped, which leaves 5,837 positives on 918 drugs. Asserts
+check that no excluded or known pair is in A's training set. The strong mask keeps all of these drugs' drug-disease
+edges out of message passing, so A cannot read its own labels from the graph. Not removable: the encoder weights,
+input embeddings and prototype degree counts were fit on the full KG, including the test edges. This applies to A
+and B equally.
+
+**Training data (`compat_labels_summary.csv`, draw 0)**
+
+| | rows | drugs | positives (rate) | drugs with both classes | within-drug comparisons | distinct disease nodes | ICD-letter TVD vs B |
+|---|---|---|---|---|---|---|---|
+| B approval | 7,060 | 1,542 | 1,181 (16.7%) | 446 | 8,922 | 2,840 | 0 |
+| A compatibility | 11,674 | 918 | 5,837 (50%) | 918 | 191,931 | 1,336 | 0.25 |
+| A_matched | 6,676 | 1,487 | 797 (11.9%) | 349 | 6,671 | 1,053 | 0.06 |
+
+A differs from B in size (1.7× the rows, 21× the within-drug comparisons) and in balance, and covers only drugs
+that have KG indications. Its disease mix also differs: total variation 0.25 over ICD letters. 32% of A's
+positive rows use a disease node that is also a mapped test node of *some other* drug, which is allowed because
+same-drug pairs are excluded.
+
+**Matched sample (`compat_matching.csv`).** Each B drug gets B's negative count; negatives are drawn preferring a
+node whose ICD letter matches the corresponding B row (achieved in 100% of rows). Positives are min(B's
+positives, available KG indications), chosen by ICD letter where possible (achieved in 64%). All 1,542 drugs are
+kept and reported:
+
+| status | drugs | target rows / pos | achieved rows / pos |
+|---|---|---|---|
+| matched | 1,331 | 5,577 / 685 | 5,577 / 685 |
+| partial (too few KG indications) | 59 | 567 / 229 | 450 / 112 |
+| unmatchable (no KG indications) | 152 | 916 / 267 | 649 / 0 |
+
+55 of the 152 unmatchable drugs have only approved rows in B, so they get no A_matched rows at all. Matching
+reaches B's size (95% of rows) and drug distribution. Its positive rate is lower (11.9% vs 16.7%), because the
+drugs that are hardest to match are approved drugs with no KG indication. The test cohort is unchanged.
+
+**Validation of A (`compat_validation.csv`).** 20% of A's drugs were held out (184 drugs, 22,713 comparisons), with
+λ chosen by CV on the rest. On held-out compatibility labels, A scores a within-drug AUROC of
+**0.825–0.851 across draws**. The lowest CI lower bound is 0.688, so the requirement (lower bound > 0.5) holds in
+all 10 draws. All-pairs AUROC is 0.846–0.862. TxGNN's `w0` on the same embeddings and labels scores 0.604–0.649.
+So A learns compatibility well from these embeddings.
+
+**Results, covered set (146 drugs / 785 comparisons), FDA approval labels (`compat_draws.csv`, `results.csv`)**
+
+| model | within-drug AUROC [95% CI] |
+|---|---|
+| ours | 0.709 [0.644, 0.774] |
+| prior | 0.641 [0.573, 0.726] |
+| TxGNN zero-shot, same embeddings (`txgnn_w0_strong`) | 0.578 [0.485, 0.665] |
+| **B approval** | **0.666 [0.591, 0.734]** |
+| **A compatibility**, 10 draws | 0.653–0.697 (median 0.678) |
+| A_matched, 10 draws | 0.657–0.691 (median 0.675) |
+
+| draw | B − A [95% CI] | B − A_matched [95% CI] |
+|---|---|---|
+| 0 | −0.014 [−0.065, +0.051] | −0.009 [−0.093, +0.087] |
+| 1 | −0.020 [−0.075, +0.043] | −0.014 [−0.072, +0.054] |
+| 2 | −0.032 [−0.099, +0.046] | −0.009 [−0.089, +0.076] |
+| 3 | +0.001 [−0.051, +0.058] | −0.006 [−0.086, +0.079] |
+| 4 | −0.011 [−0.068, +0.055] | −0.023 [−0.104, +0.065] |
+| 5 | −0.028 [−0.097, +0.053] | −0.025 [−0.101, +0.057] |
+| 6 | +0.006 [−0.049, +0.072] | −0.022 [−0.100, +0.062] |
+| 7 | +0.013 [−0.040, +0.077] | +0.009 [−0.053, +0.081] |
+| 8 | +0.004 [−0.048, +0.066] | −0.010 [−0.066, +0.055] |
+| 9 | −0.024 [−0.092, +0.048] | −0.009 [−0.080, +0.072] |
+| **summary** | median −0.013, range [−0.032, +0.013]; CI excludes 0 in **0/10** | median −0.010, range [−0.025, +0.009]; **0/10** |
+
+Other subsets (B − A median and range; no CI excludes 0 in any draw):
+* no direct or sibling KG edge (103 drugs): −0.008 [−0.035, +0.004]; vs A_matched −0.008 [−0.030, +0.013]
+* single-node (63 drugs): −0.033 [−0.066, +0.015]; vs A_matched +0.013 [−0.010, +0.030]
+
+A − `txgnn_w0_strong` is +0.075 to +0.120 on the covered set (CI excludes 0 in 3 of 10 draws). A − prior is +0.011
+to +0.056, CI spanning 0 in every draw.
+
+**Reading.**
+* Pre-set rule: approval supervision adds value only if B − A is positive with a CI excluding 0 in at least 8 of
+  10 draws, and B − A_matched agrees in sign. It does not: B − A is centred slightly *below* zero
+  (median −0.013), every CI spans 0, and the matched control agrees (median −0.010).
+* The conclusion does not depend on which negatives were sampled. Across draws, B − A stays within ±0.03, and
+  the sign changes only inside the noise.
+* On these frozen embeddings, a linear head trained on compatibility ranks a drug's approved indications above
+  its failed ones about as well as one trained on approvals. Both are below our model and near the prior.
+* This is a null result with CIs of about ±0.06–0.09, not evidence that the two kinds of supervision are
+  equivalent. It also holds only for a linear head on masked embeddings: a more flexible head or encoder
+  fine-tuning (not run) could separate them.
+* Not run: indication-vs-contraindication labels for A, off-label positives, and pulling B toward A's vector.
 
 ## Caveats
 

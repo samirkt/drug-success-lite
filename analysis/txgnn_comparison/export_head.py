@@ -80,7 +80,13 @@ def main() -> None:
     n_dis = p.G.number_of_nodes("disease")
     w0 = p.model.w_rels[p.model.pred.rel2idx[ET]].detach().numpy().copy()
 
-    need = sorted({n for s in rows.tx_nodes if s for n in s.split("|")}, key=lambda x: dis_idx[x])
+    need = {n for s in rows.tx_nodes if s for n in s.split("|")}
+    # compat_vs_approval.py (Model A): TxGNN's 'fix_dst' negative pool = every disease with >= 1 indication edge,
+    # which also contains every indication-positive node
+    pool = torch.where(p.G.out_degrees(etype=ET) != 0)[0].numpy()
+    pool_ids = np.array(sorted(norm(p.idx2id["disease"][int(i)]) for i in pool))
+    need |= set(pool_ids)
+    need = sorted(need, key=lambda x: dis_idx[x])
     dis_nodes = np.array([dis_idx[n] for n in need], dtype=np.int64)
     n_keys = int((p.G.out_degrees(etype=ET) != 0).sum())
     assert len(dis_nodes) != n_keys, "query count == key count would trigger TxGNN's training branch"
@@ -108,8 +114,17 @@ def main() -> None:
         t0 = time.time()
         h_drug, z = head_inputs(p, G, dis_nodes)
         np.savez(CACHE / f"head_{name}.npz", drug_ids=drug_ids, drug=h_drug, dis_ids=np.array(need), dis=z,
-                 w0=w0, dis_deg_orig=deg)
+                 w0=w0, dis_deg_orig=deg, pool_ids=pool_ids)
         print(f"{name}: drug {h_drug.shape} disease {z.shape}  ({time.time() - t0:.0f}s)", flush=True)
+
+        prev = CACHE / f"head_{name}.prev.npz"          # adding query nodes must not change existing nodes' z
+        if prev.exists():
+            pz = np.load(prev)
+            zi = {n: i for i, n in enumerate(need)}
+            err = np.abs(z[[zi[n] for n in pz["dis_ids"]]] - pz["dis"]).max()
+            assert err < 1e-5, f"z of previously exported nodes changed by {err}"
+            assert np.abs(h_drug - pz["drug"]).max() < 1e-5
+            print(f"  previously exported nodes unchanged (max abs diff {err:.1e})", flush=True)
 
         if name == "ctrl":                              # fidelity: reconstruct stage-2 scores
             ref = pd.read_csv(HERE / "txgnn_scores.csv", dtype={"tx_node": str})

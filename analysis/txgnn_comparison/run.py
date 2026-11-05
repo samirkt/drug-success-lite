@@ -55,6 +55,16 @@ DELTAS = [("txgnn_mean", "ours"), ("txgnn_mean", "prior"), ("ours", "prior"), ("
           ("head_strong", "txgnn_w0_strong"), ("head_strong", "head_scratch_strong"), ("head_ctrl", "txgnn_w0_ctrl"),
           ("head_strong", "ours"), ("head_strong", "xgb_B_strong"), ("head_scratch_strong", "txgnn_w0_strong"),
           ("txgnn_w0_strong", "kg_degree_orig")]
+# stage 5 (compat_vs_approval.py): B = approval head, A_k = compatibility head on negative draw k, A_matched_k
+K_DRAWS = 10
+COMPAT = ["head_approval"] + [f"head_compat_{k}" for k in range(K_DRAWS)] \
+    + [f"head_compat_matched_{k}" for k in range(K_DRAWS)]
+MODELS += COMPAT
+DELTAS += [("head_approval", f"head_compat_{k}") for k in range(K_DRAWS)] \
+    + [("head_approval", f"head_compat_matched_{k}") for k in range(K_DRAWS)] \
+    + [(f"head_compat_{k}", "prior") for k in range(K_DRAWS)] + [("head_approval", "prior")] \
+    + [(f"head_compat_{k}", "txgnn_w0_strong") for k in range(K_DRAWS)]
+OUT_DRAWS = HERE / "compat_draws.csv"
 
 
 def norm(i) -> str:
@@ -113,6 +123,9 @@ def load() -> pd.DataFrame:
     hs = HERE / "head_scores.csv"
     if hs.exists():                                   # stage 4e (finetune_head.py), keyed on (drug, ICD set)
         out = out.merge(pd.read_csv(hs, keep_default_na=False), on=["drug", "icd_key"], how="left")
+    cs = HERE / "compat_scores.csv"
+    if cs.exists():                                   # stage 5 (compat_vs_approval.py), keyed on (drug, ICD set)
+        out = out.merge(pd.read_csv(cs, keep_default_na=False), on=["drug", "icd_key"], how="left")
     return out
 
 
@@ -159,6 +172,11 @@ def main() -> None:
 
     res = pd.DataFrame(rows)
     res.to_csv(OUT, index=False)
+    if "head_approval" in set(res.metric):            # one row per draw x subset x comparison
+        rx = res.metric.str.extract(r"^(head_approval-head_compat(?:_matched)?|head_compat(?:_matched)?)_(\d+)(?:-(.*))?$")
+        d = res[rx[0].notna()].assign(comparison=(rx[0] + rx[2].fillna("").radd("-").where(rx[2].notna(), ""))[rx[0].notna()],
+                                      draw=rx[1][rx[0].notna()].astype(int))
+        d.to_csv(OUT_DRAWS, index=False)
     pd.set_option("display.width", 200)
     for subset, g in res.groupby("subset", sort=False):
         print(f"\n[{subset}]  {g.n_drugs.iloc[0]} drugs, {g.n_pairs.iloc[0]} pairs")
