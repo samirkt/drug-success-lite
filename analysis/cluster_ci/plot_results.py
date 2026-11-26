@@ -12,8 +12,8 @@ import plotkit as pk  # noqa: E402
 TITLE = "Cluster CIs: main-table ROC/PR with drug-level clustering"
 DESCRIPTION = (
     "Left: test-set ROC-AUC and PR-AUC per model; error bars are 95% drug-cluster bootstrap CIs (resample drugs, not rows). "
-    "Right: cluster CI width divided by the published row-iid CI width (1 = no change). Cluster CIs are 16-49% wider; "
-    "every model ordering still holds (full − molecule+disease ΔROC 0.019 [0.002, 0.034])."
+    "Right: cluster CI width divided by the published row-iid CI width (1 = no change). Cluster CIs are 12-49% wider. "
+    "The full model beats molecule-only, HINT and ChemAP, but is indistinguishable from molecule+disease (full − molecule+disease ΔROC −0.002 [−0.019, +0.014])."
 )
 
 

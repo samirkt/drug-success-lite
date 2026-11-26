@@ -15,6 +15,7 @@ import json
 import sys
 from pathlib import Path
 
+import numpy as np
 import pandas as pd
 from sklearn.metrics import average_precision_score, roc_auc_score
 
@@ -32,6 +33,26 @@ MODELS = {                       # display label -> run name
 REFERENCE = "abl_mdtpa"          # paired deltas computed against this one
 
 OUT = Path(__file__).parent / "results.csv"
+
+
+def published_overall(df: pd.DataFrame, e: str) -> dict:
+    """Row-iid bootstrap CIs (1,000 resamples, percentile, seed 0) as in dsm/evaluate.py. Read from the run's
+    metrics.json when it carries them (HINT/ChemAP, the original runs); the released repro models' metrics.json
+    has point estimates only, so recompute the same row-level bootstrap from their predictions."""
+    o = json.loads((RUNS / e / "metrics.json").read_text())["overall"]
+    if "roc_auc_lo" in o:
+        return o
+    rng = np.random.default_rng(0)
+    y, s = df["label"].to_numpy(), df[e].to_numpy()
+    roc, pr = [], []
+    for _ in range(1000):
+        i = rng.integers(0, len(y), len(y))
+        if y[i].min() == y[i].max():
+            continue
+        roc.append(roc_auc_score(y[i], s[i]))
+        pr.append(average_precision_score(y[i], s[i]))
+    return {**o, "roc_auc_lo": float(np.quantile(roc, 0.025)), "roc_auc_hi": float(np.quantile(roc, 0.975)),
+            "pr_auc_lo": float(np.quantile(pr, 0.025)), "pr_auc_hi": float(np.quantile(pr, 0.975))}
 
 
 def main() -> None:
@@ -54,7 +75,7 @@ def main() -> None:
 
     rows = []
     for label, e in MODELS.items():
-        pub = json.loads((RUNS / e / "metrics.json").read_text())["overall"]
+        pub = published_overall(df, e)
         nan2 = (float("nan"),) * 2
         rows.append({
             "model": label, "run": e,
