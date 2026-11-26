@@ -67,3 +67,6 @@ analysis/novel_molecule_lodo/cache/
 analysis/novel_molecule_lodo/oof_unseen_full.parquet
 analysis/novel_molecule_lodo/pairs_seen_full.parquet
 analysis/novel_molecule_lodo/*_smoke.*
+
+# plot_all.py copies of each <dir>/main_results.png; only the combined PDF is tracked.
+analysis/figures/*.png
