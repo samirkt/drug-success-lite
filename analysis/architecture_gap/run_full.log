@@ -1,0 +1,92 @@
+pool: 14134 rows, 3238 drugs, 711 mixed; 714 rows share (drug, ICD set) with another row
+  seen fold 0: purged 161 twin rows from training
+  seen fold 1: purged 142 twin rows from training
+  seen fold 2: purged 125 twin rows from training
+  seen fold 3: purged 139 twin rows from training
+  seen fold 4: purged 139 twin rows from training
+  reproduction check: xgb/prior/folds match unseen_drug_cv repeat 0 (max abs diff 0.0e+00)
+repeat 0 [md]: xgb seenp 0.671 unseen 0.621 gap +0.050  rf seenp 0.692 unseen 0.637 gap +0.054  logreg seenp 0.579 unseen 0.565 gap +0.014
+repeat 0 [full]: xgb seenp 0.703 unseen 0.642 gap +0.061  rf seenp 0.686 unseen 0.629 gap +0.056  logreg seenp 0.599 unseen 0.570 gap +0.029
+  (151s)
+  seen fold 0: purged 144 twin rows from training
+  seen fold 1: purged 129 twin rows from training
+  seen fold 2: purged 121 twin rows from training
+  seen fold 3: purged 117 twin rows from training
+  seen fold 4: purged 144 twin rows from training
+  reproduction check: xgb/prior/folds match unseen_drug_cv repeat 1 (max abs diff 0.0e+00)
+repeat 1 [md]: xgb seenp 0.667 unseen 0.617 gap +0.050  rf seenp 0.675 unseen 0.642 gap +0.033  logreg seenp 0.570 unseen 0.569 gap +0.001
+repeat 1 [full]: xgb seenp 0.685 unseen 0.634 gap +0.051  rf seenp 0.662 unseen 0.626 gap +0.036  logreg seenp 0.596 unseen 0.594 gap +0.002
+  (142s)
+  seen fold 0: purged 139 twin rows from training
+  seen fold 1: purged 141 twin rows from training
+  seen fold 2: purged 133 twin rows from training
+  seen fold 3: purged 138 twin rows from training
+  seen fold 4: purged 134 twin rows from training
+  reproduction check: xgb/prior/folds match unseen_drug_cv repeat 2 (max abs diff 0.0e+00)
+repeat 2 [md]: xgb seenp 0.666 unseen 0.626 gap +0.040  rf seenp 0.671 unseen 0.636 gap +0.034  logreg seenp 0.584 unseen 0.579 gap +0.004
+repeat 2 [full]: xgb seenp 0.681 unseen 0.648 gap +0.032  rf seenp 0.675 unseen 0.633 gap +0.042  logreg seenp 0.590 unseen 0.584 gap +0.006
+  (152s)
+  seen fold 0: purged 125 twin rows from training
+  seen fold 1: purged 133 twin rows from training
+  seen fold 2: purged 145 twin rows from training
+  seen fold 3: purged 136 twin rows from training
+  seen fold 4: purged 131 twin rows from training
+  reproduction check: xgb/prior/folds match unseen_drug_cv repeat 3 (max abs diff 0.0e+00)
+repeat 3 [md]: xgb seenp 0.663 unseen 0.624 gap +0.039  rf seenp 0.682 unseen 0.624 gap +0.058  logreg seenp 0.574 unseen 0.575 gap -0.001
+repeat 3 [full]: xgb seenp 0.685 unseen 0.647 gap +0.038  rf seenp 0.670 unseen 0.621 gap +0.049  logreg seenp 0.591 unseen 0.589 gap +0.002
+  (142s)
+  seen fold 0: purged 149 twin rows from training
+  seen fold 1: purged 125 twin rows from training
+  seen fold 2: purged 131 twin rows from training
+  seen fold 3: purged 135 twin rows from training
+  seen fold 4: purged 152 twin rows from training
+  reproduction check: xgb/prior/folds match unseen_drug_cv repeat 4 (max abs diff 0.0e+00)
+repeat 4 [md]: xgb seenp 0.679 unseen 0.636 gap +0.043  rf seenp 0.683 unseen 0.630 gap +0.054  logreg seenp 0.580 unseen 0.574 gap +0.005
+repeat 4 [full]: xgb seenp 0.702 unseen 0.651 gap +0.051  rf seenp 0.670 unseen 0.634 gap +0.037  logreg seenp 0.579 unseen 0.583 gap -0.004
+  (148s)
+  seen fold 0: purged 159 twin rows from training
+  seen fold 1: purged 152 twin rows from training
+  seen fold 2: purged 150 twin rows from training
+  seen fold 3: purged 141 twin rows from training
+  seen fold 4: purged 127 twin rows from training
+  reproduction check: xgb/prior/folds match unseen_drug_cv repeat 5 (max abs diff 0.0e+00)
+repeat 5 [md]: xgb seenp 0.662 unseen 0.622 gap +0.040  rf seenp 0.667 unseen 0.641 gap +0.027  logreg seenp 0.577 unseen 0.576 gap +0.001
+repeat 5 [full]: xgb seenp 0.672 unseen 0.636 gap +0.036  rf seenp 0.670 unseen 0.634 gap +0.035  logreg seenp 0.584 unseen 0.582 gap +0.002
+  (147s)
+  seen fold 0: purged 160 twin rows from training
+  seen fold 1: purged 137 twin rows from training
+  seen fold 2: purged 129 twin rows from training
+  seen fold 3: purged 131 twin rows from training
+  seen fold 4: purged 142 twin rows from training
+  reproduction check: xgb/prior/folds match unseen_drug_cv repeat 6 (max abs diff 0.0e+00)
+repeat 6 [md]: xgb seenp 0.680 unseen 0.638 gap +0.042  rf seenp 0.688 unseen 0.659 gap +0.029  logreg seenp 0.588 unseen 0.586 gap +0.001
+repeat 6 [full]: xgb seenp 0.700 unseen 0.662 gap +0.039  rf seenp 0.681 unseen 0.653 gap +0.028  logreg seenp 0.605 unseen 0.594 gap +0.011
+  (147s)
+  seen fold 0: purged 139 twin rows from training
+  seen fold 1: purged 124 twin rows from training
+  seen fold 2: purged 144 twin rows from training
+  seen fold 3: purged 153 twin rows from training
+  seen fold 4: purged 140 twin rows from training
+  reproduction check: xgb/prior/folds match unseen_drug_cv repeat 7 (max abs diff 0.0e+00)
+repeat 7 [md]: xgb seenp 0.664 unseen 0.627 gap +0.037  rf seenp 0.672 unseen 0.640 gap +0.032  logreg seenp 0.572 unseen 0.564 gap +0.008
+repeat 7 [full]: xgb seenp 0.669 unseen 0.621 gap +0.047  rf seenp 0.668 unseen 0.611 gap +0.057  logreg seenp 0.592 unseen 0.580 gap +0.012
+  (146s)
+  seen fold 0: purged 142 twin rows from training
+  seen fold 1: purged 129 twin rows from training
+  seen fold 2: purged 137 twin rows from training
+  seen fold 3: purged 138 twin rows from training
+  seen fold 4: purged 138 twin rows from training
+  reproduction check: xgb/prior/folds match unseen_drug_cv repeat 8 (max abs diff 0.0e+00)
+repeat 8 [md]: xgb seenp 0.658 unseen 0.613 gap +0.045  rf seenp 0.671 unseen 0.621 gap +0.050  logreg seenp 0.574 unseen 0.567 gap +0.008
+repeat 8 [full]: xgb seenp 0.680 unseen 0.628 gap +0.052  rf seenp 0.654 unseen 0.635 gap +0.019  logreg seenp 0.592 unseen 0.577 gap +0.015
+  (148s)
+  seen fold 0: purged 119 twin rows from training
+  seen fold 1: purged 144 twin rows from training
+  seen fold 2: purged 114 twin rows from training
+  seen fold 3: purged 128 twin rows from training
+  seen fold 4: purged 147 twin rows from training
+  reproduction check: xgb/prior/folds match unseen_drug_cv repeat 9 (max abs diff 0.0e+00)
+repeat 9 [md]: xgb seenp 0.668 unseen 0.621 gap +0.047  rf seenp 0.676 unseen 0.628 gap +0.048  logreg seenp 0.598 unseen 0.570 gap +0.028
+repeat 9 [full]: xgb seenp 0.687 unseen 0.639 gap +0.049  rf seenp 0.680 unseen 0.624 gap +0.055  logreg seenp 0.603 unseen 0.587 gap +0.016
+  (141s)
+wrote oof_full.parquet, results_full.csv, summary_full.csv, strata_results_full.csv, strata_full.csv
