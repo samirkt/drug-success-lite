@@ -13,6 +13,21 @@ All confidence intervals are **drug-level (cluster) bootstrap** percentile CIs
 from per-drug sufficient statistics in `common.py`. One resample serves every
 model column, so between-model deltas are paired.
 
+## Main-result figures (`plot_all.py`)
+
+    uv run python analysis/plot_all.py                 # every plugin, then opens the combined PDF
+    uv run python analysis/plot_all.py --only clinvec,cluster_ci --no-open
+
+Each analysis directory with saved results has a `plot_results.py` plotting plugin. The plugin draws the headline
+result from the files already in that directory and never re-runs the analysis. The plots are mostly bar charts
+with 95% CI error bars and a short caption. `plot_all.py` finds and runs every plugin. It writes
+`<dir>/main_results.png` and `figures/<dir>.png`, plus `figures/all_analyses.pdf` (an index page, then one page per
+analysis), and opens the PDF. To run one plugin on its own, use `uv run python analysis/<dir>/plot_results.py`.
+
+A plugin defines `TITLE`, `DESCRIPTION` and `plot() -> Figure`. Shared styling and helpers (`bar_ci`,
+`grouped_bar_ci`, `legend`, `finish`, `row`, `parse_ci`, `wilson`) are in `plotkit.py`. `significance/`,
+`repurposedrugs/` and `txgnn_combined/` have no saved results, so they have no plugin.
+
 ## Data basis (read before comparing to Table S7)
 
 These analyses recompute within-drug AUC directly from the run predictions,
