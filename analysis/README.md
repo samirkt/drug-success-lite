@@ -73,6 +73,94 @@ noise). The disease-only baseline deliberately uses the disease-only *model's*
 scores rather than historical per-disease base rates, which are computed over
 all splits and could leak test labels.
 
+## `disease_base_rate_selection/` — does the model beat historical disease base rates?
+
+    uv run python analysis/disease_base_rate_selection/run.py
+    uv run python analysis/disease_base_rate_selection/buckets.py
+
+Top-1 disease selection (as in `selection_simulation`) against a historical
+base rate. Base rate for a held-out row = approval rate of the training rows
+with **exactly the same set of 3-character ICD categories**, smoothed toward
+the training mean g: `(approved + M*g) / (n + M)` (the `prior_score` formula,
+M configurable, reported at 0/1/5/10). ICD sets with no training match get g.
+Ties are averaged (mean label among tied top candidates), so the full-model
+temporal hit is 0.653, not 0.656. Two settings: temporal (train <= 2019 ->
+test >= 2020, 212 drugs; unseen key on 8.7% of eligible rows, median 15
+matches) and drug-grouped CV (`unseen_drug_cv/oof_full.parquet`, base rate
+refit on the other folds, 711 drugs, per-drug hits averaged over 10 repeats;
+3.5% unseen, median 22 matches). CIs: drug-cluster bootstrap with paired deltas.
+
+| setting | full | mol + disease | BR M=0 | BR M=1 | BR M=5 | BR M=10 | random |
+|---|---|---|---|---|---|---|---|
+| temporal | 65.3 [59.2, 71.7] | 57.5 [50.9, 63.9] | 57.7 [51.4, 64.0] | 56.4 [50.1, 62.7] | 56.4 [50.1, 63.0] | 56.0 [49.8, 62.3] | 40.7 |
+| CV | 52.1 [49.5, 54.8] | 49.9 [47.2, 52.6] | 48.2 [45.1, 51.2] | 48.9 [45.6, 52.0] | 49.7 [46.5, 52.9] | 49.4 [46.0, 52.5] | 34.5 |
+
+Paired deltas (pp), full − base rate: temporal +7.6 [0.0, +14.6] (M=0), +8.9
+[+1.4, +16.2], +8.9 [+1.7, +15.9], +9.4 [+2.5, +16.3]; CV +3.9 [+0.9, +6.9],
++3.3 [+0.4, +6.3], +2.5 [−0.5, +5.5], +2.8 [−0.2, +5.7]. Molecule + disease
+− base rate: CIs include 0 at every M in both settings. **Reading:** the full
+model picks approved indications more often than the base rate, clearly on the
+temporal test and by a smaller, borderline margin in CV; the molecule + disease
+model only matches the base rate. Caveats: the models see richer disease
+features (full code, category, block, chapter tokens) than the lookup; train
+labels are current outcomes (slight look-ahead favouring the base rate); M is
+not tuned, all four levels are reported. Outputs `results.csv`, `diagnostics.csv`.
+
+**By disease history** (`buckets.py`, ~10 s). Candidates are restricted to a
+bucket of training programs sharing the 3-character ICD set (same key and
+training rows as the base rate; recomputed per CV fold), and drugs are kept if
+still mixed-outcome. Full model − base rate (M=1), pp [95% CI]:
+
+| bucket | temporal (drugs) | Δ | CV (drugs) | Δ |
+|---|---|---|---|---|
+| unseen (0)* | 8 | +26 [−4, +54] | 40 | +13 [+2, +23] |
+| rare (1–4) | 25 | +13 [−12, +34] | 141 | −1 [−8, +6] |
+| sparse (0–4) | 43 | +2 [−16, +22] | 159 | −2 [−8, +5] |
+| uncommon (5–19) | 58 | +16 [+2, +29] | 330 | −4 [−8, +1] |
+| common (20+) | 82 | +13 [+2, +26] | 496 | +8 [+5, +11] |
+
+*Unseen: every candidate's base rate is the training mean, so this is model vs
+random. Sparse-minus-common interaction (CV): −9.2 pp [−16.9, −1.5] at M=1, CI
+excludes 0 at every M; temporal −11.1 [−33.5, +9.8]. Sensitivity: CV sparse
+0–9 favours the base rate (−7 [−12, −3]); CV common 50+ +12 [+8, +16]. M
+barely matters within a bucket. **Reading:** the model's edge over historical
+base rates comes from well-explored disease areas; where history is thin it
+matches the base rate (and beats random at zero history). The claim "the model
+beats base rates where history is sparse" is not supported. Outputs
+`results_by_bucket.csv`, `sensitivity_by_bucket.csv`, `interaction.csv`.
+
+**Purely unseen drugs** (`unseen.py`, ~3 s). Purely unseen = neither the drug ID
+nor its molecule (the model's Morgan fingerprint input, `repro/data`
+`molecule_fp`) occurs in training. ID alone is not enough: 452 fingerprints are
+shared by 2-6 drug IDs (1,000 drugs: brand/code names, salts, stereoisomers),
+so drug-grouped CV still leaks identical molecules for some held-out drugs.
+Temporal: only **2** eligible purely unseen drugs (6 more have an unseen ID but
+a training molecule), so no estimate is possible there. CV (655 drugs purely
+unseen in >= 1 repeat; hits averaged over those repeats): full 50.7% [47.8,
+54.1] vs base rate 47.7-49.8%; full − base rate +3.0 [−0.6, +6.5] (M=0), +2.3
+[−1.3, +5.7] (M=1), +1.0 [−2.6, +4.4] (M=5), +1.3 [−2.2, +4.8] (M=10): no CI
+excludes 0. Molecule + disease − base rate −0.2 to −2.2, CIs include 0. The
+201 CV drugs whose molecule is in training (under another ID) show full −
+base rate +10.5 [+3.8, +17.1] (M=1), so part of the all-drug CV edge (+3.3)
+comes from duplicate molecules. This also applies to the `unseen_drug_cv`
+headline, which splits by ID only. Output `results_unseen.csv`.
+
+**Purely unseen diseases** (`unseen_disease.py`, ~3 s). Disease-side twin of
+`unseen.py`: neither the disease name nor the model's disease input (exact
+full-ICD-code set) occurs in training. Candidates are restricted to the group,
+drugs kept if still mixed-outcome (as in `buckets.py`). About half of these
+rows also have no 3-character match, so there the base rate is the training
+mean. Full − base rate (M=1), pp [95% CI]: temporal **+34.7 [+9.6, +59.3]**
+(19 drugs; full 71.1% vs BR 36.3%, random 42.1%); CV +7.0 [−3.2, +16.4] (79
+drugs; full 50.2% vs BR 43.3%, random 41.2%). Full vs random: temporal +28.9
+[+6.8, +50.4], CV +9.0 [+0.5, +17.4]. Molecule + disease − BR: temporal +24.2
+[−2.1, +51.4], CV +10.8 [+0.9, +20.7]. The base rate is no better than random
+on unseen diseases; the models beat random, and beat BR on the temporal test,
+but CV is not conclusive vs BR, and both sets are small. Seen-name diseases
+reproduce the all-disease result (temporal +9.9 [+1.7, +17.9], CV +3.2
+[−0.2, +6.5]). The "unseen name, ICD set in training" group has 6 / 35 drugs,
+with no CI excluding 0 vs BR. Output `results_unseen_disease.csv`.
+
 ## D. Cluster bootstrap
 
 Not a separate directory — `common.cluster_bootstrap`, used by A–C.
