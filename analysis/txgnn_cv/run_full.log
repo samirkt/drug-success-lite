@@ -1,0 +1,52 @@
+recipe check: reproduces repro/models/molecule_disease.pkl (max abs diff 0.0e+00)
+recipe check: reproduces repro/models/full.pkl (max abs diff 0.0e+00)
+KG flags reproduce txgnn_comparison on 4837 (drug, node) pairs
+split r0 (23s)  TxGNN−ours  covered: Δ +0.010 [-0.028, +0.047]  single_node: Δ +0.001 [-0.044, +0.042]  single_node_no_kg_edge: Δ -0.017 [-0.071, +0.040]
+split r1 (24s)  TxGNN−ours  covered: Δ +0.014 [-0.027, +0.051]  single_node: Δ -0.003 [-0.058, +0.048]  single_node_no_kg_edge: Δ -0.025 [-0.092, +0.037]
+split r2 (22s)  TxGNN−ours  covered: Δ +0.013 [-0.027, +0.047]  single_node: Δ +0.006 [-0.047, +0.055]  single_node_no_kg_edge: Δ -0.015 [-0.079, +0.044]
+split r3 (23s)  TxGNN−ours  covered: Δ -0.007 [-0.043, +0.028]  single_node: Δ -0.004 [-0.053, +0.039]  single_node_no_kg_edge: Δ -0.031 [-0.099, +0.024]
+split r4 (21s)  TxGNN−ours  covered: Δ +0.018 [-0.020, +0.050]  single_node: Δ +0.015 [-0.038, +0.062]  single_node_no_kg_edge: Δ -0.012 [-0.077, +0.046]
+drug r0 (22s)  TxGNN−ours  covered: Δ +0.047 [+0.006, +0.089]  single_node: Δ +0.016 [-0.038, +0.062]  single_node_no_kg_edge: Δ -0.017 [-0.075, +0.035]
+drug r1 (24s)  TxGNN−ours  covered: Δ +0.034 [+0.000, +0.064]  single_node: Δ +0.025 [-0.024, +0.065]  single_node_no_kg_edge: Δ -0.015 [-0.064, +0.030]
+drug r2 (21s)  TxGNN−ours  covered: Δ +0.032 [-0.002, +0.063]  single_node: Δ +0.027 [-0.023, +0.068]  single_node_no_kg_edge: Δ -0.018 [-0.068, +0.034]
+drug r3 (22s)  TxGNN−ours  covered: Δ +0.026 [-0.012, +0.062]  single_node: Δ +0.037 [-0.013, +0.083]  single_node_no_kg_edge: Δ +0.005 [-0.051, +0.053]
+drug r4 (23s)  TxGNN−ours  covered: Δ +0.038 [-0.002, +0.073]  single_node: Δ +0.024 [-0.036, +0.076]  single_node_no_kg_edge: Δ -0.020 [-0.084, +0.034]
+
+Medians over repeats; brackets = median of per-repeat 95% drug-cluster bootstrap CIs.
+
+| design | subset | drugs / comps | ours | TxGNN weak | prior | TxGNN − ours (k CI<0 / k CI>0) |
+|---|---|---|---|---|---|---|
+| split | covered | 439 / 6118 | 0.671 [0.639, 0.704] | 0.680 [0.650, 0.703] | 0.658 [0.628, 0.686] | 0.013 [-0.027, 0.047] (0/5 · 0/5) |
+| split | covered_no_kg_edge | 361 / 4442 | 0.644 [0.604, 0.684] | 0.632 [0.600, 0.663] | 0.654 [0.625, 0.680] | -0.007 [-0.055, 0.034] (0/5 · 0/5) |
+| split | covered_single_node | 240 / 1565 | 0.687 [0.642, 0.728] | 0.685 [0.647, 0.720] | 0.667 [0.627, 0.700] | 0.001 [-0.047, 0.048] (0/5 · 0/5) |
+| split | covered_single_node_no_kg_edge | 194 / 1160 | 0.661 [0.610, 0.712] | 0.637 [0.591, 0.677] | 0.649 [0.613, 0.687] | -0.017 [-0.079, 0.040] (0/5 · 0/5) |
+| split | covered_single_node_no_direct_or_sibling_edge | 160 / 813 | 0.650 [0.584, 0.712] | 0.628 [0.572, 0.681] | 0.643 [0.596, 0.688] | -0.009 [-0.090, 0.058] (0/5 · 0/5) |
+| split | covered_single_node_orig_train | 187 / 956 | 0.654 [0.606, 0.706] | 0.691 [0.645, 0.736] | 0.638 [0.592, 0.683] | 0.041 [-0.019, 0.101] (0/5 · 0/5) |
+| split | covered_single_node_orig_test | 36 / 77 | 0.797 [0.683, 0.890] | 0.684 [0.540, 0.804] | 0.804 [0.708, 0.890] | -0.122 [-0.274, 0.014] (0/5 · 0/5) |
+| drug | covered | 512 / 12890 | 0.645 [0.617, 0.670] | 0.677 [0.648, 0.701] | 0.656 [0.629, 0.678] | 0.034 [-0.002, 0.064] (0/5 · 2/5) |
+| drug | covered_no_kg_edge | 426 / 9333 | 0.629 [0.598, 0.661] | 0.631 [0.602, 0.658] | 0.653 [0.626, 0.678] | 0.002 [-0.037, 0.036] (0/5 · 0/5) |
+| drug | covered_single_node | 308 / 3292 | 0.656 [0.616, 0.699] | 0.680 [0.644, 0.713] | 0.667 [0.636, 0.699] | 0.025 [-0.024, 0.068] (0/5 · 0/5) |
+| drug | covered_single_node_no_kg_edge | 250 / 2449 | 0.650 [0.604, 0.696] | 0.633 [0.590, 0.671] | 0.652 [0.621, 0.684] | -0.017 [-0.068, 0.034] (0/5 · 0/5) |
+| drug | covered_single_node_no_direct_or_sibling_edge | 202 / 1705 | 0.644 [0.602, 0.686] | 0.627 [0.575, 0.675] | 0.656 [0.614, 0.699] | -0.018 [-0.080, 0.036] (0/5 · 0/5) |
+| drug | covered_single_node_orig_train | 238 / 2012 | 0.627 [0.580, 0.676] | 0.691 [0.648, 0.732] | 0.647 [0.603, 0.686] | 0.061 [0.011, 0.113] (0/5 · 4/5) |
+| drug | covered_single_node_orig_test | 56 / 161 | 0.739 [0.626, 0.849] | 0.665 [0.548, 0.760] | 0.786 [0.721, 0.852] | -0.075 [-0.208, 0.045] (2/5 · 0/5) |
+
+orig_split      subset    label  n_pairs  pct_kg_indication  pct_kg_any  pct_kg_sibling
+     train     covered approved     1066               23.6        25.5            35.6
+     train     covered   failed     5731                3.0         6.8            14.1
+     train single_node approved      517               22.6        24.2            30.8
+     train single_node   failed     3025                2.0         5.1            11.5
+      test     covered approved      323               13.0        14.6            26.3
+      test     covered   failed     1141                1.1         4.7            10.0
+      test single_node approved      155               12.3        12.9            23.9
+      test single_node   failed      653                0.6         3.1             7.8
+      both     covered approved       34               41.2        44.1            35.3
+      both     covered   failed       18                0.0         5.6            11.1
+      both single_node approved       22               45.5        45.5            27.3
+      both single_node   failed        9                0.0         0.0            11.1
+       all     covered approved     1423               21.6        23.5            33.5
+       all     covered   failed     6890                2.7         6.4            13.4
+       all single_node approved      694               21.0        22.3            29.1
+       all single_node   failed     3687                1.8         4.7            10.9
+
+wrote results_full.csv, summary_full.csv, results_table_full.md, leakage_full.csv, oof_full.parquet

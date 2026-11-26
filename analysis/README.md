@@ -186,3 +186,14 @@ Counts only, no training. Drug = molecule (canonical SMILES); comparison = appro
 * Subgroups: comparison and coverage counts for CNS, solid and heme oncology, a rare-disease proxy, and antibacterials. The no-ICD filter removes about 91% of labeled solid-oncology rows.
 
 See `within_disease_feasibility/RESULTS.md`.
+
+## `txgnn_cv/` - is ours > TxGNN on single-node diseases real? (10-fold CV)
+
+    uv run python analysis/txgnn_cv/build_pairs.py && txgnn/.venv/bin/python analysis/txgnn_cv/score_txgnn_cv.py && uv run python analysis/txgnn_cv/run.py
+
+A cross-validated version of `txgnn_comparison/`. Every (drug, ICD set) pair in the dataset gets an out-of-fold score. Ours and the prior are refit per fold. TxGNN uses the released checkpoint with the held-out fold's own KG edges removed (no retraining). The design is 10 folds × 5 repeats, with whole drugs held out (unseen) or each drug's indications split in two halves (seen).
+* Single-node diseases, TxGNN − ours: seen +0.001 [−0.047, +0.048] (240 drugs); unseen +0.025 [−0.024, +0.068] (308 drugs). The original test-set result was −0.114 [−0.287, +0.046] (63 drugs).
+* With KG edges removed (the leakage-robust view): −0.017 in both designs, CIs about ±0.05.
+* The original gap was noise. It sits in the test period, where the disease prior alone scores about 0.80.
+
+See `txgnn_cv/README.md`.

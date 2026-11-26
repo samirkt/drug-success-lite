@@ -57,6 +57,11 @@ analysis/unseen_drug_cv/oof_full.parquet
 analysis/architecture_gap/oof_full.parquet
 analysis/architecture_gap/*_smoke.*
 
+# Regenerable caches and out-of-fold predictions for analysis/txgnn_cv, plus its smoke outputs.
+analysis/txgnn_cv/cache/
+analysis/txgnn_cv/oof_full.parquet
+analysis/txgnn_cv/*_smoke.*
+
 # Resumable fit cache, out-of-fold scores and smoke outputs for analysis/novel_molecule_lodo.
 analysis/novel_molecule_lodo/cache/
 analysis/novel_molecule_lodo/oof_unseen_full.parquet
