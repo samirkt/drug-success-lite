@@ -70,3 +70,6 @@ analysis/novel_molecule_lodo/*_smoke.*
 
 # plot_all.py copies of each <dir>/main_results.png; only the combined PDF is tracked.
 analysis/figures/*.png
+
+# Per-repeat full-model refit cache for analysis/failures_before_approval (cv_full.py).
+analysis/failures_before_approval/cache/

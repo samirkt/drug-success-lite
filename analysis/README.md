@@ -367,3 +367,56 @@ from the 208-drug / 1,644-comparison Table S7 set.
   sparse-minus-common interaction for (full − TxGNN) AUROC is +0.203 [−0.155, +0.498], which is not significant.
 * Buckets are small: 3 drugs are unseen, so that bucket is omitted from the figure. 51 of the 146 drugs drop out of
   every bucket because no bucket leaves them mixed-outcome.
+
+## `failures_before_approval/` - ours vs TxGNN: failed programs before a drug's first approval
+
+    uv run python analysis/failures_before_approval/cv_full.py  # ~3 min: full-model refits on txgnn_cv folds (cached)
+    uv run python analysis/failures_before_approval/run.py      # ~15 s
+
+Within-drug disease selection compared with TxGNN (weak mask), going beyond top-1. Every evaluated drug is a node in
+TxGNN's KG, since TxGNN cannot score drugs outside it.
+
+**Settings:**
+* **Temporal:** the 146 TxGNN-covered test drugs (`txgnn_comparison` basis), scored by the released repro full and
+  molecule + disease models. Sensitivity checks: duplicates removed (131 drugs) and programs started by 2021
+  (50 drugs). Reference: the historical 3-character ICD-set base rate (M=1).
+* **CV, drug held out:** `txgnn_cv` folds, design "drug": 10 folds × 5 repeats, 512 drugs.
+  * **Our models:** all of a drug's programs are held out, and training uses every other repro program, not only
+    TxGNN-covered ones.
+  * **TxGNN** keeps the drug in its graph and only loses the held-out pairs' own edges. This asymmetry favours
+    TxGNN.
+  * **Scores:** molecule + disease and the disease prior come from `txgnn_cv/oof_full.parquet`. The full model is
+    refit by `cv_full.py` on the same folds with the same recipe. That script first reproduces `txgnn_cv`'s
+    molecule + disease scores exactly.
+  * Per-drug values are averaged over repeats.
+
+**Measures** (per eligible drug):
+* **F** = failed indications ranked above the first approved one. Ties use the exact expectation over tie orders.
+* **Failures avoided** = 1 − ΣF / ΣF_random.
+* **Top-1** = the top pick was approved.
+* **Bottom-1** = the bottom pick failed. Its random baseline is about 59–68%.
+* **Within-drug AUROC.**
+
+Each measure is also reported by list length (2 / 3–4 / 5+). CIs come from a drug-cluster bootstrap, and deltas are
+paired.
+
+Model − TxGNN, all drugs; bold CIs exclude 0:
+
+| Setting (drugs) | Failures avoided: model / TxGNN | Δ failures avoided | Δ top-1 | Δ bottom-1 | Δ AUROC |
+|---|---|---|---|---|---|
+| temporal, full (146) | 40.2% / 23.8% | +16.3 [−0.6, +32.6] | +8.6 [−1.4, +18.8] | +7.2 [−2.1, +15.8] | +0.020 [−0.061, +0.115] |
+| temporal, molecule + disease (146) | 33.4% / 23.8% | +9.6 [−7.8, +27.3] | +7.9 [−3.4, +17.8] | +5.5 [−4.1, +14.4] | +0.018 [−0.075, +0.129] |
+| duplicates removed, full (131) | 34.5% / 21.6% | +12.8 [−5.9, +30.1] | +5.3 [−5.7, +15.6] | — | +0.019 [−0.062, +0.110] |
+| start ≤ 2021, full (50) | 53.0% / 30.4% | +22.6 [−7.7, +49.2] | +14.0 [−4.0, +30.0] | — | +0.026 [−0.094, +0.170] |
+| CV, full (512) | 37.3% / 30.3% | +6.9 [−3.9, +18.1] | **+5.9 [+1.1, +10.4]** | **+7.5 [+4.0, +11.4]** | −0.020 [−0.055, +0.021] |
+| CV, molecule + disease (512) | 27.4% / 30.3% | −2.9 [−15.6, +9.8] | **+5.9 [+0.9, +10.3]** | **+5.7 [+2.0, +9.8]** | **−0.035 [−0.066, −0.003]** |
+
+* **CV, drug held out from our models:** both models pick the top and bottom indication better than TxGNN, which
+  still has the drug in its graph.
+  * For the full model the gap holds for drugs with 5+ candidates: top-1 +7.8 [+2.3, +13.3], bottom-1 +7.5
+    [+3.6, +11.7].
+  * The full model removes molecule + disease's AUROC deficit. It is now level with TxGNN.
+  * The full model avoids more failures than molecule + disease: +9.8 [+2.7, +17.6].
+* **Temporal:** every point estimate favours our models, but no overall difference to TxGNN excludes 0. The one
+  stratum that does (duplicates removed, 3–4 candidates, bottom-1 +19.2 [+3.8, +33.3]) is one of many stratified
+  comparisons.
