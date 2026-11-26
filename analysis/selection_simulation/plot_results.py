@@ -13,7 +13,7 @@ TITLE = "Selection simulation: does the model pick an approved indication?"
 DESCRIPTION = (
     "For each of 212 eligible drugs, each selector picks its top-scored indication; bar = share of drugs where that "
     "indication was approved. Random = analytic per-drug n_approved / n_indications. Error bars: 95% drug-cluster "
-    "bootstrap CI. The full model beats every other selector (paired deltas exclude 0)."
+    "bootstrap CI. The full model beats disease-only, molecule-only and random (paired deltas exclude 0); its edge over molecule+disease (+1.4 pp [-4.3, +6.6]) includes 0."
 )
 COLORS = {"full model": pk.BLUE, "molecule + disease": pk.AQUA, "disease only": pk.ORANGE,
           "molecule only": pk.PURPLE, "random": pk.GREY}
