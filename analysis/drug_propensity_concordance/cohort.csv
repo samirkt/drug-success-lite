@@ -1,0 +1,12 @@
+item,value
+rows,14134
+molecules (canonical SMILES),2739
+"(molecule, disease) units, all diseases (history pool)",13904
+mixed-outcome diseases,727
+cohort units,10103
+cohort molecules,2555
+pairs,204972
+pairs T>=0.4,886
+diseases with a T>=0.4 pair,275
+molecules in a T>=0.4 pair,654
+AA / FF / AF pairs T>=0.4,123 / 487 / 276

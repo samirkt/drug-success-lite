@@ -1,0 +1,21 @@
+item,value
+beta-binomial prior mean pi,0.1795810253220858
+beta-binomial prior strength kappa,3.86862682231794
+cohort units,10103
+units with N=0 (no non-equivalent history),0.09769375433039691
+units with N>=1,0.902306245669603
+units with N>=3,0.7529446699000297
+units in T>=0.4 pairs with N=0,0.0988929889298893
+units in T>=0.4 pairs with N>=3,0.7527675276752768
+median N (units),8.0
+units losing >=1 indication to ICD equivalence,0.19716915767593785
+indications removed by ICD equivalence (total),3538.0
+mean smoothed r | approved unit,0.24537902548493876
+mean smoothed r | failed unit,0.15669763683314286
+"mean smoothed r | approved, N>=1",0.2517454986516585
+"mean smoothed r | failed, N>=1",0.15414720596823128
+"corr(r_i, r_j) T>=0.4 pairs",0.21887932939879437
+"corr(r_i, r_j) T<0.3 pairs",0.01738072648335596
+beta[logit_r],0.8897488974583421
+beta[log1p_N],0.017563400009741797
+"conditional loglik, beta=0 / fitted",-3797.2 / -3403.3

@@ -199,6 +199,17 @@ A retrospective association study over 204,972 within-disease molecule pairs in 
 
 See `similarity_concordance/RESULTS.md`.
 
+## `drug_propensity_concordance/` - does similarity predict same-indication approval beyond a drug's track record?
+
+    uv run python analysis/drug_propensity_concordance/run.py && uv run python analysis/drug_propensity_concordance/plots.py
+
+Follow-up to `similarity_concordance/`, on the same 204,972 pairs. It adds a drug + disease null. Within each disease the approval count is fixed, and approvals are drawn with odds exp(β·logit r). r is the molecule's smoothed approval rate in diseases sharing no ICD-10 code with this one. This is the conditional-logit null, with β = 0.89. CIs are the union of disease, molecule and two-way cluster bootstraps.
+* At T>=0.4, P(partner approved | approved) is 0.471 vs 0.287 expected: lift 1.64x [1.13, 2.24], down from 1.82x under the disease null. φ excess is +0.154 [-0.035, 0.325], down from +0.177. The association rises with similarity (FE slope +0.33 [0.06, 0.68]).
+* The adjustment is weak, even in synthetic pure-propensity worlds. The evidence is a calibration instead. Drug-quality-only worlds whose histories match the real data (β and analogue history correlation) give φ excess of at most 0.11 (mean 0.05) and lift of at most 1.26x. Drug-level propensity therefore explains roughly a third of the association at most.
+* Robust to identical/same-parent molecules, nonspecific diseases, largest diseases, train-only data, equivalence and disease definitions, propensity model form, and deep-history pairs. Disease-equal estimates are inconclusive. A shared target carries the signal independently of similarity. Similarity beyond a shared target is not estimable (57 pairs).
+
+See `drug_propensity_concordance/RESULTS.md`.
+
 ## `txgnn_cv/` - is ours > TxGNN on single-node diseases real? (10-fold CV)
 
     uv run python analysis/txgnn_cv/build_pairs.py && txgnn/.venv/bin/python analysis/txgnn_cv/score_txgnn_cv.py && uv run python analysis/txgnn_cv/run.py
