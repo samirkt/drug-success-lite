@@ -112,23 +112,48 @@ def ref_line(ax, y: float, label: str | None = None, ls: str = "--") -> None:
     ax.axhline(y, color=MUTED, ls=ls, lw=1, zorder=1, label=label)
 
 
-def _annotate(ax, x, est, lo, hi, fmt, fontsize=7.5):
+def stars(p) -> str:
+    """Significance marker for a two-sided p-value: *** < 0.001, ** < 0.01, * < 0.05, else ''."""
+    if p is None or not np.isfinite(p):
+        return ""
+    return "***" if p < 0.001 else "**" if p < 0.01 else "*" if p < 0.05 else ""
+
+
+def _annotate(ax, x, est, lo, hi, fmt, fontsize=7.5, marks=None):
     span = np.diff(ax.get_ylim())[0]
-    for xi, e, l, h in zip(x, est, lo, hi):
+    marks = list(marks) if marks is not None else [""] * len(x)
+    for xi, e, l, h, m in zip(x, est, lo, hi, marks):
         if np.isnan(e):
             continue
         top = e if np.isnan(h) else h
         bot = e if np.isnan(l) else l
-        if e >= 0 or ax.get_ylim()[0] >= 0:
-            ax.text(xi, top + 0.012 * span, fmt.format(e), ha="center", va="bottom", fontsize=fontsize, color=INK)
-        else:
-            ax.text(xi, bot - 0.012 * span, fmt.format(e), ha="center", va="top", fontsize=fontsize, color=INK)
+        val = fmt.format(e)
+        if e >= 0 or ax.get_ylim()[0] >= 0:   # star on its own line above the value (keeps labels narrow)
+            ax.text(xi, top + 0.012 * span, f"{m}\n{val}" if m else val, ha="center", va="bottom",
+                    fontsize=fontsize, color=INK, fontweight="semibold" if m else "normal", linespacing=1.0)
+        else:                                  # negative bar: star below the value
+            ax.text(xi, bot - 0.012 * span, f"{val}\n{m}" if m else val, ha="center", va="top",
+                    fontsize=fontsize, color=INK, fontweight="semibold" if m else "normal", linespacing=1.0)
+
+
+def sig_brackets(ax, items, y0: float, step: float, fontsize: float = 8) -> None:
+    """Connectors between pairs of bars, stacked upward from y0 in increments of `step`.
+    items: list of (x1, x2, label); an empty label is drawn as 'n.s.'. Extends the y-limit to fit."""
+    tick = step * 0.25
+    for i, (x1, x2, label) in enumerate(items):
+        y = y0 + i * step
+        ax.plot([x1, x1, x2, x2], [y - tick, y, y, y - tick], color=INK, lw=0.9, zorder=3, clip_on=False)
+        ax.text((x1 + x2) / 2, y, label or "n.s.", ha="center", va="bottom", color=INK if label else MUTED,
+                fontsize=fontsize if label else fontsize - 1, fontweight="semibold" if label else "normal")
+    lo, hi = ax.get_ylim()
+    ax.set_ylim(lo, max(hi, y0 + len(items) * step + step * 0.3))
 
 
 def bar_ci(ax, labels, est, lo, hi, *, colors=None, hatches=None, ref: float | None = None,
            ref_label: str | None = None, annotate: bool = True, fmt: str = "{:.3f}",
-           ylabel: str | None = None, ylim=None, width: float = 0.65):
-    """Single-series bar chart with asymmetric CI error bars."""
+           ylabel: str | None = None, ylim=None, width: float = 0.65, marks=None):
+    """Single-series bar chart with asymmetric CI error bars. `marks`: optional per-bar strings (e.g. stars())
+    appended to the value labels. Bar i is at x = i."""
     x = np.arange(len(labels))
     colors = colors or [BLUE] * len(labels)
     bars = ax.bar(x, est, width=width, yerr=_yerr(est, lo, hi), color=colors, edgecolor="white", zorder=2,
@@ -148,14 +173,17 @@ def bar_ci(ax, labels, est, lo, hi, *, colors=None, hatches=None, ref: float | N
     if ylabel:
         ax.set_ylabel(ylabel)
     if annotate:
-        _annotate(ax, x, np.asarray(est, float), np.asarray(lo, float), np.asarray(hi, float), fmt)
+        _annotate(ax, x, np.asarray(est, float), np.asarray(lo, float), np.asarray(hi, float), fmt, marks=marks)
     return bars
 
 
 def grouped_bar_ci(ax, groups, series: dict, *, colors=None, ref: float | None = None,
                    ref_label: str | None = None, annotate: bool = False, fmt: str = "{:.3f}",
-                   ylabel: str | None = None, ylim=None, show_legend: bool = True, width: float = 0.8):
-    """Grouped bars. `series` maps legend name -> (est, lo, hi), each a sequence aligned with `groups`."""
+                   ylabel: str | None = None, ylim=None, show_legend: bool = True, width: float = 0.8,
+                   marks: dict | None = None):
+    """Grouped bars. `series` maps legend name -> (est, lo, hi), each a sequence aligned with `groups`.
+    `marks` optionally maps a series name -> per-group strings (e.g. stars()) appended to its value labels.
+    Returns {series name: array of bar x positions}."""
     k = len(series)
     x = np.arange(len(groups))
     w = width / k
@@ -175,11 +203,13 @@ def grouped_bar_ci(ax, groups, series: dict, *, colors=None, ref: float | None =
     if ylabel:
         ax.set_ylabel(ylabel)
     if annotate:
-        for i, (est, lo, hi) in enumerate(series.values()):
+        for i, (name, (est, lo, hi)) in enumerate(series.items()):
             xi = x - width / 2 + w * (i + 0.5)
-            _annotate(ax, xi, np.asarray(est, float), np.asarray(lo, float), np.asarray(hi, float), fmt, 6.5)
+            _annotate(ax, xi, np.asarray(est, float), np.asarray(lo, float), np.asarray(hi, float), fmt, 6.5,
+                      marks=(marks or {}).get(name))
     if show_legend:
         legend(ax)
+    return {name: x - width / 2 + w * (i + 0.5) for i, name in enumerate(series)}
 
 
 def legend(ax, handles=None, ncol: int | None = None) -> None:

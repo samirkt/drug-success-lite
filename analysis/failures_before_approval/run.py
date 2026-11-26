@@ -23,7 +23,7 @@ Settings:
                               is a node in TxGNN's KG, with only the held-out pairs' own edges masked - an asymmetry
                               that favours TxGNN. Molecule+disease and disease-prior scores: txgnn_cv/oof_full.parquet;
                               full model: cv_full.py (same folds and recipe). Per-drug values averaged over repeats.
-CIs: 1,000-replicate drug-cluster bootstrap (common.cluster_bootstrap); deltas paired; one resample serves all strata,
+CIs: 1,000-replicate drug-cluster bootstrap (common.bootstrap_draws); deltas paired, each with a two-sided bootstrap p (column p, NaN for non-differences); one resample serves all strata,
 so the 5+ minus 2 interaction is paired too.
 
     uv run python analysis/failures_before_approval/run.py
@@ -40,7 +40,7 @@ import pandas as pd
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
 sys.path.insert(0, str(HERE.parent))
-from common import cluster_bootstrap  # noqa: E402
+from common import bootstrap_draws, ci_from_draws, p_from_draws  # noqa: E402
 
 REPRO = ROOT / "repro"
 MATURITY_CUT_YEAR = 2021
@@ -137,13 +137,15 @@ def stat_fn_for(cols: list[str], models: list[str], refs: list[str]):
 def summarise(st: pd.DataFrame, models: list[str], refs: list[str], setting: str) -> list[dict]:
     cols = models + [TX] + refs
     fn = stat_fn_for(cols, models, refs)
-    pt, ci = fn(st), cluster_bootstrap(st, fn)
+    draws = bootstrap_draws(st, fn)
+    pt, ci, pv = fn(st), ci_from_draws(draws), p_from_draws(draws)
     counts = {name: int(st["n_cand"].between(lo, hi).sum()) for name, (lo, hi) in STRATA.items()}
     rows = []
     for k, v in pt.items():
         stratum, met, sel = k.split("|")
         rows.append({"setting": setting, "stratum": stratum, "metric": met, "selector": sel, "estimate": v,
-                     "lo": ci[k][0], "hi": ci[k][1], "n_drugs": counts.get(stratum, np.nan)})
+                     "lo": ci[k][0], "hi": ci[k][1], "p": pv[k] if " - " in sel else np.nan,
+                     "n_drugs": counts.get(stratum, np.nan)})
     return rows
 
 

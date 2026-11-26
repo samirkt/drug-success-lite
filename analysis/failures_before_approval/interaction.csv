@@ -1,121 +1,121 @@
-setting,stratum,metric,selector,estimate,lo,hi
-temporal test,interaction,F,full model - TxGNN (weak mask),-0.35365853658536595,-0.9735913846455462,0.1883120193105736
-temporal test,interaction,avoided,full model - TxGNN (weak mask),0.16992169264928236,-0.27672760382274486,0.5910189352998222
-temporal test,interaction,top1,full model - TxGNN (weak mask),0.1097560975609756,-0.15600905440807214,0.36869258822501744
-temporal test,interaction,bottom1,full model - TxGNN (weak mask),0.03658536585365846,-0.20224135929166398,0.27133062176666833
-temporal test,interaction,auroc,full model - TxGNN (weak mask),0.003355704697986517,-0.21002016169093293,0.21355829919410477
-temporal test,interaction,F,molecule + disease - TxGNN (weak mask),-0.1665007466401196,-0.8026780826178924,0.43642391806360525
-temporal test,interaction,avoided,molecule + disease - TxGNN (weak mask),0.01797661504352721,-0.4461656289220378,0.48950360757357636
-temporal test,interaction,top1,molecule + disease - TxGNN (weak mask),0.06893977103036342,-0.19697674418604644,0.33945112179487175
-temporal test,interaction,bottom1,molecule + disease - TxGNN (weak mask),0.03235440517670485,-0.20653549881491046,0.27273474880382775
-temporal test,interaction,auroc,molecule + disease - TxGNN (weak mask),-0.030749212436652518,-0.26817438283227085,0.2096740604765283
-temporal test,interaction,F,full model - base rate (M=1),-0.4091587854654057,-0.9321154513888886,0.17705641075133915
-temporal test,interaction,avoided,full model - base rate (M=1),0.42916919193252046,0.0435227679949758,0.79757473989003
-temporal test,interaction,top1,full model - base rate (M=1),0.29940268790443,0.07189090110413945,0.5175549095607234
-temporal test,interaction,bottom1,full model - base rate (M=1),0.14086610253857634,-0.0788280583972718,0.3352215463707624
-temporal test,interaction,auroc,full model - base rate (M=1),0.22940350636899043,0.045957059879440106,0.3891643285221066
-temporal test,interaction,F,molecule + disease - base rate (M=1),-0.22200099552015934,-0.7722069960386128,0.38314760592683567
-temporal test,interaction,avoided,molecule + disease - base rate (M=1),0.2772241143267653,-0.13914165716117272,0.7005817598696686
-temporal test,interaction,top1,molecule + disease - base rate (M=1),0.2585863613738178,-0.0001633986928103652,0.5113816689466484
-temporal test,interaction,bottom1,molecule + disease - base rate (M=1),0.13663514186162273,-0.08286829259295671,0.3467224980100251
-temporal test,interaction,auroc,molecule + disease - base rate (M=1),0.1952985892343514,0.003964242120257263,0.3814741809791601
-temporal test,interaction,F,TxGNN (weak mask) - base rate (M=1),-0.05550024888003974,-0.6265536347517732,0.5789486166007903
-temporal test,interaction,avoided,TxGNN (weak mask) - base rate (M=1),0.2592474992832381,-0.17315281933668825,0.6982123690551432
-temporal test,interaction,top1,TxGNN (weak mask) - base rate (M=1),0.18964659034345438,-0.05529326707097941,0.4286047919488041
-temporal test,interaction,bottom1,TxGNN (weak mask) - base rate (M=1),0.10428073668491789,-0.10896923569894465,0.31855068542568543
-temporal test,interaction,auroc,TxGNN (weak mask) - base rate (M=1),0.2260478016710039,-0.006534891917293252,0.42945658626863065
-temporal test,interaction,F,full model - molecule + disease,-0.18715778994524634,-0.5185800310800309,0.09295616223207678
-temporal test,interaction,avoided,full model - molecule + disease,0.15194507760575515,-0.14314609864359099,0.43782886039460767
-temporal test,interaction,top1,full model - molecule + disease,0.04081632653061218,-0.15388095238095237,0.24788961038961047
-temporal test,interaction,bottom1,full model - molecule + disease,0.00423096067695361,-0.17920096389228876,0.18486394557823127
-temporal test,interaction,auroc,full model - molecule + disease,0.034104917134639035,-0.10632737278780502,0.16751003427089442
-"temporal, duplicates removed",interaction,F,full model - TxGNN (weak mask),-0.36797385620915024,-0.9778030303030302,0.2001132463967054
-"temporal, duplicates removed",interaction,avoided,full model - TxGNN (weak mask),0.23346116981390097,-0.18177622376573901,0.7093634073006854
-"temporal, duplicates removed",interaction,top1,full model - TxGNN (weak mask),0.13267973856209153,-0.12379926108374378,0.4284961646880252
-"temporal, duplicates removed",interaction,bottom1,full model - TxGNN (weak mask),0.08856209150326805,-0.1441721945495754,0.3475682346109175
-"temporal, duplicates removed",interaction,auroc,full model - TxGNN (weak mask),0.047569444444444386,-0.14610779864921902,0.2841399639198347
-"temporal, duplicates removed",interaction,F,molecule + disease - TxGNN (weak mask),-0.1542483660130719,-0.8025590085243058,0.48574636946977373
-"temporal, duplicates removed",interaction,avoided,molecule + disease - TxGNN (weak mask),0.03441316333283484,-0.42550911038207745,0.5261396307988281
-"temporal, duplicates removed",interaction,top1,molecule + disease - TxGNN (weak mask),0.007189542483660105,-0.2805667562724014,0.29836259601459236
-"temporal, duplicates removed",interaction,bottom1,molecule + disease - TxGNN (weak mask),0.06601307189542482,-0.20909514553429023,0.3166825586033787
-"temporal, duplicates removed",interaction,auroc,molecule + disease - TxGNN (weak mask),-0.012847222222222232,-0.2373264580966923,0.2416423611004362
-"temporal, duplicates removed",interaction,F,full model - base rate (M=1),-0.19640522875816996,-0.8080201917757698,0.4294671709753231
-"temporal, duplicates removed",interaction,avoided,full model - base rate (M=1),0.41565075490744885,0.004364021331380586,0.811889884888415
-"temporal, duplicates removed",interaction,top1,full model - base rate (M=1),0.24052287581699344,0.02653608857336033,0.4873881074168796
-"temporal, duplicates removed",interaction,bottom1,full model - base rate (M=1),0.22581699346405232,0.0135649533879458,0.4407407407407407
-"temporal, duplicates removed",interaction,auroc,full model - base rate (M=1),0.2600694444444444,0.09390384470390743,0.4428860033493162
-"temporal, duplicates removed",interaction,F,molecule + disease - base rate (M=1),0.01732026143790838,-0.5796401515151515,0.6778004807692308
-"temporal, duplicates removed",interaction,avoided,molecule + disease - base rate (M=1),0.21660274842638272,-0.24126321970576944,0.6716073578503331
-"temporal, duplicates removed",interaction,top1,molecule + disease - base rate (M=1),0.11503267973856202,-0.17106203007518805,0.39711792468703727
-"temporal, duplicates removed",interaction,bottom1,molecule + disease - base rate (M=1),0.2032679738562091,-0.02145375457875459,0.4100209790209791
-"temporal, duplicates removed",interaction,auroc,molecule + disease - base rate (M=1),0.1996527777777778,0.005001305031042067,0.3958972194989176
-"temporal, duplicates removed",interaction,F,TxGNN (weak mask) - base rate (M=1),0.17156862745098028,-0.5429832287690034,0.8990824943734422
-"temporal, duplicates removed",interaction,avoided,TxGNN (weak mask) - base rate (M=1),0.18218958509354788,-0.3073622845296845,0.6835328857362338
-"temporal, duplicates removed",interaction,top1,TxGNN (weak mask) - base rate (M=1),0.10784313725490191,-0.16788586048454468,0.36589808558558556
-"temporal, duplicates removed",interaction,bottom1,TxGNN (weak mask) - base rate (M=1),0.13725490196078427,-0.10371508174701424,0.3725552398989898
-"temporal, duplicates removed",interaction,auroc,TxGNN (weak mask) - base rate (M=1),0.21250000000000002,-0.04285917050791678,0.4360543130990414
-"temporal, duplicates removed",interaction,F,full model - molecule + disease,-0.21372549019607834,-0.5975679957030762,0.1403413540482505
-"temporal, duplicates removed",interaction,avoided,full model - molecule + disease,0.19904800648106613,-0.11842493930182078,0.5419043646291825
-"temporal, duplicates removed",interaction,top1,full model - molecule + disease,0.12549019607843143,-0.0811247611247611,0.34820116765084685
-"temporal, duplicates removed",interaction,bottom1,full model - molecule + disease,0.022549019607843224,-0.18021338450465862,0.24719802867383509
-"temporal, duplicates removed",interaction,auroc,full model - molecule + disease,0.06041666666666662,-0.08171917142340508,0.21693701980695002
-"temporal, start <= 2021",interaction,F,full model - TxGNN (weak mask),-0.8,-1.8637716450216453,0.2276764354066982
-"temporal, start <= 2021",interaction,avoided,full model - TxGNN (weak mask),0.03160538935830104,-0.6607761265182603,0.7397908016133349
-"temporal, start <= 2021",interaction,top1,full model - TxGNN (weak mask),0.022222222222222143,-0.3626754385964911,0.4445175438596491
-"temporal, start <= 2021",interaction,bottom1,full model - TxGNN (weak mask),-0.20000000000000007,-0.666985645933014,0.2994786096256683
-"temporal, start <= 2021",interaction,auroc,full model - TxGNN (weak mask),-0.18701298701298708,-0.5553250591016549,0.1973799864773496
-"temporal, start <= 2021",interaction,F,molecule + disease - TxGNN (weak mask),-0.5166666666666667,-1.2859047619047617,0.2383928571428568
-"temporal, start <= 2021",interaction,avoided,molecule + disease - TxGNN (weak mask),-0.01226307376113267,-0.6363623087895244,0.6740817225578205
-"temporal, start <= 2021",interaction,top1,molecule + disease - TxGNN (weak mask),-0.03888888888888886,-0.3685855263157893,0.3177187028657616
-"temporal, start <= 2021",interaction,bottom1,molecule + disease - TxGNN (weak mask),-0.15000000000000002,-0.6045169082125602,0.3233684210526315
-"temporal, start <= 2021",interaction,auroc,molecule + disease - TxGNN (weak mask),-0.201948051948052,-0.5665993788819876,0.15986263736263703
-"temporal, start <= 2021",interaction,F,full model - base rate (M=1),-0.20833333333333326,-0.5557900432900432,0.14010671936758884
-"temporal, start <= 2021",interaction,avoided,full model - base rate (M=1),-0.10613153688056631,-0.4456044339096485,0.16087801511188587
-"temporal, start <= 2021",interaction,top1,full model - base rate (M=1),0.09722222222222221,-0.19047619047619047,0.42865259740259737
-"temporal, start <= 2021",interaction,bottom1,full model - base rate (M=1),0.09722222222222221,-0.19999999999999996,0.44452214452214445
-"temporal, start <= 2021",interaction,auroc,full model - base rate (M=1),-0.02759740259740251,-0.2037247474747476,0.1388960481099657
-"temporal, start <= 2021",interaction,F,molecule + disease - base rate (M=1),0.07500000000000001,-0.8830741626794255,0.8611904761904762
-"temporal, start <= 2021",interaction,avoided,molecule + disease - base rate (M=1),-0.15000000000000002,-0.5786052677617382,0.49991023754921887
-"temporal, start <= 2021",interaction,top1,molecule + disease - base rate (M=1),0.036111111111111205,-0.2222222222222222,0.32012499999999994
-"temporal, start <= 2021",interaction,bottom1,molecule + disease - base rate (M=1),0.14722222222222225,-0.17309782608695656,0.5400375494071146
-"temporal, start <= 2021",interaction,auroc,molecule + disease - base rate (M=1),-0.04253246753246742,-0.2827088444073281,0.22143799808882322
-"temporal, start <= 2021",interaction,F,TxGNN (weak mask) - base rate (M=1),0.5916666666666668,-0.47626488095238084,1.601674107142857
-"temporal, start <= 2021",interaction,avoided,TxGNN (weak mask) - base rate (M=1),-0.13773692623886735,-0.871149570226228,0.6132720937928932
-"temporal, start <= 2021",interaction,top1,TxGNN (weak mask) - base rate (M=1),0.07500000000000007,-0.2274242424242423,0.375
-"temporal, start <= 2021",interaction,bottom1,TxGNN (weak mask) - base rate (M=1),0.2972222222222223,-0.09526098901098898,0.7752403846153845
-"temporal, start <= 2021",interaction,auroc,TxGNN (weak mask) - base rate (M=1),0.15941558441558457,-0.23947496590687709,0.547767857142857
-"temporal, start <= 2021",interaction,F,full model - molecule + disease,-0.28333333333333327,-1.2224937343358395,0.6002777777777775
-"temporal, start <= 2021",interaction,avoided,full model - molecule + disease,0.04386846311943371,-0.521412562046063,0.3300657338965152
-"temporal, start <= 2021",interaction,top1,full model - molecule + disease,0.061111111111111005,-0.3334239130434783,0.45459486166007906
-"temporal, start <= 2021",interaction,bottom1,full model - molecule + disease,-0.050000000000000044,-0.4436565656565657,0.30367445054945047
-"temporal, start <= 2021",interaction,auroc,full model - molecule + disease,0.014935064935064912,-0.15793443738656976,0.14444779116465878
-"CV, drug held out",interaction,F,full model - TxGNN (weak mask),-0.175953859804792,-0.5998199542213584,0.21629142370819915
-"CV, drug held out",interaction,avoided,full model - TxGNN (weak mask),0.010309810118444784,-0.2891642913087649,0.3060322488468995
-"CV, drug held out",interaction,top1,full model - TxGNN (weak mask),0.05224151772510244,-0.09681533682345929,0.19110520286388313
-"CV, drug held out",interaction,bottom1,full model - TxGNN (weak mask),0.04932606583005872,-0.09424583166360805,0.17845577086638129
-"CV, drug held out",interaction,auroc,full model - TxGNN (weak mask),-0.0482798758856009,-0.18631168958374925,0.08625905599260533
-"CV, drug held out",interaction,F,molecule + disease - TxGNN (weak mask),0.2311277305953432,-0.22968303400576293,0.7358957350455047
-"CV, drug held out",interaction,avoided,molecule + disease - TxGNN (weak mask),-0.20379778363919088,-0.5022600919644097,0.10117966926788724
-"CV, drug held out",interaction,top1,molecule + disease - TxGNN (weak mask),-0.004014027971436962,-0.141270250533648,0.14902645096944941
-"CV, drug held out",interaction,bottom1,molecule + disease - TxGNN (weak mask),-0.03200236616385699,-0.1649476003124581,0.10952655935613699
-"CV, drug held out",interaction,auroc,molecule + disease - TxGNN (weak mask),-0.1159656565867151,-0.25524012892544634,0.022618520257507692
-"CV, drug held out",interaction,F,full model - disease prior (CV),-0.4568238475514433,-0.8825005955686656,-0.07916195828016544
-"CV, drug held out",interaction,avoided,full model - disease prior (CV),0.24786860455065252,-0.056998718861784356,0.568149382924602
-"CV, drug held out",interaction,top1,full model - disease prior (CV),0.09375290488866361,-0.04728814267306675,0.2468187200340547
-"CV, drug held out",interaction,bottom1,full model - disease prior (CV),0.08928254531626312,-0.05413219871934426,0.23899932781655328
-"CV, drug held out",interaction,auroc,full model - disease prior (CV),0.06281971097884287,-0.08195836102155409,0.20963648429209097
-"CV, drug held out",interaction,F,molecule + disease - disease prior (CV),-0.04974225715130809,-0.3213596781637945,0.20018662636645468
-"CV, drug held out",interaction,avoided,molecule + disease - disease prior (CV),0.033761010793016855,-0.1507246888103406,0.240519436871724
-"CV, drug held out",interaction,top1,molecule + disease - disease prior (CV),0.03749735919212421,-0.060861551283170334,0.1365643039444534
-"CV, drug held out",interaction,bottom1,molecule + disease - disease prior (CV),0.007954113322347411,-0.08685918833936736,0.10925431765204494
-"CV, drug held out",interaction,auroc,molecule + disease - disease prior (CV),-0.004866069722271327,-0.09524630640216708,0.09090919447405592
-"CV, drug held out",interaction,F,TxGNN (weak mask) - disease prior (CV),-0.2808699877466513,-0.7776919346049876,0.18123607319289986
-"CV, drug held out",interaction,avoided,TxGNN (weak mask) - disease prior (CV),0.23755879443220773,-0.1270521499830259,0.5982502195045822
-"CV, drug held out",interaction,top1,TxGNN (weak mask) - disease prior (CV),0.041511387163561175,-0.1434556311400117,0.22196037952077266
-"CV, drug held out",interaction,bottom1,TxGNN (weak mask) - disease prior (CV),0.0399564794862044,-0.1405853514885391,0.20844181635819697
-"CV, drug held out",interaction,auroc,TxGNN (weak mask) - disease prior (CV),0.11109958686444377,-0.06172676487190942,0.27906455749537173
-"CV, drug held out",interaction,F,full model - molecule + disease,-0.4070815904001352,-0.7277544309253161,-0.13167174408745302
-"CV, drug held out",interaction,avoided,full model - molecule + disease,0.21410759375763566,0.019290660967988614,0.43109852280132865
-"CV, drug held out",interaction,top1,full model - molecule + disease,0.0562555456965394,-0.04120502731731531,0.1600580094415066
-"CV, drug held out",interaction,bottom1,full model - molecule + disease,0.0813284319939157,-0.009041061384537606,0.1817362451161795
-"CV, drug held out",interaction,auroc,full model - molecule + disease,0.0676857807011142,-0.024268053780844633,0.16605261259682325
+setting,stratum,metric,selector,estimate,lo,hi,p
+temporal test,interaction,F,full model - TxGNN (weak mask),-0.35365853658536595,-0.9735913846455462,0.1883120193105736,0.21
+temporal test,interaction,avoided,full model - TxGNN (weak mask),0.16992169264928236,-0.27672760382274486,0.5910189352998222,0.402
+temporal test,interaction,top1,full model - TxGNN (weak mask),0.1097560975609756,-0.15600905440807214,0.36869258822501744,0.368
+temporal test,interaction,bottom1,full model - TxGNN (weak mask),0.03658536585365846,-0.20224135929166398,0.27133062176666833,0.704
+temporal test,interaction,auroc,full model - TxGNN (weak mask),0.003355704697986517,-0.21002016169093293,0.21355829919410477,0.86
+temporal test,interaction,F,molecule + disease - TxGNN (weak mask),-0.1665007466401196,-0.8026780826178924,0.43642391806360525,0.548
+temporal test,interaction,avoided,molecule + disease - TxGNN (weak mask),0.01797661504352721,-0.4461656289220378,0.48950360757357636,0.88
+temporal test,interaction,top1,molecule + disease - TxGNN (weak mask),0.06893977103036342,-0.19697674418604644,0.33945112179487175,0.562
+temporal test,interaction,bottom1,molecule + disease - TxGNN (weak mask),0.03235440517670485,-0.20653549881491046,0.27273474880382775,0.754
+temporal test,interaction,auroc,molecule + disease - TxGNN (weak mask),-0.030749212436652518,-0.26817438283227085,0.2096740604765283,0.93
+temporal test,interaction,F,full model - base rate (M=1),-0.4091587854654057,-0.9321154513888886,0.17705641075133915,0.142
+temporal test,interaction,avoided,full model - base rate (M=1),0.42916919193252046,0.0435227679949758,0.79757473989003,0.04
+temporal test,interaction,top1,full model - base rate (M=1),0.29940268790443,0.07189090110413945,0.5175549095607234,0.01
+temporal test,interaction,bottom1,full model - base rate (M=1),0.14086610253857634,-0.0788280583972718,0.3352215463707624,0.166
+temporal test,interaction,auroc,full model - base rate (M=1),0.22940350636899043,0.045957059879440106,0.3891643285221066,0.018
+temporal test,interaction,F,molecule + disease - base rate (M=1),-0.22200099552015934,-0.7722069960386128,0.38314760592683567,0.436
+temporal test,interaction,avoided,molecule + disease - base rate (M=1),0.2772241143267653,-0.13914165716117272,0.7005817598696686,0.2
+temporal test,interaction,top1,molecule + disease - base rate (M=1),0.2585863613738178,-0.0001633986928103652,0.5113816689466484,0.052
+temporal test,interaction,bottom1,molecule + disease - base rate (M=1),0.13663514186162273,-0.08286829259295671,0.3467224980100251,0.198
+temporal test,interaction,auroc,molecule + disease - base rate (M=1),0.1952985892343514,0.003964242120257263,0.3814741809791601,0.048
+temporal test,interaction,F,TxGNN (weak mask) - base rate (M=1),-0.05550024888003974,-0.6265536347517732,0.5789486166007903,0.89
+temporal test,interaction,avoided,TxGNN (weak mask) - base rate (M=1),0.2592474992832381,-0.17315281933668825,0.6982123690551432,0.224
+temporal test,interaction,top1,TxGNN (weak mask) - base rate (M=1),0.18964659034345438,-0.05529326707097941,0.4286047919488041,0.13
+temporal test,interaction,bottom1,TxGNN (weak mask) - base rate (M=1),0.10428073668491789,-0.10896923569894465,0.31855068542568543,0.398
+temporal test,interaction,auroc,TxGNN (weak mask) - base rate (M=1),0.2260478016710039,-0.006534891917293252,0.42945658626863065,0.062
+temporal test,interaction,F,full model - molecule + disease,-0.18715778994524634,-0.5185800310800309,0.09295616223207678,0.204
+temporal test,interaction,avoided,full model - molecule + disease,0.15194507760575515,-0.14314609864359099,0.43782886039460767,0.326
+temporal test,interaction,top1,full model - molecule + disease,0.04081632653061218,-0.15388095238095237,0.24788961038961047,0.676
+temporal test,interaction,bottom1,full model - molecule + disease,0.00423096067695361,-0.17920096389228876,0.18486394557823127,0.978
+temporal test,interaction,auroc,full model - molecule + disease,0.034104917134639035,-0.10632737278780502,0.16751003427089442,0.674
+"temporal, duplicates removed",interaction,F,full model - TxGNN (weak mask),-0.36797385620915024,-0.9778030303030302,0.2001132463967054,0.22
+"temporal, duplicates removed",interaction,avoided,full model - TxGNN (weak mask),0.23346116981390097,-0.18177622376573901,0.7093634073006854,0.28
+"temporal, duplicates removed",interaction,top1,full model - TxGNN (weak mask),0.13267973856209153,-0.12379926108374378,0.4284961646880252,0.314
+"temporal, duplicates removed",interaction,bottom1,full model - TxGNN (weak mask),0.08856209150326805,-0.1441721945495754,0.3475682346109175,0.49
+"temporal, duplicates removed",interaction,auroc,full model - TxGNN (weak mask),0.047569444444444386,-0.14610779864921902,0.2841399639198347,0.662
+"temporal, duplicates removed",interaction,F,molecule + disease - TxGNN (weak mask),-0.1542483660130719,-0.8025590085243058,0.48574636946977373,0.646
+"temporal, duplicates removed",interaction,avoided,molecule + disease - TxGNN (weak mask),0.03441316333283484,-0.42550911038207745,0.5261396307988281,0.898
+"temporal, duplicates removed",interaction,top1,molecule + disease - TxGNN (weak mask),0.007189542483660105,-0.2805667562724014,0.29836259601459236,0.984
+"temporal, duplicates removed",interaction,bottom1,molecule + disease - TxGNN (weak mask),0.06601307189542482,-0.20909514553429023,0.3166825586033787,0.68
+"temporal, duplicates removed",interaction,auroc,molecule + disease - TxGNN (weak mask),-0.012847222222222232,-0.2373264580966923,0.2416423611004362,0.902
+"temporal, duplicates removed",interaction,F,full model - base rate (M=1),-0.19640522875816996,-0.8080201917757698,0.4294671709753231,0.5
+"temporal, duplicates removed",interaction,avoided,full model - base rate (M=1),0.41565075490744885,0.004364021331380586,0.811889884888415,0.048
+"temporal, duplicates removed",interaction,top1,full model - base rate (M=1),0.24052287581699344,0.02653608857336033,0.4873881074168796,0.028
+"temporal, duplicates removed",interaction,bottom1,full model - base rate (M=1),0.22581699346405232,0.0135649533879458,0.4407407407407407,0.032
+"temporal, duplicates removed",interaction,auroc,full model - base rate (M=1),0.2600694444444444,0.09390384470390743,0.4428860033493162,0.004
+"temporal, duplicates removed",interaction,F,molecule + disease - base rate (M=1),0.01732026143790838,-0.5796401515151515,0.6778004807692308,0.948
+"temporal, duplicates removed",interaction,avoided,molecule + disease - base rate (M=1),0.21660274842638272,-0.24126321970576944,0.6716073578503331,0.346
+"temporal, duplicates removed",interaction,top1,molecule + disease - base rate (M=1),0.11503267973856202,-0.17106203007518805,0.39711792468703727,0.42
+"temporal, duplicates removed",interaction,bottom1,molecule + disease - base rate (M=1),0.2032679738562091,-0.02145375457875459,0.4100209790209791,0.078
+"temporal, duplicates removed",interaction,auroc,molecule + disease - base rate (M=1),0.1996527777777778,0.005001305031042067,0.3958972194989176,0.046
+"temporal, duplicates removed",interaction,F,TxGNN (weak mask) - base rate (M=1),0.17156862745098028,-0.5429832287690034,0.8990824943734422,0.626
+"temporal, duplicates removed",interaction,avoided,TxGNN (weak mask) - base rate (M=1),0.18218958509354788,-0.3073622845296845,0.6835328857362338,0.446
+"temporal, duplicates removed",interaction,top1,TxGNN (weak mask) - base rate (M=1),0.10784313725490191,-0.16788586048454468,0.36589808558558556,0.416
+"temporal, duplicates removed",interaction,bottom1,TxGNN (weak mask) - base rate (M=1),0.13725490196078427,-0.10371508174701424,0.3725552398989898,0.212
+"temporal, duplicates removed",interaction,auroc,TxGNN (weak mask) - base rate (M=1),0.21250000000000002,-0.04285917050791678,0.4360543130990414,0.098
+"temporal, duplicates removed",interaction,F,full model - molecule + disease,-0.21372549019607834,-0.5975679957030762,0.1403413540482505,0.246
+"temporal, duplicates removed",interaction,avoided,full model - molecule + disease,0.19904800648106613,-0.11842493930182078,0.5419043646291825,0.214
+"temporal, duplicates removed",interaction,top1,full model - molecule + disease,0.12549019607843143,-0.0811247611247611,0.34820116765084685,0.256
+"temporal, duplicates removed",interaction,bottom1,full model - molecule + disease,0.022549019607843224,-0.18021338450465862,0.24719802867383509,0.82
+"temporal, duplicates removed",interaction,auroc,full model - molecule + disease,0.06041666666666662,-0.08171917142340508,0.21693701980695002,0.442
+"temporal, start <= 2021",interaction,F,full model - TxGNN (weak mask),-0.8,-1.8637716450216453,0.2276764354066982,0.136
+"temporal, start <= 2021",interaction,avoided,full model - TxGNN (weak mask),0.03160538935830104,-0.6607761265182603,0.7397908016133349,0.928
+"temporal, start <= 2021",interaction,top1,full model - TxGNN (weak mask),0.022222222222222143,-0.3626754385964911,0.4445175438596491,0.946
+"temporal, start <= 2021",interaction,bottom1,full model - TxGNN (weak mask),-0.20000000000000007,-0.666985645933014,0.2994786096256683,0.43
+"temporal, start <= 2021",interaction,auroc,full model - TxGNN (weak mask),-0.18701298701298708,-0.5553250591016549,0.1973799864773496,0.35
+"temporal, start <= 2021",interaction,F,molecule + disease - TxGNN (weak mask),-0.5166666666666667,-1.2859047619047617,0.2383928571428568,0.196
+"temporal, start <= 2021",interaction,avoided,molecule + disease - TxGNN (weak mask),-0.01226307376113267,-0.6363623087895244,0.6740817225578205,0.968
+"temporal, start <= 2021",interaction,top1,molecule + disease - TxGNN (weak mask),-0.03888888888888886,-0.3685855263157893,0.3177187028657616,0.876
+"temporal, start <= 2021",interaction,bottom1,molecule + disease - TxGNN (weak mask),-0.15000000000000002,-0.6045169082125602,0.3233684210526315,0.564
+"temporal, start <= 2021",interaction,auroc,molecule + disease - TxGNN (weak mask),-0.201948051948052,-0.5665993788819876,0.15986263736263703,0.304
+"temporal, start <= 2021",interaction,F,full model - base rate (M=1),-0.20833333333333326,-0.5557900432900432,0.14010671936758884,0.248
+"temporal, start <= 2021",interaction,avoided,full model - base rate (M=1),-0.10613153688056631,-0.4456044339096485,0.16087801511188587,0.524
+"temporal, start <= 2021",interaction,top1,full model - base rate (M=1),0.09722222222222221,-0.19047619047619047,0.42865259740259737,0.578
+"temporal, start <= 2021",interaction,bottom1,full model - base rate (M=1),0.09722222222222221,-0.19999999999999996,0.44452214452214445,0.622
+"temporal, start <= 2021",interaction,auroc,full model - base rate (M=1),-0.02759740259740251,-0.2037247474747476,0.1388960481099657,0.796
+"temporal, start <= 2021",interaction,F,molecule + disease - base rate (M=1),0.07500000000000001,-0.8830741626794255,0.8611904761904762,0.82
+"temporal, start <= 2021",interaction,avoided,molecule + disease - base rate (M=1),-0.15000000000000002,-0.5786052677617382,0.49991023754921887,0.59
+"temporal, start <= 2021",interaction,top1,molecule + disease - base rate (M=1),0.036111111111111205,-0.2222222222222222,0.32012499999999994,0.932
+"temporal, start <= 2021",interaction,bottom1,molecule + disease - base rate (M=1),0.14722222222222225,-0.17309782608695656,0.5400375494071146,0.396
+"temporal, start <= 2021",interaction,auroc,molecule + disease - base rate (M=1),-0.04253246753246742,-0.2827088444073281,0.22143799808882322,0.742
+"temporal, start <= 2021",interaction,F,TxGNN (weak mask) - base rate (M=1),0.5916666666666668,-0.47626488095238084,1.601674107142857,0.226
+"temporal, start <= 2021",interaction,avoided,TxGNN (weak mask) - base rate (M=1),-0.13773692623886735,-0.871149570226228,0.6132720937928932,0.678
+"temporal, start <= 2021",interaction,top1,TxGNN (weak mask) - base rate (M=1),0.07500000000000007,-0.2274242424242423,0.375,0.746
+"temporal, start <= 2021",interaction,bottom1,TxGNN (weak mask) - base rate (M=1),0.2972222222222223,-0.09526098901098898,0.7752403846153845,0.184
+"temporal, start <= 2021",interaction,auroc,TxGNN (weak mask) - base rate (M=1),0.15941558441558457,-0.23947496590687709,0.547767857142857,0.44
+"temporal, start <= 2021",interaction,F,full model - molecule + disease,-0.28333333333333327,-1.2224937343358395,0.6002777777777775,0.578
+"temporal, start <= 2021",interaction,avoided,full model - molecule + disease,0.04386846311943371,-0.521412562046063,0.3300657338965152,0.88
+"temporal, start <= 2021",interaction,top1,full model - molecule + disease,0.061111111111111005,-0.3334239130434783,0.45459486166007906,0.828
+"temporal, start <= 2021",interaction,bottom1,full model - molecule + disease,-0.050000000000000044,-0.4436565656565657,0.30367445054945047,0.834
+"temporal, start <= 2021",interaction,auroc,full model - molecule + disease,0.014935064935064912,-0.15793443738656976,0.14444779116465878,0.824
+"CV, drug held out",interaction,F,full model - TxGNN (weak mask),-0.175953859804792,-0.5998199542213584,0.21629142370819915,0.406
+"CV, drug held out",interaction,avoided,full model - TxGNN (weak mask),0.010309810118444784,-0.2891642913087649,0.3060322488468995,0.924
+"CV, drug held out",interaction,top1,full model - TxGNN (weak mask),0.05224151772510244,-0.09681533682345929,0.19110520286388313,0.446
+"CV, drug held out",interaction,bottom1,full model - TxGNN (weak mask),0.04932606583005872,-0.09424583166360805,0.17845577086638129,0.466
+"CV, drug held out",interaction,auroc,full model - TxGNN (weak mask),-0.0482798758856009,-0.18631168958374925,0.08625905599260533,0.524
+"CV, drug held out",interaction,F,molecule + disease - TxGNN (weak mask),0.2311277305953432,-0.22968303400576293,0.7358957350455047,0.344
+"CV, drug held out",interaction,avoided,molecule + disease - TxGNN (weak mask),-0.20379778363919088,-0.5022600919644097,0.10117966926788724,0.186
+"CV, drug held out",interaction,top1,molecule + disease - TxGNN (weak mask),-0.004014027971436962,-0.141270250533648,0.14902645096944941,0.98
+"CV, drug held out",interaction,bottom1,molecule + disease - TxGNN (weak mask),-0.03200236616385699,-0.1649476003124581,0.10952655935613699,0.666
+"CV, drug held out",interaction,auroc,molecule + disease - TxGNN (weak mask),-0.1159656565867151,-0.25524012892544634,0.022618520257507692,0.11
+"CV, drug held out",interaction,F,full model - disease prior (CV),-0.4568238475514433,-0.8825005955686656,-0.07916195828016544,0.014
+"CV, drug held out",interaction,avoided,full model - disease prior (CV),0.24786860455065252,-0.056998718861784356,0.568149382924602,0.124
+"CV, drug held out",interaction,top1,full model - disease prior (CV),0.09375290488866361,-0.04728814267306675,0.2468187200340547,0.228
+"CV, drug held out",interaction,bottom1,full model - disease prior (CV),0.08928254531626312,-0.05413219871934426,0.23899932781655328,0.224
+"CV, drug held out",interaction,auroc,full model - disease prior (CV),0.06281971097884287,-0.08195836102155409,0.20963648429209097,0.386
+"CV, drug held out",interaction,F,molecule + disease - disease prior (CV),-0.04974225715130809,-0.3213596781637945,0.20018662636645468,0.69
+"CV, drug held out",interaction,avoided,molecule + disease - disease prior (CV),0.033761010793016855,-0.1507246888103406,0.240519436871724,0.704
+"CV, drug held out",interaction,top1,molecule + disease - disease prior (CV),0.03749735919212421,-0.060861551283170334,0.1365643039444534,0.418
+"CV, drug held out",interaction,bottom1,molecule + disease - disease prior (CV),0.007954113322347411,-0.08685918833936736,0.10925431765204494,0.81
+"CV, drug held out",interaction,auroc,molecule + disease - disease prior (CV),-0.004866069722271327,-0.09524630640216708,0.09090919447405592,0.96
+"CV, drug held out",interaction,F,TxGNN (weak mask) - disease prior (CV),-0.2808699877466513,-0.7776919346049876,0.18123607319289986,0.258
+"CV, drug held out",interaction,avoided,TxGNN (weak mask) - disease prior (CV),0.23755879443220773,-0.1270521499830259,0.5982502195045822,0.22
+"CV, drug held out",interaction,top1,TxGNN (weak mask) - disease prior (CV),0.041511387163561175,-0.1434556311400117,0.22196037952077266,0.632
+"CV, drug held out",interaction,bottom1,TxGNN (weak mask) - disease prior (CV),0.0399564794862044,-0.1405853514885391,0.20844181635819697,0.646
+"CV, drug held out",interaction,auroc,TxGNN (weak mask) - disease prior (CV),0.11109958686444377,-0.06172676487190942,0.27906455749537173,0.216
+"CV, drug held out",interaction,F,full model - molecule + disease,-0.4070815904001352,-0.7277544309253161,-0.13167174408745302,0.002
+"CV, drug held out",interaction,avoided,full model - molecule + disease,0.21410759375763566,0.019290660967988614,0.43109852280132865,0.026
+"CV, drug held out",interaction,top1,full model - molecule + disease,0.0562555456965394,-0.04120502731731531,0.1600580094415066,0.244
+"CV, drug held out",interaction,bottom1,full model - molecule + disease,0.0813284319939157,-0.009041061384537606,0.1817362451161795,0.072
+"CV, drug held out",interaction,auroc,full model - molecule + disease,0.0676857807011142,-0.024268053780844633,0.16605261259682325,0.132

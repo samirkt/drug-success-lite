@@ -94,6 +94,11 @@ programs) get the mean. No test label is used. CIs and paired deltas come from a
   PR-AUC the gap is +0.195.
 * For drugs unseen in training (367 programs), the full model scores 0.714 vs 0.625, Δ +0.090 [+0.014, +0.159].
 * Programs starting in 2021 or earlier (1,486, more mature outcomes): Δ +0.114 [+0.068, +0.163].
+* **Every model vs BR, AUROC (`comparisons.csv`), M=0 / M=1:**
+  * Full: +0.103 / +0.112. Molecule + disease: +0.105 / +0.114. Molecule only: +0.053 / +0.062. All p < 0.002.
+  * Disease only: −0.012 (p = 0.16) / −0.003 (p = 0.71).
+  * Drugs unseen in training, full − BR: +0.075 (p = 0.06) at M=0, +0.090 (p = 0.03) at M=1.
+* **Significance:** paired differences carry a two-sided bootstrap p from the same 1,000 drug-cluster draws as the CIs: p = 2·min(P(Δ ≤ 0), P(Δ ≥ 0)), resolved to about 0.002 and unadjusted. Figures mark p < 0.05 / 0.01 / 0.001 with \* / \*\* / \*\*\*: a bracket between two plotted values, or a star on a bar that is itself a difference. Helpers: `common.bootstrap_draws(_rows)`, `ci_from_draws`, `p_from_draws` and `plotkit.stars`, `sig_brackets`.
 * **Ranking, not probabilities.** The full model is uncalibrated: its slope is 0.71, so its predictions are too
   extreme. On programs starting in 2021 or earlier it predicts an average 23.0% approval rate against 14.1% observed.
   On that subset the base rate has the lower ECE (0.037 vs 0.088), and the two have similar Brier scores. The
@@ -367,6 +372,7 @@ from the 208-drug / 1,644-comparison Table S7 set.
   sparse-minus-common interaction for (full − TxGNN) AUROC is +0.203 [−0.155, +0.498], which is not significant.
 * Buckets are small: 3 drugs are unseen, so that bucket is omitted from the figure. 51 of the 146 drugs drop out of
   every bucket because no bucket leaves them mixed-outcome.
+* **Significance:** paired differences carry a two-sided bootstrap p from the same 1,000 drug-cluster draws as the CIs: p = 2·min(P(Δ ≤ 0), P(Δ ≥ 0)), resolved to about 0.002 and unadjusted. Figures mark p < 0.05 / 0.01 / 0.001 with \* / \*\* / \*\*\*: a bracket between two plotted values, or a star on a bar that is itself a difference. Helpers: `common.bootstrap_draws(_rows)`, `ci_from_draws`, `p_from_draws` and `plotkit.stars`, `sig_brackets`. Every model − TxGNN difference has p ≥ 0.05, overall and in every bucket.
 
 ## `failures_before_approval/` - ours vs TxGNN: failed programs before a drug's first approval
 
@@ -399,6 +405,13 @@ TxGNN's KG, since TxGNN cannot score drugs outside it.
 
 Each measure is also reported by list length (2 / 3–4 / 5+). CIs come from a drug-cluster bootstrap, and deltas are
 paired.
+
+**Significance:** paired differences carry a two-sided bootstrap p from the same 1,000 drug-cluster draws as the CIs: p = 2·min(P(Δ ≤ 0), P(Δ ≥ 0)), resolved to about 0.002 and unadjusted. Figures mark p < 0.05 / 0.01 / 0.001 with \* / \*\* / \*\*\*: a bracket between two plotted values, or a star on a bar that is itself a difference. Helpers: `common.bootstrap_draws(_rows)`, `ci_from_draws`, `p_from_draws` and `plotkit.stars`, `sig_brackets`. Model − TxGNN p-values, all drugs:
+* CV full: top-1 p = 0.02, bottom-1 p < 0.002, failures avoided p = 0.21.
+* CV molecule + disease: top-1 p = 0.02, bottom-1 p < 0.002, AUROC p = 0.04.
+* Temporal: every p ≥ 0.05.
+
+The figure omits the "duplicates removed" sensitivity setting, which stays in `results.csv` and the table below.
 
 Model − TxGNN, all drugs; bold CIs exclude 0:
 

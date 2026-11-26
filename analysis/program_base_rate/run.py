@@ -10,7 +10,8 @@ No test label enters the baseline.
 Metrics per stratum (all / drug unseen in training / start <= 2021, the repro maturity cut):
 AUROC, PR-AUC, Brier, calibration slope and intercept (logistic recalibration on the logit), decile ECE and
 mean prediction. CIs and paired model-minus-baseline deltas use a 1,000-replicate drug-cluster bootstrap
-(common.cluster_bootstrap_rows).
+(common.bootstrap_draws_rows); comparisons.csv adds a two-sided bootstrap p-value for every paired difference
+(every model vs base rate M=0 and M=1, and full / molecule+disease vs every other selector).
 
     uv run python analysis/program_base_rate/run.py      # ~1 min
 """
@@ -26,13 +27,14 @@ from sklearn.metrics import average_precision_score, brier_score_loss, roc_auc_s
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent))
-from common import cluster_bootstrap_rows  # noqa: E402
+from common import bootstrap_draws_rows, ci_from_draws, p_from_draws  # noqa: E402
 
 REPRO = HERE.parent.parent / "repro"
 MODELS = {"full model": "full", "molecule + disease": "molecule_disease", "molecule only": "molecule",
           "disease only": "disease"}
 M_LEVELS = [0, 1, 5, 10]
 REF = ["full model", "molecule + disease"]
+SIG_M = [0, 1]  # base rates every model is tested against (and shown in the figure)
 MATURITY_CUT_YEAR = 2021  # repro/src/config.py
 
 
@@ -104,14 +106,16 @@ def summarise(df: pd.DataFrame, stratum: str) -> list:
         for c in sels:
             out[f"auc|{c}"] = roc_auc_score(yy, s[c])
             out[f"pr|{c}"] = average_precision_score(yy, s[c])
-        for r in REF:
-            for c in sels:
-                if c != r:
-                    out[f"dauc|{r}|{c}"] = out[f"auc|{r}"] - out[f"auc|{c}"]
-                    out[f"dpr|{r}|{c}"] = out[f"pr|{r}"] - out[f"pr|{c}"]
+        for r, c in pairs:
+            out[f"dauc|{r}|{c}"] = out[f"auc|{r}"] - out[f"auc|{c}"]
+            out[f"dpr|{r}|{c}"] = out[f"pr|{r}"] - out[f"pr|{c}"]
         return out
 
-    pt, ci = fn(df), cluster_bootstrap_rows(df, fn)
+    # every model vs each base rate shown in the figure (M=0, M=1), plus full/md vs every other selector
+    pairs = [(m, br(b)) for m in MODELS for b in SIG_M]
+    pairs += [(r, c) for r in REF for c in sels if c != r and (r, c) not in pairs]
+    draws = bootstrap_draws_rows(df, fn)
+    pt, ci, pv = fn(df), ci_from_draws(draws), p_from_draws(draws)
     rows = []
     for c in sels:
         row = {"stratum": stratum, "selector": c, "n_programs": len(df), "n_approved": int(y.sum()),
@@ -125,17 +129,25 @@ def summarise(df: pd.DataFrame, stratum: str) -> list:
                     k = f"d{met}|{r}|{c}"
                     row[f"d{met}_{tag}_minus"], row[f"d{met}_{tag}_lo"], row[f"d{met}_{tag}_hi"] = pt[k], *ci[k]
         rows.append(row)
-    return rows
+    comps = [{"stratum": stratum, "metric": met, "model": r, "reference": c,
+              "estimate": pt[f"d{met}|{r}|{c}"], "lo": ci[f"d{met}|{r}|{c}"][0], "hi": ci[f"d{met}|{r}|{c}"][1],
+              "p": pv[f"d{met}|{r}|{c}"], "n_drugs": df["drug"].nunique()}
+             for r, c in pairs for met in ("auc", "pr")]
+    return rows, comps
 
 
 def main() -> None:
     df = load()
-    rows = []
+    rows, comps = [], []
     for stratum, sub in (("all", df), ("drug unseen in training", df[~df["drug_seen"]]),
                          ("drug seen in training", df[df["drug_seen"]]),
                          (f"start <= {MATURITY_CUT_YEAR}", df[df["mature"]])):
-        rows += summarise(sub, stratum)
+        r, c = summarise(sub, stratum)
+        rows, comps = rows + r, comps + c
     res = pd.DataFrame(rows)
+    comp = pd.DataFrame(comps)
+    comp["metric"] = comp["metric"].map({"auc": "auroc", "pr": "pr_auc"})
+    comp.to_csv(HERE / "comparisons.csv", index=False)
     full_auc = res.query("stratum == 'all' and selector == 'full model'")["auroc"].iloc[0]
     assert abs(full_auc - 0.771426831365356) < 1e-9, "must reproduce repro/results/ablation_summary.csv"
     res.to_csv(HERE / "results.csv", index=False)
@@ -145,6 +157,8 @@ def main() -> None:
             "dauc_full_minus", "dauc_full_lo", "dauc_full_hi", "brier", "cal_slope", "ece", "mean_pred",
             "observed_rate"]
     print(res[cols].to_string(index=False, float_format=lambda x: f"{x:.3f}"))
+    c = comp[comp["reference"].isin([br(b) for b in SIG_M]) & (comp["metric"] == "auroc")]
+    print("\n" + c.to_string(index=False, float_format=lambda x: f"{x:+.3f}"))
 
 
 if __name__ == "__main__":

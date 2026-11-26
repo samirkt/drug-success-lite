@@ -12,6 +12,9 @@ Designs (both in the OOF file; OOF column suffixes `_unseen` / `_seen` are legac
   random_row          : ordinary random row-level folds. A natural mix: ~12% of held-out rows have a drug with no row
                         in training, the rest do. Includes the (drug, ICD set) twin-row leakage described in
                         analysis/architecture_gap/README.md, so read it as an upper bound.
+Disease prior: smoothed training-fold approval rate of the identical ICD set (pseudocount 10, unseen_drug_cv's
+prior_score). The OOF file carries it for the unseen-drug design only; add_seen_prior() refits it on the random-row
+folds (labels only, no model training) after checking the same code reproduces the stored unseen-drug prior exactly.
 Subsets: all rows, and mature rows (start year <= MATURITY_CUT_YEAR), where the base rate is not a
 censoring artifact.
 
@@ -37,7 +40,9 @@ from common import LEVEL, N_BOOT  # noqa: E402
 MATURITY_CUT_YEAR = 2021
 DESIGN_NAME = {"unseen": "unseen_drug_grouped", "seen": "random_row"}
 MODELS = {"unseen": ["md_unseen", "full_unseen", "dis_unseen", "prior_unseen"],
-          "seen": ["md_seen", "full_seen"]}
+          "seen": ["md_seen", "full_seen", "prior_seen"]}
+PAIRS = [("full", "md"), ("full", "prior"), ("md", "prior")]   # paired comparisons tested in pooled()
+BASE_PRIOR = 10   # pseudocount of unseen_drug_cv's disease prior (prior_score)
 NAMES = {"md": "molecule+disease", "full": "full", "dis": "disease only", "prior": "disease prior"}
 
 
@@ -149,11 +154,41 @@ def pooled(oof: pd.DataFrame, design: str, subset: str) -> list[dict]:
                             "delta_excludes_0": bool(dlo > 0 or dhi < 0),
                             "p_boot_two_sided": float(min(1.0, 2 * min((dl <= 0).mean(), (dl >= 0).mean())))})
             rows.append(row)
-    return rows
+    comps = []
+    for a, b in PAIRS:
+        ca, cb = f"{a}_{suffix}", f"{b}_{suffix}"
+        if ca not in cols or cb not in cols:
+            continue
+        for k, metric in enumerate(("roc_auc", "pr_auc")):
+            dl = boot[ca][:, k] - boot[cb][:, k]
+            dlo, dhi = np.percentile(dl, q)
+            comps.append({"design": DESIGN_NAME[design], "subset": subset, "metric": metric, "model": a,
+                          "reference": b, "estimate": pt[ca][k] - pt[cb][k], "lo": dlo, "hi": dhi,
+                          "p_boot_two_sided": float(min(1.0, 2 * min((dl <= 0).mean(), (dl >= 0).mean())))})
+    return rows, comps
+
+
+def fold_prior(oof: pd.DataFrame, fold_col: str) -> pd.Series:
+    """Disease prior refit per (repeat, fold): training rows = the repeat's other folds."""
+    out = pd.Series(np.nan, index=oof.index)
+    for (r, k), te in oof.groupby(["repeat", fold_col]):
+        tr = oof[(oof["repeat"] == r) & (oof[fold_col] != k)]
+        g = float(tr["label"].mean())
+        agg = tr.groupby("key")["label"].agg(["sum", "count"])
+        rate = (agg["sum"] + BASE_PRIOR * g) / (agg["count"] + BASE_PRIOR)
+        out[te.index] = te["key"].map(rate).fillna(g).to_numpy()
+    assert out.notna().all()
+    return out
+
+
+def add_seen_prior(oof: pd.DataFrame) -> pd.DataFrame:
+    err = float((fold_prior(oof, "fold_unseen") - oof["prior_unseen"]).abs().max())
+    assert err < 1e-12, f"prior recipe does not reproduce the stored unseen-drug prior ({err})"
+    return oof.assign(prior_seen=fold_prior(oof, "fold_seen"))
 
 
 def main() -> None:
-    oof = pd.read_parquet(OOF)
+    oof = add_seen_prior(pd.read_parquet(OOF))
     print(f"OOF rows {len(oof)}, repeats {oof.repeat.nunique()}, drugs {oof.drug.nunique()}")
     out = []
     for design, cols in MODELS.items():
@@ -190,13 +225,17 @@ def main() -> None:
     print(summ.round(4).to_string(index=False))
     print(f"\nwrote {HERE/'results.csv'} and {HERE/'summary.csv'}")
 
-    pr = []
+    pr, cm = [], []
     for design in MODELS:
         for subset in ("all", "mature"):
-            pr += pooled(oof, design, subset)
+            r, c = pooled(oof, design, subset)
+            pr, cm = pr + r, cm + c
             print(f"pooled {design}/{subset} done", flush=True)
     pdf = pd.DataFrame(pr)
     pdf.to_csv(HERE / "pooled.csv", index=False)
+    cdf = pd.DataFrame(cm)
+    cdf.to_csv(HERE / "pooled_comparisons.csv", index=False)
+    print(cdf.round(4).to_string(index=False))
     show = pdf[pdf.model.str.startswith(("md", "full"))][["design", "subset", "model", "metric", "estimate", "lo", "hi",
                                                           "delta_full_minus_md", "delta_lo", "delta_hi", "delta_excludes_0", "p_boot_two_sided"]]
     print(show.round(4).to_string(index=False))

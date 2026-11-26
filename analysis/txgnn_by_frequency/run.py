@@ -13,7 +13,7 @@ Post-hoc over txgnn_comparison/ (no training, no TxGNN inference):
 Frequency = n_match, the number of such training programs (as in disease_base_rate_selection/). In each bucket each
 drug keeps only its pairs in that bucket and is scored if still mixed-outcome. Metrics: pooled within-drug AUROC
 (ties 1/2, as txgnn_comparison) and tie-averaged top-1 hit (as disease_base_rate_selection). CIs: 1,000-replicate
-drug-cluster bootstrap; deltas are paired. Interaction = (model - TxGNN) in sparse minus in common, drugs resampled
+drug-cluster bootstrap; deltas are paired, each with a two-sided bootstrap p. Interaction = (model - TxGNN) in sparse minus in common, drugs resampled
 jointly.
 
     uv run python analysis/txgnn_by_frequency/run.py
@@ -30,7 +30,7 @@ import pandas as pd
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
 sys.path.insert(0, str(HERE.parent))
-from common import cluster_bootstrap  # noqa: E402
+from common import bootstrap_draws, ci_from_draws, p_from_draws  # noqa: E402
 
 REPRO = ROOT / "repro"
 M = 1
@@ -139,12 +139,14 @@ def metrics(st: pd.DataFrame) -> dict:
 
 
 def summarise(st: pd.DataFrame, bucket: str) -> list:
-    pt, ci = metrics(st), cluster_bootstrap(st, metrics)
+    draws = bootstrap_draws(st, metrics)
+    pt, ci, pv = metrics(st), ci_from_draws(draws), p_from_draws(draws)
     base = {"bucket": bucket, "n_drugs": len(st), "n_pairs": int(st["pairs"].sum()), "n_candidates": int(st["n_cand"].sum())}
     rows = []
     for k, v in pt.items():
         kind, what = k.split("|")
-        rows.append({**base, "metric": kind, "selector": what, "estimate": v, "lo": ci[k][0], "hi": ci[k][1]})
+        rows.append({**base, "metric": kind, "selector": what, "estimate": v, "lo": ci[k][0], "hi": ci[k][1],
+                     "p": pv[k] if kind.startswith("d") else np.nan})
     return rows
 
 
@@ -160,9 +162,10 @@ def interaction(a: pd.DataFrame, b: pd.DataFrame) -> list:
         return {f"{kind}|{x}-{y}": ma[f"{kind}|{x}-{y}"] - mb[f"{kind}|{x}-{y}"]
                 for kind in ("dauc", "dtop1") for x, y in DELTAS}
 
-    pt, ci = fn(m), cluster_bootstrap(m, fn)
+    draws = bootstrap_draws(m, fn)
+    pt, ci, pv = fn(m), ci_from_draws(draws), p_from_draws(draws)
     return [{"comparison": f"({k.split('|')[1]}) {SPARSE} minus {COMMON}", "metric": k.split("|")[0][1:],
-             "estimate": v, "lo": ci[k][0], "hi": ci[k][1]} for k, v in pt.items()]
+             "estimate": v, "lo": ci[k][0], "hi": ci[k][1], "p": pv[k]} for k, v in pt.items()]
 
 
 def main() -> None:

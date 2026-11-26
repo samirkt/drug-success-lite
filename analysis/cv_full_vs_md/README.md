@@ -61,4 +61,28 @@ Unseen-drug CV references: disease-only ROC 0.653 / PR 0.283, disease prior ROC 
 * These are all-row CV numbers over 2009-2026 programs. They are not comparable to the temporal test numbers
   (ROC about 0.77 for both models).
 
-Outputs: `pooled.csv` (headline), `results.csv` (per repeat x design x subset x model x metric), `summary.csv`.
+## Disease prior and significance (`pooled_comparisons.csv`)
+
+**Disease prior.** This is the training-fold approval rate of the identical ICD set (pseudocount 10).
+* The OOF file stores it for unseen-drug CV only.
+* `run.py` refits it on the random-row folds using labels only. Before that, it checks that the same code reproduces
+  the stored unseen-drug prior exactly.
+* Random-row prior: ROC 0.660 [0.647, 0.672], PR 0.291 [0.269, 0.314].
+
+**Paired comparisons.** Each has a two-sided bootstrap p from the pooled draws: p = 2·min(P(Δ ≤ 0), P(Δ ≥ 0)),
+resolved to about 0.002 and unadjusted.
+
+| Design | Comparison | ROC Δ (p) | PR Δ (p) |
+|---|---|---|---|
+| Unseen-drug | full − molecule+disease | +0.018 (< 0.002) | +0.021 (< 0.002) |
+| Unseen-drug | full − prior | +0.027 (0.004) | +0.063 (< 0.002) |
+| Unseen-drug | molecule+disease − prior | +0.009 (0.28) | +0.043 (< 0.002) |
+| Random-row | full − molecule+disease | +0.007 (< 0.002) | +0.001 (0.70) |
+| Random-row | full − prior | +0.114 (< 0.002) | +0.194 (< 0.002) |
+| Random-row | molecule+disease − prior | +0.107 (< 0.002) | +0.192 (< 0.002) |
+
+**Figure.** The figure plots the pooled estimates. Brackets mark p < 0.05 / 0.01 / 0.001 with \* / \*\* / \*\*\*,
+and n.s. otherwise.
+
+Outputs: `pooled.csv` (headline), `pooled_comparisons.csv` (paired differences with p), `results.csv` (per repeat x
+design x subset x model x metric), `summary.csv`.
