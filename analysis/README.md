@@ -337,3 +337,33 @@ A cross-validated version of `txgnn_comparison/`. Every (drug, ICD set) pair in 
 * The original gap was noise. It sits in the test period, where the disease prior alone scores about 0.80.
 
 See `txgnn_cv/README.md`.
+
+## `txgnn_by_frequency/` - ours vs TxGNN by disease frequency (temporal test)
+
+    uv run python analysis/txgnn_by_frequency/run.py      # ~5 s, no training or TxGNN inference
+
+Post-hoc stratification of `txgnn_comparison/`. It uses the TxGNN-covered test pairs: 146 drugs and 785 comparisons
+from the 208-drug / 1,644-comparison Table S7 set.
+* **Scores.** TxGNN is the weak-mask score averaged over the pair's disease nodes. Ours are the released repro full
+  and molecule + disease predictions, joined on drug key and full ICD set; all 2,458 pairs match.
+* **Checks.** TxGNN reproduces 0.687 exactly. The calibrated molecule + disease scores reproduce 0.709 exactly; the
+  raw repro molecule + disease scores give 0.705.
+* **Buckets.** These are the `disease_base_rate_selection/` buckets: the number of repro training programs with the
+  same 3-character ICD set. Each drug keeps only its pairs in the bucket and must stay mixed-outcome.
+* **Metrics.** Pooled within-drug AUROC and tie-averaged top-1 hit rate. CIs and paired deltas come from a
+  drug-cluster bootstrap.
+
+| Bucket (drugs) | full | md | TxGNN | BR (M=1) | full − TxGNN, AUROC |
+|---|---|---|---|---|---|
+| all (146) | 0.708 | 0.705 | 0.687 | 0.645 | +0.020 [−0.061, +0.115] |
+| sparse 0-4 (24) | 0.638 | 0.681 | 0.574 | 0.638 | +0.064 [−0.220, +0.298] |
+| uncommon 5-19 (38) | 0.778 | 0.759 | 0.660 | 0.561 | +0.118 [−0.024, +0.262] |
+| common 20+ (51) | 0.636 | 0.610 | 0.776 | 0.588 | −0.140 [−0.304, +0.076] |
+
+* **Top-1 hit rate, all drugs:** full 58.2%, molecule + disease 57.5%, TxGNN 49.7%, BR 55.5%, random 41.2%. Full −
+  TxGNN is +8.6 pp [−1.4, +18.8].
+* **No difference to TxGNN excludes 0, in any bucket or for either metric.** The pattern points the other way to
+  the base-rate analysis: TxGNN is relatively strongest on common diseases and ours on uncommon or sparse ones. The
+  sparse-minus-common interaction for (full − TxGNN) AUROC is +0.203 [−0.155, +0.498], which is not significant.
+* Buckets are small: 3 drugs are unseen, so that bucket is omitted from the figure. 51 of the 146 drugs drop out of
+  every bucket because no bucket leaves them mixed-outcome.
