@@ -18,7 +18,8 @@ TITLE = "Outcome maturity: is performance robust to censoring of recent programs
 DESCRIPTION = (
     "ROC-AUC and PR-AUC on test subsets restricted to program start year ≤ cutoff (2026 = full test set). "
     "Error bars: 95% drug-cluster bootstrap CI; points are offset horizontally for readability. ROC-AUC is stable or "
-    "higher on mature subsets and the model ranking is unchanged; PR-AUC falls in line with the base rate (dashed)."
+    "higher on mature subsets and molecule+disease stays within 0.01 of the full model (ahead on ROC at every cutoff; PR-AUC order swaps at early cutoffs, within CIs); "
+    "PR-AUC falls in line with the base rate (dashed)."
 )
 ORDER = ["full model", "molecule + disease", "molecule only", "HINT adapted", "ChemAP (transfer)"]
 COLORS = dict(zip(ORDER, [pk.BLUE, pk.AQUA, pk.PURPLE, pk.ORANGE, pk.GREY]))
