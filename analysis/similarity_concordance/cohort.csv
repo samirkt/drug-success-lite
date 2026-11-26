@@ -1,0 +1,24 @@
+item,value
+rows,14134
+molecules (canonical SMILES),2739
+molecules (InChIKey block),2638
+diseases,2267
+"(molecule, disease) units",13904
+units with conflicting labels (resolved approved),42
+diseases with >=2 molecules,1448
+single-outcome diseases with >=2 molecules (excluded),721
+pairs in single-outcome diseases (excluded),8911
+mixed-outcome diseases (primary cohort),727
+  of which specific (not NON_SPECIFIC),651
+units in primary cohort,10103
+molecules in primary cohort,2555
+pairs,204972
+AA pairs,6609
+FF pairs,146027
+AF pairs,52336
+"pairs T=1 (identical ECFP4, distinct SMILES)",27
+pairs same InChIKey block,47
+pairs T>=0.4,886
+pairs T<0.3,203335
+largest disease share of pairs,0.08759733036707452
+largest disease,neoplasms

@@ -187,6 +187,18 @@ Counts only, no training. Drug = molecule (canonical SMILES); comparison = appro
 
 See `within_disease_feasibility/RESULTS.md`.
 
+## `similarity_concordance/` - do chemically similar same-disease drugs share approval outcomes?
+
+    uv run python analysis/similarity_concordance/run.py && uv run python analysis/similarity_concordance/plots.py
+
+A retrospective association study over 204,972 within-disease molecule pairs in 727 mixed-outcome diseases. The null permutes labels within each disease, and CIs are the union of disease- and molecule-cluster bootstraps.
+* Concordance (sharing the outcome) is not elevated for similar pairs: at T>=0.4 it is -0.015 [-0.073, 0.045] relative to the disease base rate.
+* Similar pairs are enriched for approved molecules (+9.5 pts), which lowers concordance. Their outcomes are also positively associated: φ 0.25 vs null 0.07, and P(partner approved | approved) is 1.8x the null.
+* The result is robust to removing identical molecules, nonspecific diseases and the largest diseases. It mostly disappears (underpowered) when molecules approved elsewhere are excluded, so drug-level propensity remains a competing explanation.
+* Shared targets show a comparable association even among dissimilar pairs.
+
+See `similarity_concordance/RESULTS.md`.
+
 ## `txgnn_cv/` - is ours > TxGNN on single-node diseases real? (10-fold CV)
 
     uv run python analysis/txgnn_cv/build_pairs.py && txgnn/.venv/bin/python analysis/txgnn_cv/score_txgnn_cv.py && uv run python analysis/txgnn_cv/run.py
