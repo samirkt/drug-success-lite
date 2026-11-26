@@ -56,3 +56,9 @@ analysis/unseen_drug_cv/oof_full.parquet
 # ... and for analysis/architecture_gap (26 MB), plus its smoke outputs.
 analysis/architecture_gap/oof_full.parquet
 analysis/architecture_gap/*_smoke.*
+
+# Resumable fit cache, out-of-fold scores and smoke outputs for analysis/novel_molecule_lodo.
+analysis/novel_molecule_lodo/cache/
+analysis/novel_molecule_lodo/oof_unseen_full.parquet
+analysis/novel_molecule_lodo/pairs_seen_full.parquet
+analysis/novel_molecule_lodo/*_smoke.*

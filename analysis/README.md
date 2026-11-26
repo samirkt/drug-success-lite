@@ -59,7 +59,8 @@ Full-model within-drug AUC for seen vs unseen drugs (membership via
 `dsm.stratify.seen_lookup`, reproducing the published 2,270/367 row split),
 plus the seen−unseen delta. Caveat: only **8 eligible unseen drugs / 38
 pairs** — the unseen estimate is severely underpowered; treat its CI, not its
-point estimate, as the result.
+point estimate, as the result. `novel_molecule_lodo/` re-runs it as leave-one-drug-out CV over all 711
+mixed-outcome drugs.
 
 ## C. `selection_simulation/` — does the signal improve the actual decision?
 
@@ -150,6 +151,20 @@ has a paired seen-drug control and disease-only / prior baselines.
 * Full model (adds target / pathway / ADMET): unseen 0.637 (≈ prior), seen 0.708, gap +0.070 (10/10).
 
 See `unseen_drug_cv/README.md`.
+
+## `novel_molecule_lodo/` - novel-molecule slice as leave-one-drug-out CV
+
+    uv run python analysis/novel_molecule_lodo/run.py      # ~85 min on 14 cores, resumable
+
+**Trains models.** This repeats `novel_molecule_slice/` over all 14,134 repro rows (711 mixed-outcome drugs).
+* Unseen = leave-one-drug-out. Seen = leave-one-pair-out: the two compared rows are held out and the drug's other
+  rows stay in training. Both arms score identical comparisons (636 drugs / 28,630 pairs).
+* Full model, unseen: 0.659 [0.626, 0.691], vs 0.632 [0.50, 0.94] in the 8-drug slice. That equals the disease
+  prior (0.658).
+* Seen − unseen (paired, pooled): full +0.060 [+0.031, +0.097], molecule+disease +0.075 [+0.040, +0.112]. Drug-macro
+  it is +0.010 [−0.009, +0.028].
+
+See `novel_molecule_lodo/README.md`.
 
 ## `evidence_stratified/` - does the gap to masked TxGNN grow as disease evidence falls?
 
