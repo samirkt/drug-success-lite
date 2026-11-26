@@ -73,6 +73,35 @@ noise). The disease-only baseline deliberately uses the disease-only *model's*
 scores rather than historical per-disease base rates, which are computed over
 all splits and could leak test labels.
 
+## `program_base_rate/` — does the model rank programs better than historical approval rates?
+
+    uv run python analysis/program_base_rate/run.py      # ~35 s, no training
+
+Program-level counterpart of `disease_base_rate_selection/`. It uses the released `repro/` models and their temporal
+test predictions: 2,637 programs starting in 2020 or later, 624 approved, 1,137 drugs. The baseline is the approval
+rate of training programs (repro train + validation, starting in 2019 or earlier) with the same set of 3-character
+ICD codes, smoothed toward the training mean with pseudocount M ∈ {0, 1, 5, 10}. Sets with no match (7.3% of test
+programs) get the mean. No test label is used. CIs and paired deltas come from a drug-cluster bootstrap.
+
+| Selector | AUROC [95% CI] | PR-AUC | Brier | Cal. slope | ECE |
+|---|---|---|---|---|---|
+| full model | 0.771 [0.745, 0.796] | 0.559 | 0.148 | 0.71 | 0.043 |
+| molecule + disease | 0.773 [0.747, 0.797] | 0.550 | 0.151 | 0.97 | 0.066 |
+| molecule only | 0.721 [0.692, 0.746] | 0.419 | 0.200 | 1.00 | 0.191 |
+| base rate (M=1) | 0.659 [0.635, 0.687] | 0.364 | 0.178 | 0.54 | 0.084 |
+
+* Full − base rate, AUROC: +0.112 [+0.081, +0.143] at M=1; +0.10 to +0.13 across M, every CI excluding 0. For
+  PR-AUC the gap is +0.195.
+* For drugs unseen in training (367 programs), the full model scores 0.714 vs 0.625, Δ +0.090 [+0.014, +0.159].
+* Programs starting in 2021 or earlier (1,486, more mature outcomes): Δ +0.114 [+0.068, +0.163].
+* **Ranking, not probabilities.** The full model is uncalibrated: its slope is 0.71, so its predictions are too
+  extreme. On programs starting in 2021 or earlier it predicts an average 23.0% approval rate against 14.1% observed.
+  On that subset the base rate has the lower ECE (0.037 vs 0.088), and the two have similar Brier scores. The
+  approval rate also shifts over time: 16.0% in training, 23.7% in the test set, 36% for programs starting after
+  2021, because the label policy keeps only resolved programs.
+* Much of the program-level edge comes from the drug: molecule-only scores 0.721. Within-drug disease ranking is a
+  separate question (see `disease_base_rate_selection/`, `unseen_drug_cv/`).
+
 ## `disease_base_rate_selection/` — does the model beat historical disease base rates?
 
     uv run python analysis/disease_base_rate_selection/run.py
