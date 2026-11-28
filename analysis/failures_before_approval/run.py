@@ -170,17 +170,39 @@ def temporal() -> pd.DataFrame:
     return cov
 
 
+def cv_base_rate(oof: pd.DataFrame) -> pd.Series:
+    """Same base rate as the temporal settings (3-character ICD-set approval rate, M=1) fit on each CV fold's training
+    rows only (all repro pool rows outside the held-out drug fold), so the baseline means one thing in every setting."""
+    bic = importlib.util.module_from_spec(spec := importlib.util.spec_from_file_location(
+        "biv_core", HERE.parent / "baseline_incremental_value" / "core.py"))
+    spec.loader.exec_module(bic)
+    pool = pd.read_parquet(TXCV / "cache" / "pool.parquet", columns=["key", "label"] + [f"fold_drug_r{r}" for r in range(5)])
+    pool["cat"] = pool["key"].map(lambda k: bic.cat_key([c.strip().upper() for c in k.split(";") if c.strip()]))
+    oof = oof.assign(cat=oof["key"].map(lambda k: bic.cat_key([c.strip().upper() for c in k.split(";") if c.strip()])))
+    out = pd.Series(np.nan, index=oof.index)
+    for r in sorted(oof["repeat"].unique()):
+        col = f"fold_drug_r{int(r)}"
+        for k in sorted(pool[col].unique()):
+            tr = pool[pool[col] != k]
+            m = ((oof["repeat"] == r) & (oof[col] == k)).to_numpy()
+            out[m] = bic.smooth_rate(tr["cat"], tr["label"], oof.loc[m, "cat"], 1.0)[0]
+    assert out.notna().all()
+    return out
+
+
 def cv_held_out() -> pd.DataFrame:
     oof = pd.read_parquet(TXCV / "oof_full.parquet")
     oof = oof[(oof["design"] == "drug") & oof["covered"].astype(bool) & oof["txgnn_weak"].notna()]
-    pairs = pd.read_parquet(TXCV / "cache" / "pairs.parquet", columns=["drugbank_id", "key", "conflict"])
+    pairs = pd.read_parquet(TXCV / "cache" / "pairs.parquet",
+                            columns=["drugbank_id", "key", "conflict"] + [f"fold_drug_r{r}" for r in range(5)])
     oof = oof.merge(pairs, on=["drugbank_id", "key"], how="left", validate="many_to_one")
-    oof = oof[~oof["conflict"].astype(bool)]
+    oof = oof[~oof["conflict"].astype(bool)].reset_index(drop=True)
+    oof[BR] = cv_base_rate(oof)
     full = pd.read_parquet(HERE / "cv_full_scores.parquet")
     oof = oof.merge(full, on=["drugbank_id", "key", "repeat"], how="left", validate="one_to_one")
     assert oof["full"].notna().all(), "run cv_full.py first"
     oof = oof.rename(columns={"drugbank_id": "drug", "full": FULL, "ours": MD, "txgnn_weak": TX, "prior": PRIOR})
-    per = [per_drug(g, [FULL, MD, TX, PRIOR]).assign(repeat=r) for r, g in oof.groupby("repeat")]
+    per = [per_drug(g, [FULL, MD, TX, PRIOR, BR]).assign(repeat=r) for r, g in oof.groupby("repeat")]
     p = pd.concat(per)
     n = p.groupby("repeat").size()
     assert (n == 512).all(), f"txgnn_cv drug design has 512 eligible covered drugs per repeat, got {n.to_dict()}"
@@ -202,7 +224,7 @@ def main() -> None:
         print(f"{setting}: {len(st)} drugs, {len(sub)} pairs")
         rows += summarise(st, [FULL, MD], [BR], setting)
     c = cv_held_out()
-    rows += summarise(c, [FULL, MD], [PRIOR], CV_SETTING)
+    rows += summarise(c, [FULL, MD], [BR, PRIOR], CV_SETTING)
     print(f"{CV_SETTING}: {len(c)} drugs")
 
     res = pd.DataFrame(rows)

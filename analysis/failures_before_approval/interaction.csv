@@ -99,16 +99,31 @@ temporal test,interaction,auroc,full model - molecule + disease,0.03410491713463
 "CV, drug held out",interaction,top1,molecule + disease - TxGNN (weak mask),-0.004014027971436962,-0.141270250533648,0.14902645096944941,0.98
 "CV, drug held out",interaction,bottom1,molecule + disease - TxGNN (weak mask),-0.03200236616385699,-0.1649476003124581,0.10952655935613699,0.666
 "CV, drug held out",interaction,auroc,molecule + disease - TxGNN (weak mask),-0.1159656565867151,-0.25524012892544634,0.022618520257507692,0.11
+"CV, drug held out",interaction,F,full model - base rate (M=1),-0.44645075421472963,-0.79479206767186,-0.10968257376215851,0.012
+"CV, drug held out",interaction,avoided,full model - base rate (M=1),0.23730956092121314,-0.06042396037720527,0.5542868588282883,0.132
+"CV, drug held out",interaction,top1,full model - base rate (M=1),0.11156251320403943,-0.03971011717427389,0.267054709282531,0.154
+"CV, drug held out",interaction,bottom1,full model - base rate (M=1),0.1093273334178394,-0.03729169710835331,0.26067912823950434,0.142
+"CV, drug held out",interaction,auroc,full model - base rate (M=1),0.05901531971966545,-0.08632939351935905,0.21204156252780526,0.41
 "CV, drug held out",interaction,F,full model - disease prior (CV),-0.4568238475514433,-0.8825005955686656,-0.07916195828016544,0.014
 "CV, drug held out",interaction,avoided,full model - disease prior (CV),0.24786860455065252,-0.056998718861784356,0.568149382924602,0.124
 "CV, drug held out",interaction,top1,full model - disease prior (CV),0.09375290488866361,-0.04728814267306675,0.2468187200340547,0.228
 "CV, drug held out",interaction,bottom1,full model - disease prior (CV),0.08928254531626312,-0.05413219871934426,0.23899932781655328,0.224
 "CV, drug held out",interaction,auroc,full model - disease prior (CV),0.06281971097884287,-0.08195836102155409,0.20963648429209097,0.386
+"CV, drug held out",interaction,F,molecule + disease - base rate (M=1),-0.03936916381459443,-0.32306831632150507,0.23495332351170617,0.746
+"CV, drug held out",interaction,avoided,molecule + disease - base rate (M=1),0.023201967163577475,-0.1912713094667459,0.24985874129215166,0.778
+"CV, drug held out",interaction,top1,molecule + disease - base rate (M=1),0.05530696750750003,-0.05482226417282287,0.17013682272383912,0.33
+"CV, drug held out",interaction,bottom1,molecule + disease - base rate (M=1),0.027998901423923694,-0.07709686131181245,0.1347052637124708,0.588
+"CV, drug held out",interaction,auroc,molecule + disease - base rate (M=1),-0.008670460981448747,-0.10968212651458678,0.09674415584258365,0.918
 "CV, drug held out",interaction,F,molecule + disease - disease prior (CV),-0.04974225715130809,-0.3213596781637945,0.20018662636645468,0.69
 "CV, drug held out",interaction,avoided,molecule + disease - disease prior (CV),0.033761010793016855,-0.1507246888103406,0.240519436871724,0.704
 "CV, drug held out",interaction,top1,molecule + disease - disease prior (CV),0.03749735919212421,-0.060861551283170334,0.1365643039444534,0.418
 "CV, drug held out",interaction,bottom1,molecule + disease - disease prior (CV),0.007954113322347411,-0.08685918833936736,0.10925431765204494,0.81
 "CV, drug held out",interaction,auroc,molecule + disease - disease prior (CV),-0.004866069722271327,-0.09524630640216708,0.09090919447405592,0.96
+"CV, drug held out",interaction,F,TxGNN (weak mask) - base rate (M=1),-0.2704968944099376,-0.7532546654772738,0.1993112439091512,0.244
+"CV, drug held out",interaction,avoided,TxGNN (weak mask) - base rate (M=1),0.22699975080276835,-0.14422145171559161,0.6080304051624754,0.236
+"CV, drug held out",interaction,top1,TxGNN (weak mask) - base rate (M=1),0.05932099547893699,-0.12210537438127339,0.24882119499163266,0.5
+"CV, drug held out",interaction,bottom1,TxGNN (weak mask) - base rate (M=1),0.06000126758778068,-0.11344016683593158,0.23548421277609427,0.486
+"CV, drug held out",interaction,auroc,TxGNN (weak mask) - base rate (M=1),0.10729519560526635,-0.0637710487233223,0.28775910262503845,0.216
 "CV, drug held out",interaction,F,TxGNN (weak mask) - disease prior (CV),-0.2808699877466513,-0.7776919346049876,0.18123607319289986,0.258
 "CV, drug held out",interaction,avoided,TxGNN (weak mask) - disease prior (CV),0.23755879443220773,-0.1270521499830259,0.5982502195045822,0.22
 "CV, drug held out",interaction,top1,TxGNN (weak mask) - disease prior (CV),0.041511387163561175,-0.1434556311400117,0.22196037952077266,0.632

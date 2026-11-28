@@ -674,6 +674,11 @@ temporal test,5+ candidates,auroc,full model - molecule + disease,-0.00671140939
 "CV, drug held out",all,top1,TxGNN (weak mask),0.45026041666666666,0.40572753906250003,0.4962939453125,,512.0
 "CV, drug held out",all,bottom1,TxGNN (weak mask),0.7647135416666666,0.7279833984375,0.7970084635416667,,512.0
 "CV, drug held out",all,auroc,TxGNN (weak mask),0.6766175329712955,0.6472126882130198,0.7012294666302579,,512.0
+"CV, drug held out",all,F,base rate (M=1),1.8110026041666665,1.4983675130208334,2.1847998046874997,,512.0
+"CV, drug held out",all,avoided,base rate (M=1),0.25503811069107385,0.16709773888786378,0.3381615267214305,,512.0
+"CV, drug held out",all,top1,base rate (M=1),0.4659505208333334,0.42636067708333336,0.5030094401041666,,512.0
+"CV, drug held out",all,bottom1,base rate (M=1),0.8018229166666666,0.7690738932291666,0.8324235026041666,,512.0
+"CV, drug held out",all,auroc,base rate (M=1),0.6548719937936385,0.6286794395229789,0.6782594125744429,,512.0
 "CV, drug held out",all,F,disease prior (CV),1.8056640625,1.4911669921875002,2.2015397135416666,,512.0
 "CV, drug held out",all,avoided,disease prior (CV),0.2572341373986027,0.17025170069041262,0.3453837973329963,,512.0
 "CV, drug held out",all,top1,disease prior (CV),0.48359375,0.444140625,0.5251985677083333,,512.0
@@ -694,16 +699,31 @@ temporal test,5+ candidates,auroc,full model - molecule + disease,-0.00671140939
 "CV, drug held out",all,top1,molecule + disease - TxGNN (weak mask),0.05904947916666664,0.009241536458333316,0.10306315104166663,0.022,512.0
 "CV, drug held out",all,bottom1,molecule + disease - TxGNN (weak mask),0.05735677083333335,0.02037109375000001,0.09772135416666661,0.0,512.0
 "CV, drug held out",all,auroc,molecule + disease - TxGNN (weak mask),-0.035290923196276025,-0.06591084359059113,-0.0025706783896773107,0.038,512.0
+"CV, drug held out",all,F,full model - base rate (M=1),-0.2857421874999997,-0.5232470703125,-0.08577636718750015,0.008,512.0
+"CV, drug held out",all,avoided,full model - base rate (M=1),0.11754099047980993,0.03636956592091426,0.20491938561530262,0.008,512.0
+"CV, drug held out",all,top1,full model - base rate (M=1),0.04303385416666666,0.0036442057291666816,0.08437825520833325,0.032,512.0
+"CV, drug held out",all,bottom1,full model - base rate (M=1),0.03821614583333344,0.0034472656249999764,0.07246582031250004,0.032,512.0
+"CV, drug held out",all,auroc,full model - base rate (M=1),0.0014817688130333018,-0.02919734352867128,0.034263427100819706,0.898,512.0
 "CV, drug held out",all,F,full model - disease prior (CV),-0.2804036458333332,-0.5535595703125001,-0.05785970052083356,0.018,512.0
 "CV, drug held out",all,avoided,full model - disease prior (CV),0.1153449637722811,0.02288876892761174,0.2128185816725834,0.018,512.0
 "CV, drug held out",all,top1,full model - disease prior (CV),0.025390625000000056,-0.014584960937500056,0.06465169270833337,0.21,512.0
 "CV, drug held out",all,bottom1,full model - disease prior (CV),0.02089843750000009,-0.008007812499999937,0.048833007812499996,0.17,512.0
 "CV, drug held out",all,auroc,full model - disease prior (CV),0.0006051202482543205,-0.02918560835951446,0.03316502448489339,0.936,512.0
+"CV, drug held out",all,F,molecule + disease - base rate (M=1),-0.046940104166666385,-0.21627766927083336,0.13099609375000032,0.56,512.0
+"CV, drug held out",all,avoided,molecule + disease - base rate (M=1),0.019308966538150507,-0.05313547358152926,0.08936732339031489,0.56,512.0
+"CV, drug held out",all,top1,molecule + disease - base rate (M=1),0.04335937499999992,0.010481770833333402,0.08131835937500004,0.008,512.0
+"CV, drug held out",all,bottom1,molecule + disease - base rate (M=1),0.020247395833333348,-0.009388020833333234,0.050665690104166654,0.176,512.0
+"CV, drug held out",all,auroc,molecule + disease - base rate (M=1),-0.013545384018619044,-0.037790005575849994,0.011955115136070877,0.358,512.0
 "CV, drug held out",all,F,molecule + disease - disease prior (CV),-0.04160156249999991,-0.2139567057291668,0.12638834635416696,0.626,512.0
 "CV, drug held out",all,avoided,molecule + disease - disease prior (CV),0.017112939830621676,-0.051450254847112374,0.08673829972788435,0.626,512.0
 "CV, drug held out",all,top1,molecule + disease - disease prior (CV),0.025716145833333315,-0.007819010416666551,0.059578450520833326,0.16,512.0
 "CV, drug held out",all,bottom1,molecule + disease - disease prior (CV),0.0029296875,-0.022080078124999902,0.029887695312500018,0.858,512.0
 "CV, drug held out",all,auroc,molecule + disease - disease prior (CV),-0.014422032583398026,-0.03624883181108798,0.010074783052708003,0.258,512.0
+"CV, drug held out",all,F,TxGNN (weak mask) - base rate (M=1),-0.11718749999999978,-0.4327587890625001,0.17394205729166656,0.422,512.0
+"CV, drug held out",all,avoided,TxGNN (weak mask) - base rate (M=1),0.048205464311610324,-0.07259007945077081,0.17078876444891242,0.422,512.0
+"CV, drug held out",all,top1,TxGNN (weak mask) - base rate (M=1),-0.01569010416666672,-0.06380696614583331,0.03561686197916669,0.532,512.0
+"CV, drug held out",all,bottom1,TxGNN (weak mask) - base rate (M=1),-0.037109375,-0.082880859375,0.00763997395833327,0.096,512.0
+"CV, drug held out",all,auroc,TxGNN (weak mask) - base rate (M=1),0.02174553917765698,-0.009124546661759237,0.05085974995146984,0.148,512.0
 "CV, drug held out",all,F,TxGNN (weak mask) - disease prior (CV),-0.1118489583333333,-0.42389160156249994,0.18631835937499996,0.46,512.0
 "CV, drug held out",all,avoided,TxGNN (weak mask) - disease prior (CV),0.04600943760408149,-0.07830778214152108,0.17090885356722013,0.46,512.0
 "CV, drug held out",all,top1,TxGNN (weak mask) - disease prior (CV),-0.033333333333333326,-0.08622233072916657,0.01817382812499996,0.222,512.0
@@ -729,6 +749,11 @@ temporal test,5+ candidates,auroc,full model - molecule + disease,-0.00671140939
 "CV, drug held out",2 candidates,top1,TxGNN (weak mask),0.6,0.4658323170731708,0.7291068796068795,,46.0
 "CV, drug held out",2 candidates,bottom1,TxGNN (weak mask),0.6,0.4658323170731708,0.7291068796068795,,46.0
 "CV, drug held out",2 candidates,auroc,TxGNN (weak mask),0.6,0.4658323170731708,0.7291068796068795,,46.0
+"CV, drug held out",2 candidates,F,base rate (M=1),0.31521739130434784,0.19441287878787883,0.4432519057519057,,46.0
+"CV, drug held out",2 candidates,avoided,base rate (M=1),0.3695652173913043,0.11349618849618857,0.6111742424242425,,46.0
+"CV, drug held out",2 candidates,top1,base rate (M=1),0.6847826086956522,0.5567480942480943,0.8055871212121212,,46.0
+"CV, drug held out",2 candidates,bottom1,base rate (M=1),0.6847826086956522,0.5567480942480943,0.8055871212121212,,46.0
+"CV, drug held out",2 candidates,auroc,base rate (M=1),0.6847826086956522,0.5567480942480943,0.8055871212121212,,46.0
 "CV, drug held out",2 candidates,F,disease prior (CV),0.31086956521739134,0.18774872448979596,0.4444583333333333,,46.0
 "CV, drug held out",2 candidates,avoided,disease prior (CV),0.3782608695652173,0.11108333333333341,0.6245025510204081,,46.0
 "CV, drug held out",2 candidates,top1,disease prior (CV),0.6891304347826087,0.5555416666666667,0.812251275510204,,46.0
@@ -749,16 +774,31 @@ temporal test,5+ candidates,auroc,full model - molecule + disease,-0.00671140939
 "CV, drug held out",2 candidates,top1,molecule + disease - TxGNN (weak mask),0.07826086956521738,-0.06527300303336706,0.21069641449960586,0.278,46.0
 "CV, drug held out",2 candidates,bottom1,molecule + disease - TxGNN (weak mask),0.07826086956521738,-0.06527300303336706,0.21069641449960586,0.278,46.0
 "CV, drug held out",2 candidates,auroc,molecule + disease - TxGNN (weak mask),0.07826086956521738,-0.06527300303336706,0.21069641449960586,0.278,46.0
+"CV, drug held out",2 candidates,F,full model - base rate (M=1),0.05869565217391309,-0.08684847198641764,0.20672727272727268,0.422,46.0
+"CV, drug held out",2 candidates,avoided,full model - base rate (M=1),-0.11739130434782619,-0.41345454545454535,0.17369694397283528,0.422,46.0
+"CV, drug held out",2 candidates,top1,full model - base rate (M=1),-0.05869565217391304,-0.20672727272727268,0.0868484719864178,0.428,46.0
+"CV, drug held out",2 candidates,bottom1,full model - base rate (M=1),-0.05869565217391304,-0.20672727272727268,0.0868484719864178,0.428,46.0
+"CV, drug held out",2 candidates,auroc,full model - base rate (M=1),-0.05869565217391304,-0.20672727272727268,0.0868484719864178,0.428,46.0
 "CV, drug held out",2 candidates,F,full model - disease prior (CV),0.06304347826086959,-0.07609267734553771,0.20669230769230768,0.396,46.0
 "CV, drug held out",2 candidates,avoided,full model - disease prior (CV),-0.12608695652173918,-0.41338461538461535,0.15218535469107541,0.396,46.0
 "CV, drug held out",2 candidates,top1,full model - disease prior (CV),-0.06304347826086953,-0.20669230769230768,0.07609267734553776,0.396,46.0
 "CV, drug held out",2 candidates,bottom1,full model - disease prior (CV),-0.06304347826086953,-0.20669230769230768,0.07609267734553776,0.396,46.0
 "CV, drug held out",2 candidates,auroc,full model - disease prior (CV),-0.06304347826086953,-0.20669230769230768,0.07609267734553776,0.396,46.0
+"CV, drug held out",2 candidates,F,molecule + disease - base rate (M=1),0.006521739130434745,-0.09731167337550321,0.10877990430622005,0.856,46.0
+"CV, drug held out",2 candidates,avoided,molecule + disease - base rate (M=1),-0.01304347826086949,-0.21755980861244006,0.19462334675100643,0.858,46.0
+"CV, drug held out",2 candidates,top1,molecule + disease - base rate (M=1),-0.006521739130434856,-0.10877990430621998,0.09731167337550325,0.86,46.0
+"CV, drug held out",2 candidates,bottom1,molecule + disease - base rate (M=1),-0.006521739130434856,-0.10877990430621998,0.09731167337550325,0.86,46.0
+"CV, drug held out",2 candidates,auroc,molecule + disease - base rate (M=1),-0.006521739130434856,-0.10877990430621998,0.09731167337550325,0.86,46.0
 "CV, drug held out",2 candidates,F,molecule + disease - disease prior (CV),0.010869565217391242,-0.08157894736842108,0.10306092843326878,0.764,46.0
 "CV, drug held out",2 candidates,avoided,molecule + disease - disease prior (CV),-0.021739130434782483,-0.20612185686653756,0.16315789473684217,0.764,46.0
 "CV, drug held out",2 candidates,top1,molecule + disease - disease prior (CV),-0.010869565217391353,-0.10306092843326904,0.08157894736842108,0.762,46.0
 "CV, drug held out",2 candidates,bottom1,molecule + disease - disease prior (CV),-0.010869565217391353,-0.10306092843326904,0.08157894736842108,0.762,46.0
 "CV, drug held out",2 candidates,auroc,molecule + disease - disease prior (CV),-0.010869565217391353,-0.10306092843326904,0.08157894736842108,0.762,46.0
+"CV, drug held out",2 candidates,F,TxGNN (weak mask) - base rate (M=1),0.08478260869565213,-0.09286129568106306,0.2644479166666666,0.352,46.0
+"CV, drug held out",2 candidates,avoided,TxGNN (weak mask) - base rate (M=1),-0.16956521739130426,-0.5288958333333332,0.18572259136212613,0.352,46.0
+"CV, drug held out",2 candidates,top1,TxGNN (weak mask) - base rate (M=1),-0.08478260869565224,-0.2644479166666666,0.09286129568106312,0.354,46.0
+"CV, drug held out",2 candidates,bottom1,TxGNN (weak mask) - base rate (M=1),-0.08478260869565224,-0.2644479166666666,0.09286129568106312,0.354,46.0
+"CV, drug held out",2 candidates,auroc,TxGNN (weak mask) - base rate (M=1),-0.08478260869565224,-0.2644479166666666,0.09286129568106312,0.354,46.0
 "CV, drug held out",2 candidates,F,TxGNN (weak mask) - disease prior (CV),0.08913043478260863,-0.09002777777777778,0.2509813925570228,0.318,46.0
 "CV, drug held out",2 candidates,avoided,TxGNN (weak mask) - disease prior (CV),-0.17826086956521725,-0.5019627851140456,0.18005555555555555,0.318,46.0
 "CV, drug held out",2 candidates,top1,TxGNN (weak mask) - disease prior (CV),-0.08913043478260874,-0.2509813925570227,0.09002777777777772,0.32,46.0
@@ -784,6 +824,11 @@ temporal test,5+ candidates,auroc,full model - molecule + disease,-0.00671140939
 "CV, drug held out",3-4 candidates,top1,TxGNN (weak mask),0.5528455284552846,0.4635415641908509,0.6382707343807088,,123.0
 "CV, drug held out",3-4 candidates,bottom1,TxGNN (weak mask),0.6739837398373985,0.5917626610070258,0.7483340163934427,,123.0
 "CV, drug held out",3-4 candidates,auroc,TxGNN (weak mask),0.624773413897281,0.5576365241711579,0.6900085669781931,,123.0
+"CV, drug held out",3-4 candidates,F,base rate (M=1),0.7105691056910569,0.5672715813598167,0.8597489552238804,,123.0
+"CV, drug held out",3-4 candidates,avoided,base rate (M=1),0.22368615840118422,0.06607667718964431,0.371053621374534,,123.0
+"CV, drug held out",3-4 candidates,top1,base rate (M=1),0.5154471544715448,0.43634437596302,0.5951405966539003,,123.0
+"CV, drug held out",3-4 candidates,bottom1,base rate (M=1),0.7276422764227642,0.6462672433288106,0.7999999999999999,,123.0
+"CV, drug held out",3-4 candidates,auroc,base rate (M=1),0.6172205438066466,0.5493922823143522,0.6816902109033028,,123.0
 "CV, drug held out",3-4 candidates,F,disease prior (CV),0.673170731707317,0.541038306451613,0.8116344246031746,,123.0
 "CV, drug held out",3-4 candidates,avoided,disease prior (CV),0.26454478164322726,0.11612096520820997,0.40158385238243527,,123.0
 "CV, drug held out",3-4 candidates,top1,disease prior (CV),0.5254742547425475,0.44659382113821144,0.605723199092456,,123.0
@@ -804,16 +849,31 @@ temporal test,5+ candidates,auroc,full model - molecule + disease,-0.00671140939
 "CV, drug held out",3-4 candidates,top1,molecule + disease - TxGNN (weak mask),0.009485094850948506,-0.08151162790697672,0.1069255268199234,0.892,123.0
 "CV, drug held out",3-4 candidates,bottom1,molecule + disease - TxGNN (weak mask),0.08048780487804874,-0.00942478260869556,0.17575367647058826,0.074,123.0
 "CV, drug held out",3-4 candidates,auroc,molecule + disease - TxGNN (weak mask),0.040181268882175214,-0.0355776640443411,0.11576821705426349,0.316,123.0
+"CV, drug held out",3-4 candidates,F,full model - base rate (M=1),-0.13008130081300817,-0.250485564304462,-0.013561724137931126,0.028,123.0
+"CV, drug held out",3-4 candidates,avoided,full model - base rate (M=1),0.14211695040710604,0.013771104455458713,0.27392543244506784,0.028,123.0
+"CV, drug held out",3-4 candidates,top1,full model - base rate (M=1),0.05365853658536568,-0.02278722721437738,0.13760827586206875,0.17,123.0
+"CV, drug held out",3-4 candidates,bottom1,full model - base rate (M=1),0.03983739837398381,-0.03550818181818172,0.12173913043478257,0.31,123.0
+"CV, drug held out",3-4 candidates,auroc,full model - base rate (M=1),0.05377643504531715,-0.0011633945207370317,0.1143355842572933,0.056,123.0
 "CV, drug held out",3-4 candidates,F,full model - disease prior (CV),-0.09268292682926826,-0.20538570491412228,0.024800884955752167,0.106,123.0
 "CV, drug held out",3-4 candidates,avoided,full model - disease prior (CV),0.101258327165063,-0.027003474869073858,0.22870700148431924,0.106,123.0
 "CV, drug held out",3-4 candidates,top1,full model - disease prior (CV),0.04363143631436295,-0.03587362637362634,0.12827534742611074,0.244,123.0
 "CV, drug held out",3-4 candidates,bottom1,full model - disease prior (CV),0.03739837398373991,-0.028285086663456832,0.10850861350375118,0.326,123.0
 "CV, drug held out",3-4 candidates,auroc,full model - disease prior (CV),0.04078549848942592,-0.01318133533017543,0.0942430515344527,0.136,123.0
+"CV, drug held out",3-4 candidates,F,molecule + disease - base rate (M=1),-0.10623306233062335,-0.21611581920903963,0.0027795584045583947,0.054,123.0
+"CV, drug held out",3-4 candidates,avoided,molecule + disease - base rate (M=1),0.11606217616580317,-0.0032411489921495415,0.2361056255311835,0.054,123.0
+"CV, drug held out",3-4 candidates,top1,molecule + disease - base rate (M=1),0.0468834688346883,-0.01588854371719147,0.11136426767676764,0.148,123.0
+"CV, drug held out",3-4 candidates,bottom1,molecule + disease - base rate (M=1),0.02682926829268295,-0.04106290115532753,0.09533198493513742,0.436,123.0
+"CV, drug held out",3-4 candidates,auroc,molecule + disease - base rate (M=1),0.04773413897280965,0.0015350247664078684,0.09732479455999293,0.046,123.0
 "CV, drug held out",3-4 candidates,F,molecule + disease - disease prior (CV),-0.06883468834688344,-0.17942917383409787,0.030304713804713883,0.188,123.0
 "CV, drug held out",3-4 candidates,avoided,molecule + disease - disease prior (CV),0.07520355292376013,-0.03369285153181446,0.1916634649459209,0.188,123.0
 "CV, drug held out",3-4 candidates,top1,molecule + disease - disease prior (CV),0.03685636856368557,-0.025954415954415912,0.10333620689655178,0.252,123.0
 "CV, drug held out",3-4 candidates,bottom1,molecule + disease - disease prior (CV),0.024390243902439046,-0.03131631277384571,0.08333695652173906,0.446,123.0
 "CV, drug held out",3-4 candidates,auroc,molecule + disease - disease prior (CV),0.03474320241691842,-0.00979435188833222,0.08206005586592192,0.126,123.0
+"CV, drug held out",3-4 candidates,F,TxGNN (weak mask) - base rate (M=1),-0.001626016260162566,-0.19744000000000006,0.18640165413533846,0.996,123.0
+"CV, drug held out",3-4 candidates,avoided,TxGNN (weak mask) - base rate (M=1),0.001776461880088842,-0.2030932506307822,0.20866113228937855,0.996,123.0
+"CV, drug held out",3-4 candidates,top1,TxGNN (weak mask) - base rate (M=1),0.0373983739837398,-0.05649582740328643,0.13490879443807322,0.462,123.0
+"CV, drug held out",3-4 candidates,bottom1,TxGNN (weak mask) - base rate (M=1),-0.05365853658536579,-0.1631298055998839,0.05002118644067788,0.312,123.0
+"CV, drug held out",3-4 candidates,auroc,TxGNN (weak mask) - base rate (M=1),0.007552870090634434,-0.08131602618692772,0.09031834112149541,0.862,123.0
 "CV, drug held out",3-4 candidates,F,TxGNN (weak mask) - disease prior (CV),0.03577235772357734,-0.1479416775409598,0.21313812491532313,0.708,123.0
 "CV, drug held out",3-4 candidates,avoided,TxGNN (weak mask) - disease prior (CV),-0.03908216136195419,-0.23431956042760382,0.15920983798051205,0.708,123.0
 "CV, drug held out",3-4 candidates,top1,TxGNN (weak mask) - disease prior (CV),0.027371273712737065,-0.07393507851169145,0.1286210192041418,0.616,123.0
@@ -839,6 +899,11 @@ temporal test,5+ candidates,auroc,full model - molecule + disease,-0.00671140939
 "CV, drug held out",5+ candidates,top1,TxGNN (weak mask),0.3933916423712342,0.33951526162790696,0.4451618560060369,,343.0
 "CV, drug held out",5+ candidates,bottom1,TxGNN (weak mask),0.8193391642371235,0.778578386013757,0.8575446852530185,,343.0
 "CV, drug held out",5+ candidates,auroc,TxGNN (weak mask),0.6782705985774795,0.6487286924910994,0.703336294636385,,343.0
+"CV, drug held out",5+ candidates,F,base rate (M=1),2.4062196307094266,1.9362902011267527,2.958840449870425,,343.0
+"CV, drug held out",5+ candidates,avoided,base rate (M=1),0.2558456058252977,0.15584790551172506,0.3466905227227336,,343.0
+"CV, drug held out",5+ candidates,top1,base rate (M=1),0.41885325558794945,0.37177364025057175,0.4658069697345059,,343.0
+"CV, drug held out",5+ candidates,bottom1,base rate (M=1),0.844120505344995,0.8085274002668914,0.878207118624576,,343.0
+"CV, drug held out",5+ candidates,auroc,base rate (M=1),0.6557580116678654,0.6292881240678889,0.6803136370174868,,343.0
 "CV, drug held out",5+ candidates,F,disease prior (CV),2.4122448979591837,1.9313513896766874,2.9820480225988697,,343.0
 "CV, drug held out",5+ candidates,avoided,disease prior (CV),0.2539822143697713,0.1576792803709601,0.3538292684334382,,343.0
 "CV, drug held out",5+ candidates,top1,disease prior (CV),0.44101068999028176,0.39391397762173425,0.4880518063507675,,343.0
@@ -859,16 +924,31 @@ temporal test,5+ candidates,auroc,full model - molecule + disease,-0.00671140939
 "CV, drug held out",5+ candidates,top1,molecule + disease - TxGNN (weak mask),0.07424684159378042,0.01940269204314935,0.1259875732589313,0.008,343.0
 "CV, drug held out",5+ candidates,bottom1,molecule + disease - TxGNN (weak mask),0.046258503401360396,0.007406975371783832,0.0875478602133696,0.024,343.0
 "CV, drug held out",5+ candidates,auroc,molecule + disease - TxGNN (weak mask),-0.03770478702149771,-0.06986248594401594,-0.004024811709957074,0.036,343.0
+"CV, drug held out",5+ candidates,F,full model - base rate (M=1),-0.38775510204081653,-0.7395421645236423,-0.0900494798257287,0.014,343.0
+"CV, drug held out",5+ candidates,avoided,full model - base rate (M=1),0.11991825657338695,0.02921959543532954,0.21572679745077977,0.014,343.0
+"CV, drug held out",5+ candidates,top1,full model - base rate (M=1),0.05286686103012639,0.004127876422051365,0.10058721152620173,0.032,343.0
+"CV, drug held out",5+ candidates,bottom1,full model - base rate (M=1),0.05063168124392636,0.01670353982300891,0.08475230864892568,0.0,343.0
+"CV, drug held out",5+ candidates,auroc,full model - base rate (M=1),0.0003196675457524112,-0.031518172049754725,0.034404583825049004,0.962,343.0
 "CV, drug held out",5+ candidates,F,full model - disease prior (CV),-0.3937803692905737,-0.7999277018838822,-0.05097386605244491,0.03,343.0
 "CV, drug held out",5+ candidates,avoided,full model - disease prior (CV),0.12178164802891334,0.01535604550844244,0.23213913207820375,0.03,343.0
 "CV, drug held out",5+ candidates,top1,full model - disease prior (CV),0.03070942662779408,-0.014137451737451665,0.07601285426779415,0.182,343.0
 "CV, drug held out",5+ candidates,bottom1,full model - disease prior (CV),0.026239067055393583,-0.0022600470543044063,0.05496246246246245,0.074,343.0
 "CV, drug held out",5+ candidates,auroc,full model - disease prior (CV),-0.00022376728202666563,-0.030663319535146012,0.03308820782512935,0.982,343.0
+"CV, drug held out",5+ candidates,F,molecule + disease - base rate (M=1),-0.03284742468415969,-0.28360220903395983,0.22692873376623343,0.736,343.0
+"CV, drug held out",5+ candidates,avoided,molecule + disease - base rate (M=1),0.010158488902707985,-0.07098621184470674,0.08875021193586506,0.736,343.0
+"CV, drug held out",5+ candidates,top1,molecule + disease - base rate (M=1),0.04878522837706517,0.003816968167757233,0.09401024333512259,0.026,343.0
+"CV, drug held out",5+ candidates,bottom1,molecule + disease - base rate (M=1),0.02147716229348884,-0.010714372191880326,0.05652514661330215,0.224,343.0
+"CV, drug held out",5+ candidates,auroc,molecule + disease - base rate (M=1),-0.015192200111883603,-0.039802160638729996,0.010427940564315518,0.296,343.0
 "CV, drug held out",5+ candidates,F,molecule + disease - disease prior (CV),-0.03887269193391685,-0.2928622282405519,0.19990634005763724,0.756,343.0
 "CV, drug held out",5+ candidates,avoided,molecule + disease - disease prior (CV),0.012021880358234371,-0.06224472079883547,0.08645169741982024,0.756,343.0
 "CV, drug held out",5+ candidates,top1,molecule + disease - disease prior (CV),0.02662779397473286,-0.013477618140057651,0.0691415728357925,0.254,343.0
 "CV, drug held out",5+ candidates,bottom1,molecule + disease - disease prior (CV),-0.002915451895043941,-0.028899061515818253,0.02685143462731095,0.828,343.0
 "CV, drug held out",5+ candidates,auroc,molecule + disease - disease prior (CV),-0.01573563493966268,-0.038280865170673486,0.009320734062363388,0.232,343.0
+"CV, drug held out",5+ candidates,F,TxGNN (weak mask) - base rate (M=1),-0.1857142857142855,-0.6412735362001939,0.24858945187903203,0.394,343.0
+"CV, drug held out",5+ candidates,avoided,TxGNN (weak mask) - base rate (M=1),0.057434533411464095,-0.07631886257527483,0.19211225518396585,0.394,343.0
+"CV, drug held out",5+ candidates,top1,TxGNN (weak mask) - base rate (M=1),-0.02546161321671525,-0.08417520392241781,0.03650170715380076,0.42,343.0
+"CV, drug held out",5+ candidates,bottom1,TxGNN (weak mask) - base rate (M=1),-0.024781341107871557,-0.07535478718812078,0.027023365316275774,0.346,343.0
+"CV, drug held out",5+ candidates,auroc,TxGNN (weak mask) - base rate (M=1),0.022512586909614107,-0.009082694300554382,0.05291064907431333,0.144,343.0
 "CV, drug held out",5+ candidates,F,TxGNN (weak mask) - disease prior (CV),-0.19173955296404266,-0.6618669323206386,0.25387164313399807,0.38,343.0
 "CV, drug held out",5+ candidates,avoided,TxGNN (weak mask) - disease prior (CV),0.05929792486699048,-0.07754274816953159,0.1980065535982382,0.38,343.0
 "CV, drug held out",5+ candidates,top1,TxGNN (weak mask) - disease prior (CV),-0.04761904761904756,-0.10562776307880709,0.015948918348502716,0.13,343.0
