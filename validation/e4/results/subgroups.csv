@@ -1,0 +1,11 @@
+subgroup,dimension,level,n,n_drugs,n_approved,prevalence
+seen_molecule,Molecule,Seen,2367,922,566,0.23912125052809463
+unseen_molecule,Molecule,Unseen,270,215,58,0.21481481481481482
+seen_drug,Drug ID,Seen,2270,846,521,0.22951541850220264
+unseen_drug,Drug ID,Unseen,367,291,103,0.28065395095367845
+phase_1,Initial phase,Phase 1,376,292,54,0.14361702127659576
+phase_2,Initial phase,Phase 2,614,469,133,0.21661237785016288
+phase_3,Initial phase,Phase 3,406,304,138,0.3399014778325123
+phase_4,Initial phase,Phase 4,629,359,162,0.2575516693163752
+other,Initial phase,Other,612,375,137,0.2238562091503268
+new_id_known_molecule,Exploratory,"New drug ID, known molecule",122,83,47,0.38524590163934425

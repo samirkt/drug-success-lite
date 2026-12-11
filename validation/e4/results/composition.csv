@@ -1,0 +1,37 @@
+set,dimension,level,n,share
+Whole test set,Molecule,Seen,2367,0.8976109215017065
+Whole test set,Molecule,Unseen,270,0.10238907849829351
+Whole test set,Drug ID,Seen,2270,0.8608266970041714
+Whole test set,Drug ID,Unseen,367,0.13917330299582858
+Whole test set,Initial phase,Phase 1,376,0.14258627227910503
+Whole test set,Initial phase,Phase 2,614,0.2328403488813045
+Whole test set,Initial phase,Phase 3,406,0.1539628365566932
+Whole test set,Initial phase,Phase 4,629,0.2385286310200986
+Whole test set,Initial phase,Other,612,0.23208191126279865
+Top 10%: full,Molecule,Seen,256,0.9696969696969697
+Top 10%: full,Molecule,Unseen,8,0.030303030303030304
+Top 10%: full,Drug ID,Seen,232,0.8787878787878788
+Top 10%: full,Drug ID,Unseen,32,0.12121212121212122
+Top 10%: full,Initial phase,Phase 1,31,0.11742424242424243
+Top 10%: full,Initial phase,Phase 2,65,0.24621212121212122
+Top 10%: full,Initial phase,Phase 3,49,0.1856060606060606
+Top 10%: full,Initial phase,Phase 4,67,0.2537878787878788
+Top 10%: full,Initial phase,Other,52,0.19696969696969696
+Top 10%: md,Molecule,Seen,254,0.9621212121212122
+Top 10%: md,Molecule,Unseen,10,0.03787878787878788
+Top 10%: md,Drug ID,Seen,230,0.8712121212121212
+Top 10%: md,Drug ID,Unseen,34,0.12878787878787878
+Top 10%: md,Initial phase,Phase 1,33,0.125
+Top 10%: md,Initial phase,Phase 2,61,0.23106060606060605
+Top 10%: md,Initial phase,Phase 3,53,0.20075757575757575
+Top 10%: md,Initial phase,Phase 4,65,0.24621212121212122
+Top 10%: md,Initial phase,Other,52,0.19696969696969696
+Top 10%: combined,Molecule,Seen,260,0.9848484848484849
+Top 10%: combined,Molecule,Unseen,4,0.015151515151515152
+Top 10%: combined,Drug ID,Seen,260,0.9848484848484849
+Top 10%: combined,Drug ID,Unseen,4,0.015151515151515152
+Top 10%: combined,Initial phase,Phase 1,38,0.14393939393939395
+Top 10%: combined,Initial phase,Phase 2,67,0.2537878787878788
+Top 10%: combined,Initial phase,Phase 3,51,0.19318181818181818
+Top 10%: combined,Initial phase,Phase 4,55,0.20833333333333334
+Top 10%: combined,Initial phase,Other,53,0.20075757575757575
