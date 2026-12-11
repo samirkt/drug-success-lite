@@ -21,3 +21,16 @@ Entries are appended in date order. Each states whether any test-set result had 
 
 - **S0-1:** `analysis/cluster_ci/run.py` reproduces its committed output only with `DSM_RUNS=runs_repro`. Run with the default `runs/` folder, it reads older pre-release models (MD AUROC 0.751 vs the released 0.773). `figure_cis.py` reproduces with the default `runs/`. `analysis/cluster_ci/manuscript_notes.md` quotes the older figures (MD 0.751; full minus MD ΔROC 0.019). **The manuscript's numbers match the released models** (MD 0.773, full 0.771). Nothing was changed; this is flagged so that no number from `manuscript_notes.md` is used.
 - **S0-2:** "4,190 diseases" in the manuscript counts distinct normalized indication strings. The same programs map to 1,967 distinct sets of ICD-10 codes (and 1,337 distinct sets of 3-character codes). The text could say this.
+
+## 2026-12-10: E3 decisions and findings
+
+- **D11, E3 Part A (inactivity thresholds of 2, 3 and 5 years): dropped by the user's decision, before any Part A result.**
+  - The protocol's gate failed. The 2-year rule, recomputed from the current trial file, does not reproduce the current labels: 641 of the cohort's 11,665 negatives (5.5%) have a trial updated less than 2 years before the 2026-05-29 labeling run, and about 1,900 programs excluded as Ongoing look inactive.
+  - The labels were evidently assigned from an earlier snapshot of the trial records than the one available now.
+  - Consequence: the robustness of the results to the inactivity threshold is not tested.
+- **S3-1, the released pipelines score in a batch-dependent way.**
+  - `FeaturePipeline.transform` gives float32 PCA outputs that differ at about 1e-6 depending on which other rows share the batch, and these flip some XGBoost splits.
+  - Scoring the 2,637 frozen test programs together with 1,173 extra rows changes the raw scores of 199 programs for MD (up to 0.059) and 355 for full (up to 0.072).
+  - The released predictions are reproducible only when scored as the same batch.
+  - In E3-B the frozen test rows are scored as their original batch (identical to E2) and the added rows as one separate batch.
+  - Nothing in `repro/` was changed. Worth noting for anyone scoring new programs with the released models.
