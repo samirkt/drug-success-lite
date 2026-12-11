@@ -25,7 +25,7 @@ If yes, post-cutoff outcome leakage in the training labels is not what drives th
 - **Selection is not neutral:**
   - Approved programs are less likely to have *all* trials completed (58% vs 74% of failed ones), because approved drugs keep running Phase 4 and new trials. Prevalence therefore drops from 16% to about 12%.
   - The restricted sets also skew older.
-  - A control matched only on size (as frozen) therefore differs from the restricted set in prevalence and era too. See *Proposed amendment*.
+  - A control matched only on size (as frozen) therefore differs from the restricted set in prevalence and era too. See *Control design decision*.
 
 ## Steps
 
@@ -82,15 +82,9 @@ Cohorts: test (primary) and the mature test (re-ranked within it).
 - **Leakage concern:** MD_R_T falls below the band. Δ_T is then reported as the estimated leakage contribution, and the claims are qualified.
 - **Additionally reported:** whether the models still beat the combined rate refit on the same restricted data.
 
-## Proposed amendment (needs your OK, before any E1 result exists)
-The frozen control matches **size only**. Restricted sets have lower prevalence (about 12% vs 16%) and are older, so a gap against the size-matched band could come from prevalence or era rather than leakage.
-
-**Proposal:** add a **secondary** control of 20 subsamples per T matched on size **and number of approved programs** (stratified draw).
-- Cost: 120 more fits, about another 30–60 minutes.
-- The primary readout stays the frozen size-only band.
-- Logged in DEVIATIONS as a pre-result amendment.
-
-Era is not matched: matching on start year would leave too few programs at T = 5. Era is instead reported descriptively in (b).
+## Control design decision
+- **Decided (2026-12-11, before any E1 result):** the user declined a secondary control matched on size and number of approved programs. Only the frozen size-matched control is used.
+- **Consequence:** restricted sets differ from the control in prevalence (about 12% vs 16%) and era as well as in leakage. The README must state this when interpreting any gap, and must report the prevalence and era differences from (b) next to the result.
 
 ## Guards
 - Training gate: bit-for-bit reproduction of the released predictions through the same code path.
