@@ -1,0 +1,38 @@
+{
+  "strongest_baseline": "combined",
+  "rule": "max mean top-10% approval rate in 5-fold StratifiedKFold (seed 0) over training-period programs (n=11,497), rates refit per fold, M=1; if best two within 1.0 pp choose combined",
+  "cv_mean_top10": {
+    "combined": 0.485255,
+    "drug_rate": 0.409039,
+    "disease": 0.347583
+  },
+  "cv_folds": {
+    "0": {
+      "combined": 0.495652,
+      "disease": 0.353623,
+      "drug_rate": 0.410176
+    },
+    "1": {
+      "combined": 0.5,
+      "disease": 0.371739,
+      "drug_rate": 0.402767
+    },
+    "2": {
+      "combined": 0.482384,
+      "disease": 0.367442,
+      "drug_rate": 0.422829
+    },
+    "3": {
+      "combined": 0.469769,
+      "disease": 0.334819,
+      "drug_rate": 0.391301
+    },
+    "4": {
+      "combined": 0.478469,
+      "disease": 0.31029,
+      "drug_rate": 0.418124
+    }
+  },
+  "best_minus_second_pp": 7.622,
+  "test_set_loaded": false
+}
