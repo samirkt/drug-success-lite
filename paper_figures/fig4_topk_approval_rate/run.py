@@ -14,7 +14,7 @@ the 5 repeats. Rate(k) = sum of hits / sum of picks over all 512 drugs (pooled o
 CIs: 1,000-resample drug-level bootstrap (analysis/common.bootstrap_draws), one resample for every method, so the
 differences and relative gains vs TxGNN are paired; differences carry a two-sided bootstrap p.
 
-    uv run python paper_figures/topk_approval_rate/run.py
+    uv run python paper_figures/fig4_topk_approval_rate/run.py
 """
 from __future__ import annotations
 

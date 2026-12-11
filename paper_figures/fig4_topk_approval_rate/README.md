@@ -1,10 +1,14 @@
 # Approval rate among the top k diseases selected per drug
 
+**Figure 4 = `topk_approval_rate_bars.{pdf,png}`** (bar chart, k = 1, 2, 3, 5). `plot.py` also writes the
+line-plot variant `topk_approval_rate.{png,pdf}`, which is not the final figure. The archived copy is in
+`../archive/topk_approval_rate/`.
+
 If each method picks its k best-scored diseases for every drug, what share of the selected drug–disease pairs reached
 FDA approval?
 
-    uv run python paper_figures/topk_approval_rate/run.py    # results.csv, comparisons.csv (~1 min)
-    uv run python paper_figures/topk_approval_rate/plot.py   # topk_approval_rate{,_bars}.png / .pdf
+    uv run python paper_figures/fig4_topk_approval_rate/run.py    # results.csv, comparisons.csv (~1 min)
+    uv run python paper_figures/fig4_topk_approval_rate/plot.py   # topk_approval_rate{,_bars}.png / .pdf
 
 Inputs (no retraining): `analysis/txgnn_cv/oof_full.parquet` and `cache/`, and
 `analysis/failures_before_approval/cv_full_scores.parquet` (from that folder's `cv_full.py`).

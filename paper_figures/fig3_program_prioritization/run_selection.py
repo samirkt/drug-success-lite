@@ -13,7 +13,7 @@ Both groups are then repeated on the programs TxGNN can score (files *_txgnn*), 
 scores are the weak-mask, Platt-calibrated column of analysis/brier_comparison/scores.parquet (run that first); every
 method is ranked again within the covered programs, so all methods select from the same programs.
 
-    PYTHONDONTWRITEBYTECODE=1 uv run python paper_figures/selection_curve/run.py      # ~20 s
+    PYTHONDONTWRITEBYTECODE=1 uv run python paper_figures/fig3_program_prioritization/run_selection.py      # ~20 s; writes data/*.csv
 """
 from __future__ import annotations
 
@@ -25,6 +25,7 @@ import numpy as np
 import pandas as pd
 
 HERE = Path(__file__).resolve().parent
+OUT = HERE / "data"
 REPO = HERE.parent.parent
 BIV = REPO / "analysis" / "baseline_incremental_value"
 sys.path.insert(0, str(BIV))
@@ -185,10 +186,10 @@ def main() -> None:
         out = imp
         if years is None and not covered:  # keeps its original layout: strongest baseline only
             out = imp[imp["strongest_baseline"]].drop(columns="strongest_baseline")
-        cur.to_csv(HERE / f"curves{suffix}.csv", index=False)
+        cur.to_csv(OUT / f"curves{suffix}.csv", index=False)
         if not covered:
-            out.to_csv(HERE / f"improvement_at_{AT}{suffix}.csv", index=False)
-        comp.to_csv(HERE / f"comparisons{suffix}.csv", index=False)
+            out.to_csv(OUT / f"improvement_at_{AT}{suffix}.csv", index=False)
+        comp.to_csv(OUT / f"comparisons{suffix}.csv", index=False)
 
         print(f"\n== {name}: {len(u)} programs, {u['drug'].nunique()} drugs, overall approval rate {base:.3f}")
         print(cur[cur.pct_selected.isin([1, 5, 10, 20, 50, 100])]

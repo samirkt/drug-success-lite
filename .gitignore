@@ -73,3 +73,6 @@ analysis/figures/*.png
 
 # Per-repeat full-model refit cache for analysis/failures_before_approval (cv_full.py).
 analysis/failures_before_approval/cache/
+
+# Figure result CSVs are results, not raw data: keep them tracked.
+!paper_figures/**/data/

@@ -2,7 +2,7 @@
 """Figures: FDA approval rate among the top k diseases selected per drug (reads results.csv / comparisons.csv).
 A line plot over k = 1..10, and grouped bars at a few k with significance brackets.
 
-    uv run python paper_figures/topk_approval_rate/plot.py   # topk_approval_rate{,_bars}.{png,pdf}
+    uv run python paper_figures/fig4_topk_approval_rate/plot.py   # topk_approval_rate{,_bars}.{png,pdf}
 """
 from __future__ import annotations
 

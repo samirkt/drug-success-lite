@@ -107,6 +107,12 @@ programs) get the mean. No test label is used. CIs and paired deltas come from a
 * Much of the program-level edge comes from the drug: molecule-only scores 0.721. Within-drug disease ranking is a
   separate question (see `disease_base_rate_selection/`, `unseen_drug_cv/`).
 
+## `brier_comparison/` — are the calibrated probabilities more accurate than the baselines'?
+
+Brier score of the Platt-calibrated full and molecule + disease models vs historical rates and TxGNN, on the full
+holdout and on 2020–2021. Both models beat the drug rate, disease rate and TxGNN in both windows; they beat the combined
+rate in 2020–2021 but not on the full holdout. See `brier_comparison/README.md`.
+
 ## `disease_base_rate_selection/` — does the model beat historical disease base rates?
 
     uv run python analysis/disease_base_rate_selection/run.py
