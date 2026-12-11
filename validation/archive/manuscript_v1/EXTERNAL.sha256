@@ -1,0 +1,19 @@
+# sha256  bytes  path (not copied: large, regenerable or private). Paths relative to the projects folder.
+7f4629cffce0e31a0571eb7bff24146cacf562b29c6827b62317a2b7a8e3740c       7744659  drug-success-lite/repro/data/candidate_detail.parquet
+966355cd206bc34e33fd65756b0f92d77a9e25bd475407c75bbc5da220ee417d        893633  drug-success-lite/repro/data/test.parquet
+975c9fa2aef2a37633a0cebe6d6dc6ea30148ee54f354ef122b8e1b3899f66c3       2443704  drug-success-lite/repro/data/train.parquet
+c952881c152c49d357bfc0996a02ed93ead0b53e577bad84846a5a3aec14b22a        567580  drug-success-lite/repro/data/validation.parquet
+85f8e063a228faafd8f6783476dd6390015170d4b7c10daf74901e4b7eb12810        302675  drug-success-lite/repro/models/admet.pkl
+6adc426d45108aca246797355d72161f42317d78d4033522d5dc2ea4532ede58       1913673  drug-success-lite/repro/models/disease.pkl
+9c3957a20e34f6cef58ff053946c58a31e664fb3e17b5b2b42dfb3edc36d971e       3988265  drug-success-lite/repro/models/full.pkl
+6bc8ba31eb735d86d81272258afcae8d77adf392b6c94ad681fb1150f7b32c79        855785  drug-success-lite/repro/models/molecule.pkl
+1ff8d2c4535a625a6c91bdc57c28b13aba1f691c4dd62e59ddd46fc2757fa3f1       3012524  drug-success-lite/repro/models/molecule_disease.pkl
+f732b58d20a3bda885c126474887c14676f294c6a821a826e2c5ad65a2123082       3036830  drug-success-lite/repro/models/molecule_disease_admet.pkl
+387ca451dabde578e43fbc2a650eed62e11794ab85e5a8f0a0514425fe360b97       4689804  drug-success-lite/repro/models/molecule_disease_pathway.pkl
+d98fba6410258f8f50674f50b5df8c57a8df68b151fcf2cb10e8fad59ce7dde9       3470132  drug-success-lite/repro/models/molecule_disease_target.pkl
+d9af393b34323a7083659b7733536dd185fabd1523c38937f77f3a94c17125f3       3508504  drug-success-lite/repro/models/molecule_disease_target_pathway.pkl
+6f20872af93aee0378d6667f6d084740812388b92915ba7aaa697e0a02b55d46        519222  drug-success-lite/repro/models/pathway.pkl
+fb7053b58fd20314e0736cb0b0a8d400a3b3983a69df36c6c8fba92ebc1b6e7c        477427  drug-success-lite/repro/models/target.pkl
+537e264b1a5b7179925d3ae75e030115c1a344a8e87ee2a30c8a377db9b52b39      23072826  drug-success-report/outputs/candidate_detail.parquet
+fb67eea4936aeca18f1f4dff62e01a2770293fa107b058a4c8a702623d9fd5dd      79083322  drug-success-report/outputs/trial_detail.parquet
+be40af433d77816b8711eafbbc23f81abb7c84d9bdf6bddefb14c07a63fec11c       2204478  LOA_Prediction_Manuscript_Clinical_Translation_Revised.docx

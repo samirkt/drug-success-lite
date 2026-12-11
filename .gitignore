@@ -76,3 +76,4 @@ analysis/failures_before_approval/cache/
 
 # Figure result CSVs are results, not raw data: keep them tracked.
 !paper_figures/**/data/
+!validation/archive/**/data/
