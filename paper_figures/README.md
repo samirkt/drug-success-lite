@@ -6,7 +6,7 @@
 | **Figure 2**: Dataset construction and model (schematic) | `fig2_dataset_and_model/fig2.pdf` (also `.svg`, `.png`) | `fig2_dataset_and_model/README.md` |
 | **Figure 3A**: Program prioritization (selection) | `fig3_program_prioritization/fig3a.pdf` (also `.png`, `.svg`) | `fig3_program_prioritization/README.md` |
 | Figure 3A, alternative on the 2020–2021 cohort (same as 3B) | `fig3_program_prioritization/fig3a_2020_2021.pdf` | same |
-| **Calibration** (Brier score, mature 2020–2021 cohort; reported separately from 3A) | `fig3_program_prioritization/fig3b.pdf` (also `.png`, `.svg`) | same |
+| **Calibration** (Brier score, mature 2020–2021 cohort; reported separately from 3A) | `fig3_program_prioritization/old_fig3b.pdf` (also `.png`, `.svg`) | same |
 | Supplementary: selection with the combined rate | `fig3_program_prioritization/supplement/figS_selection_with_combined.pdf` | same |
 | Supplementary: Brier with the combined rate, 2020–2021 and full holdout | `fig3_program_prioritization/supplement/figS_brier_with_combined.pdf` | same |
 | **Figure 3b**: ROC, program prioritization (2,637 programs) | `fig3_program_prioritization/fig3b_roc.svg` (also `.png`) | `fig3_program_prioritization/README.md` |
