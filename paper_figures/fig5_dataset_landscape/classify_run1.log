@@ -1,0 +1,48 @@
+[18:42:16] 2739 unique canonical SMILES -> 2716 InChIKeys (4 not parseable by RDKit); 0 already cached
+[18:42:16]   transient error (HTTP 500) on POST /queries.json; retry 1/5 in 5s
+[18:42:21]   transient error (HTTP 500) on POST /queries.json; retry 2/5 in 10s
+[18:42:32]   transient error (HTTP 500) on POST /queries.json; retry 3/5 in 20s
+[18:42:52]   transient error (HTTP 500) on POST /queries.json; retry 4/5 in 40s
+[18:43:32]   transient error (HTTP 500) on POST /queries.json; retry 5/5 in 80s
+[18:44:52] batch submission unavailable (POST /queries.json failed after 5 retries: HTTP 500); all remaining structures go to the per-InChIKey fallback
+[18:44:52] fallback: 2716 structures via /entities/<InChIKey>.json (~226 min)
+[18:45:42] fallback 10/2716, ETA 225.5 min | classified 10/2716, unclassified 0, requests 16, elapsed 3.4 min
+[18:46:32] fallback 20/2716, ETA 224.7 min | classified 20/2716, unclassified 0, requests 26, elapsed 4.3 min
+[18:47:22] fallback 30/2716, ETA 223.8 min | classified 30/2716, unclassified 0, requests 36, elapsed 5.1 min
+[18:48:12] fallback 40/2716, ETA 223.0 min | classified 40/2716, unclassified 0, requests 46, elapsed 5.9 min
+[18:49:02] fallback 50/2716, ETA 222.2 min | classified 50/2716, unclassified 0, requests 56, elapsed 6.8 min
+[18:49:52] fallback 60/2716, ETA 221.3 min | classified 60/2716, unclassified 0, requests 66, elapsed 7.6 min
+[18:50:42] fallback 70/2716, ETA 220.5 min | classified 70/2716, unclassified 0, requests 76, elapsed 8.4 min
+[18:51:33] fallback 80/2716, ETA 219.7 min | classified 80/2716, unclassified 0, requests 86, elapsed 9.3 min
+[18:52:22] fallback 90/2716, ETA 218.8 min | classified 89/2716, unclassified 1, requests 96, elapsed 10.1 min
+[18:53:12] fallback 100/2716, ETA 218.0 min | classified 99/2716, unclassified 1, requests 106, elapsed 10.9 min
+[18:54:03] fallback 110/2716, ETA 217.2 min | classified 109/2716, unclassified 1, requests 116, elapsed 11.8 min
+[18:54:53] fallback 120/2716, ETA 216.3 min | classified 119/2716, unclassified 1, requests 126, elapsed 12.6 min
+[18:55:42] fallback 130/2716, ETA 215.5 min | classified 129/2716, unclassified 1, requests 136, elapsed 13.4 min
+[18:56:33] fallback 140/2716, ETA 214.7 min | classified 139/2716, unclassified 1, requests 146, elapsed 14.3 min
+[18:57:23] fallback 150/2716, ETA 213.8 min | classified 149/2716, unclassified 1, requests 156, elapsed 15.1 min
+[18:57:58]   transient error (HTTP 429) on GET /entities/ZWNUQDJANZGVFO-YHSALVGYSA-N.json; retry 1/5 in 5s
+[18:58:03]   transient error (HTTP 429) on GET /entities/ZWNUQDJANZGVFO-YHSALVGYSA-N.json; retry 2/5 in 10s
+[18:58:13]   transient error (HTTP 429) on GET /entities/ZWNUQDJANZGVFO-YHSALVGYSA-N.json; retry 3/5 in 20s
+[18:58:48] fallback 160/2716, ETA 213.0 min | classified 159/2716, unclassified 1, requests 169, elapsed 16.5 min
+[18:59:38] fallback 170/2716, ETA 212.2 min | classified 169/2716, unclassified 1, requests 179, elapsed 17.4 min
+[19:00:28] fallback 180/2716, ETA 211.3 min | classified 179/2716, unclassified 1, requests 189, elapsed 18.2 min
+[19:01:18] fallback 190/2716, ETA 210.5 min | classified 189/2716, unclassified 1, requests 199, elapsed 19.0 min
+[19:02:08] fallback 200/2716, ETA 209.7 min | classified 199/2716, unclassified 1, requests 209, elapsed 19.9 min
+[19:02:58] fallback 210/2716, ETA 208.8 min | classified 209/2716, unclassified 1, requests 219, elapsed 20.7 min
+[19:03:48] fallback 220/2716, ETA 208.0 min | classified 219/2716, unclassified 1, requests 229, elapsed 21.5 min
+[19:04:38] fallback 230/2716, ETA 207.2 min | classified 229/2716, unclassified 1, requests 239, elapsed 22.4 min
+[19:05:28] fallback 240/2716, ETA 206.3 min | classified 239/2716, unclassified 1, requests 249, elapsed 23.2 min
+[19:06:18] fallback 250/2716, ETA 205.5 min | classified 249/2716, unclassified 1, requests 259, elapsed 24.0 min
+[19:07:08] fallback 260/2716, ETA 204.7 min | classified 259/2716, unclassified 1, requests 269, elapsed 24.9 min
+[19:07:58] fallback 270/2716, ETA 203.8 min | classified 269/2716, unclassified 1, requests 279, elapsed 25.7 min
+[19:08:48] fallback 280/2716, ETA 203.0 min | classified 279/2716, unclassified 1, requests 289, elapsed 26.5 min
+[19:09:39] fallback 290/2716, ETA 202.2 min | classified 289/2716, unclassified 1, requests 299, elapsed 27.4 min
+[19:10:29] fallback 300/2716, ETA 201.3 min | classified 299/2716, unclassified 1, requests 309, elapsed 28.2 min
+[19:11:19] fallback 310/2716, ETA 200.5 min | classified 309/2716, unclassified 1, requests 319, elapsed 29.0 min
+[19:12:09] fallback 320/2716, ETA 199.7 min | classified 319/2716, unclassified 1, requests 329, elapsed 29.9 min
+[19:12:59] fallback 330/2716, ETA 198.8 min | classified 329/2716, unclassified 1, requests 339, elapsed 30.7 min
+[19:13:49] fallback 340/2716, ETA 198.0 min | classified 339/2716, unclassified 1, requests 349, elapsed 31.5 min
+[19:14:39] fallback 350/2716, ETA 197.2 min | classified 349/2716, unclassified 1, requests 359, elapsed 32.4 min
+[19:15:29] fallback 360/2716, ETA 196.3 min | classified 358/2716, unclassified 2, requests 369, elapsed 33.2 min
+[19:16:19] fallback 370/2716, ETA 195.5 min | classified 368/2716, unclassified 2, requests 379, elapsed 34.0 min

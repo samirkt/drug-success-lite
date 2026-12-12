@@ -13,6 +13,7 @@
 | **Figure 3c**: Precision–recall, program prioritization | `fig3_program_prioritization/fig3c_pr.svg` (also `.png`) | same |
 | **Figure 4a**: Approval rate among the top-k diseases per drug | `fig4_topk_approval_rate/topk_approval_rate_bars.pdf` (PNG: `fig4.png`) | `fig4_topk_approval_rate/README.md` |
 | **Figure 4b**: Overall within-drug ranking performance (ROC-AUC, MAP, MRR) | `fig4_topk_approval_rate/fig4b_ranking_metrics.svg` (also `.png`) | `fig4_topk_approval_rate/README.md` |
+| **Figure 5**: Chemical and therapeutic landscape of the dataset (a: ClassyFire × ICD-10; b: drug breadth vs. approval) | `fig5_dataset_landscape/fig5.svg` (also `.png`; panels `fig5a`, `fig5b`) | `fig5_dataset_landscape/README.md` |
 
 `archive/` holds superseded drafts: selection curves, TxGNN-covered selection bars, the earlier Brier figure and the
 top-k line plot. They are kept for reference only and are not used in the manuscript.

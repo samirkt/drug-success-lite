@@ -1,0 +1,28 @@
+[19:16:43] seeded from drugbank_approvals_smiles.csv: 1765 by InChIKey, 49 by DrugBank ID
+[19:16:43] 2739 unique canonical SMILES -> 2716 InChIKeys (4 not parseable by RDKit); 2184 already cached
+[19:16:43]   transient error (HTTP 500) on POST /queries.json; retry 1/1 in 5s
+[19:16:48] batch submission unavailable (POST /queries.json failed after 1 retries: HTTP 500); all remaining structures go to the per-InChIKey fallback
+[19:16:48] fallback: 532 structures via /entities/<InChIKey>.json (~44 min)
+[19:17:38] fallback 10/532, ETA 43.5 min | classified 2192/2716, unclassified 2, requests 12, elapsed 0.9 min
+[19:18:28] fallback 20/532, ETA 42.7 min | classified 2201/2716, unclassified 3, requests 22, elapsed 1.8 min
+[19:19:19] fallback 30/532, ETA 41.8 min | classified 2210/2716, unclassified 4, requests 32, elapsed 2.6 min
+[19:20:09] fallback 40/532, ETA 41.0 min | classified 2220/2716, unclassified 4, requests 42, elapsed 3.4 min
+[19:20:49] 2739 unique canonical SMILES -> 2716 InChIKeys (4 not parseable by RDKit); 2231 already cached
+[19:20:49]   transient error (HTTP 500) on POST /queries.json; retry 1/1 in 5s
+[19:20:54] batch submission unavailable (POST /queries.json failed after 1 retries: HTTP 500); all remaining structures go to the per-InChIKey fallback
+[19:20:54] fallback: 485 structures via /entities/<InChIKey>.json (~40 min)
+[19:21:44] fallback 10/485, ETA 39.6 min | classified 2235/2716, unclassified 6, requests 12, elapsed 0.9 min
+[19:22:35] fallback 20/485, ETA 38.8 min | classified 2245/2716, unclassified 6, requests 22, elapsed 1.8 min
+[19:23:54]   transient error (ReadTimeout) on GET /entities/IUEWXNHSKRWHDY-PHIMTYICSA-N.json; retry 1/1 in 5s
+[19:24:30] fallback 30/485, ETA 37.9 min | classified 2255/2716, unclassified 6, requests 33, elapsed 3.7 min
+[19:25:20] fallback 40/485, ETA 37.1 min | classified 2264/2716, unclassified 7, requests 43, elapsed 4.5 min
+[19:26:10] fallback 50/485, ETA 36.2 min | classified 2274/2716, unclassified 7, requests 53, elapsed 5.3 min
+[19:27:00] fallback 60/485, ETA 35.4 min | classified 2284/2716, unclassified 7, requests 63, elapsed 6.2 min
+[19:27:51] fallback 70/485, ETA 34.6 min | classified 2294/2716, unclassified 7, requests 73, elapsed 7.0 min
+[19:28:40] fallback 80/485, ETA 33.8 min | classified 2303/2716, unclassified 8, requests 83, elapsed 7.8 min
+[19:29:20]   transient error (HTTP 500) on GET /entities/IOVAZWDIRCRMTM-OAHLLOKOSA-N.json; retry 1/1 in 5s
+[19:29:25]   GET /entities/IOVAZWDIRCRMTM-OAHLLOKOSA-N.json failed after 1 retries: HTTP 500; network or server unavailable, retrying in 60s
+[19:30:25]   transient error (HTTP 500) on GET /entities/IOVAZWDIRCRMTM-OAHLLOKOSA-N.json; retry 1/1 in 5s
+[19:30:30]   GET /entities/IOVAZWDIRCRMTM-OAHLLOKOSA-N.json failed after 1 retries: HTTP 500; network or server unavailable, retrying in 60s
+[19:31:30]   transient error (HTTP 500) on GET /entities/IOVAZWDIRCRMTM-OAHLLOKOSA-N.json; retry 1/1 in 5s
+[19:31:36]   GET /entities/IOVAZWDIRCRMTM-OAHLLOKOSA-N.json failed after 1 retries: HTTP 500; network or server unavailable, retrying in 60s

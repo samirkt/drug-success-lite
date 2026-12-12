@@ -1,0 +1,3239 @@
+drug,n_diseases,n_approved,frac_approved,category
+db:DB00006,8,2,0.2500,mixed
+db:DB00007,9,1,0.1111,mixed
+db:DB00014,3,0,0.0000,unapproved only
+db:DB00017,1,0,0.0000,unapproved only
+db:DB00027,1,0,0.0000,unapproved only
+db:DB00035,9,0,0.0000,unapproved only
+db:DB00050,5,0,0.0000,unapproved only
+db:DB00063,2,1,0.5000,mixed
+db:DB00080,6,1,0.1667,mixed
+db:DB00091,19,0,0.0000,unapproved only
+db:DB00104,8,1,0.1250,mixed
+db:DB00107,44,8,0.1818,mixed
+db:DB00109,1,0,0.0000,unapproved only
+db:DB00115,13,0,0.0000,unapproved only
+db:DB00117,5,0,0.0000,unapproved only
+db:DB00118,2,0,0.0000,unapproved only
+db:DB00119,2,0,0.0000,unapproved only
+db:DB00120,2,0,0.0000,unapproved only
+db:DB00121,1,0,0.0000,unapproved only
+db:DB00122,3,0,0.0000,unapproved only
+db:DB00123,1,0,0.0000,unapproved only
+db:DB00125,14,1,0.0714,mixed
+db:DB00126,22,0,0.0000,unapproved only
+db:DB00128,8,0,0.0000,unapproved only
+db:DB00130,15,1,0.0667,mixed
+db:DB00131,1,0,0.0000,unapproved only
+db:DB00134,3,0,0.0000,unapproved only
+db:DB00135,1,0,0.0000,unapproved only
+db:DB00136,16,1,0.0625,mixed
+db:DB00137,1,0,0.0000,unapproved only
+db:DB00140,11,0,0.0000,unapproved only
+db:DB00143,4,1,0.2500,mixed
+db:DB00145,1,0,0.0000,unapproved only
+db:DB00146,7,2,0.2857,mixed
+db:DB00147,1,0,0.0000,unapproved only
+db:DB00148,5,0,0.0000,unapproved only
+db:DB00149,2,0,0.0000,unapproved only
+db:DB00151,1,0,0.0000,unapproved only
+db:DB00152,15,1,0.0667,mixed
+db:DB00153,54,0,0.0000,unapproved only
+db:DB00155,6,0,0.0000,unapproved only
+db:DB00158,8,0,0.0000,unapproved only
+db:DB00161,1,0,0.0000,unapproved only
+db:DB00162,4,1,0.2500,mixed
+db:DB00163,16,3,0.1875,mixed
+db:DB00165,8,0,0.0000,unapproved only
+db:DB00169,58,0,0.0000,unapproved only
+db:DB00171,14,0,0.0000,unapproved only
+db:DB00173,1,0,0.0000,unapproved only
+db:DB00175,12,0,0.0000,unapproved only
+db:DB00176,6,3,0.5000,mixed
+db:DB00177,11,5,0.4545,mixed
+db:DB00178,7,3,0.4286,mixed
+db:DB00181,10,1,0.1000,mixed
+db:DB00182,3,1,0.3333,mixed
+db:DB00184,11,5,0.4545,mixed
+db:DB00186,12,6,0.5000,mixed
+db:DB00187,22,0,0.0000,unapproved only
+db:DB00188,29,7,0.2414,mixed
+db:DB00190,8,0,0.0000,unapproved only
+db:DB00191,9,3,0.3333,mixed
+db:DB00193,30,7,0.2333,mixed
+db:DB00196,12,2,0.1667,mixed
+db:DB00198,16,6,0.3750,mixed
+db:DB00199,12,1,0.0833,mixed
+db:DB00200,6,1,0.1667,mixed
+db:DB00201,32,0,0.0000,unapproved only
+db:DB00202,7,2,0.2857,mixed
+db:DB00203,28,3,0.1071,mixed
+db:DB00205,5,2,0.4000,mixed
+db:DB00206,1,0,0.0000,unapproved only
+db:DB00207,46,7,0.1522,mixed
+db:DB00208,1,0,0.0000,unapproved only
+db:DB00209,5,1,0.2000,mixed
+db:DB00210,1,0,0.0000,unapproved only
+db:DB00211,5,1,0.2000,mixed
+db:DB00213,16,3,0.1875,mixed
+db:DB00214,3,1,0.3333,mixed
+db:DB00215,7,3,0.4286,mixed
+db:DB00218,38,3,0.0789,mixed
+db:DB00220,8,1,0.1250,mixed
+db:DB00222,5,3,0.6000,mixed
+db:DB00225,1,0,0.0000,unapproved only
+db:DB00227,10,2,0.2000,mixed
+db:DB00230,27,6,0.2222,mixed
+db:DB00231,2,1,0.5000,mixed
+db:DB00234,4,0,0.0000,unapproved only
+db:DB00235,6,0,0.0000,unapproved only
+db:DB00238,3,0,0.0000,unapproved only
+db:DB00239,1,0,0.0000,unapproved only
+db:DB00242,5,0,0.0000,unapproved only
+db:DB00243,17,3,0.1765,mixed
+db:DB00244,6,2,0.3333,mixed
+db:DB00245,1,0,0.0000,unapproved only
+db:DB00246,1,0,0.0000,unapproved only
+db:DB00248,5,2,0.4000,mixed
+db:DB00250,4,0,0.0000,unapproved only
+db:DB00251,1,0,0.0000,unapproved only
+db:DB00252,8,1,0.1250,mixed
+db:DB00254,51,9,0.1765,mixed
+db:DB00256,1,1,1.0000,approved only
+db:DB00257,1,1,1.0000,approved only
+db:DB00260,15,1,0.0667,mixed
+db:DB00261,1,1,1.0000,approved only
+db:DB00262,4,0,0.0000,unapproved only
+db:DB00264,14,3,0.2143,mixed
+db:DB00268,5,3,0.6000,mixed
+db:DB00270,1,0,0.0000,unapproved only
+db:DB00271,3,2,0.6667,mixed
+db:DB00273,14,2,0.1429,mixed
+db:DB00275,5,0,0.0000,unapproved only
+db:DB00276,1,0,0.0000,unapproved only
+db:DB00277,8,0,0.0000,unapproved only
+db:DB00278,4,0,0.0000,unapproved only
+db:DB00279,6,1,0.1667,mixed
+db:DB00281,111,10,0.0901,mixed
+db:DB00282,1,1,1.0000,approved only
+db:DB00283,1,0,0.0000,unapproved only
+db:DB00284,6,1,0.1667,mixed
+db:DB00285,6,0,0.0000,unapproved only
+db:DB00287,2,0,0.0000,unapproved only
+db:DB00289,5,0,0.0000,unapproved only
+db:DB00290,6,2,0.3333,mixed
+db:DB00292,20,4,0.2000,mixed
+db:DB00294,7,0,0.0000,unapproved only
+db:DB00295,58,1,0.0172,mixed
+db:DB00296,66,0,0.0000,unapproved only
+db:DB00297,80,1,0.0125,mixed
+db:DB00300,13,1,0.0769,mixed
+db:DB00301,4,0,0.0000,unapproved only
+db:DB00302,2,0,0.0000,unapproved only
+db:DB00303,13,5,0.3846,mixed
+db:DB00304,9,0,0.0000,unapproved only
+db:DB00305,9,0,0.0000,unapproved only
+db:DB00307,4,1,0.2500,mixed
+db:DB00309,5,5,1.0000,approved only
+db:DB00310,8,6,0.7500,mixed
+db:DB00312,2,1,0.5000,mixed
+db:DB00313,12,0,0.0000,unapproved only
+db:DB00315,1,0,0.0000,unapproved only
+db:DB00316,82,11,0.1341,mixed
+db:DB00317,1,0,0.0000,unapproved only
+db:DB00318,7,3,0.4286,mixed
+db:DB00319,6,0,0.0000,unapproved only
+db:DB00320,1,0,0.0000,unapproved only
+db:DB00321,13,0,0.0000,unapproved only
+db:DB00323,3,0,0.0000,unapproved only
+db:DB00324,3,0,0.0000,unapproved only
+db:DB00325,5,0,0.0000,unapproved only
+db:DB00327,18,0,0.0000,unapproved only
+db:DB00328,13,3,0.2308,mixed
+db:DB00330,2,0,0.0000,unapproved only
+db:DB00331,73,11,0.1507,mixed
+db:DB00332,5,0,0.0000,unapproved only
+db:DB00333,14,1,0.0714,mixed
+db:DB00334,5,2,0.4000,mixed
+db:DB00335,10,2,0.2000,mixed
+db:DB00337,1,0,0.0000,unapproved only
+db:DB00338,45,4,0.0889,mixed
+db:DB00339,4,4,1.0000,approved only
+db:DB00341,8,0,0.0000,unapproved only
+db:DB00343,11,3,0.2727,mixed
+db:DB00346,2,0,0.0000,unapproved only
+db:DB00349,5,0,0.0000,unapproved only
+db:DB00350,3,2,0.6667,mixed
+db:DB00351,2,0,0.0000,unapproved only
+db:DB00352,1,0,0.0000,unapproved only
+db:DB00353,3,3,1.0000,approved only
+db:DB00355,3,1,0.3333,mixed
+db:DB00356,1,0,0.0000,unapproved only
+db:DB00358,3,0,0.0000,unapproved only
+db:DB00360,10,0,0.0000,unapproved only
+db:DB00361,4,2,0.5000,mixed
+db:DB00362,5,0,0.0000,unapproved only
+db:DB00363,1,0,0.0000,unapproved only
+db:DB00364,2,0,0.0000,unapproved only
+db:DB00367,9,4,0.4444,mixed
+db:DB00368,23,12,0.5217,mixed
+db:DB00369,2,0,0.0000,unapproved only
+db:DB00370,8,2,0.2500,mixed
+db:DB00373,8,3,0.3750,mixed
+db:DB00374,12,5,0.4167,mixed
+db:DB00376,1,1,1.0000,approved only
+db:DB00377,5,1,0.2000,mixed
+db:DB00378,7,0,0.0000,unapproved only
+db:DB00379,4,0,0.0000,unapproved only
+db:DB00380,3,0,0.0000,unapproved only
+db:DB00381,18,5,0.2778,mixed
+db:DB00382,1,0,0.0000,unapproved only
+db:DB00384,1,0,0.0000,unapproved only
+db:DB00388,26,4,0.1538,mixed
+db:DB00390,21,9,0.4286,mixed
+db:DB00391,2,0,0.0000,unapproved only
+db:DB00393,7,2,0.2857,mixed
+db:DB00394,1,0,0.0000,unapproved only
+db:DB00396,31,3,0.0968,mixed
+db:DB00398,12,2,0.1667,mixed
+db:DB00399,1,0,0.0000,unapproved only
+db:DB00400,1,1,1.0000,approved only
+db:DB00402,2,0,0.0000,unapproved only
+db:DB00404,6,2,0.3333,mixed
+db:DB00408,4,0,0.0000,unapproved only
+db:DB00410,10,1,0.1000,mixed
+db:DB00411,1,1,1.0000,approved only
+db:DB00412,2,0,0.0000,unapproved only
+db:DB00413,6,1,0.1667,mixed
+db:DB00415,10,9,0.9000,mixed
+db:DB00417,3,0,0.0000,unapproved only
+db:DB00419,1,0,0.0000,unapproved only
+db:DB00421,29,7,0.2414,mixed
+db:DB00422,13,4,0.3077,mixed
+db:DB00423,4,2,0.5000,mixed
+db:DB00425,7,2,0.2857,mixed
+db:DB00426,3,1,0.3333,mixed
+db:DB00429,1,0,0.0000,unapproved only
+db:DB00433,2,1,0.5000,mixed
+db:DB00434,6,0,0.0000,unapproved only
+db:DB00435,13,1,0.0769,mixed
+db:DB00437,23,4,0.1739,mixed
+db:DB00438,2,0,0.0000,unapproved only
+db:DB00440,4,1,0.2500,mixed
+db:DB00441,14,6,0.4286,mixed
+db:DB00442,12,2,0.1667,mixed
+db:DB00443,22,4,0.1818,mixed
+db:DB00445,5,0,0.0000,unapproved only
+db:DB00448,11,2,0.1818,mixed
+db:DB00450,7,2,0.2857,mixed
+db:DB00451,16,0,0.0000,unapproved only
+db:DB00452,7,0,0.0000,unapproved only
+db:DB00454,9,0,0.0000,unapproved only
+db:DB00455,13,3,0.2308,mixed
+db:DB00457,7,1,0.1429,mixed
+db:DB00458,3,1,0.3333,mixed
+db:DB00459,4,1,0.2500,mixed
+db:DB00465,34,0,0.0000,unapproved only
+db:DB00468,5,0,0.0000,unapproved only
+db:DB00469,2,0,0.0000,unapproved only
+db:DB00470,16,1,0.0625,mixed
+db:DB00471,19,1,0.0526,mixed
+db:DB00472,12,2,0.1667,mixed
+db:DB00474,2,0,0.0000,unapproved only
+db:DB00476,22,8,0.3636,mixed
+db:DB00477,1,0,0.0000,unapproved only
+db:DB00479,4,0,0.0000,unapproved only
+db:DB00480,22,11,0.5000,mixed
+db:DB00481,3,0,0.0000,unapproved only
+db:DB00482,25,7,0.2800,mixed
+db:DB00484,14,4,0.2857,mixed
+db:DB00485,1,0,0.0000,unapproved only
+db:DB00486,5,0,0.0000,unapproved only
+db:DB00489,1,1,1.0000,approved only
+db:DB00490,13,3,0.2308,mixed
+db:DB00493,8,3,0.3750,mixed
+db:DB00494,2,0,0.0000,unapproved only
+db:DB00495,4,3,0.7500,mixed
+db:DB00496,2,1,0.5000,mixed
+db:DB00497,37,7,0.1892,mixed
+db:DB00498,1,0,0.0000,unapproved only
+db:DB00499,1,0,0.0000,unapproved only
+db:DB00501,6,0,0.0000,unapproved only
+db:DB00502,9,1,0.1111,mixed
+db:DB00503,17,0,0.0000,unapproved only
+db:DB00507,16,1,0.0625,mixed
+db:DB00512,21,3,0.1429,mixed
+db:DB00513,1,0,0.0000,unapproved only
+db:DB00514,19,2,0.1053,mixed
+db:DB00515,15,4,0.2667,mixed
+db:DB00518,5,2,0.4000,mixed
+db:DB00520,2,0,0.0000,unapproved only
+db:DB00521,1,0,0.0000,unapproved only
+db:DB00523,4,0,0.0000,unapproved only
+db:DB00524,4,4,1.0000,approved only
+db:DB00526,4,1,0.2500,mixed
+db:DB00528,1,0,0.0000,unapproved only
+db:DB00529,2,0,0.0000,unapproved only
+db:DB00530,10,0,0.0000,unapproved only
+db:DB00531,56,34,0.6071,mixed
+db:DB00535,3,1,0.3333,mixed
+db:DB00537,38,14,0.3684,mixed
+db:DB00538,1,0,0.0000,unapproved only
+db:DB00539,2,0,0.0000,unapproved only
+db:DB00540,4,0,0.0000,unapproved only
+db:DB00541,13,4,0.3077,mixed
+db:DB00544,16,3,0.1875,mixed
+db:DB00545,9,1,0.1111,mixed
+db:DB00547,2,2,1.0000,approved only
+db:DB00548,2,2,1.0000,approved only
+db:DB00550,2,0,0.0000,unapproved only
+db:DB00552,2,1,0.5000,mixed
+db:DB00554,2,1,0.5000,mixed
+db:DB00555,6,0,0.0000,unapproved only
+db:DB00556,8,0,0.0000,unapproved only
+db:DB00557,2,0,0.0000,unapproved only
+db:DB00559,10,3,0.3000,mixed
+db:DB00560,5,1,0.2000,mixed
+db:DB00561,2,1,0.5000,mixed
+db:DB00563,43,18,0.4186,mixed
+db:DB00564,8,0,0.0000,unapproved only
+db:DB00565,8,4,0.5000,mixed
+db:DB00567,8,3,0.3750,mixed
+db:DB00569,5,1,0.2000,mixed
+db:DB00570,4,1,0.2500,mixed
+db:DB00571,33,0,0.0000,unapproved only
+db:DB00572,25,2,0.0800,mixed
+db:DB00575,29,2,0.0690,mixed
+db:DB00577,7,1,0.1429,mixed
+db:DB00579,2,0,0.0000,unapproved only
+db:DB00581,4,1,0.2500,mixed
+db:DB00582,9,1,0.1111,mixed
+db:DB00583,14,0,0.0000,unapproved only
+db:DB00584,12,2,0.1667,mixed
+db:DB00585,1,0,0.0000,unapproved only
+db:DB00586,30,1,0.0333,mixed
+db:DB00588,13,5,0.3846,mixed
+db:DB00590,4,1,0.2500,mixed
+db:DB00591,1,0,0.0000,unapproved only
+db:DB00593,2,0,0.0000,unapproved only
+db:DB00594,8,0,0.0000,unapproved only
+db:DB00595,1,0,0.0000,unapproved only
+db:DB00596,3,1,0.3333,mixed
+db:DB00597,2,1,0.5000,mixed
+db:DB00598,11,5,0.4545,mixed
+db:DB00599,5,0,0.0000,unapproved only
+db:DB00601,5,0,0.0000,unapproved only
+db:DB00602,13,3,0.2308,mixed
+db:DB00603,5,0,0.0000,unapproved only
+db:DB00605,3,0,0.0000,unapproved only
+db:DB00607,2,1,0.5000,mixed
+db:DB00608,15,0,0.0000,unapproved only
+db:DB00610,1,0,0.0000,unapproved only
+db:DB00611,2,0,0.0000,unapproved only
+db:DB00612,11,4,0.3636,mixed
+db:DB00613,1,0,0.0000,unapproved only
+db:DB00614,4,2,0.5000,mixed
+db:DB00615,5,0,0.0000,unapproved only
+db:DB00618,1,0,0.0000,unapproved only
+db:DB00619,15,3,0.2000,mixed
+db:DB00620,52,0,0.0000,unapproved only
+db:DB00621,3,0,0.0000,unapproved only
+db:DB00622,5,1,0.2000,mixed
+db:DB00623,3,0,0.0000,unapproved only
+db:DB00624,15,2,0.1333,mixed
+db:DB00625,9,3,0.3333,mixed
+db:DB00626,13,3,0.2308,mixed
+db:DB00627,6,1,0.1667,mixed
+db:DB00629,1,0,0.0000,unapproved only
+db:DB00630,6,0,0.0000,unapproved only
+db:DB00631,3,2,0.6667,mixed
+db:DB00633,113,11,0.0973,mixed
+db:DB00634,1,0,0.0000,unapproved only
+db:DB00635,67,21,0.3134,mixed
+db:DB00640,10,1,0.1000,mixed
+db:DB00641,37,5,0.1351,mixed
+db:DB00642,5,2,0.4000,mixed
+db:DB00643,4,1,0.2500,mixed
+db:DB00644,2,0,0.0000,unapproved only
+db:DB00646,2,0,0.0000,unapproved only
+db:DB00650,8,3,0.3750,mixed
+db:DB00652,1,0,0.0000,unapproved only
+db:DB00653,12,1,0.0833,mixed
+db:DB00654,5,1,0.2000,mixed
+db:DB00656,7,0,0.0000,unapproved only
+db:DB00657,1,0,0.0000,unapproved only
+db:DB00658,8,0,0.0000,unapproved only
+db:DB00659,1,0,0.0000,unapproved only
+db:DB00660,1,0,0.0000,unapproved only
+db:DB00661,10,0,0.0000,unapproved only
+db:DB00662,2,0,0.0000,unapproved only
+db:DB00666,1,0,0.0000,unapproved only
+db:DB00668,41,6,0.1463,mixed
+db:DB00669,6,2,0.3333,mixed
+db:DB00671,7,3,0.4286,mixed
+db:DB00673,14,1,0.0714,mixed
+db:DB00674,7,1,0.1429,mixed
+db:DB00675,16,0,0.0000,unapproved only
+db:DB00678,24,3,0.1250,mixed
+db:DB00679,3,0,0.0000,unapproved only
+db:DB00681,4,0,0.0000,unapproved only
+db:DB00682,30,5,0.1667,mixed
+db:DB00683,103,8,0.0777,mixed
+db:DB00684,10,2,0.2000,mixed
+db:DB00686,2,0,0.0000,unapproved only
+db:DB00687,5,0,0.0000,unapproved only
+db:DB00688,28,4,0.1429,mixed
+db:DB00690,2,0,0.0000,unapproved only
+db:DB00692,3,2,0.6667,mixed
+db:DB00693,6,0,0.0000,unapproved only
+db:DB00694,4,0,0.0000,unapproved only
+db:DB00695,21,17,0.8095,mixed
+db:DB00697,4,0,0.0000,unapproved only
+db:DB00698,4,2,0.5000,mixed
+db:DB00699,1,0,0.0000,unapproved only
+db:DB00700,14,2,0.1429,mixed
+db:DB00703,2,1,0.5000,mixed
+db:DB00704,1,0,0.0000,unapproved only
+db:DB00706,18,2,0.1111,mixed
+db:DB00708,19,4,0.2105,mixed
+db:DB00709,7,1,0.1429,mixed
+db:DB00710,3,0,0.0000,unapproved only
+db:DB00711,2,0,0.0000,unapproved only
+db:DB00712,7,2,0.2857,mixed
+db:DB00713,1,1,1.0000,approved only
+db:DB00714,2,0,0.0000,unapproved only
+db:DB00715,5,2,0.4000,mixed
+db:DB00717,3,1,0.3333,mixed
+db:DB00718,1,0,0.0000,unapproved only
+db:DB00720,1,0,0.0000,unapproved only
+db:DB00722,11,2,0.1818,mixed
+db:DB00724,10,0,0.0000,unapproved only
+db:DB00726,2,1,0.5000,mixed
+db:DB00727,15,4,0.2667,mixed
+db:DB00728,37,6,0.1622,mixed
+db:DB00733,1,0,0.0000,unapproved only
+db:DB00734,7,3,0.4286,mixed
+db:DB00735,1,0,0.0000,unapproved only
+db:DB00736,18,2,0.1111,mixed
+db:DB00737,3,3,1.0000,approved only
+db:DB00738,3,0,0.0000,unapproved only
+db:DB00740,6,0,0.0000,unapproved only
+db:DB00741,35,11,0.3143,mixed
+db:DB00742,14,3,0.2143,mixed
+db:DB00744,2,0,0.0000,unapproved only
+db:DB00745,15,3,0.2000,mixed
+db:DB00746,1,0,0.0000,unapproved only
+db:DB00747,5,0,0.0000,unapproved only
+db:DB00749,5,2,0.4000,mixed
+db:DB00750,9,0,0.0000,unapproved only
+db:DB00752,3,0,0.0000,unapproved only
+db:DB00753,13,2,0.1538,mixed
+db:DB00755,4,0,0.0000,unapproved only
+db:DB00758,30,7,0.2333,mixed
+db:DB00759,8,2,0.2500,mixed
+db:DB00760,15,7,0.4667,mixed
+db:DB00761,23,0,0.0000,unapproved only
+db:DB00762,6,2,0.3333,mixed
+db:DB00763,2,1,0.5000,mixed
+db:DB00764,1,0,0.0000,unapproved only
+db:DB00765,1,0,0.0000,unapproved only
+db:DB00766,25,6,0.2400,mixed
+db:DB00768,3,3,1.0000,approved only
+db:DB00770,7,1,0.1429,mixed
+db:DB00773,18,2,0.1111,mixed
+db:DB00775,4,1,0.2500,mixed
+db:DB00776,5,1,0.2000,mixed
+db:DB00778,2,0,0.0000,unapproved only
+db:DB00783,26,5,0.1923,mixed
+db:DB00784,3,2,0.6667,mixed
+db:DB00787,8,1,0.1250,mixed
+db:DB00788,14,8,0.5714,mixed
+db:DB00789,1,0,0.0000,unapproved only
+db:DB00790,7,0,0.0000,unapproved only
+db:DB00795,8,2,0.2500,mixed
+db:DB00796,7,1,0.1429,mixed
+db:DB00798,8,2,0.2500,mixed
+db:DB00799,2,2,1.0000,approved only
+db:DB00800,1,0,0.0000,unapproved only
+db:DB00802,5,0,0.0000,unapproved only
+db:DB00806,22,0,0.0000,unapproved only
+db:DB00807,2,0,0.0000,unapproved only
+db:DB00808,2,1,0.5000,mixed
+db:DB00809,4,2,0.5000,mixed
+db:DB00810,2,0,0.0000,unapproved only
+db:DB00811,20,1,0.0500,mixed
+db:DB00813,68,1,0.0147,mixed
+db:DB00814,12,3,0.2500,mixed
+db:DB00818,119,6,0.0504,mixed
+db:DB00819,20,2,0.1000,mixed
+db:DB00820,26,3,0.1154,mixed
+db:DB00822,3,0,0.0000,unapproved only
+db:DB00825,19,10,0.5263,mixed
+db:DB00826,2,0,0.0000,unapproved only
+db:DB00828,9,0,0.0000,unapproved only
+db:DB00829,12,4,0.3333,mixed
+db:DB00833,1,1,1.0000,approved only
+db:DB00834,14,2,0.1429,mixed
+db:DB00835,2,0,0.0000,unapproved only
+db:DB00836,6,1,0.1667,mixed
+db:DB00841,8,2,0.2500,mixed
+db:DB00842,1,0,0.0000,unapproved only
+db:DB00843,13,1,0.0769,mixed
+db:DB00844,13,0,0.0000,unapproved only
+db:DB00845,4,0,0.0000,unapproved only
+db:DB00847,3,0,0.0000,unapproved only
+db:DB00848,3,0,0.0000,unapproved only
+db:DB00850,1,0,0.0000,unapproved only
+db:DB00851,2,1,0.5000,mixed
+db:DB00852,1,0,0.0000,unapproved only
+db:DB00853,5,2,0.4000,mixed
+db:DB00855,2,0,0.0000,unapproved only
+db:DB00857,5,2,0.4000,mixed
+db:DB00859,1,1,1.0000,approved only
+db:DB00860,41,6,0.1463,mixed
+db:DB00861,1,0,0.0000,unapproved only
+db:DB00862,2,0,0.0000,unapproved only
+db:DB00863,6,0,0.0000,unapproved only
+db:DB00864,42,7,0.1667,mixed
+db:DB00867,1,0,0.0000,unapproved only
+db:DB00868,1,1,1.0000,approved only
+db:DB00869,1,0,0.0000,unapproved only
+db:DB00871,3,0,0.0000,unapproved only
+db:DB00872,3,0,0.0000,unapproved only
+db:DB00874,6,2,0.3333,mixed
+db:DB00875,3,1,0.3333,mixed
+db:DB00876,2,0,0.0000,unapproved only
+db:DB00877,39,3,0.0769,mixed
+db:DB00878,24,0,0.0000,unapproved only
+db:DB00879,6,4,0.6667,mixed
+db:DB00880,1,1,1.0000,approved only
+db:DB00882,11,1,0.0909,mixed
+db:DB00883,6,0,0.0000,unapproved only
+db:DB00884,1,0,0.0000,unapproved only
+db:DB00887,4,2,0.5000,mixed
+db:DB00888,1,0,0.0000,unapproved only
+db:DB00889,6,0,0.0000,unapproved only
+db:DB00892,1,0,0.0000,unapproved only
+db:DB00896,1,0,0.0000,unapproved only
+db:DB00897,2,0,0.0000,unapproved only
+db:DB00898,37,3,0.0811,mixed
+db:DB00899,45,0,0.0000,unapproved only
+db:DB00904,32,4,0.1250,mixed
+db:DB00905,4,0,0.0000,unapproved only
+db:DB00906,2,0,0.0000,unapproved only
+db:DB00907,3,0,0.0000,unapproved only
+db:DB00908,4,0,0.0000,unapproved only
+db:DB00909,5,0,0.0000,unapproved only
+db:DB00910,5,0,0.0000,unapproved only
+db:DB00911,2,2,1.0000,approved only
+db:DB00912,4,0,0.0000,unapproved only
+db:DB00914,1,1,1.0000,approved only
+db:DB00915,11,2,0.1818,mixed
+db:DB00916,33,4,0.1212,mixed
+db:DB00917,13,4,0.3077,mixed
+db:DB00918,1,1,1.0000,approved only
+db:DB00920,6,0,0.0000,unapproved only
+db:DB00921,12,1,0.0833,mixed
+db:DB00922,10,0,0.0000,unapproved only
+db:DB00924,7,2,0.2857,mixed
+db:DB00927,19,1,0.0526,mixed
+db:DB00928,15,7,0.4667,mixed
+db:DB00929,29,0,0.0000,unapproved only
+db:DB00934,1,0,0.0000,unapproved only
+db:DB00935,6,2,0.3333,mixed
+db:DB00936,4,2,0.5000,mixed
+db:DB00938,3,0,0.0000,unapproved only
+db:DB00945,66,6,0.0909,mixed
+db:DB00946,2,0,0.0000,unapproved only
+db:DB00947,7,4,0.5714,mixed
+db:DB00950,8,0,0.0000,unapproved only
+db:DB00951,11,5,0.4545,mixed
+db:DB00952,1,1,1.0000,approved only
+db:DB00956,4,0,0.0000,unapproved only
+db:DB00957,6,1,0.1667,mixed
+db:DB00958,11,1,0.0909,mixed
+db:DB00959,63,16,0.2540,mixed
+db:DB00961,9,0,0.0000,unapproved only
+db:DB00962,3,0,0.0000,unapproved only
+db:DB00963,5,1,0.2000,mixed
+db:DB00964,1,0,0.0000,unapproved only
+db:DB00966,10,2,0.2000,mixed
+db:DB00967,1,1,1.0000,approved only
+db:DB00968,2,1,0.5000,mixed
+db:DB00970,2,1,0.5000,mixed
+db:DB00972,3,3,1.0000,approved only
+db:DB00973,7,1,0.1429,mixed
+db:DB00975,5,0,0.0000,unapproved only
+db:DB00977,6,0,0.0000,unapproved only
+db:DB00979,3,0,0.0000,unapproved only
+db:DB00980,10,0,0.0000,unapproved only
+db:DB00981,2,0,0.0000,unapproved only
+db:DB00982,6,1,0.1667,mixed
+db:DB00983,5,0,0.0000,unapproved only
+db:DB00985,1,1,1.0000,approved only
+db:DB00986,19,2,0.1053,mixed
+db:DB00987,14,6,0.4286,mixed
+db:DB00988,7,0,0.0000,unapproved only
+db:DB00989,6,4,0.6667,mixed
+db:DB00990,3,2,0.6667,mixed
+db:DB00992,2,0,0.0000,unapproved only
+db:DB00993,11,2,0.1818,mixed
+db:DB00995,4,1,0.2500,mixed
+db:DB00996,44,4,0.0909,mixed
+db:DB00997,26,17,0.6538,mixed
+db:DB00999,8,1,0.1250,mixed
+db:DB01001,27,10,0.3704,mixed
+db:DB01002,18,0,0.0000,unapproved only
+db:DB01003,5,1,0.2000,mixed
+db:DB01004,4,0,0.0000,unapproved only
+db:DB01005,5,1,0.2000,mixed
+db:DB01006,15,3,0.2000,mixed
+db:DB01008,17,5,0.2941,mixed
+db:DB01009,12,1,0.0833,mixed
+db:DB01011,6,0,0.0000,unapproved only
+db:DB01012,7,3,0.4286,mixed
+db:DB01013,6,0,0.0000,unapproved only
+db:DB01015,3,1,0.3333,mixed
+db:DB01016,5,0,0.0000,unapproved only
+db:DB01017,25,1,0.0400,mixed
+db:DB01018,8,0,0.0000,unapproved only
+db:DB01019,3,0,0.0000,unapproved only
+db:DB01020,7,1,0.1429,mixed
+db:DB01022,5,0,0.0000,unapproved only
+db:DB01024,7,3,0.4286,mixed
+db:DB01025,1,0,0.0000,unapproved only
+db:DB01026,13,3,0.2308,mixed
+db:DB01028,5,0,0.0000,unapproved only
+db:DB01029,12,7,0.5833,mixed
+db:DB01030,3,0,0.0000,unapproved only
+db:DB01032,4,0,0.0000,unapproved only
+db:DB01033,4,3,0.7500,mixed
+db:DB01036,9,3,0.3333,mixed
+db:DB01037,3,0,0.0000,unapproved only
+db:DB01039,11,1,0.0909,mixed
+db:DB01041,15,2,0.1333,mixed
+db:DB01042,15,4,0.2667,mixed
+db:DB01043,11,0,0.0000,unapproved only
+db:DB01044,2,0,0.0000,unapproved only
+db:DB01045,27,4,0.1481,mixed
+db:DB01046,5,2,0.4000,mixed
+db:DB01047,4,2,0.5000,mixed
+db:DB01048,4,1,0.2500,mixed
+db:DB01050,63,2,0.0317,mixed
+db:DB01054,1,0,0.0000,unapproved only
+db:DB01055,1,0,0.0000,unapproved only
+db:DB01058,3,2,0.6667,mixed
+db:DB01059,3,0,0.0000,unapproved only
+db:DB01060,4,0,0.0000,unapproved only
+db:DB01062,10,3,0.3000,mixed
+db:DB01064,4,0,0.0000,unapproved only
+db:DB01065,55,2,0.0364,mixed
+db:DB01068,7,0,0.0000,unapproved only
+db:DB01069,6,0,0.0000,unapproved only
+db:DB01072,5,1,0.2000,mixed
+db:DB01073,13,3,0.2308,mixed
+db:DB01074,3,0,0.0000,unapproved only
+db:DB01075,30,5,0.1667,mixed
+db:DB01076,39,10,0.2564,mixed
+db:DB01077,2,0,0.0000,unapproved only
+db:DB01080,7,3,0.4286,mixed
+db:DB01083,4,2,0.5000,mixed
+db:DB01085,5,0,0.0000,unapproved only
+db:DB01087,5,2,0.4000,mixed
+db:DB01088,6,0,0.0000,unapproved only
+db:DB01091,1,0,0.0000,unapproved only
+db:DB01093,1,0,0.0000,unapproved only
+db:DB01095,5,2,0.4000,mixed
+db:DB01097,6,1,0.1667,mixed
+db:DB01098,32,4,0.1250,mixed
+db:DB01100,2,0,0.0000,unapproved only
+db:DB01101,11,6,0.5455,mixed
+db:DB01104,13,3,0.2308,mixed
+db:DB01105,1,0,0.0000,unapproved only
+db:DB01106,1,0,0.0000,unapproved only
+db:DB01110,2,1,0.5000,mixed
+db:DB01111,9,0,0.0000,unapproved only
+db:DB01112,2,1,0.5000,mixed
+db:DB01113,4,0,0.0000,unapproved only
+db:DB01114,4,0,0.0000,unapproved only
+db:DB01115,9,3,0.3333,mixed
+db:DB01116,1,0,0.0000,unapproved only
+db:DB01117,4,0,0.0000,unapproved only
+db:DB01118,6,0,0.0000,unapproved only
+db:DB01119,1,0,0.0000,unapproved only
+db:DB01120,3,0,0.0000,unapproved only
+db:DB01123,2,0,0.0000,unapproved only
+db:DB01124,4,0,0.0000,unapproved only
+db:DB01128,4,0,0.0000,unapproved only
+db:DB01129,15,7,0.4667,mixed
+db:DB01130,1,0,0.0000,unapproved only
+db:DB01131,1,0,0.0000,unapproved only
+db:DB01132,21,0,0.0000,unapproved only
+db:DB01136,20,9,0.4500,mixed
+db:DB01137,17,6,0.3529,mixed
+db:DB01140,4,2,0.5000,mixed
+db:DB01141,7,1,0.1429,mixed
+db:DB01142,4,1,0.2500,mixed
+db:DB01146,1,0,0.0000,unapproved only
+db:DB01147,3,2,0.6667,mixed
+db:DB01151,8,0,0.0000,unapproved only
+db:DB01153,1,0,0.0000,unapproved only
+db:DB01155,2,1,0.5000,mixed
+db:DB01156,13,3,0.2308,mixed
+db:DB01161,5,0,0.0000,unapproved only
+db:DB01162,1,0,0.0000,unapproved only
+db:DB01164,12,0,0.0000,unapproved only
+db:DB01165,5,2,0.4000,mixed
+db:DB01166,13,0,0.0000,unapproved only
+db:DB01167,27,0,0.0000,unapproved only
+db:DB01168,1,0,0.0000,unapproved only
+db:DB01169,6,0,0.0000,unapproved only
+db:DB01171,3,0,0.0000,unapproved only
+db:DB01173,5,1,0.2000,mixed
+db:DB01174,4,2,0.5000,mixed
+db:DB01175,18,6,0.3333,mixed
+db:DB01177,3,2,0.6667,mixed
+db:DB01181,7,1,0.1429,mixed
+db:DB01183,15,0,0.0000,unapproved only
+db:DB01184,5,0,0.0000,unapproved only
+db:DB01188,2,0,0.0000,unapproved only
+db:DB01189,32,3,0.0938,mixed
+db:DB01190,21,5,0.2381,mixed
+db:DB01193,1,0,0.0000,unapproved only
+db:DB01194,1,1,1.0000,approved only
+db:DB01197,10,6,0.6000,mixed
+db:DB01198,4,0,0.0000,unapproved only
+db:DB01200,9,0,0.0000,unapproved only
+db:DB01201,4,3,0.7500,mixed
+db:DB01202,6,2,0.3333,mixed
+db:DB01203,2,0,0.0000,unapproved only
+db:DB01204,5,3,0.6000,mixed
+db:DB01205,7,1,0.1429,mixed
+db:DB01211,18,4,0.2222,mixed
+db:DB01212,21,10,0.4762,mixed
+db:DB01216,5,1,0.2000,mixed
+db:DB01217,10,2,0.2000,mixed
+db:DB01219,1,0,0.0000,unapproved only
+db:DB01220,23,5,0.2174,mixed
+db:DB01221,70,0,0.0000,unapproved only
+db:DB01222,24,5,0.2083,mixed
+db:DB01223,2,1,0.5000,mixed
+db:DB01224,7,2,0.2857,mixed
+db:DB01226,1,0,0.0000,unapproved only
+db:DB01229,17,0,0.0000,unapproved only
+db:DB01233,21,2,0.0952,mixed
+db:DB01234,129,19,0.1473,mixed
+db:DB01235,7,0,0.0000,unapproved only
+db:DB01236,67,1,0.0149,mixed
+db:DB01238,16,11,0.6875,mixed
+db:DB01239,1,0,0.0000,unapproved only
+db:DB01240,4,2,0.5000,mixed
+db:DB01241,4,0,0.0000,unapproved only
+db:DB01242,1,0,0.0000,unapproved only
+db:DB01248,10,2,0.2000,mixed
+db:DB01249,2,1,0.5000,mixed
+db:DB01254,7,0,0.0000,unapproved only
+db:DB01255,8,1,0.1250,mixed
+db:DB01256,4,0,0.0000,unapproved only
+db:DB01259,3,1,0.3333,mixed
+db:DB01260,4,0,0.0000,unapproved only
+db:DB01261,23,4,0.1739,mixed
+db:DB01262,11,3,0.2727,mixed
+db:DB01263,11,4,0.3636,mixed
+db:DB01264,6,1,0.1667,mixed
+db:DB01265,4,0,0.0000,unapproved only
+db:DB01267,7,4,0.5714,mixed
+db:DB01268,8,1,0.1250,mixed
+db:DB01273,16,5,0.3125,mixed
+db:DB01274,1,0,0.0000,unapproved only
+db:DB01275,7,1,0.1429,mixed
+db:DB01276,18,1,0.0556,mixed
+db:DB01278,1,0,0.0000,unapproved only
+db:DB01280,2,1,0.5000,mixed
+db:DB01282,6,0,0.0000,unapproved only
+db:DB01283,1,0,0.0000,unapproved only
+db:DB01284,1,0,0.0000,unapproved only
+db:DB01294,5,0,0.0000,unapproved only
+db:DB01296,2,0,0.0000,unapproved only
+db:DB01299,1,0,0.0000,unapproved only
+db:DB01307,2,1,0.5000,mixed
+db:DB01320,2,2,1.0000,approved only
+db:DB01322,1,0,0.0000,unapproved only
+db:DB01327,27,7,0.2593,mixed
+db:DB01329,1,0,0.0000,unapproved only
+db:DB01330,3,1,0.3333,mixed
+db:DB01331,2,2,1.0000,approved only
+db:DB01339,3,0,0.0000,unapproved only
+db:DB01362,12,1,0.0833,mixed
+db:DB01364,11,0,0.0000,unapproved only
+db:DB01366,2,0,0.0000,unapproved only
+db:DB01367,5,0,0.0000,unapproved only
+db:DB01377,2,0,0.0000,unapproved only
+db:DB01378,29,0,0.0000,unapproved only
+db:DB01390,1,0,0.0000,unapproved only
+db:DB01392,7,0,0.0000,unapproved only
+db:DB01393,5,0,0.0000,unapproved only
+db:DB01394,17,2,0.1176,mixed
+db:DB01395,5,1,0.2000,mixed
+db:DB01396,1,0,0.0000,unapproved only
+db:DB01399,6,0,0.0000,unapproved only
+db:DB01400,17,4,0.2353,mixed
+db:DB01403,1,0,0.0000,unapproved only
+db:DB01406,5,1,0.2000,mixed
+db:DB01407,3,0,0.0000,unapproved only
+db:DB01408,2,0,0.0000,unapproved only
+db:DB01409,5,1,0.2000,mixed
+db:DB01410,1,0,0.0000,unapproved only
+db:DB01412,1,0,0.0000,unapproved only
+db:DB01413,9,4,0.4444,mixed
+db:DB01418,5,0,0.0000,unapproved only
+db:DB01420,1,0,0.0000,unapproved only
+db:DB01421,2,0,0.0000,unapproved only
+db:DB01428,2,1,0.5000,mixed
+db:DB01430,1,0,0.0000,unapproved only
+db:DB01436,7,0,0.0000,unapproved only
+db:DB01438,4,2,0.5000,mixed
+db:DB01440,6,1,0.1667,mixed
+db:DB01452,2,0,0.0000,unapproved only
+db:DB01454,3,0,0.0000,unapproved only
+db:DB01535,1,0,0.0000,unapproved only
+db:DB01558,1,0,0.0000,unapproved only
+db:DB01563,7,0,0.0000,unapproved only
+db:DB01576,3,0,0.0000,unapproved only
+db:DB01577,1,0,0.0000,unapproved only
+db:DB01579,1,0,0.0000,unapproved only
+db:DB01586,6,0,0.0000,unapproved only
+db:DB01590,33,10,0.3030,mixed
+db:DB01591,3,0,0.0000,unapproved only
+db:DB01592,1,0,0.0000,unapproved only
+db:DB01595,1,0,0.0000,unapproved only
+db:DB01597,4,3,0.7500,mixed
+db:DB01598,8,3,0.3750,mixed
+db:DB01599,1,0,0.0000,unapproved only
+db:DB01601,4,1,0.2500,mixed
+db:DB01605,1,0,0.0000,unapproved only
+db:DB01606,3,2,0.6667,mixed
+db:DB01609,1,0,0.0000,unapproved only
+db:DB01610,3,1,0.3333,mixed
+db:DB01611,41,4,0.0976,mixed
+db:DB01620,1,0,0.0000,unapproved only
+db:DB01624,2,0,0.0000,unapproved only
+db:DB01627,1,1,1.0000,approved only
+db:DB01628,17,0,0.0000,unapproved only
+db:DB01632,4,0,0.0000,unapproved only
+db:DB01638,2,0,0.0000,unapproved only
+db:DB01643,1,0,0.0000,unapproved only
+db:DB01645,1,0,0.0000,unapproved only
+db:DB01656,14,0,0.0000,unapproved only
+db:DB01677,1,0,0.0000,unapproved only
+db:DB01685,1,0,0.0000,unapproved only
+db:DB01708,6,0,0.0000,unapproved only
+db:DB01780,2,0,0.0000,unapproved only
+db:DB01839,3,0,0.0000,unapproved only
+db:DB01914,8,0,0.0000,unapproved only
+db:DB01942,2,0,0.0000,unapproved only
+db:DB01954,1,0,0.0000,unapproved only
+db:DB01956,3,0,0.0000,unapproved only
+db:DB02056,1,0,0.0000,unapproved only
+db:DB02070,1,0,0.0000,unapproved only
+db:DB02097,1,0,0.0000,unapproved only
+db:DB02137,1,0,0.0000,unapproved only
+db:DB02237,5,0,0.0000,unapproved only
+db:DB02282,2,0,0.0000,unapproved only
+db:DB02300,8,1,0.1250,mixed
+db:DB02325,16,9,0.5625,mixed
+db:DB02377,1,0,0.0000,unapproved only
+db:DB02486,1,0,0.0000,unapproved only
+db:DB02495,1,1,1.0000,approved only
+db:DB02513,1,0,0.0000,unapproved only
+db:DB02527,1,0,0.0000,unapproved only
+db:DB02530,1,0,0.0000,unapproved only
+db:DB02546,11,0,0.0000,unapproved only
+db:DB02573,1,1,1.0000,approved only
+db:DB02622,1,0,0.0000,unapproved only
+db:DB02638,4,0,0.0000,unapproved only
+db:DB02661,1,0,0.0000,unapproved only
+db:DB02665,2,0,0.0000,unapproved only
+db:DB02701,1,1,1.0000,approved only
+db:DB02703,2,0,0.0000,unapproved only
+db:DB02709,17,0,0.0000,unapproved only
+db:DB02724,1,0,0.0000,unapproved only
+db:DB02761,1,0,0.0000,unapproved only
+db:DB02772,4,0,0.0000,unapproved only
+db:DB02789,3,0,0.0000,unapproved only
+db:DB02799,1,0,0.0000,unapproved only
+db:DB02844,1,0,0.0000,unapproved only
+db:DB02851,1,1,1.0000,approved only
+db:DB02930,1,0,0.0000,unapproved only
+db:DB02931,1,0,0.0000,unapproved only
+db:DB03088,1,0,0.0000,unapproved only
+db:DB03111,2,0,0.0000,unapproved only
+db:DB03128,2,0,0.0000,unapproved only
+db:DB03156,1,0,0.0000,unapproved only
+db:DB03199,1,1,1.0000,approved only
+db:DB03209,1,1,1.0000,approved only
+db:DB03246,2,0,0.0000,unapproved only
+db:DB03255,3,2,0.6667,mixed
+db:DB03300,1,0,0.0000,unapproved only
+db:DB03323,2,0,0.0000,unapproved only
+db:DB03330,1,0,0.0000,unapproved only
+db:DB03359,1,0,0.0000,unapproved only
+db:DB03403,6,1,0.1667,mixed
+db:DB03424,2,0,0.0000,unapproved only
+db:DB03523,2,0,0.0000,unapproved only
+db:DB03566,1,0,0.0000,unapproved only
+db:DB03568,2,0,0.0000,unapproved only
+db:DB03614,4,0,0.0000,unapproved only
+db:DB03619,2,0,0.0000,unapproved only
+db:DB03636,1,1,1.0000,approved only
+db:DB03661,1,1,1.0000,approved only
+db:DB03701,1,0,0.0000,unapproved only
+db:DB03703,7,0,0.0000,unapproved only
+db:DB03750,1,1,1.0000,approved only
+db:DB03754,1,0,0.0000,unapproved only
+db:DB03766,2,0,0.0000,unapproved only
+db:DB03795,1,0,0.0000,unapproved only
+db:DB03825,1,0,0.0000,unapproved only
+db:DB03836,1,0,0.0000,unapproved only
+db:DB03843,6,1,0.1667,mixed
+db:DB03852,1,1,1.0000,approved only
+db:DB03904,1,0,0.0000,unapproved only
+db:DB03920,1,0,0.0000,unapproved only
+db:DB03944,1,0,0.0000,unapproved only
+db:DB03960,1,1,1.0000,approved only
+db:DB03962,1,0,0.0000,unapproved only
+db:DB03980,2,2,1.0000,approved only
+db:DB04071,1,0,0.0000,unapproved only
+db:DB04115,11,0,0.0000,unapproved only
+db:DB04136,2,0,0.0000,unapproved only
+db:DB04142,1,0,0.0000,unapproved only
+db:DB04160,1,0,0.0000,unapproved only
+db:DB04201,1,0,0.0000,unapproved only
+db:DB04216,8,0,0.0000,unapproved only
+db:DB04220,1,0,0.0000,unapproved only
+db:DB04249,1,0,0.0000,unapproved only
+db:DB04266,1,1,1.0000,approved only
+db:DB04272,3,0,0.0000,unapproved only
+db:DB04315,1,0,0.0000,unapproved only
+db:DB04326,3,1,0.3333,mixed
+db:DB04335,3,0,0.0000,unapproved only
+db:DB04337,1,0,0.0000,unapproved only
+db:DB04338,1,1,1.0000,approved only
+db:DB04339,1,0,0.0000,unapproved only
+db:DB04345,1,1,1.0000,approved only
+db:DB04398,4,0,0.0000,unapproved only
+db:DB04437,2,2,1.0000,approved only
+db:DB04465,14,1,0.0714,mixed
+db:DB04485,9,1,0.1111,mixed
+db:DB04559,1,0,0.0000,unapproved only
+db:DB04566,2,0,0.0000,unapproved only
+db:DB04572,2,0,0.0000,unapproved only
+db:DB04573,4,1,0.2500,mixed
+db:DB04646,1,0,0.0000,unapproved only
+db:DB04652,1,0,0.0000,unapproved only
+db:DB04660,3,0,0.0000,unapproved only
+db:DB04665,1,0,0.0000,unapproved only
+db:DB04703,2,0,0.0000,unapproved only
+db:DB04743,5,1,0.2000,mixed
+db:DB04794,1,0,0.0000,unapproved only
+db:DB04796,1,0,0.0000,unapproved only
+db:DB04815,2,0,0.0000,unapproved only
+db:DB04817,4,1,0.2500,mixed
+db:DB04829,2,0,0.0000,unapproved only
+db:DB04835,13,1,0.0769,mixed
+db:DB04839,1,0,0.0000,unapproved only
+db:DB04841,1,0,0.0000,unapproved only
+db:DB04842,2,0,0.0000,unapproved only
+db:DB04844,1,1,1.0000,approved only
+db:DB04846,1,0,0.0000,unapproved only
+db:DB04847,1,0,0.0000,unapproved only
+db:DB04849,1,0,0.0000,unapproved only
+db:DB04854,11,1,0.0909,mixed
+db:DB04861,7,1,0.1429,mixed
+db:DB04862,1,0,0.0000,unapproved only
+db:DB04864,1,0,0.0000,unapproved only
+db:DB04865,1,0,0.0000,unapproved only
+db:DB04868,11,1,0.0909,mixed
+db:DB04871,9,0,0.0000,unapproved only
+db:DB04876,5,0,0.0000,unapproved only
+db:DB04883,1,0,0.0000,unapproved only
+db:DB04884,2,0,0.0000,unapproved only
+db:DB04890,2,0,0.0000,unapproved only
+db:DB04892,1,1,1.0000,approved only
+db:DB04896,13,0,0.0000,unapproved only
+db:DB04908,1,0,0.0000,unapproved only
+db:DB04911,2,2,1.0000,approved only
+db:DB04912,1,0,0.0000,unapproved only
+db:DB04918,2,0,0.0000,unapproved only
+db:DB04920,11,4,0.3636,mixed
+db:DB04924,2,0,0.0000,unapproved only
+db:DB04926,1,0,0.0000,unapproved only
+db:DB04930,4,3,0.7500,mixed
+db:DB04931,2,0,0.0000,unapproved only
+db:DB04933,1,0,0.0000,unapproved only
+db:DB04938,2,1,0.5000,mixed
+db:DB04942,3,2,0.6667,mixed
+db:DB04944,1,0,0.0000,unapproved only
+db:DB04946,6,2,0.3333,mixed
+db:DB04948,3,1,0.3333,mixed
+db:DB04951,12,0,0.0000,unapproved only
+db:DB04953,4,0,0.0000,unapproved only
+db:DB04960,1,0,0.0000,unapproved only
+db:DB04974,1,0,0.0000,unapproved only
+db:DB04977,2,0,0.0000,unapproved only
+db:DB04982,1,0,0.0000,unapproved only
+db:DB05003,1,0,0.0000,unapproved only
+db:DB05010,1,0,0.0000,unapproved only
+db:DB05013,1,0,0.0000,unapproved only
+db:DB05015,5,0,0.0000,unapproved only
+db:DB05016,3,0,0.0000,unapproved only
+db:DB05020,3,0,0.0000,unapproved only
+db:DB05022,1,0,0.0000,unapproved only
+db:DB05025,2,0,0.0000,unapproved only
+db:DB05034,1,0,0.0000,unapproved only
+db:DB05035,1,0,0.0000,unapproved only
+db:DB05039,3,0,0.0000,unapproved only
+db:DB05057,2,0,0.0000,unapproved only
+db:DB05076,4,0,0.0000,unapproved only
+db:DB05087,4,0,0.0000,unapproved only
+db:DB05104,1,0,0.0000,unapproved only
+db:DB05105,1,0,0.0000,unapproved only
+db:DB05109,4,0,0.0000,unapproved only
+db:DB05119,1,0,0.0000,unapproved only
+db:DB05123,1,0,0.0000,unapproved only
+db:DB05125,2,0,0.0000,unapproved only
+db:DB05143,2,0,0.0000,unapproved only
+db:DB05154,1,1,1.0000,approved only
+db:DB05169,1,0,0.0000,unapproved only
+db:DB05181,1,0,0.0000,unapproved only
+db:DB05185,3,0,0.0000,unapproved only
+db:DB05187,3,0,0.0000,unapproved only
+db:DB05192,1,0,0.0000,unapproved only
+db:DB05219,7,2,0.2857,mixed
+db:DB05220,6,0,0.0000,unapproved only
+db:DB05223,3,2,0.6667,mixed
+db:DB05229,6,0,0.0000,unapproved only
+db:DB05232,1,0,0.0000,unapproved only
+db:DB05239,4,2,0.5000,mixed
+db:DB05253,4,0,0.0000,unapproved only
+db:DB05255,1,1,1.0000,approved only
+db:DB05266,2,0,0.0000,unapproved only
+db:DB05271,5,1,0.2000,mixed
+db:DB05294,2,0,0.0000,unapproved only
+db:DB05298,2,0,0.0000,unapproved only
+db:DB05316,2,1,0.5000,mixed
+db:DB05351,4,1,0.2500,mixed
+db:DB05381,1,1,1.0000,approved only
+db:DB05383,2,0,0.0000,unapproved only
+db:DB05389,2,0,0.0000,unapproved only
+db:DB05398,1,0,0.0000,unapproved only
+db:DB05408,2,0,0.0000,unapproved only
+db:DB05460,1,0,0.0000,unapproved only
+db:DB05467,1,1,1.0000,approved only
+db:DB05494,1,0,0.0000,unapproved only
+db:DB05501,2,2,1.0000,approved only
+db:DB05511,1,0,0.0000,unapproved only
+db:DB05514,1,0,0.0000,unapproved only
+db:DB05521,6,0,0.0000,unapproved only
+db:DB05528,1,0,0.0000,unapproved only
+db:DB05659,1,0,0.0000,unapproved only
+db:DB05667,1,1,1.0000,approved only
+db:DB05676,19,2,0.1053,mixed
+db:DB05719,1,0,0.0000,unapproved only
+db:DB05737,3,0,0.0000,unapproved only
+db:DB05805,1,0,0.0000,unapproved only
+db:DB05812,6,3,0.5000,mixed
+db:DB05928,5,0,0.0000,unapproved only
+db:DB05983,4,0,0.0000,unapproved only
+db:DB06016,7,4,0.5714,mixed
+db:DB06040,1,0,0.0000,unapproved only
+db:DB06045,1,1,1.0000,approved only
+db:DB06083,3,3,1.0000,approved only
+db:DB06090,1,0,0.0000,unapproved only
+db:DB06091,1,0,0.0000,unapproved only
+db:DB06119,4,4,1.0000,approved only
+db:DB06137,3,2,0.6667,mixed
+db:DB06144,2,0,0.0000,unapproved only
+db:DB06148,1,0,0.0000,unapproved only
+db:DB06149,4,0,0.0000,unapproved only
+db:DB06151,51,1,0.0196,mixed
+db:DB06153,1,0,0.0000,unapproved only
+db:DB06154,1,0,0.0000,unapproved only
+db:DB06176,6,4,0.6667,mixed
+db:DB06179,2,0,0.0000,unapproved only
+db:DB06182,1,0,0.0000,unapproved only
+db:DB06193,1,0,0.0000,unapproved only
+db:DB06199,3,1,0.3333,mixed
+db:DB06201,3,2,0.6667,mixed
+db:DB06203,2,0,0.0000,unapproved only
+db:DB06204,4,1,0.2500,mixed
+db:DB06206,27,9,0.3333,mixed
+db:DB06207,5,2,0.4000,mixed
+db:DB06209,19,3,0.1579,mixed
+db:DB06210,18,5,0.2778,mixed
+db:DB06211,7,0,0.0000,unapproved only
+db:DB06212,9,1,0.1111,mixed
+db:DB06213,11,0,0.0000,unapproved only
+db:DB06215,4,1,0.2500,mixed
+db:DB06216,6,2,0.3333,mixed
+db:DB06218,8,2,0.2500,mixed
+db:DB06219,5,1,0.2000,mixed
+db:DB06228,37,14,0.3784,mixed
+db:DB06230,3,0,0.0000,unapproved only
+db:DB06233,2,0,0.0000,unapproved only
+db:DB06234,1,1,1.0000,approved only
+db:DB06237,1,0,0.0000,unapproved only
+db:DB06243,3,0,0.0000,unapproved only
+db:DB06260,2,0,0.0000,unapproved only
+db:DB06262,9,3,0.3333,mixed
+db:DB06263,1,0,0.0000,unapproved only
+db:DB06264,1,0,0.0000,unapproved only
+db:DB06267,8,0,0.0000,unapproved only
+db:DB06274,1,0,0.0000,unapproved only
+db:DB06282,3,0,0.0000,unapproved only
+db:DB06283,1,0,0.0000,unapproved only
+db:DB06285,14,1,0.0714,mixed
+db:DB06287,6,0,0.0000,unapproved only
+db:DB06288,7,0,0.0000,unapproved only
+db:DB06290,4,1,0.2500,mixed
+db:DB06292,41,17,0.4146,mixed
+db:DB06299,2,0,0.0000,unapproved only
+db:DB06306,1,0,0.0000,unapproved only
+db:DB06309,1,0,0.0000,unapproved only
+db:DB06311,1,0,0.0000,unapproved only
+db:DB06328,1,0,0.0000,unapproved only
+db:DB06334,8,0,0.0000,unapproved only
+db:DB06335,9,6,0.6667,mixed
+db:DB06350,1,0,0.0000,unapproved only
+db:DB06370,1,0,0.0000,unapproved only
+db:DB06401,6,0,0.0000,unapproved only
+db:DB06402,4,0,0.0000,unapproved only
+db:DB06403,9,2,0.2222,mixed
+db:DB06405,1,0,0.0000,unapproved only
+db:DB06413,7,2,0.2857,mixed
+db:DB06441,1,1,1.0000,approved only
+db:DB06444,1,0,0.0000,unapproved only
+db:DB06448,5,0,0.0000,unapproved only
+db:DB06461,1,1,1.0000,approved only
+db:DB06470,1,0,0.0000,unapproved only
+db:DB06480,7,0,0.0000,unapproved only
+db:DB06486,1,0,0.0000,unapproved only
+db:DB06515,2,0,0.0000,unapproved only
+db:DB06527,1,0,0.0000,unapproved only
+db:DB06530,1,0,0.0000,unapproved only
+db:DB06543,1,0,0.0000,unapproved only
+db:DB06548,1,0,0.0000,unapproved only
+db:DB06558,1,0,0.0000,unapproved only
+db:DB06580,1,0,0.0000,unapproved only
+db:DB06589,6,0,0.0000,unapproved only
+db:DB06590,10,0,0.0000,unapproved only
+db:DB06594,4,0,0.0000,unapproved only
+db:DB06595,2,1,0.5000,mixed
+db:DB06600,1,0,0.0000,unapproved only
+db:DB06603,10,0,0.0000,unapproved only
+db:DB06605,21,6,0.2857,mixed
+db:DB06608,3,1,0.3333,mixed
+db:DB06610,4,0,0.0000,unapproved only
+db:DB06614,2,0,0.0000,unapproved only
+db:DB06616,5,1,0.2000,mixed
+db:DB06619,1,0,0.0000,unapproved only
+db:DB06626,4,0,0.0000,unapproved only
+db:DB06629,5,2,0.4000,mixed
+db:DB06630,3,0,0.0000,unapproved only
+db:DB06634,1,0,0.0000,unapproved only
+db:DB06635,1,0,0.0000,unapproved only
+db:DB06636,2,2,1.0000,approved only
+db:DB06637,5,1,0.2000,mixed
+db:DB06641,1,0,0.0000,unapproved only
+db:DB06645,2,0,0.0000,unapproved only
+db:DB06649,1,0,0.0000,unapproved only
+db:DB06654,4,0,0.0000,unapproved only
+db:DB06655,28,7,0.2500,mixed
+db:DB06663,10,1,0.1000,mixed
+db:DB06673,1,0,0.0000,unapproved only
+db:DB06683,1,0,0.0000,unapproved only
+db:DB06684,5,2,0.4000,mixed
+db:DB06685,4,0,0.0000,unapproved only
+db:DB06690,12,0,0.0000,unapproved only
+db:DB06695,19,6,0.3158,mixed
+db:DB06697,2,1,0.5000,mixed
+db:DB06699,4,0,0.0000,unapproved only
+db:DB06700,6,3,0.5000,mixed
+db:DB06702,5,0,0.0000,unapproved only
+db:DB06703,4,1,0.2500,mixed
+db:DB06704,3,0,0.0000,unapproved only
+db:DB06710,1,0,0.0000,unapproved only
+db:DB06711,1,0,0.0000,unapproved only
+db:DB06712,1,0,0.0000,unapproved only
+db:DB06713,1,1,1.0000,approved only
+db:DB06716,3,0,0.0000,unapproved only
+db:DB06717,2,0,0.0000,unapproved only
+db:DB06719,1,0,0.0000,unapproved only
+db:DB06723,3,0,0.0000,unapproved only
+db:DB06724,11,1,0.0909,mixed
+db:DB06725,3,0,0.0000,unapproved only
+db:DB06730,2,1,0.5000,mixed
+db:DB06735,2,0,0.0000,unapproved only
+db:DB06736,4,0,0.0000,unapproved only
+db:DB06742,4,0,0.0000,unapproved only
+db:DB06753,1,0,0.0000,unapproved only
+db:DB06756,4,1,0.2500,mixed
+db:DB06766,1,1,1.0000,approved only
+db:DB06768,1,1,1.0000,approved only
+db:DB06769,8,3,0.3750,mixed
+db:DB06770,1,1,1.0000,approved only
+db:DB06771,2,0,0.0000,unapproved only
+db:DB06772,6,0,0.0000,unapproved only
+db:DB06774,26,1,0.0385,mixed
+db:DB06777,1,0,0.0000,unapproved only
+db:DB06781,2,0,0.0000,unapproved only
+db:DB06789,2,0,0.0000,unapproved only
+db:DB06791,5,0,0.0000,unapproved only
+db:DB06792,3,0,0.0000,unapproved only
+db:DB06795,1,1,1.0000,approved only
+db:DB06796,2,0,0.0000,unapproved only
+db:DB06799,3,2,0.6667,mixed
+db:DB06800,7,0,0.0000,unapproved only
+db:DB06802,5,2,0.4000,mixed
+db:DB06803,6,0,0.0000,unapproved only
+db:DB06804,1,0,0.0000,unapproved only
+db:DB06809,16,2,0.1250,mixed
+db:DB06811,4,2,0.5000,mixed
+db:DB06813,8,3,0.3750,mixed
+db:DB06815,17,1,0.0588,mixed
+db:DB06817,14,11,0.7857,mixed
+db:DB06819,1,0,0.0000,unapproved only
+db:DB06823,2,1,0.5000,mixed
+db:DB06824,1,0,0.0000,unapproved only
+db:DB06825,3,0,0.0000,unapproved only
+db:DB07010,1,0,0.0000,unapproved only
+db:DB07101,1,1,1.0000,approved only
+db:DB07118,1,0,0.0000,unapproved only
+db:DB07138,2,0,0.0000,unapproved only
+db:DB07232,3,0,0.0000,unapproved only
+db:DB07345,1,0,0.0000,unapproved only
+db:DB07352,1,0,0.0000,unapproved only
+db:DB07390,1,0,0.0000,unapproved only
+db:DB07425,1,0,0.0000,unapproved only
+db:DB07546,1,0,0.0000,unapproved only
+db:DB07550,1,0,0.0000,unapproved only
+db:DB07615,5,0,0.0000,unapproved only
+db:DB07705,1,0,0.0000,unapproved only
+db:DB07795,3,0,0.0000,unapproved only
+db:DB07859,1,0,0.0000,unapproved only
+db:DB07919,1,0,0.0000,unapproved only
+db:DB07958,1,1,1.0000,approved only
+db:DB07975,1,0,0.0000,unapproved only
+db:DB07993,1,1,1.0000,approved only
+db:DB08162,4,0,0.0000,unapproved only
+db:DB08219,1,0,0.0000,unapproved only
+db:DB08329,2,0,0.0000,unapproved only
+db:DB08382,1,0,0.0000,unapproved only
+db:DB08402,1,0,0.0000,unapproved only
+db:DB08439,4,0,0.0000,unapproved only
+db:DB08480,1,0,0.0000,unapproved only
+db:DB08521,1,1,1.0000,approved only
+db:DB08559,1,0,0.0000,unapproved only
+db:DB08604,3,0,0.0000,unapproved only
+db:DB08639,1,0,0.0000,unapproved only
+db:DB08799,1,0,0.0000,unapproved only
+db:DB08801,1,0,0.0000,unapproved only
+db:DB08804,3,0,0.0000,unapproved only
+db:DB08809,3,0,0.0000,unapproved only
+db:DB08810,1,0,0.0000,unapproved only
+db:DB08814,3,1,0.3333,mixed
+db:DB08815,7,4,0.5714,mixed
+db:DB08816,36,14,0.3889,mixed
+db:DB08818,4,0,0.0000,unapproved only
+db:DB08819,1,1,1.0000,approved only
+db:DB08820,1,0,0.0000,unapproved only
+db:DB08822,2,0,0.0000,unapproved only
+db:DB08823,1,1,1.0000,approved only
+db:DB08824,3,1,0.3333,mixed
+db:DB08826,8,0,0.0000,unapproved only
+db:DB08828,10,0,0.0000,unapproved only
+db:DB08847,1,0,0.0000,unapproved only
+db:DB08860,9,2,0.2222,mixed
+db:DB08864,3,2,0.6667,mixed
+db:DB08865,5,2,0.4000,mixed
+db:DB08867,6,0,0.0000,unapproved only
+db:DB08868,12,4,0.3333,mixed
+db:DB08871,2,0,0.0000,unapproved only
+db:DB08872,3,1,0.3333,mixed
+db:DB08873,3,0,0.0000,unapproved only
+db:DB08874,5,3,0.6000,mixed
+db:DB08875,9,1,0.1111,mixed
+db:DB08877,15,4,0.2667,mixed
+db:DB08878,1,0,0.0000,unapproved only
+db:DB08880,4,3,0.7500,mixed
+db:DB08881,6,1,0.1667,mixed
+db:DB08882,7,0,0.0000,unapproved only
+db:DB08883,10,2,0.2000,mixed
+db:DB08887,3,0,0.0000,unapproved only
+db:DB08889,17,5,0.2941,mixed
+db:DB08890,3,1,0.3333,mixed
+db:DB08891,2,0,0.0000,unapproved only
+db:DB08892,1,0,0.0000,unapproved only
+db:DB08893,20,6,0.3000,mixed
+db:DB08895,23,9,0.3913,mixed
+db:DB08896,6,1,0.1667,mixed
+db:DB08897,1,1,1.0000,approved only
+db:DB08899,8,2,0.2500,mixed
+db:DB08900,3,1,0.3333,mixed
+db:DB08901,5,4,0.8000,mixed
+db:DB08903,1,0,0.0000,unapproved only
+db:DB08906,5,2,0.4000,mixed
+db:DB08907,10,6,0.6000,mixed
+db:DB08908,2,2,1.0000,approved only
+db:DB08909,4,2,0.5000,mixed
+db:DB08910,15,10,0.6667,mixed
+db:DB08911,8,2,0.2500,mixed
+db:DB08912,5,2,0.4000,mixed
+db:DB08913,1,0,0.0000,unapproved only
+db:DB08915,1,0,0.0000,unapproved only
+db:DB08916,3,1,0.3333,mixed
+db:DB08918,3,0,0.0000,unapproved only
+db:DB08921,1,0,0.0000,unapproved only
+db:DB08930,4,0,0.0000,unapproved only
+db:DB08931,9,2,0.2222,mixed
+db:DB08932,7,3,0.4286,mixed
+db:DB08934,12,5,0.4167,mixed
+db:DB08947,4,0,0.0000,unapproved only
+db:DB08954,2,0,0.0000,unapproved only
+db:DB08985,1,0,0.0000,unapproved only
+db:DB08992,1,0,0.0000,unapproved only
+db:DB08995,5,0,0.0000,unapproved only
+db:DB09015,1,0,0.0000,unapproved only
+db:DB09017,1,0,0.0000,unapproved only
+db:DB09018,1,0,0.0000,unapproved only
+db:DB09019,1,0,0.0000,unapproved only
+db:DB09020,5,0,0.0000,unapproved only
+db:DB09026,11,0,0.0000,unapproved only
+db:DB09027,9,2,0.2222,mixed
+db:DB09028,2,0,0.0000,unapproved only
+db:DB09030,6,0,0.0000,unapproved only
+db:DB09034,17,3,0.1765,mixed
+db:DB09038,27,10,0.3704,mixed
+db:DB09042,7,1,0.1429,mixed
+db:DB09047,1,1,1.0000,approved only
+db:DB09048,4,1,0.2500,mixed
+db:DB09049,4,0,0.0000,unapproved only
+db:DB09050,3,0,0.0000,unapproved only
+db:DB09053,21,9,0.4286,mixed
+db:DB09054,13,3,0.2308,mixed
+db:DB09055,2,0,0.0000,unapproved only
+db:DB09056,2,0,0.0000,unapproved only
+db:DB09059,2,0,0.0000,unapproved only
+db:DB09060,3,0,0.0000,unapproved only
+db:DB09061,30,7,0.2333,mixed
+db:DB09063,2,2,1.0000,approved only
+db:DB09064,1,0,0.0000,unapproved only
+db:DB09065,6,4,0.6667,mixed
+db:DB09068,12,7,0.5833,mixed
+db:DB09069,5,0,0.0000,unapproved only
+db:DB09070,1,0,0.0000,unapproved only
+db:DB09071,5,1,0.2000,mixed
+db:DB09072,1,1,1.0000,approved only
+db:DB09073,8,2,0.2500,mixed
+db:DB09074,11,6,0.5455,mixed
+db:DB09075,16,0,0.0000,unapproved only
+db:DB09076,3,2,0.6667,mixed
+db:DB09078,7,1,0.1429,mixed
+db:DB09079,11,5,0.4545,mixed
+db:DB09081,1,0,0.0000,unapproved only
+db:DB09082,4,1,0.2500,mixed
+db:DB09083,17,2,0.1176,mixed
+db:DB09084,3,0,0.0000,unapproved only
+db:DB09085,4,0,0.0000,unapproved only
+db:DB09089,1,0,0.0000,unapproved only
+db:DB09090,1,0,0.0000,unapproved only
+db:DB09096,1,0,0.0000,unapproved only
+db:DB09097,1,0,0.0000,unapproved only
+db:DB09099,4,0,0.0000,unapproved only
+db:DB09101,1,0,0.0000,unapproved only
+db:DB09102,7,0,0.0000,unapproved only
+db:DB09110,6,0,0.0000,unapproved only
+db:DB09118,1,1,1.0000,approved only
+db:DB09123,5,0,0.0000,unapproved only
+db:DB09128,10,7,0.7000,mixed
+db:DB09132,5,1,0.2000,mixed
+db:DB09134,2,0,0.0000,unapproved only
+db:DB09140,29,0,0.0000,unapproved only
+db:DB09143,4,2,0.5000,mixed
+db:DB09145,38,0,0.0000,unapproved only
+db:DB09146,4,1,0.2500,mixed
+db:DB09148,1,0,0.0000,unapproved only
+db:DB09153,19,0,0.0000,unapproved only
+db:DB09155,1,0,0.0000,unapproved only
+db:DB09156,2,1,0.5000,mixed
+db:DB09157,2,0,0.0000,unapproved only
+db:DB09183,2,0,0.0000,unapproved only
+db:DB09198,1,0,0.0000,unapproved only
+db:DB09204,2,0,0.0000,unapproved only
+db:DB09210,1,0,0.0000,unapproved only
+db:DB09211,1,0,0.0000,unapproved only
+db:DB09212,4,0,0.0000,unapproved only
+db:DB09213,1,0,0.0000,unapproved only
+db:DB09214,7,7,1.0000,approved only
+db:DB09220,4,0,0.0000,unapproved only
+db:DB09223,1,0,0.0000,unapproved only
+db:DB09224,1,0,0.0000,unapproved only
+db:DB09231,1,0,0.0000,unapproved only
+db:DB09237,1,1,1.0000,approved only
+db:DB09241,18,2,0.1111,mixed
+db:DB09242,5,0,0.0000,unapproved only
+db:DB09256,3,2,0.6667,mixed
+db:DB09257,1,0,0.0000,unapproved only
+db:DB09268,2,0,0.0000,unapproved only
+db:DB09270,10,0,0.0000,unapproved only
+db:DB09272,5,3,0.6000,mixed
+db:DB09273,2,2,1.0000,approved only
+db:DB09274,7,0,0.0000,unapproved only
+db:DB09278,7,1,0.1429,mixed
+db:DB09279,5,0,0.0000,unapproved only
+db:DB09280,1,0,0.0000,unapproved only
+db:DB09286,2,1,0.5000,mixed
+db:DB09289,2,0,0.0000,unapproved only
+db:DB09290,9,1,0.1111,mixed
+db:DB09291,2,1,0.5000,mixed
+db:DB09292,8,7,0.8750,mixed
+db:DB09296,3,0,0.0000,unapproved only
+db:DB09297,1,0,0.0000,unapproved only
+db:DB09298,4,0,0.0000,unapproved only
+db:DB09299,8,4,0.5000,mixed
+db:DB09300,1,0,0.0000,unapproved only
+db:DB09308,6,0,0.0000,unapproved only
+db:DB09315,12,0,0.0000,unapproved only
+db:DB09324,2,0,0.0000,unapproved only
+db:DB09325,9,0,0.0000,unapproved only
+db:DB09330,2,0,0.0000,unapproved only
+db:DB09353,1,1,1.0000,approved only
+db:DB09357,2,0,0.0000,unapproved only
+db:DB09389,1,1,1.0000,approved only
+db:DB09397,1,0,0.0000,unapproved only
+db:DB09407,2,0,0.0000,unapproved only
+db:DB09421,1,0,0.0000,unapproved only
+db:DB09462,10,1,0.1000,mixed
+db:DB09477,2,1,0.5000,mixed
+db:DB09484,3,0,0.0000,unapproved only
+db:DB09495,1,0,0.0000,unapproved only
+db:DB09502,4,1,0.2500,mixed
+db:DB09511,1,0,0.0000,unapproved only
+db:DB09512,7,2,0.2857,mixed
+db:DB09526,3,3,1.0000,approved only
+db:DB09536,2,1,0.5000,mixed
+db:DB09543,1,0,0.0000,unapproved only
+db:DB09555,1,0,0.0000,unapproved only
+db:DB09561,1,0,0.0000,unapproved only
+db:DB09570,15,5,0.3333,mixed
+db:DB09571,1,0,0.0000,unapproved only
+db:DB11073,3,0,0.0000,unapproved only
+db:DB11080,6,0,0.0000,unapproved only
+db:DB11089,1,0,0.0000,unapproved only
+db:DB11091,5,3,0.6000,mixed
+db:DB11092,2,2,1.0000,approved only
+db:DB11093,2,0,0.0000,unapproved only
+db:DB11094,1,0,0.0000,unapproved only
+db:DB11104,2,0,0.0000,unapproved only
+db:DB11110,2,0,0.0000,unapproved only
+db:DB11123,2,0,0.0000,unapproved only
+db:DB11126,2,1,0.5000,mixed
+db:DB11127,6,0,0.0000,unapproved only
+db:DB11135,2,0,0.0000,unapproved only
+db:DB11154,1,0,0.0000,unapproved only
+db:DB11171,1,0,0.0000,unapproved only
+db:DB11191,1,0,0.0000,unapproved only
+db:DB11195,1,0,0.0000,unapproved only
+db:DB11210,1,0,0.0000,unapproved only
+db:DB11231,1,0,0.0000,unapproved only
+db:DB11244,2,0,0.0000,unapproved only
+db:DB11246,1,0,0.0000,unapproved only
+db:DB11248,1,0,0.0000,unapproved only
+db:DB11254,1,0,0.0000,unapproved only
+db:DB11340,5,0,0.0000,unapproved only
+db:DB11359,1,0,0.0000,unapproved only
+db:DB11362,4,2,0.5000,mixed
+db:DB11363,1,0,0.0000,unapproved only
+db:DB11365,1,0,0.0000,unapproved only
+db:DB11376,1,1,1.0000,approved only
+db:DB11386,1,0,0.0000,unapproved only
+db:DB11431,2,1,0.5000,mixed
+db:DB11446,2,0,0.0000,unapproved only
+db:DB11526,4,0,0.0000,unapproved only
+db:DB11560,1,1,1.0000,approved only
+db:DB11574,7,3,0.4286,mixed
+db:DB11575,2,0,0.0000,unapproved only
+db:DB11581,17,11,0.6471,mixed
+db:DB11582,2,0,0.0000,unapproved only
+db:DB11586,1,0,0.0000,unapproved only
+db:DB11591,2,0,0.0000,unapproved only
+db:DB11596,1,0,0.0000,unapproved only
+db:DB11602,1,0,0.0000,unapproved only
+db:DB11611,3,2,0.6667,mixed
+db:DB11613,3,2,0.6667,mixed
+db:DB11614,3,1,0.3333,mixed
+db:DB11616,1,0,0.0000,unapproved only
+db:DB11620,1,0,0.0000,unapproved only
+db:DB11629,1,0,0.0000,unapproved only
+db:DB11632,3,2,0.6667,mixed
+db:DB11633,2,0,0.0000,unapproved only
+db:DB11636,1,0,0.0000,unapproved only
+db:DB11638,2,0,0.0000,unapproved only
+db:DB11640,2,0,0.0000,unapproved only
+db:DB11641,1,1,1.0000,approved only
+db:DB11642,4,0,0.0000,unapproved only
+db:DB11644,3,3,1.0000,approved only
+db:DB11648,2,0,0.0000,unapproved only
+db:DB11653,2,0,0.0000,unapproved only
+db:DB11655,2,0,0.0000,unapproved only
+db:DB11656,4,1,0.2500,mixed
+db:DB11660,2,2,1.0000,approved only
+db:DB11664,7,0,0.0000,unapproved only
+db:DB11666,6,0,0.0000,unapproved only
+db:DB11672,22,0,0.0000,unapproved only
+db:DB11674,2,0,0.0000,unapproved only
+db:DB11675,5,0,0.0000,unapproved only
+db:DB11676,2,0,0.0000,unapproved only
+db:DB11677,3,0,0.0000,unapproved only
+db:DB11678,4,1,0.2500,mixed
+db:DB11679,3,2,0.6667,mixed
+db:DB11682,1,1,1.0000,approved only
+db:DB11684,1,0,0.0000,unapproved only
+db:DB11689,3,0,0.0000,unapproved only
+db:DB11691,3,2,0.6667,mixed
+db:DB11693,1,0,0.0000,unapproved only
+db:DB11695,1,0,0.0000,unapproved only
+db:DB11697,7,1,0.1429,mixed
+db:DB11698,1,0,0.0000,unapproved only
+db:DB11699,3,0,0.0000,unapproved only
+db:DB11700,4,3,0.7500,mixed
+db:DB11703,12,6,0.5000,mixed
+db:DB11708,2,0,0.0000,unapproved only
+db:DB11712,1,1,1.0000,approved only
+db:DB11713,1,0,0.0000,unapproved only
+db:DB11717,2,0,0.0000,unapproved only
+db:DB11718,3,1,0.3333,mixed
+db:DB11720,1,0,0.0000,unapproved only
+db:DB11721,1,0,0.0000,unapproved only
+db:DB11723,1,0,0.0000,unapproved only
+db:DB11724,1,0,0.0000,unapproved only
+db:DB11725,1,0,0.0000,unapproved only
+db:DB11729,2,0,0.0000,unapproved only
+db:DB11730,3,0,0.0000,unapproved only
+db:DB11732,1,1,1.0000,approved only
+db:DB11734,1,0,0.0000,unapproved only
+db:DB11737,1,0,0.0000,unapproved only
+db:DB11738,1,0,0.0000,unapproved only
+db:DB11739,5,0,0.0000,unapproved only
+db:DB11740,1,0,0.0000,unapproved only
+db:DB11741,3,0,0.0000,unapproved only
+db:DB11742,2,0,0.0000,unapproved only
+db:DB11748,1,0,0.0000,unapproved only
+db:DB11750,10,0,0.0000,unapproved only
+db:DB11752,2,0,0.0000,unapproved only
+db:DB11753,2,0,0.0000,unapproved only
+db:DB11757,1,0,0.0000,unapproved only
+db:DB11758,5,0,0.0000,unapproved only
+db:DB11759,3,0,0.0000,unapproved only
+db:DB11760,3,2,0.6667,mixed
+db:DB11763,4,3,0.7500,mixed
+db:DB11768,2,0,0.0000,unapproved only
+db:DB11781,4,0,0.0000,unapproved only
+db:DB11782,5,2,0.4000,mixed
+db:DB11783,2,0,0.0000,unapproved only
+db:DB11784,1,0,0.0000,unapproved only
+db:DB11787,1,0,0.0000,unapproved only
+db:DB11791,2,1,0.5000,mixed
+db:DB11792,1,0,0.0000,unapproved only
+db:DB11793,3,1,0.3333,mixed
+db:DB11799,1,0,0.0000,unapproved only
+db:DB11800,1,0,0.0000,unapproved only
+db:DB11801,3,0,0.0000,unapproved only
+db:DB11805,3,1,0.3333,mixed
+db:DB11807,2,0,0.0000,unapproved only
+db:DB11808,2,0,0.0000,unapproved only
+db:DB11809,1,0,0.0000,unapproved only
+db:DB11811,1,0,0.0000,unapproved only
+db:DB11812,1,0,0.0000,unapproved only
+db:DB11816,1,0,0.0000,unapproved only
+db:DB11817,13,6,0.4615,mixed
+db:DB11820,2,2,1.0000,approved only
+db:DB11823,10,0,0.0000,unapproved only
+db:DB11824,1,0,0.0000,unapproved only
+db:DB11825,1,1,1.0000,approved only
+db:DB11827,3,1,0.3333,mixed
+db:DB11828,2,0,0.0000,unapproved only
+db:DB11830,2,0,0.0000,unapproved only
+db:DB11832,1,0,0.0000,unapproved only
+db:DB11836,1,0,0.0000,unapproved only
+db:DB11837,4,3,0.7500,mixed
+db:DB11838,2,0,0.0000,unapproved only
+db:DB11841,5,0,0.0000,unapproved only
+db:DB11842,4,0,0.0000,unapproved only
+db:DB11845,1,0,0.0000,unapproved only
+db:DB11851,1,0,0.0000,unapproved only
+db:DB11852,1,0,0.0000,unapproved only
+db:DB11853,1,0,0.0000,unapproved only
+db:DB11855,1,1,1.0000,approved only
+db:DB11858,1,0,0.0000,unapproved only
+db:DB11859,2,0,0.0000,unapproved only
+db:DB11860,3,0,0.0000,unapproved only
+db:DB11864,2,0,0.0000,unapproved only
+db:DB11870,1,0,0.0000,unapproved only
+db:DB11873,3,0,0.0000,unapproved only
+db:DB11874,2,0,0.0000,unapproved only
+db:DB11877,2,0,0.0000,unapproved only
+db:DB11878,2,0,0.0000,unapproved only
+db:DB11881,2,0,0.0000,unapproved only
+db:DB11885,7,0,0.0000,unapproved only
+db:DB11888,1,0,0.0000,unapproved only
+db:DB11889,1,0,0.0000,unapproved only
+db:DB11890,1,0,0.0000,unapproved only
+db:DB11891,1,0,0.0000,unapproved only
+db:DB11892,2,1,0.5000,mixed
+db:DB11893,1,0,0.0000,unapproved only
+db:DB11896,1,0,0.0000,unapproved only
+db:DB11901,1,0,0.0000,unapproved only
+db:DB11906,1,0,0.0000,unapproved only
+db:DB11911,2,1,0.5000,mixed
+db:DB11915,3,3,1.0000,approved only
+db:DB11920,1,0,0.0000,unapproved only
+db:DB11921,5,2,0.4000,mixed
+db:DB11922,3,0,0.0000,unapproved only
+db:DB11927,1,0,0.0000,unapproved only
+db:DB11929,1,0,0.0000,unapproved only
+db:DB11934,2,0,0.0000,unapproved only
+db:DB11935,1,1,1.0000,approved only
+db:DB11938,3,3,1.0000,approved only
+db:DB11939,1,0,0.0000,unapproved only
+db:DB11941,1,0,0.0000,unapproved only
+db:DB11942,16,5,0.3125,mixed
+db:DB11943,3,0,0.0000,unapproved only
+db:DB11947,2,0,0.0000,unapproved only
+db:DB11950,2,0,0.0000,unapproved only
+db:DB11951,4,1,0.2500,mixed
+db:DB11952,9,3,0.3333,mixed
+db:DB11957,1,0,0.0000,unapproved only
+db:DB11958,2,0,0.0000,unapproved only
+db:DB11963,5,2,0.4000,mixed
+db:DB11964,2,0,0.0000,unapproved only
+db:DB11967,3,1,0.3333,mixed
+db:DB11969,1,0,0.0000,unapproved only
+db:DB11971,1,0,0.0000,unapproved only
+db:DB11978,1,1,1.0000,approved only
+db:DB11979,2,1,0.5000,mixed
+db:DB11981,3,0,0.0000,unapproved only
+db:DB11985,3,0,0.0000,unapproved only
+db:DB11986,3,1,0.3333,mixed
+db:DB11989,1,1,1.0000,approved only
+db:DB11991,2,0,0.0000,unapproved only
+db:DB11992,2,0,0.0000,unapproved only
+db:DB11994,8,0,0.0000,unapproved only
+db:DB11995,8,2,0.2500,mixed
+db:DB11999,1,0,0.0000,unapproved only
+db:DB12000,3,0,0.0000,unapproved only
+db:DB12001,5,3,0.6000,mixed
+db:DB12004,1,0,0.0000,unapproved only
+db:DB12005,3,2,0.6667,mixed
+db:DB12007,1,0,0.0000,unapproved only
+db:DB12008,3,0,0.0000,unapproved only
+db:DB12010,3,0,0.0000,unapproved only
+db:DB12015,2,0,0.0000,unapproved only
+db:DB12016,1,1,1.0000,approved only
+db:DB12019,2,0,0.0000,unapproved only
+db:DB12020,1,1,1.0000,approved only
+db:DB12021,4,0,0.0000,unapproved only
+db:DB12025,1,0,0.0000,unapproved only
+db:DB12026,2,1,0.5000,mixed
+db:DB12035,1,0,0.0000,unapproved only
+db:DB12036,1,0,0.0000,unapproved only
+db:DB12039,5,0,0.0000,unapproved only
+db:DB12041,4,0,0.0000,unapproved only
+db:DB12042,1,0,0.0000,unapproved only
+db:DB12045,2,0,0.0000,unapproved only
+db:DB12047,3,1,0.3333,mixed
+db:DB12048,2,0,0.0000,unapproved only
+db:DB12051,1,1,1.0000,approved only
+db:DB12052,1,0,0.0000,unapproved only
+db:DB12054,2,0,0.0000,unapproved only
+db:DB12062,6,0,0.0000,unapproved only
+db:DB12069,1,0,0.0000,unapproved only
+db:DB12070,3,3,1.0000,approved only
+db:DB12078,1,0,0.0000,unapproved only
+db:DB12079,1,0,0.0000,unapproved only
+db:DB12091,6,0,0.0000,unapproved only
+db:DB12092,1,0,0.0000,unapproved only
+db:DB12095,3,1,0.3333,mixed
+db:DB12100,2,0,0.0000,unapproved only
+db:DB12101,1,1,1.0000,approved only
+db:DB12116,2,0,0.0000,unapproved only
+db:DB12121,4,0,0.0000,unapproved only
+db:DB12127,2,0,0.0000,unapproved only
+db:DB12128,1,0,0.0000,unapproved only
+db:DB12129,1,0,0.0000,unapproved only
+db:DB12130,4,1,0.2500,mixed
+db:DB12131,1,0,0.0000,unapproved only
+db:DB12133,1,0,0.0000,unapproved only
+db:DB12134,3,3,1.0000,approved only
+db:DB12139,3,0,0.0000,unapproved only
+db:DB12141,6,5,0.8333,mixed
+db:DB12146,6,0,0.0000,unapproved only
+db:DB12148,1,0,0.0000,unapproved only
+db:DB12150,3,2,0.6667,mixed
+db:DB12151,4,1,0.2500,mixed
+db:DB12153,3,0,0.0000,unapproved only
+db:DB12154,5,0,0.0000,unapproved only
+db:DB12155,1,1,1.0000,approved only
+db:DB12158,1,0,0.0000,unapproved only
+db:DB12160,3,0,0.0000,unapproved only
+db:DB12161,1,1,1.0000,approved only
+db:DB12163,4,0,0.0000,unapproved only
+db:DB12165,2,0,0.0000,unapproved only
+db:DB12172,1,0,0.0000,unapproved only
+db:DB12173,3,0,0.0000,unapproved only
+db:DB12176,1,0,0.0000,unapproved only
+db:DB12181,1,0,0.0000,unapproved only
+db:DB12187,1,0,0.0000,unapproved only
+db:DB12192,2,0,0.0000,unapproved only
+db:DB12193,2,0,0.0000,unapproved only
+db:DB12200,4,0,0.0000,unapproved only
+db:DB12203,1,0,0.0000,unapproved only
+db:DB12209,1,0,0.0000,unapproved only
+db:DB12212,1,1,1.0000,approved only
+db:DB12221,1,0,0.0000,unapproved only
+db:DB12233,1,0,0.0000,unapproved only
+db:DB12235,3,0,0.0000,unapproved only
+db:DB12236,3,2,0.6667,mixed
+db:DB12243,3,1,0.3333,mixed
+db:DB12245,1,1,1.0000,approved only
+db:DB12248,1,1,1.0000,approved only
+db:DB12255,3,2,0.6667,mixed
+db:DB12260,1,0,0.0000,unapproved only
+db:DB12265,6,3,0.5000,mixed
+db:DB12267,2,2,1.0000,approved only
+db:DB12270,3,0,0.0000,unapproved only
+db:DB12273,3,0,0.0000,unapproved only
+db:DB12277,2,0,0.0000,unapproved only
+db:DB12278,2,0,0.0000,unapproved only
+db:DB12280,2,0,0.0000,unapproved only
+db:DB12283,1,0,0.0000,unapproved only
+db:DB12285,1,0,0.0000,unapproved only
+db:DB12290,1,0,0.0000,unapproved only
+db:DB12292,1,0,0.0000,unapproved only
+db:DB12293,3,0,0.0000,unapproved only
+db:DB12301,7,4,0.5714,mixed
+db:DB12305,1,0,0.0000,unapproved only
+db:DB12307,1,0,0.0000,unapproved only
+db:DB12310,4,0,0.0000,unapproved only
+db:DB12319,1,0,0.0000,unapproved only
+db:DB12321,2,0,0.0000,unapproved only
+db:DB12323,1,0,0.0000,unapproved only
+db:DB12325,3,1,0.3333,mixed
+db:DB12326,4,0,0.0000,unapproved only
+db:DB12328,1,1,1.0000,approved only
+db:DB12329,3,1,0.3333,mixed
+db:DB12340,3,0,0.0000,unapproved only
+db:DB12343,2,0,0.0000,unapproved only
+db:DB12350,1,1,1.0000,approved only
+db:DB12353,1,0,0.0000,unapproved only
+db:DB12354,2,0,0.0000,unapproved only
+db:DB12355,1,0,0.0000,unapproved only
+db:DB12362,3,0,0.0000,unapproved only
+db:DB12364,2,0,0.0000,unapproved only
+db:DB12369,1,0,0.0000,unapproved only
+db:DB12371,2,2,1.0000,approved only
+db:DB12376,1,0,0.0000,unapproved only
+db:DB12377,2,2,1.0000,approved only
+db:DB12381,1,0,0.0000,unapproved only
+db:DB12392,1,0,0.0000,unapproved only
+db:DB12394,4,0,0.0000,unapproved only
+db:DB12401,2,0,0.0000,unapproved only
+db:DB12404,18,0,0.0000,unapproved only
+db:DB12407,1,0,0.0000,unapproved only
+db:DB12412,3,2,0.6667,mixed
+db:DB12417,1,0,0.0000,unapproved only
+db:DB12418,1,0,0.0000,unapproved only
+db:DB12422,4,0,0.0000,unapproved only
+db:DB12426,3,0,0.0000,unapproved only
+db:DB12427,3,0,0.0000,unapproved only
+db:DB12436,1,1,1.0000,approved only
+db:DB12442,1,0,0.0000,unapproved only
+db:DB12444,1,0,0.0000,unapproved only
+db:DB12449,2,0,0.0000,unapproved only
+db:DB12455,6,2,0.3333,mixed
+db:DB12457,4,3,0.7500,mixed
+db:DB12458,1,0,0.0000,unapproved only
+db:DB12462,1,0,0.0000,unapproved only
+db:DB12463,1,0,0.0000,unapproved only
+db:DB12464,1,0,0.0000,unapproved only
+db:DB12465,3,0,0.0000,unapproved only
+db:DB12466,7,0,0.0000,unapproved only
+db:DB12471,2,0,0.0000,unapproved only
+db:DB12473,1,0,0.0000,unapproved only
+db:DB12474,1,0,0.0000,unapproved only
+db:DB12478,1,0,0.0000,unapproved only
+db:DB12479,1,0,0.0000,unapproved only
+db:DB12483,7,0,0.0000,unapproved only
+db:DB12484,2,0,0.0000,unapproved only
+db:DB12485,1,0,0.0000,unapproved only
+db:DB12486,2,0,0.0000,unapproved only
+db:DB12487,2,0,0.0000,unapproved only
+db:DB12491,1,0,0.0000,unapproved only
+db:DB12495,1,0,0.0000,unapproved only
+db:DB12499,1,1,1.0000,approved only
+db:DB12504,1,0,0.0000,unapproved only
+db:DB12510,5,1,0.2000,mixed
+db:DB12513,1,1,1.0000,approved only
+db:DB12518,2,0,0.0000,unapproved only
+db:DB12519,3,1,0.3333,mixed
+db:DB12526,1,0,0.0000,unapproved only
+db:DB12529,14,0,0.0000,unapproved only
+db:DB12537,2,0,0.0000,unapproved only
+db:DB12538,1,0,0.0000,unapproved only
+db:DB12543,1,0,0.0000,unapproved only
+db:DB12548,2,2,1.0000,approved only
+db:DB12553,1,0,0.0000,unapproved only
+db:DB12554,2,0,0.0000,unapproved only
+db:DB12555,1,0,0.0000,unapproved only
+db:DB12562,2,0,0.0000,unapproved only
+db:DB12567,1,0,0.0000,unapproved only
+db:DB12572,1,0,0.0000,unapproved only
+db:DB12577,2,0,0.0000,unapproved only
+db:DB12580,2,1,0.5000,mixed
+db:DB12597,2,1,0.5000,mixed
+db:DB12598,3,0,0.0000,unapproved only
+db:DB12605,1,1,1.0000,approved only
+db:DB12608,2,0,0.0000,unapproved only
+db:DB12610,2,0,0.0000,unapproved only
+db:DB12612,2,0,0.0000,unapproved only
+db:DB12613,1,0,0.0000,unapproved only
+db:DB12614,1,0,0.0000,unapproved only
+db:DB12615,3,1,0.3333,mixed
+db:DB12617,2,0,0.0000,unapproved only
+db:DB12618,1,0,0.0000,unapproved only
+db:DB12624,1,0,0.0000,unapproved only
+db:DB12625,4,0,0.0000,unapproved only
+db:DB12637,1,1,1.0000,approved only
+db:DB12642,1,0,0.0000,unapproved only
+db:DB12645,1,0,0.0000,unapproved only
+db:DB12660,1,0,0.0000,unapproved only
+db:DB12661,3,1,0.3333,mixed
+db:DB12664,1,0,0.0000,unapproved only
+db:DB12665,1,0,0.0000,unapproved only
+db:DB12671,1,0,0.0000,unapproved only
+db:DB12674,1,0,0.0000,unapproved only
+db:DB12678,3,0,0.0000,unapproved only
+db:DB12687,2,0,0.0000,unapproved only
+db:DB12689,1,0,0.0000,unapproved only
+db:DB12695,1,0,0.0000,unapproved only
+db:DB12702,2,0,0.0000,unapproved only
+db:DB12704,1,0,0.0000,unapproved only
+db:DB12705,2,0,0.0000,unapproved only
+db:DB12710,2,0,0.0000,unapproved only
+db:DB12712,1,0,0.0000,unapproved only
+db:DB12713,4,3,0.7500,mixed
+db:DB12728,1,0,0.0000,unapproved only
+db:DB12732,1,0,0.0000,unapproved only
+db:DB12733,1,0,0.0000,unapproved only
+db:DB12749,1,0,0.0000,unapproved only
+db:DB12752,1,0,0.0000,unapproved only
+db:DB12754,1,0,0.0000,unapproved only
+db:DB12764,2,0,0.0000,unapproved only
+db:DB12766,2,0,0.0000,unapproved only
+db:DB12767,1,0,0.0000,unapproved only
+db:DB12770,2,2,1.0000,approved only
+db:DB12778,1,0,0.0000,unapproved only
+db:DB12794,1,0,0.0000,unapproved only
+db:DB12808,1,1,1.0000,approved only
+db:DB12812,1,0,0.0000,unapproved only
+db:DB12813,1,0,0.0000,unapproved only
+db:DB12817,1,1,1.0000,approved only
+db:DB12821,2,0,0.0000,unapproved only
+db:DB12823,1,0,0.0000,unapproved only
+db:DB12825,1,0,0.0000,unapproved only
+db:DB12827,1,0,0.0000,unapproved only
+db:DB12830,1,0,0.0000,unapproved only
+db:DB12833,1,1,1.0000,approved only
+db:DB12861,1,0,0.0000,unapproved only
+db:DB12865,3,3,1.0000,approved only
+db:DB12866,1,0,0.0000,unapproved only
+db:DB12867,2,0,0.0000,unapproved only
+db:DB12874,2,2,1.0000,approved only
+db:DB12883,2,0,0.0000,unapproved only
+db:DB12887,3,0,0.0000,unapproved only
+db:DB12888,1,0,0.0000,unapproved only
+db:DB12907,1,0,0.0000,unapproved only
+db:DB12911,1,0,0.0000,unapproved only
+db:DB12914,1,1,1.0000,approved only
+db:DB12924,1,0,0.0000,unapproved only
+db:DB12930,2,0,0.0000,unapproved only
+db:DB12941,1,0,0.0000,unapproved only
+db:DB12945,1,0,0.0000,unapproved only
+db:DB12958,1,0,0.0000,unapproved only
+db:DB12965,2,0,0.0000,unapproved only
+db:DB12968,1,0,0.0000,unapproved only
+db:DB12973,5,0,0.0000,unapproved only
+db:DB12974,1,0,0.0000,unapproved only
+db:DB12975,1,0,0.0000,unapproved only
+db:DB12978,2,0,0.0000,unapproved only
+db:DB12979,2,0,0.0000,unapproved only
+db:DB12985,1,0,0.0000,unapproved only
+db:DB12989,1,0,0.0000,unapproved only
+db:DB12997,2,0,0.0000,unapproved only
+db:DB13001,1,0,0.0000,unapproved only
+db:DB13010,1,0,0.0000,unapproved only
+db:DB13018,1,0,0.0000,unapproved only
+db:DB13025,2,0,0.0000,unapproved only
+db:DB13026,1,0,0.0000,unapproved only
+db:DB13028,1,0,0.0000,unapproved only
+db:DB13031,1,0,0.0000,unapproved only
+db:DB13041,1,0,0.0000,unapproved only
+db:DB13042,1,0,0.0000,unapproved only
+db:DB13047,1,0,0.0000,unapproved only
+db:DB13056,3,0,0.0000,unapproved only
+db:DB13074,1,0,0.0000,unapproved only
+db:DB13077,1,0,0.0000,unapproved only
+db:DB13084,1,0,0.0000,unapproved only
+db:DB13085,2,2,1.0000,approved only
+db:DB13086,1,0,0.0000,unapproved only
+db:DB13090,1,1,1.0000,approved only
+db:DB13100,2,0,0.0000,unapproved only
+db:DB13107,3,0,0.0000,unapproved only
+db:DB13114,2,0,0.0000,unapproved only
+db:DB13115,2,0,0.0000,unapproved only
+db:DB13118,2,0,0.0000,unapproved only
+db:DB13122,1,0,0.0000,unapproved only
+db:DB13125,1,1,1.0000,approved only
+db:DB13132,2,0,0.0000,unapproved only
+db:DB13136,1,0,0.0000,unapproved only
+db:DB13138,1,0,0.0000,unapproved only
+db:DB13139,3,2,0.6667,mixed
+db:DB13141,1,0,0.0000,unapproved only
+db:DB13145,2,0,0.0000,unapproved only
+db:DB13146,1,0,0.0000,unapproved only
+db:DB13156,1,0,0.0000,unapproved only
+db:DB13166,1,0,0.0000,unapproved only
+db:DB13170,5,4,0.8000,mixed
+db:DB13178,7,0,0.0000,unapproved only
+db:DB13191,1,0,0.0000,unapproved only
+db:DB13231,1,0,0.0000,unapproved only
+db:DB13249,2,2,1.0000,approved only
+db:DB13257,4,1,0.2500,mixed
+db:DB13259,2,1,0.5000,mixed
+db:DB13261,1,0,0.0000,unapproved only
+db:DB13262,2,2,1.0000,approved only
+db:DB13322,1,0,0.0000,unapproved only
+db:DB13373,1,0,0.0000,unapproved only
+db:DB13415,1,0,0.0000,unapproved only
+db:DB13431,1,0,0.0000,unapproved only
+db:DB13453,1,0,0.0000,unapproved only
+db:DB13474,1,0,0.0000,unapproved only
+db:DB13483,1,0,0.0000,unapproved only
+db:DB13514,1,1,1.0000,approved only
+db:DB13515,1,0,0.0000,unapproved only
+db:DB13609,1,0,0.0000,unapproved only
+db:DB13612,1,0,0.0000,unapproved only
+db:DB13654,1,0,0.0000,unapproved only
+db:DB13729,2,0,0.0000,unapproved only
+db:DB13758,1,0,0.0000,unapproved only
+db:DB13813,1,0,0.0000,unapproved only
+db:DB13818,1,0,0.0000,unapproved only
+db:DB13872,1,0,0.0000,unapproved only
+db:DB13873,1,0,0.0000,unapproved only
+db:DB13874,1,0,0.0000,unapproved only
+db:DB13877,1,1,1.0000,approved only
+db:DB13878,3,1,0.3333,mixed
+db:DB13879,4,3,0.7500,mixed
+db:DB13931,4,3,0.7500,mixed
+db:DB13941,2,0,0.0000,unapproved only
+db:DB13943,2,1,0.5000,mixed
+db:DB13944,5,0,0.0000,unapproved only
+db:DB13946,5,0,0.0000,unapproved only
+db:DB13956,4,0,0.0000,unapproved only
+db:DB13957,1,0,0.0000,unapproved only
+db:DB13985,1,1,1.0000,approved only
+db:DB13995,3,0,0.0000,unapproved only
+db:DB13997,2,1,0.5000,mixed
+db:DB14011,2,0,0.0000,unapproved only
+db:DB14049,9,0,0.0000,unapproved only
+db:DB14066,1,0,0.0000,unapproved only
+db:DB14079,1,0,0.0000,unapproved only
+db:DB14090,1,0,0.0000,unapproved only
+db:DB14098,1,0,0.0000,unapproved only
+db:DB14099,2,1,0.5000,mixed
+db:DB14123,3,0,0.0000,unapproved only
+db:DB14184,1,1,1.0000,approved only
+db:DB14185,3,3,1.0000,approved only
+db:DB14207,2,0,0.0000,unapproved only
+db:DB14218,4,0,0.0000,unapproved only
+db:DB14219,10,5,0.5000,mixed
+db:DB14227,1,0,0.0000,unapproved only
+db:DB14488,2,0,0.0000,unapproved only
+db:DB14489,1,1,1.0000,approved only
+db:DB14490,1,0,0.0000,unapproved only
+db:DB14501,2,1,0.5000,mixed
+db:DB14502,1,0,0.0000,unapproved only
+db:DB14507,5,0,0.0000,unapproved only
+db:DB14509,7,1,0.1429,mixed
+db:DB14512,9,1,0.1111,mixed
+db:DB14520,2,1,0.5000,mixed
+db:DB14522,1,0,0.0000,unapproved only
+db:DB14533,14,0,0.0000,unapproved only
+db:DB14540,2,1,0.5000,mixed
+db:DB14545,2,2,1.0000,approved only
+db:DB14547,76,1,0.0132,mixed
+db:DB14568,1,1,1.0000,approved only
+db:DB14583,1,0,0.0000,unapproved only
+db:DB14596,3,2,0.6667,mixed
+db:DB14642,5,2,0.4000,mixed
+db:DB14644,5,2,0.4000,mixed
+db:DB14723,1,1,1.0000,approved only
+db:DB14733,2,0,0.0000,unapproved only
+db:DB14734,1,0,0.0000,unapproved only
+db:DB14737,1,0,0.0000,unapproved only
+db:DB14760,3,0,0.0000,unapproved only
+db:DB14761,3,2,0.6667,mixed
+db:DB14765,8,0,0.0000,unapproved only
+db:DB14766,3,1,0.3333,mixed
+db:DB14769,1,1,1.0000,approved only
+db:DB14770,4,1,0.2500,mixed
+db:DB14775,2,0,0.0000,unapproved only
+db:DB14777,1,0,0.0000,unapproved only
+db:DB14786,2,0,0.0000,unapproved only
+db:DB14801,1,0,0.0000,unapproved only
+db:DB14803,3,0,0.0000,unapproved only
+db:DB14808,1,0,0.0000,unapproved only
+db:DB14814,1,0,0.0000,unapproved only
+db:DB14822,1,0,0.0000,unapproved only
+db:DB14826,1,0,0.0000,unapproved only
+db:DB14829,1,1,1.0000,approved only
+db:DB14841,3,2,0.6667,mixed
+db:DB14842,1,0,0.0000,unapproved only
+db:DB14845,3,0,0.0000,unapproved only
+db:DB14846,1,0,0.0000,unapproved only
+db:DB14857,1,0,0.0000,unapproved only
+db:DB14859,1,1,1.0000,approved only
+db:DB14860,2,2,1.0000,approved only
+db:DB14867,4,0,0.0000,unapproved only
+db:DB14869,2,0,0.0000,unapproved only
+db:DB14879,2,0,0.0000,unapproved only
+db:DB14881,1,1,1.0000,approved only
+db:DB14883,2,0,0.0000,unapproved only
+db:DB14894,1,0,0.0000,unapproved only
+db:DB14895,1,0,0.0000,unapproved only
+db:DB14898,1,0,0.0000,unapproved only
+db:DB14899,2,0,0.0000,unapproved only
+db:DB14904,3,0,0.0000,unapproved only
+db:DB14909,4,1,0.2500,mixed
+db:DB14911,1,0,0.0000,unapproved only
+db:DB14914,1,0,0.0000,unapproved only
+db:DB14916,3,0,0.0000,unapproved only
+db:DB14921,2,2,1.0000,approved only
+db:DB14925,1,0,0.0000,unapproved only
+db:DB14929,1,0,0.0000,unapproved only
+db:DB14930,3,0,0.0000,unapproved only
+db:DB14933,2,0,0.0000,unapproved only
+db:DB14936,2,0,0.0000,unapproved only
+db:DB14938,1,0,0.0000,unapproved only
+db:DB14939,1,1,1.0000,approved only
+db:DB14966,2,0,0.0000,unapproved only
+db:DB14970,1,0,0.0000,unapproved only
+db:DB14973,3,1,0.3333,mixed
+db:DB14975,1,1,1.0000,approved only
+db:DB14976,1,0,0.0000,unapproved only
+db:DB14977,1,0,0.0000,unapproved only
+db:DB14987,1,1,1.0000,approved only
+db:DB14989,5,0,0.0000,unapproved only
+db:DB14993,2,0,0.0000,unapproved only
+db:DB14998,2,0,0.0000,unapproved only
+db:DB15010,1,0,0.0000,unapproved only
+db:DB15011,1,1,1.0000,approved only
+db:DB15031,3,2,0.6667,mixed
+db:DB15035,10,7,0.7000,mixed
+db:DB15036,3,3,1.0000,approved only
+db:DB15038,1,0,0.0000,unapproved only
+db:DB15058,1,0,0.0000,unapproved only
+db:DB15059,4,3,0.7500,mixed
+db:DB15063,2,0,0.0000,unapproved only
+db:DB15073,1,0,0.0000,unapproved only
+db:DB15078,2,0,0.0000,unapproved only
+db:DB15079,3,0,0.0000,unapproved only
+db:DB15085,3,0,0.0000,unapproved only
+db:DB15091,10,10,1.0000,approved only
+db:DB15097,6,0,0.0000,unapproved only
+db:DB15098,2,0,0.0000,unapproved only
+db:DB15102,1,0,0.0000,unapproved only
+db:DB15106,3,0,0.0000,unapproved only
+db:DB15110,1,0,0.0000,unapproved only
+db:DB15114,2,2,1.0000,approved only
+db:DB15123,2,0,0.0000,unapproved only
+db:DB15127,1,0,0.0000,unapproved only
+db:DB15130,2,0,0.0000,unapproved only
+db:DB15133,1,0,0.0000,unapproved only
+db:DB15136,1,0,0.0000,unapproved only
+db:DB15141,1,1,1.0000,approved only
+db:DB15146,2,0,0.0000,unapproved only
+db:DB15147,2,0,0.0000,unapproved only
+db:DB15149,1,1,1.0000,approved only
+db:DB15168,1,0,0.0000,unapproved only
+db:DB15170,2,0,0.0000,unapproved only
+db:DB15183,1,0,0.0000,unapproved only
+db:DB15187,1,0,0.0000,unapproved only
+db:DB15193,1,0,0.0000,unapproved only
+db:DB15194,2,0,0.0000,unapproved only
+db:DB15203,1,0,0.0000,unapproved only
+db:DB15206,2,0,0.0000,unapproved only
+db:DB15212,1,0,0.0000,unapproved only
+db:DB15227,4,0,0.0000,unapproved only
+db:DB15229,1,0,0.0000,unapproved only
+db:DB15233,2,2,1.0000,approved only
+db:DB15238,1,0,0.0000,unapproved only
+db:DB15243,1,0,0.0000,unapproved only
+db:DB15245,2,0,0.0000,unapproved only
+db:DB15256,2,0,0.0000,unapproved only
+db:DB15257,2,0,0.0000,unapproved only
+db:DB15292,1,0,0.0000,unapproved only
+db:DB15293,1,0,0.0000,unapproved only
+db:DB15295,2,0,0.0000,unapproved only
+db:DB15299,1,0,0.0000,unapproved only
+db:DB15305,1,1,1.0000,approved only
+db:DB15327,1,0,0.0000,unapproved only
+db:DB15328,1,1,1.0000,approved only
+db:DB15341,2,0,0.0000,unapproved only
+db:DB15343,1,1,1.0000,approved only
+db:DB15347,2,1,0.5000,mixed
+db:DB15348,1,0,0.0000,unapproved only
+db:DB15357,2,2,1.0000,approved only
+db:DB15372,2,2,1.0000,approved only
+db:DB15385,1,0,0.0000,unapproved only
+db:DB15391,1,0,0.0000,unapproved only
+db:DB15401,4,2,0.5000,mixed
+db:DB15408,1,0,0.0000,unapproved only
+db:DB15414,2,1,0.5000,mixed
+db:DB15425,2,0,0.0000,unapproved only
+db:DB15440,1,0,0.0000,unapproved only
+db:DB15447,1,0,0.0000,unapproved only
+db:DB15456,3,2,0.6667,mixed
+db:DB15463,1,1,1.0000,approved only
+db:DB15499,1,0,0.0000,unapproved only
+db:DB15566,1,1,1.0000,approved only
+db:DB15575,1,0,0.0000,unapproved only
+db:DB15584,1,0,0.0000,unapproved only
+db:DB15598,2,1,0.5000,mixed
+db:DB15617,1,0,0.0000,unapproved only
+db:DB15622,1,0,0.0000,unapproved only
+db:DB15636,4,1,0.2500,mixed
+db:DB15637,1,0,0.0000,unapproved only
+db:DB15638,3,1,0.3333,mixed
+db:DB15642,2,0,0.0000,unapproved only
+db:DB15645,1,0,0.0000,unapproved only
+db:DB15652,1,0,0.0000,unapproved only
+db:DB15661,1,0,0.0000,unapproved only
+db:DB15669,3,2,0.6667,mixed
+db:DB15672,1,0,0.0000,unapproved only
+db:DB15688,3,0,0.0000,unapproved only
+db:DB15694,3,3,1.0000,approved only
+db:DB15759,1,0,0.0000,unapproved only
+db:DB15763,6,1,0.1667,mixed
+db:DB15932,1,0,0.0000,unapproved only
+db:DB15955,1,0,0.0000,unapproved only
+db:DB15967,1,0,0.0000,unapproved only
+db:DB16008,2,0,0.0000,unapproved only
+db:DB16012,1,0,0.0000,unapproved only
+db:DB16021,1,0,0.0000,unapproved only
+db:DB16033,2,0,0.0000,unapproved only
+db:DB16049,1,0,0.0000,unapproved only
+db:DB16065,2,0,0.0000,unapproved only
+db:DB16073,2,0,0.0000,unapproved only
+db:DB16074,1,0,0.0000,unapproved only
+db:DB16076,2,0,0.0000,unapproved only
+db:DB16098,2,1,0.5000,mixed
+db:DB16101,1,0,0.0000,unapproved only
+db:DB16102,1,1,1.0000,approved only
+db:DB16106,2,0,0.0000,unapproved only
+db:DB16111,1,0,0.0000,unapproved only
+db:DB16124,1,0,0.0000,unapproved only
+db:DB16125,1,0,0.0000,unapproved only
+db:DB16130,2,0,0.0000,unapproved only
+db:DB16133,1,1,1.0000,approved only
+db:DB16135,2,0,0.0000,unapproved only
+db:DB16141,1,0,0.0000,unapproved only
+db:DB16145,1,1,1.0000,approved only
+db:DB16165,5,4,0.8000,mixed
+db:DB16166,1,0,0.0000,unapproved only
+db:DB16173,1,0,0.0000,unapproved only
+db:DB16182,1,0,0.0000,unapproved only
+db:DB16184,2,0,0.0000,unapproved only
+db:DB16200,3,3,1.0000,approved only
+db:DB16209,1,0,0.0000,unapproved only
+db:DB16212,1,0,0.0000,unapproved only
+db:DB16217,1,1,1.0000,approved only
+db:DB16223,1,0,0.0000,unapproved only
+db:DB16229,1,0,0.0000,unapproved only
+db:DB16233,1,1,1.0000,approved only
+db:DB16234,2,0,0.0000,unapproved only
+db:DB16236,1,1,1.0000,approved only
+db:DB16237,1,0,0.0000,unapproved only
+db:DB16239,1,0,0.0000,unapproved only
+db:DB16252,1,1,1.0000,approved only
+db:DB16253,1,0,0.0000,unapproved only
+db:DB16255,1,0,0.0000,unapproved only
+db:DB16259,1,0,0.0000,unapproved only
+db:DB16261,1,1,1.0000,approved only
+db:DB16267,1,1,1.0000,approved only
+db:DB16272,5,0,0.0000,unapproved only
+db:DB16277,1,1,1.0000,approved only
+db:DB16279,1,0,0.0000,unapproved only
+db:DB16285,1,0,0.0000,unapproved only
+db:DB16287,1,1,1.0000,approved only
+db:DB16295,6,0,0.0000,unapproved only
+db:DB16296,2,2,1.0000,approved only
+db:DB16301,1,0,0.0000,unapproved only
+db:DB16326,1,1,1.0000,approved only
+db:DB16331,1,0,0.0000,unapproved only
+db:DB16335,1,1,1.0000,approved only
+db:DB16343,1,0,0.0000,unapproved only
+db:DB16353,1,0,0.0000,unapproved only
+db:DB16390,1,0,0.0000,unapproved only
+db:DB16446,1,0,0.0000,unapproved only
+db:DB16463,1,0,0.0000,unapproved only
+db:DB16511,1,0,0.0000,unapproved only
+db:DB16554,4,0,0.0000,unapproved only
+db:DB16627,2,1,0.5000,mixed
+db:DB16629,1,0,0.0000,unapproved only
+db:DB16635,1,0,0.0000,unapproved only
+db:DB16650,6,5,0.8333,mixed
+db:DB16690,1,1,1.0000,approved only
+db:DB16700,1,0,0.0000,unapproved only
+db:DB16703,4,1,0.2500,mixed
+db:DB16704,1,1,1.0000,approved only
+db:DB16828,1,0,0.0000,unapproved only
+db:DB16840,1,0,0.0000,unapproved only
+db:DB16852,1,0,0.0000,unapproved only
+db:DB16854,1,0,0.0000,unapproved only
+db:DB16878,1,0,0.0000,unapproved only
+db:DB16885,1,0,0.0000,unapproved only
+db:DB16892,1,0,0.0000,unapproved only
+db:DB16895,1,0,0.0000,unapproved only
+db:DB16906,1,0,0.0000,unapproved only
+db:DB16908,1,0,0.0000,unapproved only
+db:DB16921,1,0,0.0000,unapproved only
+db:DB16937,1,0,0.0000,unapproved only
+db:DB16948,2,0,0.0000,unapproved only
+db:DB16962,1,0,0.0000,unapproved only
+db:DB16968,2,0,0.0000,unapproved only
+db:DB16987,2,0,0.0000,unapproved only
+db:DB17031,1,0,0.0000,unapproved only
+db:DB17078,3,0,0.0000,unapproved only
+db:DB17083,1,0,0.0000,unapproved only
+db:DB17084,2,1,0.5000,mixed
+db:DB17109,1,0,0.0000,unapproved only
+db:DB17117,1,1,1.0000,approved only
+db:DB17118,1,0,0.0000,unapproved only
+db:DB17171,1,1,1.0000,approved only
+db:DB17226,1,0,0.0000,unapproved only
+db:DB17247,1,0,0.0000,unapproved only
+db:DB17309,2,0,0.0000,unapproved only
+db:DB17456,1,0,0.0000,unapproved only
+db:DB17472,6,6,1.0000,approved only
+db:DB17499,1,0,0.0000,unapproved only
+db:DB17521,1,0,0.0000,unapproved only
+db:DB17543,1,0,0.0000,unapproved only
+db:DB17608,2,0,0.0000,unapproved only
+db:DB17622,1,0,0.0000,unapproved only
+db:DB17709,3,1,0.3333,mixed
+db:DB17740,1,0,0.0000,unapproved only
+db:DB17750,1,0,0.0000,unapproved only
+db:DB17754,1,0,0.0000,unapproved only
+db:DB17832,1,0,0.0000,unapproved only
+db:DB17893,1,0,0.0000,unapproved only
+db:DB17992,1,1,1.0000,approved only
+db:DB17999,1,1,1.0000,approved only
+db:DB18010,2,0,0.0000,unapproved only
+db:DB18060,1,1,1.0000,approved only
+db:DB18062,1,0,0.0000,unapproved only
+db:DB18111,3,0,0.0000,unapproved only
+db:DB18203,1,0,0.0000,unapproved only
+db:DB18237,1,1,1.0000,approved only
+db:DB18245,2,0,0.0000,unapproved only
+db:DB18251,1,0,0.0000,unapproved only
+db:DB18314,2,2,1.0000,approved only
+db:DB18315,2,0,0.0000,unapproved only
+db:DB18373,1,1,1.0000,approved only
+db:DB18400,1,1,1.0000,approved only
+db:DB18464,1,0,0.0000,unapproved only
+db:DB18490,1,1,1.0000,approved only
+db:DB18515,1,1,1.0000,approved only
+db:DB18588,1,0,0.0000,unapproved only
+db:DB18634,1,0,0.0000,unapproved only
+db:DB18715,1,0,0.0000,unapproved only
+db:DB18752,1,0,0.0000,unapproved only
+db:DB18768,2,0,0.0000,unapproved only
+db:DB18772,1,1,1.0000,approved only
+db:DB18775,1,0,0.0000,unapproved only
+db:DB18782,1,0,0.0000,unapproved only
+db:DB18784,1,0,0.0000,unapproved only
+db:DB18798,1,0,0.0000,unapproved only
+db:DB18799,1,1,1.0000,approved only
+db:DB18800,1,0,0.0000,unapproved only
+db:DB18805,2,2,1.0000,approved only
+db:DB18817,2,0,0.0000,unapproved only
+db:DB18819,1,1,1.0000,approved only
+db:DB18821,1,0,0.0000,unapproved only
+db:DB18850,2,1,0.5000,mixed
+db:DB18865,1,1,1.0000,approved only
+db:DB18882,1,0,0.0000,unapproved only
+db:DB18898,1,0,0.0000,unapproved only
+db:DB18927,1,1,1.0000,approved only
+db:DB18951,1,0,0.0000,unapproved only
+db:DB18964,4,4,1.0000,approved only
+db:DB19042,1,0,0.0000,unapproved only
+db:DB19048,1,0,0.0000,unapproved only
+db:DB19056,1,1,1.0000,approved only
+db:DB19073,1,0,0.0000,unapproved only
+db:DB19128,1,0,0.0000,unapproved only
+db:DB19135,1,1,1.0000,approved only
+db:DB19192,1,0,0.0000,unapproved only
+db:DB19202,1,1,1.0000,approved only
+db:DB19251,1,0,0.0000,unapproved only
+db:DB19328,1,1,1.0000,approved only
+db:DB19329,1,1,1.0000,approved only
+db:DB19445,2,2,1.0000,approved only
+db:DB20084,1,0,0.0000,unapproved only
+db:DB20120,1,0,0.0000,unapproved only
+db:DB20425,1,0,0.0000,unapproved only
+db:DB21154,1,0,0.0000,unapproved only
+db:DB21300,1,0,0.0000,unapproved only
+db:DB21453,1,0,0.0000,unapproved only
+db:DB21481,1,1,1.0000,approved only
+db:DB21524,1,1,1.0000,approved only
+db:DB21534,1,0,0.0000,unapproved only
+db:DB21663,1,1,1.0000,approved only
+db:DB21683,1,0,0.0000,unapproved only
+db:DB21693,2,2,1.0000,approved only
+db:DB21746,1,0,0.0000,unapproved only
+mesh:abt 126,2,0,0.0000,unapproved only
+mesh:abx 1431,4,0,0.0000,unapproved only
+mesh:abx464,1,0,0.0000,unapproved only
+mesh:acetic,1,0,0.0000,unapproved only
+mesh:acetohydroxamic,1,0,0.0000,unapproved only
+mesh:acetylsalicylic lysinate,3,0,0.0000,unapproved only
+mesh:aclidinium bromide,1,1,1.0000,approved only
+mesh:akb 9778,2,0,0.0000,unapproved only
+mesh:amg 337,1,0,0.0000,unapproved only
+mesh:aminocaproic,2,0,0.0000,unapproved only
+mesh:aminolevulinic,1,0,0.0000,unapproved only
+mesh:angiotensin 2,6,4,0.6667,mixed
+mesh:ar 12286,1,0,0.0000,unapproved only
+mesh:arginine vasopressin,1,0,0.0000,unapproved only
+mesh:arq 197,2,0,0.0000,unapproved only
+mesh:arry 371797,1,0,0.0000,unapproved only
+mesh:asp3026,1,0,0.0000,unapproved only
+mesh:at2101,1,0,0.0000,unapproved only
+mesh:azd1386,1,0,0.0000,unapproved only
+mesh:azd1656,2,0,0.0000,unapproved only
+mesh:azd1981,2,0,0.0000,unapproved only
+mesh:azd4547,1,0,0.0000,unapproved only
+mesh:azd7687,2,0,0.0000,unapproved only
+mesh:azd8848,1,0,0.0000,unapproved only
+mesh:azd9164,1,0,0.0000,unapproved only
+mesh:azd9977,5,1,0.2000,mixed
+mesh:beclomethasone,4,0,0.0000,unapproved only
+mesh:bi 409306,2,0,0.0000,unapproved only
+mesh:bi 671800,1,0,0.0000,unapproved only
+mesh:blu 5937,2,0,0.0000,unapproved only
+mesh:bms 754807,1,0,0.0000,unapproved only
+mesh:bms 813160,1,0,0.0000,unapproved only
+mesh:bms 823778,3,0,0.0000,unapproved only
+mesh:bms 833923,3,0,0.0000,unapproved only
+mesh:bms 908662,1,0,0.0000,unapproved only
+mesh:bms 955176,1,0,0.0000,unapproved only
+mesh:bms 986094,1,0,0.0000,unapproved only
+mesh:bms 986141,2,1,0.5000,mixed
+mesh:bol 303259 x,1,0,0.0000,unapproved only
+mesh:bpn14770,2,0,0.0000,unapproved only
+mesh:carglumic,1,1,1.0000,approved only
+mesh:cb 839,2,0,0.0000,unapproved only
+mesh:cc 11050,3,0,0.0000,unapproved only
+mesh:cc 223,1,0,0.0000,unapproved only
+mesh:ccx140 b,1,0,0.0000,unapproved only
+mesh:cf101,3,0,0.0000,unapproved only
+mesh:chenodeoxycholic,3,0,0.0000,unapproved only
+mesh:ck 2017357,1,0,0.0000,unapproved only
+mesh:cntx 4975,1,0,0.0000,unapproved only
+mesh:cpi 0610,2,0,0.0000,unapproved only
+mesh:dcc 2036,1,0,0.0000,unapproved only
+mesh:deoxycholic,1,0,0.0000,unapproved only
+mesh:dexamethasone 21,1,0,0.0000,unapproved only
+mesh:dimethyl,10,4,0.4000,mixed
+mesh:ec145,1,0,0.0000,unapproved only
+mesh:enmd 2076,2,0,0.0000,unapproved only
+mesh:ethacrynic,3,1,0.3333,mixed
+mesh:fusidic,1,0,0.0000,unapproved only
+mesh:fx006,3,0,0.0000,unapproved only
+mesh:gdc 0349,1,0,0.0000,unapproved only
+mesh:glpg0634,3,0,0.0000,unapproved only
+mesh:glpg1205,2,0,0.0000,unapproved only
+mesh:glpg1690,1,0,0.0000,unapproved only
+mesh:gonadotropin releasing hormone,1,0,0.0000,unapproved only
+mesh:gs 9256,1,0,0.0000,unapproved only
+mesh:gs 9451,2,0,0.0000,unapproved only
+mesh:gs 9669,2,0,0.0000,unapproved only
+mesh:gsk1278863,5,0,0.0000,unapproved only
+mesh:gsk2110183,3,0,0.0000,unapproved only
+mesh:gsk2141795,5,0,0.0000,unapproved only
+mesh:gsk239512,3,0,0.0000,unapproved only
+mesh:gsk2636771,1,0,0.0000,unapproved only
+mesh:gsk2982772,2,0,0.0000,unapproved only
+mesh:hsk3486,3,0,0.0000,unapproved only
+mesh:incb039110,2,1,0.5000,mixed
+mesh:ino 8875,1,0,0.0000,unapproved only
+mesh:jnj 39393406,2,0,0.0000,unapproved only
+mesh:jnj 40346527,3,0,0.0000,unapproved only
+mesh:jnj 41443532,1,0,0.0000,unapproved only
+mesh:jnj 42165279,1,0,0.0000,unapproved only
+mesh:jnj 56136379,2,0,0.0000,unapproved only
+mesh:jpi 289,1,0,0.0000,unapproved only
+mesh:kd025,1,0,0.0000,unapproved only
+mesh:kw 2449,1,0,0.0000,unapproved only
+mesh:liposomal doxorubicin,3,0,0.0000,unapproved only
+mesh:ly2452473,1,0,0.0000,unapproved only
+mesh:ly2584702,1,0,0.0000,unapproved only
+mesh:ly2603618,2,2,1.0000,approved only
+mesh:ly2784544,1,0,0.0000,unapproved only
+mesh:ly2881835,1,0,0.0000,unapproved only
+mesh:ly3009120,1,0,0.0000,unapproved only
+mesh:ly3023414,1,0,0.0000,unapproved only
+mesh:ly3154207,1,0,0.0000,unapproved only
+mesh:ly3214996,2,0,0.0000,unapproved only
+mesh:mbx 2982,1,0,0.0000,unapproved only
+mesh:me 344,1,1,1.0000,approved only
+mesh:me 401,1,0,0.0000,unapproved only
+mesh:meclofenamic,1,0,0.0000,unapproved only
+mesh:medi9197,1,0,0.0000,unapproved only
+mesh:mk 2206,2,0,0.0000,unapproved only
+mesh:mk 6096,2,0,0.0000,unapproved only
+mesh:mk 8353,2,0,0.0000,unapproved only
+mesh:mycophenolic,5,3,0.6000,mixed
+mesh:myk 461,1,0,0.0000,unapproved only
+mesh:n6022,1,0,0.0000,unapproved only
+mesh:nktr 181,1,0,0.0000,unapproved only
+mesh:nvp leq506,1,0,0.0000,unapproved only
+mesh:obe001,1,0,0.0000,unapproved only
+mesh:obeticholic,5,0,0.0000,unapproved only
+mesh:on 013105,1,0,0.0000,unapproved only
+mesh:ono 2952,1,0,0.0000,unapproved only
+mesh:ono 8539,2,0,0.0000,unapproved only
+mesh:oos a,2,1,0.5000,mixed
+mesh:opt 80,1,1,1.0000,approved only
+mesh:orm 12741,1,0,0.0000,unapproved only
+mesh:p276 00,2,0,0.0000,unapproved only
+mesh:penicillin g benzathine,1,0,0.0000,unapproved only
+mesh:pf 00489791,2,0,0.0000,unapproved only
+mesh:pf 04136309,1,0,0.0000,unapproved only
+mesh:pf 04217329,1,1,1.0000,approved only
+mesh:pf 04634817,2,0,0.0000,unapproved only
+mesh:pf 04958242,2,0,0.0000,unapproved only
+mesh:pf 05089771,1,0,0.0000,unapproved only
+mesh:pf 06291874,1,0,0.0000,unapproved only
+mesh:pf 06372865,1,0,0.0000,unapproved only
+mesh:pf 06651600,4,0,0.0000,unapproved only
+mesh:pf 06700841,8,0,0.0000,unapproved only
+mesh:ph 797804,1,1,1.0000,approved only
+mesh:plx5622,1,0,0.0000,unapproved only
+mesh:plx8394,1,0,0.0000,unapproved only
+mesh:pnu 100480,1,0,0.0000,unapproved only
+mesh:psi 352938,1,0,0.0000,unapproved only
+mesh:rg7388,1,0,0.0000,unapproved only
+mesh:ro6870810,3,0,0.0000,unapproved only
+mesh:rpx7009,1,0,0.0000,unapproved only
+mesh:salicylic,1,0,0.0000,unapproved only
+mesh:salmeterol xinafoate,1,0,0.0000,unapproved only
+mesh:sar125844,1,0,0.0000,unapproved only
+mesh:sb 656933,1,0,0.0000,unapproved only
+mesh:scy 635,1,1,1.0000,approved only
+mesh:scyx 7158,1,0,0.0000,unapproved only
+mesh:sep 363856,1,0,0.0000,unapproved only
+mesh:sgi 1776,2,0,0.0000,unapproved only
+mesh:sklb1028,1,0,0.0000,unapproved only
+mesh:smt c1100,1,0,0.0000,unapproved only
+mesh:snx 5422,2,0,0.0000,unapproved only
+mesh:sp 420,1,0,0.0000,unapproved only
+mesh:sph3127,3,0,0.0000,unapproved only
+mesh:srt2104,4,0,0.0000,unapproved only
+mesh:ssr125543,1,1,1.0000,approved only
+mesh:sta 9090,2,0,0.0000,unapproved only
+mesh:syntometrine,2,0,0.0000,unapproved only
+mesh:t 614,2,0,0.0000,unapproved only
+mesh:tak 071,2,1,0.5000,mixed
+mesh:tak 441,1,0,0.0000,unapproved only
+mesh:tak 659,5,0,0.0000,unapproved only
+mesh:tak 875,3,0,0.0000,unapproved only
+mesh:tak 901,2,0,0.0000,unapproved only
+mesh:telapristone,4,0,0.0000,unapproved only
+mesh:th 302,1,0,0.0000,unapproved only
+mesh:tranexamic,39,0,0.0000,unapproved only
+mesh:triamcinolone hexacetonide,2,0,0.0000,unapproved only
+mesh:triptorelin pamoate,1,0,0.0000,unapproved only
+mesh:ursodeoxycholic,12,0,0.0000,unapproved only
+mesh:vs 5584,1,0,0.0000,unapproved only
+mesh:vt 1161,1,0,0.0000,unapproved only
+mesh:vtx 2337,1,0,0.0000,unapproved only
+mesh:vx 659,1,1,1.0000,approved only
+mesh:vx 745,1,0,0.0000,unapproved only
+mesh:z160,2,0,0.0000,unapproved only
+mesh:zgn 1061,1,0,0.0000,unapproved only
+mesh:zoledronic,11,0,0.0000,unapproved only
+mesh:zstk474,1,0,0.0000,unapproved only
+name:13 cis retinoic,2,0,0.0000,unapproved only
+name:131i mibg,1,0,0.0000,unapproved only
+name:17 ohpc,1,0,0.0000,unapproved only
+name:3 4 methylenedioxymethamphetamine,2,0,0.0000,unapproved only
+name:4 demethyl 4 cholesteryloxycarbonylpenclomedine,1,0,0.0000,unapproved only
+name:4sc 203,1,0,0.0000,unapproved only
+name:5 ala,1,0,0.0000,unapproved only
+name:a,12,0,0.0000,unapproved only
+name:a3309,1,0,0.0000,unapproved only
+name:a4250,3,2,0.6667,mixed
+name:abbv 2222,1,0,0.0000,unapproved only
+name:abbv 3067,1,0,0.0000,unapproved only
+name:abbv 951,1,1,1.0000,approved only
+name:abi h0731,2,2,1.0000,approved only
+name:abt 089,1,0,0.0000,unapproved only
+name:abt 199,6,3,0.5000,mixed
+name:abt 267,1,0,0.0000,unapproved only
+name:abt 288,1,0,0.0000,unapproved only
+name:abt 348,1,0,0.0000,unapproved only
+name:abt 384,1,1,1.0000,approved only
+name:abt 450,1,0,0.0000,unapproved only
+name:abt 493,3,2,0.6667,mixed
+name:abt 530,3,2,0.6667,mixed
+name:abt 888,3,0,0.0000,unapproved only
+name:abt199,1,0,0.0000,unapproved only
+name:abx 1431,1,0,0.0000,unapproved only
+name:ac0010ma,1,0,0.0000,unapproved only
+name:ac220,2,0,0.0000,unapproved only
+name:ac430,1,0,0.0000,unapproved only
+name:acetylsalicylic,24,8,0.3333,mixed
+name:ach 0141625,1,1,1.0000,approved only
+name:ach 0144471,1,1,1.0000,approved only
+name:ach 3102,2,0,0.0000,unapproved only
+name:acp 196,2,2,1.0000,approved only
+name:acr325,1,0,0.0000,unapproved only
+name:act 050089,1,0,0.0000,unapproved only
+name:act 064992,1,0,0.0000,unapproved only
+name:act 128800,1,0,0.0000,unapproved only
+name:act 129968,2,0,0.0000,unapproved only
+name:act 293987,1,1,1.0000,approved only
+name:act 541468,3,1,0.3333,mixed
+name:acu 4429,1,0,0.0000,unapproved only
+name:acy 1215,1,0,0.0000,unapproved only
+name:adcal d3,1,0,0.0000,unapproved only
+name:adl5747,2,0,0.0000,unapproved only
+name:adx 2191,1,0,0.0000,unapproved only
+name:adx48621,1,0,0.0000,unapproved only
+name:adzenys xr odt,1,1,1.0000,approved only
+name:aeb071,4,0,0.0000,unapproved only
+name:afq056,5,0,0.0000,unapproved only
+name:ag 013736,1,0,0.0000,unapproved only
+name:ag 120,2,2,1.0000,approved only
+name:ag 221,1,1,1.0000,approved only
+name:ag 348,4,2,0.5000,mixed
+name:ag10,1,0,0.0000,unapproved only
+name:agn 199201,2,0,0.0000,unapproved only
+name:agn 210669,1,1,1.0000,approved only
+name:ahro 001,1,0,0.0000,unapproved only
+name:aic316,1,0,0.0000,unapproved only
+name:ak1820,1,0,0.0000,unapproved only
+name:akb 6548,1,1,1.0000,approved only
+name:al 335,1,0,0.0000,unapproved only
+name:alks 33,1,0,0.0000,unapproved only
+name:alks 8700,1,1,1.0000,approved only
+name:alks 9072,1,0,0.0000,unapproved only
+name:all trans retinoic,2,0,0.0000,unapproved only
+name:am 101,1,0,0.0000,unapproved only
+name:ametop,2,0,0.0000,unapproved only
+name:amg 232,2,0,0.0000,unapproved only
+name:amg 319,1,0,0.0000,unapproved only
+name:amg 853,1,0,0.0000,unapproved only
+name:amphotericin b deoxycholate,1,0,0.0000,unapproved only
+name:ana598,1,0,0.0000,unapproved only
+name:ang 3777,1,0,0.0000,unapproved only
+name:angiotensin 1 7,3,0,0.0000,unapproved only
+name:angiotensin 2,1,1,1.0000,approved only
+name:antihistamine,4,0,0.0000,unapproved only
+name:apd334,1,0,0.0000,unapproved only
+name:apd421,1,0,0.0000,unapproved only
+name:apd811,1,0,0.0000,unapproved only
+name:apf530,1,0,0.0000,unapproved only
+name:apo go,1,0,0.0000,unapproved only
+name:apr 246,2,2,1.0000,approved only
+name:apx001,1,1,1.0000,approved only
+name:apx3330,2,0,0.0000,unapproved only
+name:aqw051,1,0,0.0000,unapproved only
+name:aqx 1125,3,0,0.0000,unapproved only
+name:ar9281,1,0,0.0000,unapproved only
+name:ara 290,2,0,0.0000,unapproved only
+name:ara c,1,0,0.0000,unapproved only
+name:ara290,1,0,0.0000,unapproved only
+name:arq 154,1,0,0.0000,unapproved only
+name:aslan003,1,0,0.0000,unapproved only
+name:asn002,2,0,0.0000,unapproved only
+name:asp015k,1,0,0.0000,unapproved only
+name:asp0456,1,1,1.0000,approved only
+name:asp1707,2,0,0.0000,unapproved only
+name:at 001,2,0,0.0000,unapproved only
+name:atx 101,1,0,0.0000,unapproved only
+name:atx08 001,1,0,0.0000,unapproved only
+name:av 101,3,0,0.0000,unapproved only
+name:avl 292,1,0,0.0000,unapproved only
+name:avl 3288,1,0,0.0000,unapproved only
+name:azd 2014,1,1,1.0000,approved only
+name:azd0328,1,0,0.0000,unapproved only
+name:azd0424,1,0,0.0000,unapproved only
+name:azd0530,1,0,0.0000,unapproved only
+name:azd0914,1,1,1.0000,approved only
+name:azd1236,1,0,0.0000,unapproved only
+name:azd1446,1,0,0.0000,unapproved only
+name:azd1480,1,0,0.0000,unapproved only
+name:azd1722,2,0,0.0000,unapproved only
+name:azd1775,1,0,0.0000,unapproved only
+name:azd2014,5,0,0.0000,unapproved only
+name:azd2281,1,0,0.0000,unapproved only
+name:azd3293,1,0,0.0000,unapproved only
+name:azd4017,4,0,0.0000,unapproved only
+name:azd5363,1,1,1.0000,approved only
+name:azd6738,4,0,0.0000,unapproved only
+name:azd6765,1,0,0.0000,unapproved only
+name:azd7268,1,1,1.0000,approved only
+name:azd7325,2,0,0.0000,unapproved only
+name:azd7594,2,0,0.0000,unapproved only
+name:azd8055,1,0,0.0000,unapproved only
+name:azd8871,2,0,0.0000,unapproved only
+name:azd9291,1,0,0.0000,unapproved only
+name:azd9668,2,1,0.5000,mixed
+name:baf312,8,3,0.3750,mixed
+name:bay 1753011,1,1,1.0000,approved only
+name:bay 59 7939,1,1,1.0000,approved only
+name:bay1000394,1,0,0.0000,unapproved only
+name:bay1002670,1,0,0.0000,unapproved only
+name:bay1067197,1,0,0.0000,unapproved only
+name:bay1082439,1,0,0.0000,unapproved only
+name:bay1125976,1,0,0.0000,unapproved only
+name:bay1436032,1,0,0.0000,unapproved only
+name:bay80 6946,1,1,1.0000,approved only
+name:bay86 9766,1,0,0.0000,unapproved only
+name:bay94 8862,2,2,1.0000,approved only
+name:bbi 4000,1,0,0.0000,unapproved only
+name:bcx4208,1,0,0.0000,unapproved only
+name:bempedoic,2,2,1.0000,approved only
+name:benzbromaron,1,0,0.0000,unapproved only
+name:benzyl penicillin,3,1,0.3333,mixed
+name:betaloc,1,0,0.0000,unapproved only
+name:bez235,2,0,0.0000,unapproved only
+name:bf2 649,5,0,0.0000,unapproved only
+name:bg00012,1,1,1.0000,approved only
+name:bgb 3111,1,1,1.0000,approved only
+name:bge 175,1,0,0.0000,unapproved only
+name:bgg492,3,0,0.0000,unapproved only
+name:bgj398,3,0,0.0000,unapproved only
+name:bhv 0223,2,0,0.0000,unapproved only
+name:bi 10773,1,0,0.0000,unapproved only
+name:bi 187004,1,0,0.0000,unapproved only
+name:bi 201335,1,0,0.0000,unapproved only
+name:bi 207127,1,0,0.0000,unapproved only
+name:bi 853520,1,0,0.0000,unapproved only
+name:bi10773,1,1,1.0000,approved only
+name:bi201335,1,0,0.0000,unapproved only
+name:bi54903,1,0,0.0000,unapproved only
+name:bia 9 1067,1,0,0.0000,unapproved only
+name:biib074,4,0,0.0000,unapproved only
+name:bim 23a760,2,0,0.0000,unapproved only
+name:bl 8040,2,0,0.0000,unapproved only
+name:bmn 673,1,0,0.0000,unapproved only
+name:bms 650032,1,0,0.0000,unapproved only
+name:bms 663068,1,0,0.0000,unapproved only
+name:bms 779788,1,0,0.0000,unapproved only
+name:bms 791325,1,0,0.0000,unapproved only
+name:bms 817399,1,0,0.0000,unapproved only
+name:bms 852927,1,0,0.0000,unapproved only
+name:bms 907351,1,0,0.0000,unapproved only
+name:bms 927711,1,1,1.0000,approved only
+name:bms 986020,2,0,0.0000,unapproved only
+name:bms 986142,3,2,0.6667,mixed
+name:bms 986165,5,1,0.2000,mixed
+name:bms 986177,3,0,0.0000,unapproved only
+name:bms 986195,1,0,0.0000,unapproved only
+name:bms 986205,2,0,0.0000,unapproved only
+name:bms 986256,1,0,0.0000,unapproved only
+name:bol 303242 x,1,0,0.0000,unapproved only
+name:braltus,1,1,1.0000,approved only
+name:bst 236,1,1,1.0000,approved only
+name:bta798,1,0,0.0000,unapproved only
+name:btrx 246040,1,0,0.0000,unapproved only
+name:btx 1204,1,0,0.0000,unapproved only
+name:btx 1503,1,0,0.0000,unapproved only
+name:bupivacaine liposome,5,0,0.0000,unapproved only
+name:byl719,4,0,0.0000,unapproved only
+name:cal 101,1,0,0.0000,unapproved only
+name:calcichew d3,1,0,0.0000,unapproved only
+name:candemore,2,2,1.0000,approved only
+name:cat 1004,1,0,0.0000,unapproved only
+name:cb 03 01,2,1,0.5000,mixed
+name:cb 5945,1,0,0.0000,unapproved only
+name:cc 115,1,0,0.0000,unapproved only
+name:cc 220,1,0,0.0000,unapproved only
+name:cc 292,3,0,0.0000,unapproved only
+name:cc 4047,1,0,0.0000,unapproved only
+name:cc 930,2,0,0.0000,unapproved only
+name:cci18781,1,0,0.0000,unapproved only
+name:ccx168,3,2,0.6667,mixed
+name:ccx354 c,1,0,0.0000,unapproved only
+name:cd07805 47,1,0,0.0000,unapproved only
+name:cd5789,1,1,1.0000,approved only
+name:cep 26401,1,0,0.0000,unapproved only
+name:cep 33457,1,0,0.0000,unapproved only
+name:cerc 301,1,0,0.0000,unapproved only
+name:cerc 501,2,0,0.0000,unapproved only
+name:cfi 400945,1,0,0.0000,unapproved only
+name:cg400549,1,0,0.0000,unapproved only
+name:chf 5259,1,0,0.0000,unapproved only
+name:chf6001,2,0,0.0000,unapproved only
+name:chlorhexidine digluconate,1,0,0.0000,unapproved only
+name:choline fenofibrate,1,1,1.0000,approved only
+name:chr 2797,1,0,0.0000,unapproved only
+name:ciclosporin a,1,0,0.0000,unapproved only
+name:cj 12420,1,1,1.0000,approved only
+name:clomifene citrate,1,0,0.0000,unapproved only
+name:cmx001,1,0,0.0000,unapproved only
+name:cmx157,1,0,0.0000,unapproved only
+name:cnv1014802,2,0,0.0000,unapproved only
+name:co trimoxazole,2,0,0.0000,unapproved only
+name:colchcine,1,0,0.0000,unapproved only
+name:cp 601 927,1,0,0.0000,unapproved only
+name:cr845,3,0,0.0000,unapproved only
+name:cs 7017,1,0,0.0000,unapproved only
+name:ct 327,1,0,0.0000,unapproved only
+name:ctap101,1,0,0.0000,unapproved only
+name:ctp 543,1,0,0.0000,unapproved only
+name:cts 1027,1,1,1.0000,approved only
+name:ctx 4430,3,0,0.0000,unapproved only
+name:cvl 751,1,0,0.0000,unapproved only
+name:cvt 301,3,1,0.3333,mixed
+name:cvt 427,2,1,0.5000,mixed
+name:cx 4945,2,0,0.0000,unapproved only
+name:cx 8998,3,0,0.0000,unapproved only
+name:cxa 101,1,1,1.0000,approved only
+name:d amphetamine,1,0,0.0000,unapproved only
+name:da 1229,2,0,0.0000,unapproved only
+name:dapagliflozine,1,1,1.0000,approved only
+name:de 117,2,2,1.0000,approved only
+name:deb025,1,0,0.0000,unapproved only
+name:debio 1450,1,0,0.0000,unapproved only
+name:delta 9 tetrahydrocannabinol,1,0,0.0000,unapproved only
+name:delta 9 thc,1,0,0.0000,unapproved only
+name:depo medrol,3,2,0.6667,mixed
+name:depo medrone,1,0,0.0000,unapproved only
+name:depot medroxyprogesterone,3,0,0.0000,unapproved only
+name:desmotabs,1,0,0.0000,unapproved only
+name:df2156a,1,0,0.0000,unapproved only
+name:dfn 15,1,0,0.0000,unapproved only
+name:dg3173,1,1,1.0000,approved only
+name:diclophenac,1,0,0.0000,unapproved only
+name:diprospan,1,0,0.0000,unapproved only
+name:dmxb a,1,0,0.0000,unapproved only
+name:dp001,1,0,0.0000,unapproved only
+name:ds 5565,4,0,0.0000,unapproved only
+name:dsp 3025,1,0,0.0000,unapproved only
+name:du 176b,1,0,0.0000,unapproved only
+name:dwp05195,1,0,0.0000,unapproved only
+name:dwp14012,1,0,0.0000,unapproved only
+name:e2007,1,1,1.0000,approved only
+name:e2020,1,1,1.0000,approved only
+name:e2027,1,0,0.0000,unapproved only
+name:e2609,1,0,0.0000,unapproved only
+name:e6005,1,0,0.0000,unapproved only
+name:e6201,1,0,0.0000,unapproved only
+name:e7050,1,0,0.0000,unapproved only
+name:e7090,1,1,1.0000,approved only
+name:egt0001442,2,0,0.0000,unapproved only
+name:eidd 2801,1,0,0.0000,unapproved only
+name:eklira,1,1,1.0000,approved only
+name:eltrombopag olamine,3,1,0.3333,mixed
+name:ema401,1,0,0.0000,unapproved only
+name:epi 743,5,0,0.0000,unapproved only
+name:etalpha,1,0,0.0000,unapproved only
+name:etc 1002,3,0,0.0000,unapproved only
+name:etx2514,1,0,0.0000,unapproved only
+name:eur 1025,1,1,1.0000,approved only
+name:evp 6124,2,0,0.0000,unapproved only
+name:evt 101,1,0,0.0000,unapproved only
+name:ex 527,1,0,0.0000,unapproved only
+name:exacyl,1,0,0.0000,unapproved only
+name:f2695,1,0,0.0000,unapproved only
+name:f901318,2,0,0.0000,unapproved only
+name:fe 202158,1,0,0.0000,unapproved only
+name:fg 4592,1,0,0.0000,unapproved only
+name:flubiprofen,1,0,0.0000,unapproved only
+name:flutiform,1,0,0.0000,unapproved only
+name:foraseq,1,1,1.0000,approved only
+name:fostair,1,0,0.0000,unapproved only
+name:fp187,2,0,0.0000,unapproved only
+name:fty720,1,1,1.0000,approved only
+name:fyu 981,1,0,0.0000,unapproved only
+name:gb0139,1,0,0.0000,unapproved only
+name:gbt440,3,1,0.3333,mixed
+name:gdc 0032,1,0,0.0000,unapproved only
+name:gdc 0449,1,0,0.0000,unapproved only
+name:gdc 0853,4,0,0.0000,unapproved only
+name:gdc 0980,1,0,0.0000,unapproved only
+name:genz 112638,1,1,1.0000,approved only
+name:globalagliatin,2,0,0.0000,unapproved only
+name:glpg0259,1,0,0.0000,unapproved only
+name:glpg0974,1,0,0.0000,unapproved only
+name:glpg1972,1,0,0.0000,unapproved only
+name:gls 1200,1,0,0.0000,unapproved only
+name:glybenclamide,1,0,0.0000,unapproved only
+name:glycopyrronium bromide,1,1,1.0000,approved only
+name:glyx 13,2,0,0.0000,unapproved only
+name:gmi 1070,1,0,0.0000,unapproved only
+name:gmi 1271,3,1,0.3333,mixed
+name:grt6005,2,0,0.0000,unapproved only
+name:gs 0938,1,0,0.0000,unapproved only
+name:gs 1101,2,1,0.5000,mixed
+name:gs 4997,1,0,0.0000,unapproved only
+name:gs 5734,1,0,0.0000,unapproved only
+name:gs 5737,1,0,0.0000,unapproved only
+name:gs 5806,1,0,0.0000,unapproved only
+name:gs 5816,2,2,1.0000,approved only
+name:gs 5885,2,2,1.0000,approved only
+name:gs 7340,1,0,0.0000,unapproved only
+name:gs 9450,1,0,0.0000,unapproved only
+name:gs 9674,1,0,0.0000,unapproved only
+name:gs7977,1,1,1.0000,approved only
+name:gsk1120212,5,0,0.0000,unapproved only
+name:gsk1120212b,1,0,0.0000,unapproved only
+name:gsk1265744,1,1,1.0000,approved only
+name:gsk1292263,1,0,0.0000,unapproved only
+name:gsk1325756,2,0,0.0000,unapproved only
+name:gsk1521498,2,0,0.0000,unapproved only
+name:gsk1605786,2,0,0.0000,unapproved only
+name:gsk2126458,2,0,0.0000,unapproved only
+name:gsk2140944,2,2,1.0000,approved only
+name:gsk2251052,2,0,0.0000,unapproved only
+name:gsk2256294,3,0,0.0000,unapproved only
+name:gsk2269557,2,0,0.0000,unapproved only
+name:gsk2315698,1,0,0.0000,unapproved only
+name:gsk2330672,4,0,0.0000,unapproved only
+name:gsk2816126,1,0,0.0000,unapproved only
+name:gsk525762,3,0,0.0000,unapproved only
+name:gsk557296,1,0,0.0000,unapproved only
+name:gsk561679,1,0,0.0000,unapproved only
+name:gt0918,1,0,0.0000,unapproved only
+name:gts 21,1,0,0.0000,unapproved only
+name:gtx 024,1,0,0.0000,unapproved only
+name:gw856553,2,0,0.0000,unapproved only
+name:gwp42003,3,0,0.0000,unapproved only
+name:gwp42003 p,6,4,0.6667,mixed
+name:gyno daktarin,1,0,0.0000,unapproved only
+name:gz sar402671,1,0,0.0000,unapproved only
+name:gz389988,1,0,0.0000,unapproved only
+name:ha44,1,0,0.0000,unapproved only
+name:hdm201,1,0,0.0000,unapproved only
+name:hmpl 523,3,0,0.0000,unapproved only
+name:hms5552,1,0,0.0000,unapproved only
+name:hpn 100,2,1,0.5000,mixed
+name:hydrochlorthiazide,1,0,0.0000,unapproved only
+name:icl670,1,0,0.0000,unapproved only
+name:icp 022,4,0,0.0000,unapproved only
+name:idh305,1,0,0.0000,unapproved only
+name:idn 6556,8,0,0.0000,unapproved only
+name:ilomedin,1,0,0.0000,unapproved only
+name:imr 687,1,0,0.0000,unapproved only
+name:imu 838,1,0,0.0000,unapproved only
+name:inc280,1,0,0.0000,unapproved only
+name:incb018424,1,0,0.0000,unapproved only
+name:incb024360,1,0,0.0000,unapproved only
+name:incb028050,1,1,1.0000,approved only
+name:int131,1,0,0.0000,unapproved only
+name:inx 08189,1,0,0.0000,unapproved only
+name:iowh032,1,0,0.0000,unapproved only
+name:ipp 201101,1,0,0.0000,unapproved only
+name:irl790,1,0,0.0000,unapproved only
+name:irx5183,1,0,0.0000,unapproved only
+name:isoniazide,1,0,0.0000,unapproved only
+name:isv 305,1,0,0.0000,unapproved only
+name:it 141,1,0,0.0000,unapproved only
+name:itca 650,1,1,1.0000,approved only
+name:iti 007,1,0,0.0000,unapproved only
+name:itx 5061,1,0,0.0000,unapproved only
+name:iva337,1,0,0.0000,unapproved only
+name:iw 1701,1,0,0.0000,unapproved only
+name:iw 1973,3,0,0.0000,unapproved only
+name:jnj 18038683,1,0,0.0000,unapproved only
+name:jnj 31001074,1,0,0.0000,unapproved only
+name:jnj 38518168,3,1,0.3333,mixed
+name:jnj 39439335,1,1,1.0000,approved only
+name:jnj 40411813,3,0,0.0000,unapproved only
+name:jnj 42756493,1,0,0.0000,unapproved only
+name:jnj 42847922,1,0,0.0000,unapproved only
+name:jnj 54175446,1,0,0.0000,unapproved only
+name:jnj 63623872,1,0,0.0000,unapproved only
+name:jtz 951,2,0,0.0000,unapproved only
+name:kenalog 10,1,0,0.0000,unapproved only
+name:khk7580,3,3,1.0000,approved only
+name:kpi 121,1,0,0.0000,unapproved only
+name:kpt 330,1,1,1.0000,approved only
+name:krp 104,1,0,0.0000,unapproved only
+name:krp203,1,0,0.0000,unapproved only
+name:krt 232,1,0,0.0000,unapproved only
+name:kw 6356,1,0,0.0000,unapproved only
+name:kw 6500,1,0,0.0000,unapproved only
+name:kx2 391,1,0,0.0000,unapproved only
+name:l dops,1,1,1.0000,approved only
+name:l nmma,3,0,0.0000,unapproved only
+name:l threo dops,1,1,1.0000,approved only
+name:laf237,2,0,0.0000,unapproved only
+name:lamisil once,1,0,0.0000,unapproved only
+name:las 41002,1,0,0.0000,unapproved only
+name:las100977,1,0,0.0000,unapproved only
+name:las189961,3,0,0.0000,unapproved only
+name:las41007,1,0,0.0000,unapproved only
+name:las41008,1,0,0.0000,unapproved only
+name:lb1148,4,0,0.0000,unapproved only
+name:ldt600,1,0,0.0000,unapproved only
+name:lee011,3,0,0.0000,unapproved only
+name:leo 124249,1,0,0.0000,unapproved only
+name:lgh447,2,0,0.0000,unapproved only
+name:lgx818,1,1,1.0000,approved only
+name:lik066,3,2,0.6667,mixed
+name:liposomal bupivacaine,15,2,0.1333,mixed
+name:lnp023,3,3,1.0000,approved only
+name:lodotra,2,0,0.0000,unapproved only
+name:lopain,1,0,0.0000,unapproved only
+name:lt ns001,1,1,1.0000,approved only
+name:ltx 109,1,0,0.0000,unapproved only
+name:lu aa21004,1,1,1.0000,approved only
+name:lu ae58054,1,0,0.0000,unapproved only
+name:lum001,2,0,0.0000,unapproved only
+name:lx4211,1,0,0.0000,unapproved only
+name:lxh254,1,1,1.0000,approved only
+name:ly03004,1,0,0.0000,unapproved only
+name:ly2090314,1,0,0.0000,unapproved only
+name:ly2157299,1,0,0.0000,unapproved only
+name:ly2216684,1,0,0.0000,unapproved only
+name:ly2409021,2,0,0.0000,unapproved only
+name:ly2456302,1,0,0.0000,unapproved only
+name:ly2484595,1,1,1.0000,approved only
+name:ly2606368,1,0,0.0000,unapproved only
+name:ly2608204,2,1,0.5000,mixed
+name:ly2623091,2,0,0.0000,unapproved only
+name:ly2801653,1,1,1.0000,approved only
+name:ly2835219,1,0,0.0000,unapproved only
+name:ly2874455,1,0,0.0000,unapproved only
+name:ly2979165,1,0,0.0000,unapproved only
+name:ly3009104,1,1,1.0000,approved only
+name:ly3337641,1,0,0.0000,unapproved only
+name:ly377604,1,0,0.0000,unapproved only
+name:ly451395,1,0,0.0000,unapproved only
+name:ly500307,1,0,0.0000,unapproved only
+name:m2951,2,0,0.0000,unapproved only
+name:m5049,2,0,0.0000,unapproved only
+name:m518101,1,1,1.0000,approved only
+name:max 002,1,1,1.0000,approved only
+name:md 7246,1,0,0.0000,unapproved only
+name:mdv3100,1,0,0.0000,unapproved only
+name:mebendazole polymorph c,1,0,0.0000,unapproved only
+name:medi0382,4,0,0.0000,unapproved only
+name:mek 162,1,0,0.0000,unapproved only
+name:mek162,1,0,0.0000,unapproved only
+name:mephamesone,1,0,0.0000,unapproved only
+name:methyl prednisolone,2,0,0.0000,unapproved only
+name:mgl 3196,2,0,0.0000,unapproved only
+name:min 102,2,0,0.0000,unapproved only
+name:minodronic,1,0,0.0000,unapproved only
+name:mk 0677,1,0,0.0000,unapproved only
+name:mk 1496,1,0,0.0000,unapproved only
+name:mk 1602,1,1,1.0000,approved only
+name:mk 3102,1,0,0.0000,unapproved only
+name:mk 3577,1,1,1.0000,approved only
+name:mk 4827,2,1,0.5000,mixed
+name:mk 7622,1,0,0.0000,unapproved only
+name:mk 8931,1,0,0.0000,unapproved only
+name:mk 8998,1,0,0.0000,unapproved only
+name:mle4901,1,0,0.0000,unapproved only
+name:mln 9708,1,1,1.0000,approved only
+name:mln0128,2,0,0.0000,unapproved only
+name:mln2480,1,0,0.0000,unapproved only
+name:mln4924,3,0,0.0000,unapproved only
+name:mln9708,5,1,0.2000,mixed
+name:mlr 1023,1,0,0.0000,unapproved only
+name:mm 398,1,0,0.0000,unapproved only
+name:mn 221,1,0,0.0000,unapproved only
+name:mp 513,1,0,0.0000,unapproved only
+name:mrx 1,1,1,1.0000,approved only
+name:msc2364447c,1,0,0.0000,unapproved only
+name:mt 1303,2,0,0.0000,unapproved only
+name:mt 3995,2,0,0.0000,unapproved only
+name:mt 4666,1,0,0.0000,unapproved only
+name:mt 7117,1,0,0.0000,unapproved only
+name:mycophenylate mofetil,1,1,1.0000,approved only
+name:myk 491,1,0,0.0000,unapproved only
+name:n1539,2,0,0.0000,unapproved only
+name:n91115,1,0,0.0000,unapproved only
+name:natrilix sr,1,0,0.0000,unapproved only
+name:natrol,1,0,0.0000,unapproved only
+name:nbi 827104,1,0,0.0000,unapproved only
+name:neu p11,2,0,0.0000,unapproved only
+name:ng monomethyl l arginine,1,0,0.0000,unapproved only
+name:ngx 1998,1,0,0.0000,unapproved only
+name:nicotrol inhaler,1,1,1.0000,approved only
+name:nlx 112,1,0,0.0000,unapproved only
+name:nn9924,1,0,0.0000,unapproved only
+name:noradrenaline bitartrate,1,0,0.0000,unapproved only
+name:nrl 1,1,0,0.0000,unapproved only
+name:nrx 195183,1,1,1.0000,approved only
+name:nva237,3,1,0.3333,mixed
+name:obe2109,2,0,0.0000,unapproved only
+name:oc000459,3,0,0.0000,unapproved only
+name:oc459,1,0,0.0000,unapproved only
+name:opa 15406,1,1,1.0000,approved only
+name:opc 14597,1,1,1.0000,approved only
+name:opc 34712,5,3,0.6000,mixed
+name:opc 41061,2,0,0.0000,unapproved only
+name:org 24448,1,0,0.0000,unapproved only
+name:orp 101,1,0,0.0000,unapproved only
+name:osi 906,2,0,0.0000,unapproved only
+name:oto 104,3,0,0.0000,unapproved only
+name:otx tp,1,1,1.0000,approved only
+name:oxynorm,1,0,0.0000,unapproved only
+name:oxytocine,1,1,1.0000,approved only
+name:p 1037,1,0,0.0000,unapproved only
+name:p1446a 05,2,1,0.5000,mixed
+name:pbf 509,1,0,0.0000,unapproved only
+name:pbf 999,2,0,0.0000,unapproved only
+name:pbi 4050,2,0,0.0000,unapproved only
+name:pbtz169,1,1,1.0000,approved only
+name:pci 24781,1,0,0.0000,unapproved only
+name:pci 32765,8,4,0.5000,mixed
+name:pd 0332991,2,0,0.0000,unapproved only
+name:perdipine,1,1,1.0000,approved only
+name:perindopril arginine,1,0,0.0000,unapproved only
+name:pf 00299804,1,0,0.0000,unapproved only
+name:pf 00610355,2,0,0.0000,unapproved only
+name:pf 02545920,2,0,0.0000,unapproved only
+name:pf 03084014,1,0,0.0000,unapproved only
+name:pf 03463275,1,0,0.0000,unapproved only
+name:pf 03654746,2,0,0.0000,unapproved only
+name:pf 03654764,1,0,0.0000,unapproved only
+name:pf 03715455,2,0,0.0000,unapproved only
+name:pf 03882845,2,0,0.0000,unapproved only
+name:pf 03893787,1,1,1.0000,approved only
+name:pf 04171327,1,0,0.0000,unapproved only
+name:pf 04191834,1,1,1.0000,approved only
+name:pf 04447943,1,0,0.0000,unapproved only
+name:pf 04449913,3,1,0.3333,mixed
+name:pf 04457845,5,1,0.2000,mixed
+name:pf 04531083,1,0,0.0000,unapproved only
+name:pf 04691502,1,0,0.0000,unapproved only
+name:pf 04937319,1,0,0.0000,unapproved only
+name:pf 04965842,3,1,0.3333,mixed
+name:pf 04991532,2,0,0.0000,unapproved only
+name:pf 05175157,3,0,0.0000,unapproved only
+name:pf 05190457,2,0,0.0000,unapproved only
+name:pf 05212377,1,0,0.0000,unapproved only
+name:pf 05212384,2,0,0.0000,unapproved only
+name:pf 05221304,1,0,0.0000,unapproved only
+name:pf 06649751,2,0,0.0000,unapproved only
+name:pf 06650833,3,0,0.0000,unapproved only
+name:pf 06826647,2,0,0.0000,unapproved only
+name:pf 06882961,1,0,0.0000,unapproved only
+name:pf 07321332,1,0,0.0000,unapproved only
+name:pgl5001,1,0,0.0000,unapproved only
+name:pidogrel,1,1,1.0000,approved only
+name:pim447,1,0,0.0000,unapproved only
+name:plx3397,2,0,0.0000,unapproved only
+name:pm01183,1,1,1.0000,approved only
+name:pol6326,2,0,0.0000,unapproved only
+name:pol7080,3,0,0.0000,unapproved only
+name:prn1008,1,0,0.0000,unapproved only
+name:progestin,2,0,0.0000,unapproved only
+name:prx 00023,1,0,0.0000,unapproved only
+name:prx 03140,1,0,0.0000,unapproved only
+name:psi 7977,2,1,0.5000,mixed
+name:pt001,1,0,0.0000,unapproved only
+name:pt150,1,0,0.0000,unapproved only
+name:ptk 0796,1,0,0.0000,unapproved only
+name:puri nethol,1,1,1.0000,approved only
+name:pwt 143,1,0,0.0000,unapproved only
+name:pxt002331,1,0,0.0000,unapproved only
+name:pz 128,1,0,0.0000,unapproved only
+name:qaw039,3,0,0.0000,unapproved only
+name:qbw251,1,0,0.0000,unapproved only
+name:qgc001,3,0,0.0000,unapproved only
+name:qti571,1,0,0.0000,unapproved only
+name:qvar 100,1,0,0.0000,unapproved only
+name:qvar 50,1,0,0.0000,unapproved only
+name:r baclofen,1,0,0.0000,unapproved only
+name:rad001,9,2,0.2222,mixed
+name:rdc 0313,1,0,0.0000,unapproved only
+name:rdea3170,1,0,0.0000,unapproved only
+name:rdea594,2,0,0.0000,unapproved only
+name:remimazolam besylate,10,4,0.4000,mixed
+name:rgh 896,1,0,0.0000,unapproved only
+name:rm 493,1,1,1.0000,approved only
+name:ro4917523,1,0,0.0000,unapproved only
+name:ro4987655,1,0,0.0000,unapproved only
+name:ro4995819,1,0,0.0000,unapproved only
+name:ro5190591,1,1,1.0000,approved only
+name:ro5459072,2,0,0.0000,unapproved only
+name:ro5466731,1,1,1.0000,approved only
+name:ro5503781,1,0,0.0000,unapproved only
+name:rp6530,2,0,0.0000,unapproved only
+name:rpc1063,2,0,0.0000,unapproved only
+name:rpl554,3,1,0.3333,mixed
+name:rta 402,2,0,0.0000,unapproved only
+name:rtb101,1,0,0.0000,unapproved only
+name:rv521,1,0,0.0000,unapproved only
+name:rvt 101,1,0,0.0000,unapproved only
+name:rvx000222,4,0,0.0000,unapproved only
+name:s ibuprofen,1,0,0.0000,unapproved only
+name:s ketamine,5,0,0.0000,unapproved only
+name:sage 217,6,1,0.1667,mixed
+name:sage 547,2,0,0.0000,unapproved only
+name:salbutamol sulphate,2,1,0.5000,mixed
+name:salicylic,1,1,1.0000,approved only
+name:salt,1,0,0.0000,unapproved only
+name:sar245408,1,0,0.0000,unapproved only
+name:sar245409,3,0,0.0000,unapproved only
+name:sar260301,1,0,0.0000,unapproved only
+name:sar302503,2,0,0.0000,unapproved only
+name:sar407899,1,1,1.0000,approved only
+name:sar442168,1,0,0.0000,unapproved only
+name:sayana press,1,1,1.0000,approved only
+name:sb 497115 gr,1,1,1.0000,approved only
+name:sb 649868,1,0,0.0000,unapproved only
+name:sb1518,1,0,0.0000,unapproved only
+name:sch 527123,2,0,0.0000,unapproved only
+name:sch 727965,2,0,0.0000,unapproved only
+name:sch 900435,2,0,0.0000,unapproved only
+name:scy 078,1,1,1.0000,approved only
+name:sd 809,2,2,1.0000,approved only
+name:seebri,1,1,1.0000,approved only
+name:sereflo,1,0,0.0000,unapproved only
+name:shp615,1,0,0.0000,unapproved only
+name:shr3824,2,0,0.0000,unapproved only
+name:sk 0403,1,1,1.0000,approved only
+name:skp 1041,1,0,0.0000,unapproved only
+name:sky0402,1,0,0.0000,unapproved only
+name:slx 4090,2,0,0.0000,unapproved only
+name:sm 13496,2,2,1.0000,approved only
+name:sm04690,1,0,0.0000,unapproved only
+name:sna 120,1,0,0.0000,unapproved only
+name:sns 062,1,0,0.0000,unapproved only
+name:solu medrol,1,1,1.0000,approved only
+name:sp 333,1,0,0.0000,unapproved only
+name:spd489,4,2,0.5000,mixed
+name:spd503,1,0,0.0000,unapproved only
+name:spd557,1,0,0.0000,unapproved only
+name:spiramycine,1,1,1.0000,approved only
+name:sti 5656,1,0,0.0000,unapproved only
+name:suvn 502,1,0,0.0000,unapproved only
+name:suvn g3031,1,0,0.0000,unapproved only
+name:sy 004,1,0,0.0000,unapproved only
+name:syb l 0501,3,1,0.3333,mixed
+name:syr 472,1,0,0.0000,unapproved only
+name:t 2345,1,1,1.0000,approved only
+name:t2345,1,0,0.0000,unapproved only
+name:tak 063,1,0,0.0000,unapproved only
+name:tak 228,1,0,0.0000,unapproved only
+name:tak 272,2,0,0.0000,unapproved only
+name:tak 385,2,1,0.5000,mixed
+name:tak 438,4,0,0.0000,unapproved only
+name:tak 580,1,1,1.0000,approved only
+name:tak 653,1,0,0.0000,unapproved only
+name:tak 906,1,0,0.0000,unapproved only
+name:tak 931,1,0,0.0000,unapproved only
+name:tak 935,2,0,0.0000,unapproved only
+name:tak 954,2,0,0.0000,unapproved only
+name:tba 7371,1,0,0.0000,unapproved only
+name:tc 5214,4,0,0.0000,unapproved only
+name:tc 5619,1,0,0.0000,unapproved only
+name:tc 6499,2,0,0.0000,unapproved only
+name:tc 6987,2,0,0.0000,unapproved only
+name:td 0903,1,0,0.0000,unapproved only
+name:td 1211,1,0,0.0000,unapproved only
+name:td 1473,3,0,0.0000,unapproved only
+name:td 4208,4,2,0.5000,mixed
+name:td 9855,3,0,0.0000,unapproved only
+name:teta 4hcl,1,1,1.0000,approved only
+name:tew 7197,1,0,0.0000,unapproved only
+name:tg 0054,1,0,0.0000,unapproved only
+name:tg 2349,2,0,0.0000,unapproved only
+name:tgr 1202,3,0,0.0000,unapproved only
+name:thromboreductin,1,1,1.0000,approved only
+name:tlc178,1,0,0.0000,unapproved only
+name:tlc399,2,0,0.0000,unapproved only
+name:tmc278,1,0,0.0000,unapproved only
+name:tmc647055,2,0,0.0000,unapproved only
+name:tmx 101,1,1,1.0000,approved only
+name:tmx 67,1,0,0.0000,unapproved only
+name:tnx 1900,1,0,0.0000,unapproved only
+name:tr 701 fa,2,0,0.0000,unapproved only
+name:trametinib dimethyl sulfoxide,1,1,1.0000,approved only
+name:tranexamic,4,0,0.0000,unapproved only
+name:trm 201,1,0,0.0000,unapproved only
+name:trv120027,1,0,0.0000,unapproved only
+name:trv130,3,0,0.0000,unapproved only
+name:tsx 011,1,0,0.0000,unapproved only
+name:tv 46046,1,1,1.0000,approved only
+name:tvp 1012,1,0,0.0000,unapproved only
+name:txa127,3,0,0.0000,unapproved only
+name:tzp 102,1,0,0.0000,unapproved only
+name:ucb0942,1,0,0.0000,unapproved only
+name:umeclidinium bromide,1,1,1.0000,approved only
+name:ur 63325,1,0,0.0000,unapproved only
+name:ursonorm,1,0,0.0000,unapproved only
+name:usl255,1,1,1.0000,approved only
+name:usl261,1,0,0.0000,unapproved only
+name:ut 15c,2,2,1.0000,approved only
+name:v81444,1,0,0.0000,unapproved only
+name:vb 201,2,0,0.0000,unapproved only
+name:vch 222,1,0,0.0000,unapproved only
+name:vk2809,1,0,0.0000,unapproved only
+name:vly 686,1,0,0.0000,unapproved only
+name:vp 16,4,3,0.7500,mixed
+name:vpd 737,1,0,0.0000,unapproved only
+name:vs 6063,2,1,0.5000,mixed
+name:vs 6766,1,0,0.0000,unapproved only
+name:vx 121,1,1,1.0000,approved only
+name:vx 222,1,0,0.0000,unapproved only
+name:vx 371,1,0,0.0000,unapproved only
+name:vx 440,1,1,1.0000,approved only
+name:vx 445,1,0,0.0000,unapproved only
+name:vx 509,1,0,0.0000,unapproved only
+name:vx 561,1,1,1.0000,approved only
+name:vx 661,1,1,1.0000,approved only
+name:vx 765,1,0,0.0000,unapproved only
+name:vx 770,1,1,1.0000,approved only
+name:vx 787,1,0,0.0000,unapproved only
+name:vx 809,1,0,0.0000,unapproved only
+name:wbi 1001,1,1,1.0000,approved only
+name:x4p 001,1,0,0.0000,unapproved only
+name:xefo,1,0,0.0000,unapproved only
+name:xen496,1,0,0.0000,unapproved only
+name:xenbilox,1,0,0.0000,unapproved only
+name:xg 102,2,0,0.0000,unapproved only
+name:yf476,3,0,0.0000,unapproved only
+name:ykp10811,1,0,0.0000,unapproved only
+name:ykp3089,1,1,1.0000,approved only
+name:ym060,1,0,0.0000,unapproved only
+name:ym150,1,0,0.0000,unapproved only
+name:ym443,1,0,0.0000,unapproved only
+name:zgn 433,1,0,0.0000,unapproved only
+name:zgn 440,1,0,0.0000,unapproved only
+name:zinc dtpa,1,0,0.0000,unapproved only
+name:zk 245186,1,0,0.0000,unapproved only
+name:zk245186,1,0,0.0000,unapproved only
+name:zn c3,1,0,0.0000,unapproved only
+name:zpl 3893787,2,0,0.0000,unapproved only
