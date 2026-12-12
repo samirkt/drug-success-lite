@@ -11,7 +11,8 @@
 | Supplementary: Brier with the combined rate, 2020–2021 and full holdout | `fig3_program_prioritization/supplement/figS_brier_with_combined.pdf` | same |
 | **Figure 3b**: ROC, program prioritization (2,637 programs) | `fig3_program_prioritization/fig3b_roc.svg` (also `.png`) | `fig3_program_prioritization/README.md` |
 | **Figure 3c**: Precision–recall, program prioritization | `fig3_program_prioritization/fig3c_pr.svg` (also `.png`) | same |
-| **Figure 4**: Approval rate among the top-k diseases per drug | `fig4_topk_approval_rate/topk_approval_rate_bars.pdf` (also `.png`) | `fig4_topk_approval_rate/README.md` |
+| **Figure 4a**: Approval rate among the top-k diseases per drug | `fig4_topk_approval_rate/topk_approval_rate_bars.pdf` (also `.png`) | `fig4_topk_approval_rate/README.md` |
+| **Figure 4b**: Overall within-drug ranking performance (ROC-AUC, MAP, MRR) | `fig4_topk_approval_rate/fig4b_ranking_metrics.svg` (also `.png`) | `fig4_topk_approval_rate/README.md` |
 
 `archive/` holds superseded drafts: selection curves, TxGNN-covered selection bars, the earlier Brier figure and the
 top-k line plot. They are kept for reference only and are not used in the manuscript.

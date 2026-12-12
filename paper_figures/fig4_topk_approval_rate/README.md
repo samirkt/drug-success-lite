@@ -93,3 +93,49 @@ score, so rates exceed general approval odds. Error bars are 95% confidence inte
 (1,000 resamples). Brackets compare the full model with TxGNN and with the historical rate using a two-sided paired
 bootstrap test on the same resamples, unadjusted for multiple comparisons. When selecting one disease per drug, the
 full model's approval rate is 13.0% higher than TxGNN's (relative; 95% CI 2.3–24.8%).
+
+## Figure 4b: overall ranking performance (`run_ranking.py`, `plot_ranking.py`)
+
+    PYTHONDONTWRITEBYTECODE=1 uv run python paper_figures/fig4_topk_approval_rate/run_ranking.py    # ranking_metrics.csv, ranking_comparisons.csv
+    PYTHONDONTWRITEBYTECODE=1 uv run python paper_figures/fig4_topk_approval_rate/plot_ranking.py   # fig4b_ranking_metrics.{svg,png}
+
+- **Cohort, scores and methods:** the same as 4a, loaded with `run.load()`. That is 512 drugs and 5,013 pairs per
+  repeat, over 5 repeats. Nothing is retrained.
+- **Metrics:** each is computed within one drug's candidate list.
+  - **ROC-AUC:** the share of (approved, failed) pairs ranked correctly.
+  - **AP:** the mean precision at each approved candidate's rank.
+  - **RR:** 1 / the rank of the first approved candidate.
+- **Ties:** every metric is the exact expected value over random orderings of tied scores (closed forms are in the
+  `run_ranking.py` docstring). Brute-force enumeration of all tie orders checks them.
+- **Averaging:** per-drug values are averaged over the 5 repeats, then over the 512 drugs. MAP is the mean AP and
+  MRR the mean RR.
+- **Random ranking:** the expected value of each metric under a uniformly random order of the drug's candidates.
+  Random AP is not the approval prevalence (0.318) on such short lists.
+- **CIs:** 95% drug-cluster bootstrap with 1,000 resamples (`analysis/common.py`), shared by all methods. Paired
+  differences with two-sided p, unadjusted, are in `ranking_comparisons.csv`. They are not drawn.
+- **Check:** the mean AUC reproduces the macro within-drug AUC computed earlier.
+
+| Method | ROC-AUC | MAP | MRR |
+|---|---|---|---|
+| Full model | 0.664 [0.642, 0.686] | 0.627 [0.602, 0.649] | 0.682 [0.657, 0.708] |
+| Molecule + disease | 0.650 [0.627, 0.672] | 0.620 [0.598, 0.642] | 0.677 [0.652, 0.700] |
+| TxGNN | 0.628 [0.597, 0.655] | 0.599 [0.572, 0.626] | 0.639 [0.608, 0.670] |
+| Historical disease rate | 0.637 [0.610, 0.662] | 0.601 [0.574, 0.626] | 0.649 [0.620, 0.675] |
+| Random ranking | 0.500 | 0.502 | 0.540 |
+
+Full model compared with each baseline, as differences (p):
+
+| Metric | vs TxGNN | vs historical disease rate |
+|---|---|---|
+| ROC-AUC | +0.037 (p = 0.02) | +0.028 (p = 0.06) |
+| MAP | +0.027 (p = 0.04) | +0.025 (p = 0.03) |
+| MRR | +0.043 (p = 0.004) | +0.033 (p = 0.008) |
+
+These are averages over drugs. The pair-weighted within-drug AUROC in `analysis/failures_before_approval/` ranks
+TxGNN first (0.677 vs 0.656). TxGNN does relatively better on drugs with many candidates.
+
+**Draft caption (4b).** Within-drug ranking performance on the same 512 drugs as in (a). For each drug, each method
+ranks the drug's candidate diseases. ROC-AUC, average precision and reciprocal rank of the first approved disease
+are computed over that drug's candidates and averaged across cross-validation repeats and drugs. Tied scores are
+resolved by the expected value over tie orders. Dashed lines mark the expected value under random ranking. Error
+bars are 95% confidence intervals from a drug-level bootstrap (1,000 resamples).
