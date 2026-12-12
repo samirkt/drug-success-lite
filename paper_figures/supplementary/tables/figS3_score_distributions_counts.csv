@@ -1,0 +1,4 @@
+panel,title,n_programs,n_drugs,n_approved,n_unapproved,median_score_approved,median_score_unapproved
+all,All test programs,2637,1137,624,2013,0.40062615275382996,0.1238383799791336
+seen,Programs of seen drugs,2270,846,521,1749,0.4102439284324646,0.12096872180700302
+unseen,Programs of unseen drugs,367,291,103,264,0.35253798961639404,0.13909424096345901

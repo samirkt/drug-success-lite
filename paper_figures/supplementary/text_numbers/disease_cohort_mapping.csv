@@ -1,0 +1,6 @@
+map_tier,pairs,covered,note
+cat3,1177,1071,3-character ICD-10 category matches
+exact,5965,5452,full ICD-10 code matches a MONDO-referenced TxGNN disease node
+not mapped,3022,0,no TxGNN disease node at any tier
+sub5,2037,1821,first 5 characters of an ICD-10 code match
+conflicting duplicate labels (all pairs),43,31,"excluded from evaluation, kept in training"

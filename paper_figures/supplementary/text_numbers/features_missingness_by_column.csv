@@ -1,0 +1,238 @@
+column,split,n_programs,pct_missing
+molecule_fp,all,14134,0.0
+molecule_fp,training period (<= 2019),11497,0.0
+molecule_fp,test (>= 2020),2637,0.0
+icd_codes,all,14134,0.0
+icd_codes,training period (<= 2019),11497,0.0
+icd_codes,test (>= 2020),2637,0.0
+admet_molecular_weight_drugbank_approved_percentile,all,14134,0.0
+admet_molecular_weight_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_molecular_weight_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_logP_drugbank_approved_percentile,all,14134,0.0
+admet_logP_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_logP_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_hydrogen_bond_acceptors_drugbank_approved_percentile,all,14134,0.0
+admet_hydrogen_bond_acceptors_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_hydrogen_bond_acceptors_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_hydrogen_bond_donors_drugbank_approved_percentile,all,14134,0.0
+admet_hydrogen_bond_donors_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_hydrogen_bond_donors_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_Lipinski_drugbank_approved_percentile,all,14134,0.0
+admet_Lipinski_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_Lipinski_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_QED_drugbank_approved_percentile,all,14134,0.0
+admet_QED_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_QED_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_stereo_centers_drugbank_approved_percentile,all,14134,0.0
+admet_stereo_centers_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_stereo_centers_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_tpsa_drugbank_approved_percentile,all,14134,0.0
+admet_tpsa_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_tpsa_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_PAINS_alert_drugbank_approved_percentile,all,14134,0.0
+admet_PAINS_alert_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_PAINS_alert_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_BRENK_alert_drugbank_approved_percentile,all,14134,0.0
+admet_BRENK_alert_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_BRENK_alert_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_NIH_alert_drugbank_approved_percentile,all,14134,0.0
+admet_NIH_alert_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_NIH_alert_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_AMES_drugbank_approved_percentile,all,14134,0.0
+admet_AMES_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_AMES_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_BBB_Martins_drugbank_approved_percentile,all,14134,0.0
+admet_BBB_Martins_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_BBB_Martins_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_Bioavailability_Ma_drugbank_approved_percentile,all,14134,0.0
+admet_Bioavailability_Ma_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_Bioavailability_Ma_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_CYP1A2_Veith_drugbank_approved_percentile,all,14134,0.0
+admet_CYP1A2_Veith_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_CYP1A2_Veith_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_CYP2C19_Veith_drugbank_approved_percentile,all,14134,0.0
+admet_CYP2C19_Veith_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_CYP2C19_Veith_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_CYP2C9_Substrate_CarbonMangels_drugbank_approved_percentile,all,14134,0.0
+admet_CYP2C9_Substrate_CarbonMangels_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_CYP2C9_Substrate_CarbonMangels_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_CYP2C9_Veith_drugbank_approved_percentile,all,14134,0.0
+admet_CYP2C9_Veith_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_CYP2C9_Veith_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_CYP2D6_Substrate_CarbonMangels_drugbank_approved_percentile,all,14134,0.0
+admet_CYP2D6_Substrate_CarbonMangels_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_CYP2D6_Substrate_CarbonMangels_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_CYP2D6_Veith_drugbank_approved_percentile,all,14134,0.0
+admet_CYP2D6_Veith_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_CYP2D6_Veith_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_CYP3A4_Substrate_CarbonMangels_drugbank_approved_percentile,all,14134,0.0
+admet_CYP3A4_Substrate_CarbonMangels_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_CYP3A4_Substrate_CarbonMangels_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_CYP3A4_Veith_drugbank_approved_percentile,all,14134,0.0
+admet_CYP3A4_Veith_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_CYP3A4_Veith_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_Carcinogens_Lagunin_drugbank_approved_percentile,all,14134,0.0
+admet_Carcinogens_Lagunin_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_Carcinogens_Lagunin_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_ClinTox_drugbank_approved_percentile,all,14134,0.0
+admet_ClinTox_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_ClinTox_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_DILI_drugbank_approved_percentile,all,14134,0.0
+admet_DILI_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_DILI_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_HIA_Hou_drugbank_approved_percentile,all,14134,0.0
+admet_HIA_Hou_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_HIA_Hou_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_NR_AR_LBD_drugbank_approved_percentile,all,14134,0.0
+admet_NR_AR_LBD_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_NR_AR_LBD_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_NR_AR_drugbank_approved_percentile,all,14134,0.0
+admet_NR_AR_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_NR_AR_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_NR_AhR_drugbank_approved_percentile,all,14134,0.0
+admet_NR_AhR_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_NR_AhR_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_NR_Aromatase_drugbank_approved_percentile,all,14134,0.0
+admet_NR_Aromatase_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_NR_Aromatase_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_NR_ER_LBD_drugbank_approved_percentile,all,14134,0.0
+admet_NR_ER_LBD_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_NR_ER_LBD_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_NR_ER_drugbank_approved_percentile,all,14134,0.0
+admet_NR_ER_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_NR_ER_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_NR_PPAR_gamma_drugbank_approved_percentile,all,14134,0.0
+admet_NR_PPAR_gamma_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_NR_PPAR_gamma_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_PAMPA_NCATS_drugbank_approved_percentile,all,14134,0.0
+admet_PAMPA_NCATS_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_PAMPA_NCATS_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_Pgp_Broccatelli_drugbank_approved_percentile,all,14134,0.0
+admet_Pgp_Broccatelli_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_Pgp_Broccatelli_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_SR_ARE_drugbank_approved_percentile,all,14134,0.0
+admet_SR_ARE_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_SR_ARE_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_SR_ATAD5_drugbank_approved_percentile,all,14134,0.0
+admet_SR_ATAD5_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_SR_ATAD5_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_SR_HSE_drugbank_approved_percentile,all,14134,0.0
+admet_SR_HSE_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_SR_HSE_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_SR_MMP_drugbank_approved_percentile,all,14134,0.0
+admet_SR_MMP_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_SR_MMP_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_SR_p53_drugbank_approved_percentile,all,14134,0.0
+admet_SR_p53_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_SR_p53_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_Skin_Reaction_drugbank_approved_percentile,all,14134,0.0
+admet_Skin_Reaction_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_Skin_Reaction_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_hERG_drugbank_approved_percentile,all,14134,0.0
+admet_hERG_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_hERG_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_Caco2_Wang_drugbank_approved_percentile,all,14134,0.0
+admet_Caco2_Wang_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_Caco2_Wang_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_Clearance_Hepatocyte_AZ_drugbank_approved_percentile,all,14134,0.0
+admet_Clearance_Hepatocyte_AZ_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_Clearance_Hepatocyte_AZ_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_Clearance_Microsome_AZ_drugbank_approved_percentile,all,14134,0.0
+admet_Clearance_Microsome_AZ_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_Clearance_Microsome_AZ_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_Half_Life_Obach_drugbank_approved_percentile,all,14134,0.0
+admet_Half_Life_Obach_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_Half_Life_Obach_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_HydrationFreeEnergy_FreeSolv_drugbank_approved_percentile,all,14134,0.0
+admet_HydrationFreeEnergy_FreeSolv_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_HydrationFreeEnergy_FreeSolv_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_LD50_Zhu_drugbank_approved_percentile,all,14134,0.0
+admet_LD50_Zhu_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_LD50_Zhu_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_Lipophilicity_AstraZeneca_drugbank_approved_percentile,all,14134,0.0
+admet_Lipophilicity_AstraZeneca_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_Lipophilicity_AstraZeneca_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_PPBR_AZ_drugbank_approved_percentile,all,14134,0.0
+admet_PPBR_AZ_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_PPBR_AZ_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_Solubility_AqSolDB_drugbank_approved_percentile,all,14134,0.0
+admet_Solubility_AqSolDB_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_Solubility_AqSolDB_drugbank_approved_percentile,test (>= 2020),2637,0.0
+admet_VDss_Lombardo_drugbank_approved_percentile,all,14134,0.0
+admet_VDss_Lombardo_drugbank_approved_percentile,training period (<= 2019),11497,0.0
+admet_VDss_Lombardo_drugbank_approved_percentile,test (>= 2020),2637,0.0
+target_count,all,14134,0.0
+target_count,training period (<= 2019),11497,0.0
+target_count,test (>= 2020),2637,0.0
+has_target_data,all,14134,0.0
+has_target_data,training period (<= 2019),11497,0.0
+has_target_data,test (>= 2020),2637,0.0
+opentargets_moa,all,14134,32.234328569407104
+opentargets_moa,training period (<= 2019),11497,30.347047055753674
+opentargets_moa,test (>= 2020),2637,40.46264694728858
+opentargets_action_type,all,14134,32.234328569407104
+opentargets_action_type,training period (<= 2019),11497,30.347047055753674
+opentargets_action_type,test (>= 2020),2637,40.46264694728858
+max_genetic_score_for_indication,all,14134,96.82326305362955
+max_genetic_score_for_indication,training period (<= 2019),11497,96.68609202400627
+max_genetic_score_for_indication,test (>= 2020),2637,97.42131209708002
+mean_genetic_score_for_indication,all,14134,76.80062261214093
+mean_genetic_score_for_indication,training period (<= 2019),11497,75.34139340697573
+mean_genetic_score_for_indication,test (>= 2020),2637,83.16268486916951
+num_targets_with_genetic_support,all,14134,71.0556105844064
+num_targets_with_genetic_support,training period (<= 2019),11497,69.51378620509698
+num_targets_with_genetic_support,test (>= 2020),2637,77.77777777777779
+has_genetic_support,all,14134,0.0
+has_genetic_support,training period (<= 2019),11497,0.0
+has_genetic_support,test (>= 2020),2637,0.0
+has_indication_target_match,all,14134,22.2230083486628
+has_indication_target_match,training period (<= 2019),11497,20.457510654953467
+has_indication_target_match,test (>= 2020),2637,29.92036405005688
+min_loeuf_across_targets,all,14134,39.14673836139805
+min_loeuf_across_targets,training period (<= 2019),11497,37.68809254588154
+min_loeuf_across_targets,test (>= 2020),2637,45.50625711035267
+mean_loeuf_across_targets,all,14134,39.14673836139805
+mean_loeuf_across_targets,training period (<= 2019),11497,37.68809254588154
+mean_loeuf_across_targets,test (>= 2020),2637,45.50625711035267
+has_loeuf_data,all,14134,0.0
+has_loeuf_data,training period (<= 2019),11497,0.0
+has_loeuf_data,test (>= 2020),2637,0.0
+opentargets_tractability_modalities,all,14134,39.09721239564172
+opentargets_tractability_modalities,training period (<= 2019),11497,37.64460293989737
+opentargets_tractability_modalities,test (>= 2020),2637,45.430413348502086
+opentargets_tractability_labels,all,14134,39.09721239564172
+opentargets_tractability_labels,training period (<= 2019),11497,37.64460293989737
+opentargets_tractability_labels,test (>= 2020),2637,45.430413348502086
+reactome_has_data,all,14134,0.0
+reactome_has_data,training period (<= 2019),11497,0.0
+reactome_has_data,test (>= 2020),2637,0.0
+reactome_n_pathways,all,14134,39.160888637328426
+reactome_n_pathways,training period (<= 2019),11497,37.64460293989737
+reactome_n_pathways,test (>= 2020),2637,45.77171027682973
+reactome_n_top_level_pathways,all,14134,39.160888637328426
+reactome_n_top_level_pathways,training period (<= 2019),11497,37.64460293989737
+reactome_n_top_level_pathways,test (>= 2020),2637,45.77171027682973
+reactome_n_leaf_pathways,all,14134,39.160888637328426
+reactome_n_leaf_pathways,training period (<= 2019),11497,37.64460293989737
+reactome_n_leaf_pathways,test (>= 2020),2637,45.77171027682973
+reactome_mean_depth,all,14134,39.160888637328426
+reactome_mean_depth,training period (<= 2019),11497,37.64460293989737
+reactome_mean_depth,test (>= 2020),2637,45.77171027682973
+reactome_max_depth,all,14134,39.160888637328426
+reactome_max_depth,training period (<= 2019),11497,37.64460293989737
+reactome_max_depth,test (>= 2020),2637,45.77171027682973
+reactome_top_level_pathway_ids,all,14134,39.160888637328426
+reactome_top_level_pathway_ids,training period (<= 2019),11497,37.64460293989737
+reactome_top_level_pathway_ids,test (>= 2020),2637,45.77171027682973
+reactome_ancestor_pathway_ids,all,14134,39.160888637328426
+reactome_ancestor_pathway_ids,training period (<= 2019),11497,37.64460293989737
+reactome_ancestor_pathway_ids,test (>= 2020),2637,45.77171027682973
+weighted_ancestor_pathway_scores,all,14134,96.84448846752511
+weighted_ancestor_pathway_scores,training period (<= 2019),11497,96.71218578759677
+weighted_ancestor_pathway_scores,test (>= 2020),2637,97.42131209708002
+best_supported_target_pathway_ids,all,14134,96.87278901938588
+best_supported_target_pathway_ids,training period (<= 2019),11497,96.7469774723841
+best_supported_target_pathway_ids,test (>= 2020),2637,97.42131209708002
+num_pathways_from_supported_targets,all,14134,96.82326305362955
+num_pathways_from_supported_targets,training period (<= 2019),11497,96.68609202400627
+num_pathways_from_supported_targets,test (>= 2020),2637,97.42131209708002

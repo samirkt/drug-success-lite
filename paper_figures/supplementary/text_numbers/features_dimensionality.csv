@@ -1,0 +1,7 @@
+group,label,raw_dim,reducer,components,variance_explained,fit_on
+molecule,Molecule (ECFP4 + MACCS),2215,PCA,50,0.5643231868743896,"train split (10,347 programs)"
+disease,Disease (ICD-10 multi-hot + ancestors),7175,TruncatedSVD,50,0.46178627014160156,"train split (10,347 programs)"
+target,Target (Open Targets),271,PCA,50,0.9951545596122742,"train split (10,347 programs)"
+pathway,Pathway (Reactome),1464,PCA,50,0.9975137114524841,"train split (10,347 programs)"
+admet,ADMET (ADMET-AI percentiles),52,PCA,50,0.9995144009590149,"train split (10,347 programs)"
+total,Total model input,11177,,250,,

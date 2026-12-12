@@ -1,0 +1,12 @@
+stage,remaining,removed,unit,recomputed,source,pct_retained_from_previous
+AACT interventional studies retrieved (>=1 drug intervention and >=1 condition),196291,,studies,False,drug-success-report pipeline.log (not recomputable here; vendored in ../make_supplementary.py),
+Expanded to study x drug x condition tuples,679338,,tuples,False,drug-success-report pipeline.log (not recomputable here; vendored in ../make_supplementary.py),
+After removing placebo and healthy-volunteer rows,596300,83038.0,tuples,False,drug-success-report pipeline.log (not recomputable here; vendored in ../make_supplementary.py),87.77662960117055
+Collapsed to unique drug-indication candidates,178035,,programs,False,drug-success-report pipeline.log (not recomputable here; vendored in ../make_supplementary.py),
+After restriction to programs starting 2009 or later,144731,33304.0,programs,False,drug-success-report pipeline.log (not recomputable here; vendored in ../make_supplementary.py),81.29356587187912
+After SMILES availability filter,55350,89381.0,programs,False,drug-success-report pipeline.log (not recomputable here; vendored in ../make_supplementary.py),38.243361822968126
+After removing unresolved (Ongoing) programs,31977,23373.0,programs,True,repro/data/candidate_detail.parquet + repro/src/data.py label policy and row filter,57.77235772357724
+After removing programs without a molecular fingerprint,31971,6.0,programs,True,repro/data/candidate_detail.parquet + repro/src/data.py label policy and row filter,99.98123651374425
+After ICD-10 availability filter (final cohort),14134,17837.0,programs,True,repro/data/candidate_detail.parquet + repro/src/data.py label policy and row filter,44.2088142379031
+  of which approved,2469,,programs,True,repro/data/candidate_detail.parquet + repro/src/data.py label policy and row filter,
+  of which failed,11665,,programs,True,repro/data/candidate_detail.parquet + repro/src/data.py label policy and row filter,

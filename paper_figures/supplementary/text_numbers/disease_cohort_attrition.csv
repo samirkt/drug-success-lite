@@ -1,0 +1,15 @@
+stage,pairs,drugs,approved_pairs,source,approval_rate
+Modelling-set programs (all splits),14134,,2469.0,"repro/data (programs, not pairs)",0.17468515636054904
+Programs whose drug maps to DrugBank,12562,,,txgnn_cv pairs.parquet (n_rows),
+"(DrugBank drug, ICD set) pairs",12201,2313.0,2093.0,txgnn_cv pairs.parquet,0.17154331612162937
+Pairs whose drug is a TxGNN knowledge-graph node,11217,1749.0,1915.0,pairs.tx_drug,0.17072300971739324
+... and whose ICD set maps to a TxGNN disease node (covered),8344,1652.0,1454.0,pairs.covered,0.17425695110258868
+Covered pairs without conflicting duplicate labels,8313,1651.0,1423.0,pairs.conflict,0.17117767352339708
+... with a TxGNN weak-mask score,8313,1651.0,1423.0,oof_full.parquet (design = drug),0.17117767352339708
+Drugs with >=1 approved and >=1 failed candidate (Fig 4 cohort),5013,512.0,1209.0,"fig4 run.load(), repeat 0",0.24117295032914424
+Within-drug cohort: temporal test (TxGNN-covered),,146.0,,analysis/failures_before_approval/results.csv,
+"Within-drug cohort: temporal, duplicates removed (TxGNN-covered)",,131.0,,analysis/failures_before_approval/results.csv,
+"Within-drug cohort: temporal, start <= 2021 (TxGNN-covered)",,50.0,,analysis/failures_before_approval/results.csv,
+"Within-drug cohort: CV, drug held out (TxGNN-covered)",,512.0,,analysis/failures_before_approval/results.csv,
+"Within-drug cohort: temporal test, all eligible drugs (no TxGNN restriction)",,212.0,,analysis/disease_base_rate_selection/repro_claim_all.csv,
+"Within-drug cohort: drug-grouped CV, all eligible drugs (no TxGNN restriction)",,711.0,,analysis/disease_base_rate_selection/repro_claim_all.csv,

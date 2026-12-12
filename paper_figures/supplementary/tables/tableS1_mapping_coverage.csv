@@ -1,0 +1,43 @@
+annotation,cohort,n_programs,n_with,pct_with
+Drug name -> SMILES (pipeline stage),Programs starting 2009 or later,144731,55350,38.243361822968126
+Condition -> ICD-10 (resolved programs with a fingerprint),Resolved programs,31971,14134,44.2088142379031
+Molecular fingerprint (ECFP4 + MACCS),All programs,14134,14134,100.0
+Molecular fingerprint (ECFP4 + MACCS),Training period (start <= 2019),11497,11497,100.0
+Molecular fingerprint (ECFP4 + MACCS),  of which early-stopping slice (10%),1150,1150,100.0
+Molecular fingerprint (ECFP4 + MACCS),Test set (start >= 2020),2637,2637,100.0
+Molecular fingerprint (ECFP4 + MACCS),Mature test cohort (start 2020-2021),1486,1486,100.0
+ICD-10 code (>=1),All programs,14134,14134,100.0
+ICD-10 code (>=1),Training period (start <= 2019),11497,11497,100.0
+ICD-10 code (>=1),  of which early-stopping slice (10%),1150,1150,100.0
+ICD-10 code (>=1),Test set (start >= 2020),2637,2637,100.0
+ICD-10 code (>=1),Mature test cohort (start 2020-2021),1486,1486,100.0
+ADMET predictions (all 52 present),All programs,14134,14134,100.0
+ADMET predictions (all 52 present),Training period (start <= 2019),11497,11497,100.0
+ADMET predictions (all 52 present),  of which early-stopping slice (10%),1150,1150,100.0
+ADMET predictions (all 52 present),Test set (start >= 2020),2637,2637,100.0
+ADMET predictions (all 52 present),Mature test cohort (start 2020-2021),1486,1486,100.0
+Open Targets target annotation,All programs,14134,9298,65.78463280033961
+Open Targets target annotation,Training period (start <= 2019),11497,7778,67.65243106897452
+Open Targets target annotation,  of which early-stopping slice (10%),1150,776,67.47826086956522
+Open Targets target annotation,Test set (start >= 2020),2637,1520,57.641259006446724
+Open Targets target annotation,Mature test cohort (start 2020-2021),1486,879,59.15208613728129
+Open Targets mechanism of action,All programs,14134,9578,67.7656714305929
+Open Targets mechanism of action,Training period (start <= 2019),11497,8008,69.65295294424632
+Open Targets mechanism of action,  of which early-stopping slice (10%),1150,794,69.04347826086956
+Open Targets mechanism of action,Test set (start >= 2020),2637,1570,59.53735305271142
+Open Targets mechanism of action,Mature test cohort (start 2020-2021),1486,904,60.83445491251682
+Genetic support for the indication,All programs,14134,449,3.1767369463704545
+Genetic support for the indication,Training period (start <= 2019),11497,381,3.3139079759937373
+Genetic support for the indication,  of which early-stopping slice (10%),1150,38,3.304347826086956
+Genetic support for the indication,Test set (start >= 2020),2637,68,2.578687902919985
+Genetic support for the indication,Mature test cohort (start 2020-2021),1486,35,2.355316285329744
+LOEUF constraint,All programs,14134,8601,60.85326163860195
+LOEUF constraint,Training period (start <= 2019),11497,7164,62.31190745411846
+LOEUF constraint,  of which early-stopping slice (10%),1150,705,61.30434782608696
+LOEUF constraint,Test set (start >= 2020),2637,1437,54.49374288964732
+LOEUF constraint,Mature test cohort (start 2020-2021),1486,827,55.652759084791384
+Reactome pathway annotation,All programs,14134,8599,60.839111362671574
+Reactome pathway annotation,Training period (start <= 2019),11497,7169,62.35539706010263
+Reactome pathway annotation,  of which early-stopping slice (10%),1150,709,61.65217391304347
+Reactome pathway annotation,Test set (start >= 2020),2637,1430,54.22828972317026
+Reactome pathway annotation,Mature test cohort (start 2020-2021),1486,831,55.92193808882907

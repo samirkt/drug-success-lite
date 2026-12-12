@@ -1,0 +1,16 @@
+group,split,n_programs,n_missing,pct_missing,missing_rule,handling
+molecule,all,14134,0,0.0,no fingerprint,all-zero bit vector
+molecule,training period (<= 2019),11497,0,0.0,no fingerprint,all-zero bit vector
+molecule,test (>= 2020),2637,0,0.0,no fingerprint,all-zero bit vector
+disease,all,14134,0,0.0,no ICD-10 code,all-zero multi-hot
+disease,training period (<= 2019),11497,0,0.0,no ICD-10 code,all-zero multi-hot
+disease,test (>= 2020),2637,0,0.0,no ICD-10 code,all-zero multi-hot
+admet,all,14134,0,0.0,any of the 52 ADMET percentiles missing,per-column median imputation (fit on train)
+admet,training period (<= 2019),11497,0,0.0,any of the 52 ADMET percentiles missing,per-column median imputation (fit on train)
+admet,test (>= 2020),2637,0,0.0,any of the 52 ADMET percentiles missing,per-column median imputation (fit on train)
+target,all,14134,4836,34.2153671996604,has_target_data = 0 (no Open Targets target),all-zero vectors plus explicit availability flags; scalars median-imputed
+target,training period (<= 2019),11497,3719,32.347568931025485,has_target_data = 0 (no Open Targets target),all-zero vectors plus explicit availability flags; scalars median-imputed
+target,test (>= 2020),2637,1117,42.358740993553276,has_target_data = 0 (no Open Targets target),all-zero vectors plus explicit availability flags; scalars median-imputed
+pathway,all,14134,5535,39.160888637328426,reactome_has_data = 0,all-zero vectors plus explicit availability flags; scalars median-imputed
+pathway,training period (<= 2019),11497,4328,37.64460293989737,reactome_has_data = 0,all-zero vectors plus explicit availability flags; scalars median-imputed
+pathway,test (>= 2020),2637,1207,45.77171027682973,reactome_has_data = 0,all-zero vectors plus explicit availability flags; scalars median-imputed

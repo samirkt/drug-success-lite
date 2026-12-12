@@ -1,0 +1,17 @@
+group,encoder,column,top_k,dim,vocab_size
+molecule,MoleculeFP,,,2215,
+disease,MultiHot,icd_codes,,7175,7173.0
+target,Scalar,,,4,
+target,MultiHot,opentargets_moa,200.0,202,200.0
+target,MultiHot,opentargets_action_type,50.0,22,20.0
+target,Scalar,,,10,
+target,Scalar,,,6,
+target,MultiHot,opentargets_tractability_modalities,10.0,6,4.0
+target,MultiHot,opentargets_tractability_labels,25.0,21,19.0
+pathway,Scalar,,,12,
+pathway,MultiHot,reactome_top_level_pathway_ids,500.0,31,29.0
+pathway,MultiHot,reactome_ancestor_pathway_ids,500.0,502,500.0
+pathway,WeightedMap,weighted_ancestor_pathway_scores,500.0,415,414.0
+pathway,MultiHot,best_supported_target_pathway_ids,500.0,502,500.0
+pathway,Scalar,,,2,
+admet,AdmetPercentiles,,,52,

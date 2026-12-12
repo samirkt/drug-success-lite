@@ -1,0 +1,11 @@
+quantity,value
+"candidates per drug, median",6.0
+"candidates per drug, mean",9.791015625
+"candidates per drug, min",2
+"candidates per drug, max",92
+drugs with 2 candidates,46
+drugs with 3-4 candidates,123
+drugs with 5+ candidates,343
+drugs with >= 10 candidates,166
+pair approval rate,0.24117295032914424
+CV design,"10 folds x 5 repeats, whole drugs held out (txgnn_cv design 'drug')"

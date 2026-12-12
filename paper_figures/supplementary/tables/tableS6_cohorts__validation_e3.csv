@@ -1,0 +1,5 @@
+cohort,n,n_drugs,n_approved,prevalence,n_unresolved,source,analysis
+resolved,1486,798,210,0.1413189771197846,0,validation/e3/results/cohorts.csv,"validation E3 (drug-cluster bootstrap B = 2,000, seed 0; two-sided p; Holm within the prespecified family)"
+expanded,2659,1137,210,0.0789770590447536,1173,validation/e3/results/cohorts.csv,"validation E3 (drug-cluster bootstrap B = 2,000, seed 0; two-sided p; Holm within the prespecified family)"
+expanded_2020,1345,737,93,0.0691449814126394,554,validation/e3/results/cohorts.csv,"validation E3 (drug-cluster bootstrap B = 2,000, seed 0; two-sided p; Holm within the prespecified family)"
+expanded_2021,1314,719,117,0.0890410958904109,619,validation/e3/results/cohorts.csv,"validation E3 (drug-cluster bootstrap B = 2,000, seed 0; two-sided p; Holm within the prespecified family)"

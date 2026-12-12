@@ -1,0 +1,8 @@
+C,mean,std,chosen,source,analysis
+0.0001,0.5992062144093093,0.0247759855000457,False,validation/e2/results/logreg_cv.csv,"validation E2 (drug-cluster bootstrap B = 2,000, seed 0; two-sided p; Holm within the prespecified family)"
+0.001,0.6005853201053768,0.0249287995734315,False,validation/e2/results/logreg_cv.csv,"validation E2 (drug-cluster bootstrap B = 2,000, seed 0; two-sided p; Holm within the prespecified family)"
+0.01,0.6008274841674575,0.0244612627636853,True,validation/e2/results/logreg_cv.csv,"validation E2 (drug-cluster bootstrap B = 2,000, seed 0; two-sided p; Holm within the prespecified family)"
+0.1,0.6007910777787447,0.0242873817795809,False,validation/e2/results/logreg_cv.csv,"validation E2 (drug-cluster bootstrap B = 2,000, seed 0; two-sided p; Holm within the prespecified family)"
+1.0,0.6007924888000308,0.0242747628573738,False,validation/e2/results/logreg_cv.csv,"validation E2 (drug-cluster bootstrap B = 2,000, seed 0; two-sided p; Holm within the prespecified family)"
+10.0,0.600799087729725,0.0242674204428116,False,validation/e2/results/logreg_cv.csv,"validation E2 (drug-cluster bootstrap B = 2,000, seed 0; two-sided p; Holm within the prespecified family)"
+100.0,0.600798523997888,0.024267768249887,False,validation/e2/results/logreg_cv.csv,"validation E2 (drug-cluster bootstrap B = 2,000, seed 0; two-sided p; Holm within the prespecified family)"

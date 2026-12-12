@@ -1,0 +1,2 @@
+a,b,metric,diff,lo,hi,p,n_programs,n_drugs,n_approved,observed_rate,B,comparison
+full_prob,full,brier,-0.013854563654587357,-0.020907325834815575,-0.006512503321208253,0.0,1486,798,210,0.14131897711978467,2000,Platt-calibrated - raw
