@@ -133,3 +133,23 @@ Random selection is 14.1%. The figure shows p values floored at 2/1,001 ≈ 0.00
 **Why use it:** in this version, A and B describe the same programs. It also avoids the inflated approval rates of
 later start years: newer programs are mostly in the data only if approved.
 **Cost:** the sample is smaller and the CIs are wider. Full vs drug rate at Top 5% is not significant here.
+
+## Figure 3b/3c: ROC and precision–recall (`plot_roc_pr.py`)
+
+    PYTHONDONTWRITEBYTECODE=1 uv run python paper_figures/fig3_program_prioritization/plot_roc_pr.py   # ~20 s
+
+- Files: `fig3b_roc.{svg,png}` and `fig3c_pr.{svg,png}` (PNG 300 dpi, 3.6 × 3.6 in axes, legend below). They are named
+  `_roc` / `_pr` so they do not overwrite the existing `fig3b` calibration figure.
+- Cohort and scores: the Panel A cohort (2,637 programs), loaded with `run_selection.load_scores()`. Nothing is retrained.
+- Curves are pooled over all programs (sklearn `roc_curve`, `precision_recall_curve`). Tied scores give diagonal ROC
+  segments and one PR step per tied group, so row order has no effect.
+- Dashed lines: the diagonal (ROC) and the approval prevalence, 23.7% (PR).
+- The full-model AUC and AP match `analysis/baseline_incremental_value/results_temporal.csv` exactly.
+
+| Method | ROC AUC | Average precision |
+|---|---|---|
+| Full model | 0.771 | 0.559 |
+| Molecule + disease | 0.773 | 0.550 |
+| Historical drug rate | 0.721 | 0.427 |
+| Historical disease rate | 0.659 | 0.364 |
+| Random | 0.500 | 0.237 |

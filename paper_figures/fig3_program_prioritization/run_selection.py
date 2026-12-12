@@ -155,7 +155,8 @@ def check(cur: pd.DataFrame, imp: pd.DataFrame, comp: pd.DataFrame, ref: pd.Data
     assert np.allclose(at[["pp_gap", "p"]], imp[["pp_gap", "p"]]), "comparisons at AT% must equal improvement"
 
 
-def main() -> None:
+def load_scores() -> tuple[pd.DataFrame, np.ndarray]:
+    """(t, start year): every temporal test program with model scores, historical rates and TxGNN."""
     R = load_biv_run()
     train, test = R.load()
     b, _ = C.baselines(train, test, M, grouped=False, seed=0)  # training labels only; one fit serves both groups
@@ -168,7 +169,11 @@ def main() -> None:
     assert (sc["candidate_id"].to_numpy() == t["candidate_id"].to_numpy()).all()
     assert (sc["label"].to_numpy() == t["label"].to_numpy()).all()
     t["txgnn"] = sc["txgnn"].to_numpy()
+    return t, year
 
+
+def main() -> None:
+    t, year = load_scores()
     for name, (suffix, years, covered, expected) in COHORTS.items():
         keep = np.ones(len(t), bool) if years is None else (year >= years[0]) & (year <= years[1])
         if covered:
