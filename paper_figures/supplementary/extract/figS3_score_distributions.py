@@ -11,7 +11,7 @@ refit. Inputs:
   training-period program (the E4 "Drug ID" subgroups; 2,270 seen / 367 unseen programs).
 
 Writes figS3_score_distributions.{png,svg} to OUT_DIR/figures and figS3_score_distributions_counts.csv to
-OUT_DIR/tables.
+OUT_DIR/_work/extract (internal; its numbers are exported in the prose-numbers file).
 """
 from __future__ import annotations
 
@@ -77,8 +77,8 @@ def main(out: Path) -> None:
     for ext in ("png", "svg"):
         fig.savefig(figs / f"figS3_score_distributions.{ext}", dpi=300, bbox_inches="tight")
     plt.close(fig)
-    (out / "tables").mkdir(parents=True, exist_ok=True)
-    pd.DataFrame(rows).to_csv(out / "tables" / "figS3_score_distributions_counts.csv", index=False)
+    (out / "_work" / "extract").mkdir(parents=True, exist_ok=True)
+    pd.DataFrame(rows).to_csv(out / "_work" / "extract" / "figS3_score_distributions_counts.csv", index=False)
     print("figS3:", ", ".join(f"{r['panel']} {r['n_programs']}" for r in rows))
 
 

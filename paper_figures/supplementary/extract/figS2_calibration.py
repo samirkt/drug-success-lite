@@ -10,9 +10,10 @@ Nothing is retrained or refit. Inputs and method are those of validation E2:
 - cohort: the mature test cohort (programs starting 2020-2021; 1,486 programs, 798 drugs, 210 approved);
 - reliability points: `harness.reliability` (10 equal-frequency bins), identical to `validation/e2/results/reliability.csv`;
 - Brier, calibration slope, ECE and mean prediction with 95% drug-cluster bootstrap CIs: `harness.calibration`
-  (B = 2,000, seed 0), plus the paired Brier difference calibrated - raw.
+  (B = 1,000, seed 0; the draws of the primary analysis), plus the paired Brier difference calibrated - raw.
 
-Writes figS2_calibration.{png,svg} to OUT_DIR/figures and figS2_*.csv to OUT_DIR/tables.
+Writes figS2_calibration.{png,svg} to OUT_DIR/figures. The bins and metrics go to OUT_DIR/_work/extract (internal;
+build.py checks them against the B = 1,000 calibration block and exports only the prose numbers).
 """
 from __future__ import annotations
 
@@ -47,12 +48,13 @@ def main(out: Path) -> None:
     assert (len(t), t["drug"].nunique(), int(t["label"].sum())) == EXPECT, "mature cohort mismatch"
 
     rel = pd.concat([H.reliability(t, c) for c in COLS], ignore_index=True)
-    lev, diff = H.calibration(t, list(COLS), ref="full", B=2000, seed=0)
+    lev, diff = H.calibration(t, list(COLS), ref="full", B=1000, seed=0)
     lev["stage"] = lev["method"].map({"full": "before (raw)", "full_prob": "after (Platt)"})
     diff["comparison"] = "Platt-calibrated - raw"
 
     # The calibrated rows must equal E2 exactly (same scores, bins and bootstrap).
-    e2r = pd.read_csv(E2_RELIABILITY).query("method == 'full'")  # E2 names the calibrated full model 'full'.reset_index(drop=True)
+    # E2 names the calibrated full model 'full'
+    e2r = pd.read_csv(E2_RELIABILITY).query("method == 'full'").reset_index(drop=True)
     mine = rel.query("method == 'full_prob'").reset_index(drop=True)
     assert np.allclose(mine[["mean_pred", "observed", "n"]], e2r[["mean_pred", "observed", "n"]]), "reliability != E2"
     e2c = pd.read_csv(E2_CALIBRATION).query("method == 'full'").set_index("metric")["estimate"]
@@ -60,7 +62,7 @@ def main(out: Path) -> None:
     for m in ("brier", "slope", "ece"):
         assert np.isclose(got[m], e2c[m]), f"{m} != E2"
 
-    tables = out / "tables"
+    tables = out / "_work" / "extract"
     tables.mkdir(parents=True, exist_ok=True)
     rel.assign(stage=rel["method"].map(COLS)).to_csv(tables / "figS2_reliability_bins.csv", index=False)
     lev.to_csv(tables / "figS2_calibration_metrics.csv", index=False)

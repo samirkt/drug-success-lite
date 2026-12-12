@@ -1,0 +1,12 @@
+stage,remaining,removed,unit,recomputed,source,analysis
+AACT interventional studies retrieved (>=1 drug intervention and >=1 condition),196291,,studies,False,extract/table1_cohort.py: repro/data/*.parquet (upstream stages: drug-success-report pipeline.log),counts / fitted-model attributes (no bootstrap)
+Expanded to study x drug x condition tuples,679338,,tuples,False,extract/table1_cohort.py: repro/data/*.parquet (upstream stages: drug-success-report pipeline.log),counts / fitted-model attributes (no bootstrap)
+After removing placebo and healthy-volunteer rows,596300,83038.0,tuples,False,extract/table1_cohort.py: repro/data/*.parquet (upstream stages: drug-success-report pipeline.log),counts / fitted-model attributes (no bootstrap)
+Collapsed to unique drug-indication candidates,178035,,programs,False,extract/table1_cohort.py: repro/data/*.parquet (upstream stages: drug-success-report pipeline.log),counts / fitted-model attributes (no bootstrap)
+After restriction to programs starting 2009 or later,144731,33304.0,programs,False,extract/table1_cohort.py: repro/data/*.parquet (upstream stages: drug-success-report pipeline.log),counts / fitted-model attributes (no bootstrap)
+After SMILES availability filter,55350,89381.0,programs,False,extract/table1_cohort.py: repro/data/*.parquet (upstream stages: drug-success-report pipeline.log),counts / fitted-model attributes (no bootstrap)
+After removing unresolved (Ongoing) programs,31977,23373.0,programs,True,extract/table1_cohort.py: repro/data/*.parquet (upstream stages: drug-success-report pipeline.log),counts / fitted-model attributes (no bootstrap)
+After removing programs without a molecular fingerprint,31971,6.0,programs,True,extract/table1_cohort.py: repro/data/*.parquet (upstream stages: drug-success-report pipeline.log),counts / fitted-model attributes (no bootstrap)
+After ICD-10 availability filter (final cohort),14134,17837.0,programs,True,extract/table1_cohort.py: repro/data/*.parquet (upstream stages: drug-success-report pipeline.log),counts / fitted-model attributes (no bootstrap)
+  of which approved,2469,,programs,True,extract/table1_cohort.py: repro/data/*.parquet (upstream stages: drug-success-report pipeline.log),counts / fitted-model attributes (no bootstrap)
+  of which failed,11665,,programs,True,extract/table1_cohort.py: repro/data/*.parquet (upstream stages: drug-success-report pipeline.log),counts / fitted-model attributes (no bootstrap)

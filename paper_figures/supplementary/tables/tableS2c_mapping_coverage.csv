@@ -1,0 +1,3 @@
+annotation,cohort,n_programs,n_with,pct_with,source,analysis
+Drug name -> SMILES (pipeline stage),Programs starting 2009 or later,144731,55350,38.243361822968126,extract/table1_cohort.py: repro/data/*.parquet (upstream stages: drug-success-report pipeline.log),counts / fitted-model attributes (no bootstrap)
+Condition -> ICD-10 (resolved programs with a fingerprint),Resolved programs,31971,14134,44.2088142379031,extract/table1_cohort.py: repro/data/*.parquet (upstream stages: drug-success-report pipeline.log),counts / fitted-model attributes (no bootstrap)

@@ -1,0 +1,5 @@
+cohort,programs,drugs,indication_strings,icd10_code_sets,approved,failed,approval_rate,source,analysis
+All programs,14134,3238,4190,1967,2469,11665,0.174685156360549,extract/table1_cohort.py: repro/data/*.parquet (upstream stages: drug-success-report pipeline.log),counts / fitted-model attributes (no bootstrap)
+Training period (start <= 2019),11497,2947,3541,1744,1845,9652,0.1604766460815865,extract/table1_cohort.py: repro/data/*.parquet (upstream stages: drug-success-report pipeline.log),counts / fitted-model attributes (no bootstrap)
+Test set (start >= 2020),2637,1137,1324,912,624,2013,0.2366325369738339,extract/table1_cohort.py: repro/data/*.parquet (upstream stages: drug-success-report pipeline.log),counts / fitted-model attributes (no bootstrap)
+Mature test cohort (start 2020-2021),1486,798,807,609,210,1276,0.1413189771197846,extract/table1_cohort.py: repro/data/*.parquet (upstream stages: drug-success-report pipeline.log),counts / fitted-model attributes (no bootstrap)

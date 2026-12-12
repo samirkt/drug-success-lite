@@ -12,7 +12,8 @@ table and are not recomputable from this repository. They are fixed constants ta
 drug-success-report `pipeline.log`, as recorded in ../make_supplementary.py, and are marked as such
 (`recomputed = False`). The 55,350 programs after the SMILES filter are checked against the released table.
 
-Writes tableS1_attrition.csv, tableS1_composition.csv and tableS1_mapping_coverage.csv to OUT_DIR/tables.
+Writes tableS1_attrition.csv, tableS1_composition.csv and tableS1_mapping_coverage.csv to OUT_DIR/_work/extract
+(internal; build.py trims them into Tables S2a-c).
 """
 from __future__ import annotations
 
@@ -78,9 +79,6 @@ def main(out: Path) -> None:
         prev, cur = attr.loc[i - 1, "remaining"], attr.loc[i, "remaining"]
         if attr.loc[i, "removed"] is not None and not pd.isna(attr.loc[i, "removed"]):
             attr.loc[i, "pct_retained_from_previous"] = 100 * cur / prev
-    outcome_counts = cd["outcome"].value_counts().rename_axis("outcome").reset_index(name="n_source_programs")
-    final_outcomes = final["outcome"].value_counts().rename_axis("outcome").reset_index(name="n_final_cohort")
-    outcomes = outcome_counts.merge(final_outcomes, on="outcome", how="left").fillna({"n_final_cohort": 0})
 
     # ---- composition, from the released split files
     tr = pd.concat([pd.read_parquet(DATA / "train.parquet").assign(part="train"),
@@ -147,10 +145,9 @@ def main(out: Path) -> None:
     ])
     cov = pd.concat([pipe, cov], ignore_index=True)
 
-    tables = out / "tables"
+    tables = out / "_work" / "extract"
     tables.mkdir(parents=True, exist_ok=True)
     attr.to_csv(tables / "tableS1_attrition.csv", index=False)
-    outcomes.to_csv(tables / "tableS1_outcomes.csv", index=False)
     comp.to_csv(tables / "tableS1_composition.csv", index=False)
     cov.to_csv(tables / "tableS1_mapping_coverage.csv", index=False)
     print(f"tableS1: final {len(final):,} programs ({n_appr:,} approved); no fingerprint {n_no_mol}, "

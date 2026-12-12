@@ -6,10 +6,10 @@
 Reads the fitted pipeline inside `repro/models/full.pkl` (nothing is refit): for each feature group, the raw
 encoded dimension (and that of each encoder inside it, with its vocabulary cap), the reducer (TruncatedSVD for the
 ICD-10 multi-hot, PCA otherwise), the number of components and the training variance explained.
-Missingness is computed on the released split files, per group and per raw column.
+Missingness is computed on the released split files, per feature group.
 
-Writes to OUT_DIR/text_numbers: features_dimensionality.csv, features_encoders.csv,
-features_missingness_by_group.csv, features_missingness_by_column.csv.
+Writes to OUT_DIR/_work/extract (internal): features_dimensionality.csv, features_encoders.csv,
+features_missingness_by_group.csv.
 """
 from __future__ import annotations
 
@@ -89,22 +89,11 @@ def main(out: Path) -> None:
                         "pct_missing": 100 * m.mean(), "missing_rule": rule[g], "handling": handling[g]})
     grp = pd.DataFrame(grp)
 
-    feat_cols = [c for c in te.columns if c not in ("candidate_id", "label", "earliest_start_date", "trial_ids",
-                                                     "drug_name_raw", "indication")]
-    col = []
-    for c in feat_cols:
-        for s, d in splits.items():
-            v = d[c]
-            miss = ~v.map(_is_list_present) if v.dtype == object else v.isna()
-            col.append({"column": c, "split": s, "n_programs": len(d), "pct_missing": 100 * float(miss.mean())})
-    col = pd.DataFrame(col)
-
-    tn = out / "text_numbers"
+    tn = out / "_work" / "extract"
     tn.mkdir(parents=True, exist_ok=True)
     dims.to_csv(tn / "features_dimensionality.csv", index=False)
     pd.DataFrame(encs).to_csv(tn / "features_encoders.csv", index=False)
     grp.to_csv(tn / "features_missingness_by_group.csv", index=False)
-    col.to_csv(tn / "features_missingness_by_column.csv", index=False)
     print(dims.to_string(index=False))
 
 

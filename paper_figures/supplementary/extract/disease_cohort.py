@@ -8,11 +8,9 @@ Counts only; no statistic is recomputed. Sources:
   its TxGNN disease-node mapping tier and coverage, and the conflicting-duplicate flag;
 - `analysis/txgnn_cv/oof_full.parquet`: which covered pairs received a TxGNN weak-mask score (drug design);
 - `paper_figures/fig4_topk_approval_rate/run.py:load()`: the final Fig 4 cohort (512 drugs, 5,013 pairs per repeat);
-- the temporal-test cohorts of `analysis/failures_before_approval/results.csv` (TxGNN-covered drugs) and
-  `analysis/disease_base_rate_selection/repro_claim_all.csv` (all eligible drugs), read for their n_drugs.
 
-Writes disease_cohort_attrition.csv, disease_cohort_mapping.csv and disease_cohort_list_lengths.csv to
-OUT_DIR/text_numbers.
+Writes disease_cohort_attrition.csv, disease_cohort_mapping.csv (all pairs and, separately, the 5,013-pair Fig 4
+evaluation cohort) and disease_cohort_list_lengths.csv to OUT_DIR/_work/extract (internal).
 """
 from __future__ import annotations
 
@@ -75,39 +73,27 @@ def main(out: Path) -> None:
     conflict = pd.DataFrame([{"map_tier": "conflicting duplicate labels (all pairs)",
                               "pairs": int(pairs["conflict"].sum()), "covered": int(cov["conflict"].sum()),
                               "note": "excluded from evaluation, kept in training"}])
-    tier = pd.concat([tier, conflict], ignore_index=True)
+    tier = pd.concat([tier.assign(scope="all pairs"), conflict.assign(scope="all pairs")], ignore_index=True)
+    # tiers of the evaluation cohort itself (repeat 0 = the 5,013 pairs)
+    ev = r0.merge(pairs[["drugbank_id", "key", "map_tier"]], left_on=["drug", "key"],
+                  right_on=["drugbank_id", "key"], how="left", validate="one_to_one")
+    assert ev["map_tier"].notna().all() and len(ev) == fig4.EXPECT["pairs"]
+    ev_t = (ev.groupby("map_tier").agg(pairs=("key", "size"), drugs=("drug", "nunique"),
+                                       approved_pairs=("label", "sum")).reset_index())
+    assert ev_t["pairs"].sum() == fig4.EXPECT["pairs"] and "" not in set(ev_t["map_tier"])
+    ev_t["note"] = ev_t["map_tier"].map(dict(zip(tier["map_tier"], tier["note"])))
+    tier = pd.concat([tier, ev_t.assign(scope="Fig 4 evaluation cohort (5,013 pairs)")], ignore_index=True)
 
     n = r0.groupby("drug").size()
     lengths = pd.DataFrame([
         {"quantity": "candidates per drug, median", "value": float(n.median())},
-        {"quantity": "candidates per drug, mean", "value": float(n.mean())},
         {"quantity": "candidates per drug, min", "value": int(n.min())},
         {"quantity": "candidates per drug, max", "value": int(n.max())},
-        {"quantity": "drugs with 2 candidates", "value": int((n == 2).sum())},
-        {"quantity": "drugs with 3-4 candidates", "value": int(n.between(3, 4).sum())},
-        {"quantity": "drugs with 5+ candidates", "value": int((n >= 5).sum())},
-        {"quantity": "drugs with >= 10 candidates", "value": int((n >= 10).sum())},
         {"quantity": "pair approval rate", "value": float(r0["label"].mean())},
         {"quantity": "CV design", "value": "10 folds x 5 repeats, whole drugs held out (txgnn_cv design 'drug')"},
     ])
 
-    fba = pd.read_csv(REPO / "analysis/failures_before_approval/results.csv")
-    br = pd.read_csv(REPO / "analysis/disease_base_rate_selection/repro_claim_all.csv")
-    other = []
-    for setting in fba["setting"].unique():
-        s = fba[(fba["setting"] == setting) & (fba["stratum"] == "all")]
-        other.append({"stage": f"Within-drug cohort: {setting} (TxGNN-covered)", "pairs": None,
-                      "drugs": int(s["n_drugs"].max()), "approved_pairs": None,
-                      "source": "analysis/failures_before_approval/results.csv"})
-    for setting, variant, label in (("temporal", "all", "temporal test, all eligible drugs"),
-                                    ("cv", "all", "drug-grouped CV, all eligible drugs")):
-        b = br[(br["setting"] == setting) & (br["variant"] == variant) & (br["seed"] == 0)]
-        other.append({"stage": f"Within-drug cohort: {label} (no TxGNN restriction)", "pairs": None,
-                      "drugs": int(b["n_drugs"].iloc[0]), "approved_pairs": None,
-                      "source": "analysis/disease_base_rate_selection/repro_claim_all.csv"})
-    attr = pd.concat([attr, pd.DataFrame(other)], ignore_index=True)
-
-    tn = out / "text_numbers"
+    tn = out / "_work" / "extract"
     tn.mkdir(parents=True, exist_ok=True)
     attr.to_csv(tn / "disease_cohort_attrition.csv", index=False)
     tier.to_csv(tn / "disease_cohort_mapping.csv", index=False)

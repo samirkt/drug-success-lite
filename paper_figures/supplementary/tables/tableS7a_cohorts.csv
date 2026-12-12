@@ -1,0 +1,3 @@
+cohort,n,n_drugs,n_approved,prevalence,n_unresolved,source,analysis
+resolved,1486,798,210,0.1413189771197846,0,extract/bootstrap_b1000.py: validation/e3/predictions/scores_test_with_ongoing.parquet,counts / fitted-model attributes (no bootstrap)
+expanded,2659,1137,210,0.0789770590447536,1173,extract/bootstrap_b1000.py: validation/e3/predictions/scores_test_with_ongoing.parquet,counts / fitted-model attributes (no bootstrap)

@@ -1,0 +1,3 @@
+Superseded on 2026-12-12. This is the 58-file supplement export (mixed B = 1,000 / 2,000 / 100,000 bootstraps) as
+built by the build.py and extract/ scripts in this folder, plus the user's tables.zip / text_numbers.zip. The current
+export (all statistics at B = 1,000, shared draws) is built by ../../build.py. Kept for reference only.

@@ -1,0 +1,5 @@
+definition,metric,did,lo,hi,p,source,analysis
+seen_molecule,top10,-0.0162653147444021,-0.2442129405845773,0.2530576828711473,0.983,validation/e4/results/did.csv,"robustness analysis, validation E4 (drug-cluster bootstrap B = 2,000, seed 0; two-sided p; Holm within the prespecified family, same run)"
+seen_molecule,auroc,0.0121590168498868,-0.0730867752492902,0.0956993284265972,0.742,validation/e4/results/did.csv,"robustness analysis, validation E4 (drug-cluster bootstrap B = 2,000, seed 0; two-sided p; Holm within the prespecified family, same run)"
+seen_drug,top10,0.2063102425908364,0.0083854484705641,0.4345149722746586,0.042,validation/e4/results/did.csv,"robustness analysis, validation E4 (drug-cluster bootstrap B = 2,000, seed 0; two-sided p; Holm within the prespecified family, same run)"
+seen_drug,auroc,0.0776244745613859,0.0034189647096679,0.1551703712743686,0.043,validation/e4/results/did.csv,"robustness analysis, validation E4 (drug-cluster bootstrap B = 2,000, seed 0; two-sided p; Holm within the prespecified family, same run)"

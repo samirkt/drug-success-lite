@@ -1,0 +1,11 @@
+subgroup,dimension,level,n,n_drugs,n_approved,prevalence,source,analysis
+seen_molecule,Molecule,Seen,2367,922,566,0.2391212505280946,extract/bootstrap_b1000.py: validation/e2 scores + validation/e4/results/program_strata.csv,counts / fitted-model attributes (no bootstrap)
+unseen_molecule,Molecule,Unseen,270,215,58,0.2148148148148148,extract/bootstrap_b1000.py: validation/e2 scores + validation/e4/results/program_strata.csv,counts / fitted-model attributes (no bootstrap)
+seen_drug,Drug ID,Seen,2270,846,521,0.2295154185022026,extract/bootstrap_b1000.py: validation/e2 scores + validation/e4/results/program_strata.csv,counts / fitted-model attributes (no bootstrap)
+unseen_drug,Drug ID,Unseen,367,291,103,0.2806539509536784,extract/bootstrap_b1000.py: validation/e2 scores + validation/e4/results/program_strata.csv,counts / fitted-model attributes (no bootstrap)
+phase_1,Initial phase,Phase 1,376,292,54,0.1436170212765957,extract/bootstrap_b1000.py: validation/e2 scores + validation/e4/results/program_strata.csv,counts / fitted-model attributes (no bootstrap)
+phase_2,Initial phase,Phase 2,614,469,133,0.2166123778501628,extract/bootstrap_b1000.py: validation/e2 scores + validation/e4/results/program_strata.csv,counts / fitted-model attributes (no bootstrap)
+phase_3,Initial phase,Phase 3,406,304,138,0.3399014778325123,extract/bootstrap_b1000.py: validation/e2 scores + validation/e4/results/program_strata.csv,counts / fitted-model attributes (no bootstrap)
+phase_4,Initial phase,Phase 4,629,359,162,0.2575516693163752,extract/bootstrap_b1000.py: validation/e2 scores + validation/e4/results/program_strata.csv,counts / fitted-model attributes (no bootstrap)
+other,Initial phase,Other,612,375,137,0.2238562091503268,extract/bootstrap_b1000.py: validation/e2 scores + validation/e4/results/program_strata.csv,counts / fitted-model attributes (no bootstrap)
+new_id_known_molecule,Exploratory,"New drug ID, known molecule",122,83,47,0.3852459016393442,extract/bootstrap_b1000.py: validation/e2 scores + validation/e4/results/program_strata.csv,counts / fitted-model attributes (no bootstrap)
